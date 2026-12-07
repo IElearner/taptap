@@ -387,9 +387,21 @@
     },
     {
       "target": "README.md",
-      "sha256": "2773d325fd58044877c7471543461d1ba1783aabcc3984fd1f8ffa9b79908aaf",
-      "bytes": 3004,
+      "sha256": "43b02662a1e6b9ca38362d49d8e339f273b22c288190535048aa76ab935b85ea",
+      "bytes": 3094,
       "kind": "maintenance instructions and precise remaining gaps"
+    },
+    {
+      "target": "LegacySource/docs/recovery/woodcutter-blender-v1/author.py",
+      "sha256": "ae5777f9cab32265a5321f0f81171666114c6fcf97604a5eacd13a5d477f72b3",
+      "bytes": 27817,
+      "kind": "recovered verified original authoring-support entry; not executed"
+    },
+    {
+      "target": "LegacySource/docs/recovery/early-playtest-v1/actor-motion/bake.py",
+      "sha256": "4cc756273f0a160f59f8cc70762e078c8f207a6b5c472684354a480f82532a6b",
+      "bytes": 19539,
+      "kind": "recovered verified original authoring-support entry; not executed"
     }
   ],
   "sources": [
@@ -734,12 +746,7 @@
   "oldAuthorWorkspaceRebuilt": false,
   "runtimeReplaced": false,
   "independentOpenVerified": true,
-  "missingAuthorDependencies": [
-    {
-      "path": "docs/recovery/woodcutter-blender-v1/author.py",
-      "status": "original author dependency absent at expected source/publish/maintained path; full author rebuild not available"
-    }
-  ],
+  "missingAuthorDependencies": [],
   "imageEvidenceSHA256": "64ffc6480157a4279e895b7ccd04527a610113463cb6ea5abd8a80a52d9dd6e6",
   "relativeTextureClosureVerified": true,
   "representativeNativeConversionsVerified": 6,
@@ -748,5 +755,19 @@
   "parentDiningManifestSHA256": "d5f9baed3485ca273222ce77536bddba883d30d68356d658b9171e60176076ce",
   "parentDiningSourceCount": 94,
   "sourcePackageRelocationEvidenceSHA256": "080b857873e09846560f94184c8fa41bf793ff927ae845bfaf250f6383d732e3",
-  "publication": "local adopted-source maintenance only; no push performed"
+  "publication": "local adopted-source maintenance only; no push performed",
+  "recoveredAuthoringSupport": [
+    {
+      "source": "Handoff/reference/authoring-support/docs/recovery/woodcutter-blender-v1/author.py",
+      "sha256": "ae5777f9cab32265a5321f0f81171666114c6fcf97604a5eacd13a5d477f72b3",
+      "target": "LegacySource/docs/recovery/woodcutter-blender-v1/author.py",
+      "handoffManifestSHA256": "9c23a0b0d3077faf7c0c0f1659db46120c222dd51451bb94473a33375d7f4a08"
+    },
+    {
+      "source": "Handoff/reference/authoring-support/docs/recovery/early-playtest-v1/actor-motion/bake.py",
+      "sha256": "4cc756273f0a160f59f8cc70762e078c8f207a6b5c472684354a480f82532a6b",
+      "target": "LegacySource/docs/recovery/early-playtest-v1/actor-motion/bake.py",
+      "handoffManifestSHA256": "9c23a0b0d3077faf7c0c0f1659db46120c222dd51451bb94473a33375d7f4a08"
+    }
+  ]
 }

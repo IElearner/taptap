@@ -1,0 +1,1899 @@
+{
+  "buildingKind": "htFishermans",
+  "model": "tripo-cast-v1/utFisher/utFisher.mdl",
+  "sourceSHA256": "e947fd5902995565ee17051d9e40b40f86dcceb2e9d2620facdca7f4a4d987ab",
+  "clips": {
+    "set_rod_at_bank_v2": {
+      "file": "production-motion-v3/candidates/htFishermans/v2/set_rod_at_bank_v2.ani",
+      "duration": 1.3,
+      "phases": [
+        0.0,
+        0.10256410256410256,
+        0.20512820512820512,
+        0.3076923076923077,
+        0.41025641025641024,
+        0.5128205128205128,
+        0.6153846153846154,
+        0.717948717948718,
+        0.8205128205128205,
+        0.923076923076923,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/set_rod_at_bank_v2-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.135461,
+                0.857125,
+                0.266661
+              ],
+              "rotationXYZW": [
+                0.873721,
+                0.111719,
+                0.193699,
+                -0.431985
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.2,
+                0.750004,
+                0.14
+              ],
+              "rotationXYZW": [
+                0.873721,
+                0.111719,
+                0.193699,
+                -0.431985
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.0,
+                -0.015,
+                0.01
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/set_rod_at_bank_v2-004.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.130543,
+                0.860406,
+                0.283552
+              ],
+              "rotationXYZW": [
+                0.866149,
+                0.114269,
+                0.188785,
+                -0.44843
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.195917,
+                0.758645,
+                0.15296
+              ],
+              "rotationXYZW": [
+                0.866149,
+                0.114269,
+                0.188785,
+                -0.44843
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.001074,
+                -0.016968,
+                0.012147
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/set_rod_at_bank_v2-008.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.12149,
+                0.865757,
+                0.3128
+              ],
+              "rotationXYZW": [
+                0.851951,
+                0.117771,
+                0.180003,
+                -0.477397
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.187803,
+                0.773832,
+                0.175556
+              ],
+              "rotationXYZW": [
+                0.851951,
+                0.117771,
+                0.180003,
+                -0.477397
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.0033,
+                -0.021051,
+                0.016601
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/set_rod_at_bank_v2-012.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.108686,
+                0.873978,
+                0.348327
+              ],
+              "rotationXYZW": [
+                0.832964,
+                0.115081,
+                0.175663,
+                -0.511928
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.174828,
+                0.793991,
+                0.20372
+              ],
+              "rotationXYZW": [
+                0.832964,
+                0.115081,
+                0.175663,
+                -0.511928
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.007632,
+                -0.028991,
+                0.025263
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/set_rod_at_bank_v2-016.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.093504,
+                0.872394,
+                0.387054
+              ],
+              "rotationXYZW": [
+                0.803367,
+                0.113082,
+                0.161692,
+                -0.561845
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.158188,
+                0.811326,
+                0.232878
+              ],
+              "rotationXYZW": [
+                0.803367,
+                0.113082,
+                0.161692,
+                -0.561845
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.010976,
+                -0.035123,
+                0.031952
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/set_rod_at_bank_v2-020.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.078181,
+                0.846353,
+                0.420494
+              ],
+              "rotationXYZW": [
+                0.746619,
+                0.112502,
+                0.130733,
+                -0.642505
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.137989,
+                0.819821,
+                0.254956
+              ],
+              "rotationXYZW": [
+                0.746619,
+                0.112502,
+                0.130733,
+                -0.642505
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.011954,
+                -0.036916,
+                0.033909
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/set_rod_at_bank_v2-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.065791,
+                0.831315,
+                0.419335
+              ],
+              "rotationXYZW": [
+                0.734358,
+                0.110688,
+                0.123497,
+                -0.658191
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.123667,
+                0.811902,
+                0.252131
+              ],
+              "rotationXYZW": [
+                0.734358,
+                0.110688,
+                0.123497,
+                -0.658191
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.009357,
+                -0.032155,
+                0.028714
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/set_rod_at_bank_v2-028.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.058387,
+                0.832114,
+                0.410789
+              ],
+              "rotationXYZW": [
+                0.735645,
+                0.111992,
+                0.125562,
+                -0.65614
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.117048,
+                0.811845,
+                0.24396
+              ],
+              "rotationXYZW": [
+                0.735645,
+                0.111992,
+                0.125562,
+                -0.65614
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.005133,
+                -0.024411,
+                0.020266
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/set_rod_at_bank_v2-032.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.054909,
+                0.842367,
+                0.394884
+              ],
+              "rotationXYZW": [
+                0.745099,
+                0.113546,
+                0.131381,
+                -0.643951
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.115148,
+                0.816581,
+                0.229384
+              ],
+              "rotationXYZW": [
+                0.745099,
+                0.113546,
+                0.131381,
+                -0.643951
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.001491,
+                -0.017734,
+                0.012983
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/set_rod_at_bank_v2-036.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.058446,
+                0.850943,
+                0.379671
+              ],
+              "rotationXYZW": [
+                0.755929,
+                0.111298,
+                0.133291,
+                -0.631203
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.118351,
+                0.819191,
+                0.21509
+              ],
+              "rotationXYZW": [
+                0.755929,
+                0.111298,
+                0.133291,
+                -0.631203
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.000312,
+                -0.015573,
+                0.010625
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/set_rod_at_bank_v2-039.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.060238,
+                0.853966,
+                0.37419
+              ],
+              "rotationXYZW": [
+                0.759902,
+                0.110454,
+                0.133991,
+                -0.626415
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.120001,
+                0.820003,
+                0.209999
+              ],
+              "rotationXYZW": [
+                0.759902,
+                0.110454,
+                0.133991,
+                -0.626415
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.0,
+                -0.015,
+                0.01
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "mode": "work",
+      "fullBody": true,
+      "oneShot": true
+    },
+    "watch_float_v2": {
+      "file": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2.ani",
+      "duration": 5.0,
+      "phases": [
+        0.0,
+        0.06666666666666667,
+        0.13333333333333333,
+        0.2,
+        0.26666666666666666,
+        0.33333333333333337,
+        0.4,
+        0.4666666666666667,
+        0.5333333333333333,
+        0.6,
+        0.6666666666666667,
+        0.7333333333333333,
+        0.8,
+        0.8666666666666666,
+        0.9333333333333333,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.060238,
+                0.853966,
+                0.37419
+              ],
+              "rotationXYZW": [
+                0.759902,
+                0.110454,
+                0.133991,
+                -0.626415
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.120001,
+                0.820003,
+                0.209999
+              ],
+              "rotationXYZW": [
+                0.759902,
+                0.110454,
+                0.133991,
+                -0.626415
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.0,
+                -0.015,
+                0.01
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2-010.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.061881,
+                0.852449,
+                0.376996
+              ],
+              "rotationXYZW": [
+                0.759167,
+                0.109486,
+                0.132393,
+                -0.627814
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.121063,
+                0.819034,
+                0.212482
+              ],
+              "rotationXYZW": [
+                0.759167,
+                0.109486,
+                0.132393,
+                -0.627814
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.0002,
+                -0.015368,
+                0.010401
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2-020.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.065427,
+                0.848867,
+                0.383185
+              ],
+              "rotationXYZW": [
+                0.757281,
+                0.107449,
+                0.128921,
+                -0.631157
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.123364,
+                0.816794,
+                0.217962
+              ],
+              "rotationXYZW": [
+                0.757281,
+                0.107449,
+                0.128921,
+                -0.631157
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.00064,
+                -0.016173,
+                0.01128
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2-030.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.068945,
+                0.84431,
+                0.389731
+              ],
+              "rotationXYZW": [
+                0.75438,
+                0.105463,
+                0.125479,
+                -0.635643
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.125664,
+                0.814109,
+                0.223735
+              ],
+              "rotationXYZW": [
+                0.75438,
+                0.105463,
+                0.125479,
+                -0.635643
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.001099,
+                -0.017015,
+                0.012198
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.072958,
+                0.835558,
+                0.398168
+              ],
+              "rotationXYZW": [
+                0.746787,
+                0.101963,
+                0.122519,
+                -0.64568
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.12823,
+                0.809677,
+                0.230959
+              ],
+              "rotationXYZW": [
+                0.746787,
+                0.101963,
+                0.122519,
+                -0.64568
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.001696,
+                -0.01811,
+                0.013392
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2-050.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.077005,
+                0.825801,
+                0.406877
+              ],
+              "rotationXYZW": [
+                0.737829,
+                0.097963,
+                0.120322,
+                -0.656913
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.130877,
+                0.804844,
+                0.238525
+              ],
+              "rotationXYZW": [
+                0.737829,
+                0.097963,
+                0.120322,
+                -0.656913
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.002297,
+                -0.019211,
+                0.014594
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2-060.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.079766,
+                0.820609,
+                0.412829
+              ],
+              "rotationXYZW": [
+                0.733481,
+                0.096015,
+                0.119455,
+                -0.662206
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.133001,
+                0.802004,
+                0.243999
+              ],
+              "rotationXYZW": [
+                0.733481,
+                0.096015,
+                0.119455,
+                -0.662206
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.00264,
+                -0.01984,
+                0.01528
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2-070.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.081432,
+                0.819752,
+                0.416194
+              ],
+              "rotationXYZW": [
+                0.733481,
+                0.096015,
+                0.119455,
+                -0.662206
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.134667,
+                0.801147,
+                0.247363
+              ],
+              "rotationXYZW": [
+                0.733481,
+                0.096015,
+                0.119455,
+                -0.662206
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.002743,
+                -0.020029,
+                0.015486
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2-080.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.081192,
+                0.820793,
+                0.416005
+              ],
+              "rotationXYZW": [
+                0.734433,
+                0.096706,
+                0.119083,
+                -0.661116
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.134506,
+                0.801722,
+                0.247251
+              ],
+              "rotationXYZW": [
+                0.734433,
+                0.096706,
+                0.119083,
+                -0.661116
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.002714,
+                -0.019976,
+                0.015428
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2-090.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.077832,
+                0.827776,
+                0.410802
+              ],
+              "rotationXYZW": [
+                0.739988,
+                0.100304,
+                0.117569,
+                -0.654626
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.131657,
+                0.805917,
+                0.24255
+              ],
+              "rotationXYZW": [
+                0.739988,
+                0.100304,
+                0.117569,
+                -0.654626
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.002416,
+                -0.019429,
+                0.014832
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2-100.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.074236,
+                0.835416,
+                0.403946
+              ],
+              "rotationXYZW": [
+                0.745903,
+                0.102713,
+                0.118348,
+                -0.647358
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.128787,
+                0.810362,
+                0.236375
+              ],
+              "rotationXYZW": [
+                0.745903,
+                0.102713,
+                0.118348,
+                -0.647358
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.001994,
+                -0.018655,
+                0.013988
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2-110.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.071047,
+                0.842513,
+                0.394402
+              ],
+              "rotationXYZW": [
+                0.751379,
+                0.104229,
+                0.122369,
+                -0.639994
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.12681,
+                0.814197,
+                0.227751
+              ],
+              "rotationXYZW": [
+                0.751379,
+                0.104229,
+                0.122369,
+                -0.639994
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.001251,
+                -0.017294,
+                0.012503
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2-120.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.067928,
+                0.847912,
+                0.385743
+              ],
+              "rotationXYZW": [
+                0.755539,
+                0.106091,
+                0.126434,
+                -0.633972
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.125001,
+                0.817003,
+                0.219999
+              ],
+              "rotationXYZW": [
+                0.755539,
+                0.106091,
+                0.126434,
+                -0.633972
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.0006,
+                -0.0161,
+                0.0112
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2-130.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.06467,
+                0.850879,
+                0.380308
+              ],
+              "rotationXYZW": [
+                0.757728,
+                0.10795,
+                0.129762,
+                -0.630362
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.122911,
+                0.818487,
+                0.215255
+              ],
+              "rotationXYZW": [
+                0.757728,
+                0.10795,
+                0.129762,
+                -0.630362
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.000302,
+                -0.015554,
+                0.010604
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2-140.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.061599,
+                0.853095,
+                0.375966
+              ],
+              "rotationXYZW": [
+                0.759301,
+                0.109687,
+                0.132716,
+                -0.627549
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.1209,
+                0.819579,
+                0.211516
+              ],
+              "rotationXYZW": [
+                0.759301,
+                0.109687,
+                0.132716,
+                -0.627549
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                8.4e-05,
+                -0.015155,
+                0.010169
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2-150.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.060238,
+                0.853966,
+                0.37419
+              ],
+              "rotationXYZW": [
+                0.759902,
+                0.110454,
+                0.133991,
+                -0.626415
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.120001,
+                0.820003,
+                0.209999
+              ],
+              "rotationXYZW": [
+                0.759902,
+                0.110454,
+                0.133991,
+                -0.626415
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.0,
+                -0.015,
+                0.01
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "mode": "work",
+      "fullBody": true
+    },
+    "retrieve_line_v2": {
+      "file": "production-motion-v3/candidates/htFishermans/v2/retrieve_line_v2.ani",
+      "duration": 1.5,
+      "phases": [
+        0.0,
+        0.08888888888888889,
+        0.17777777777777778,
+        0.26666666666666666,
+        0.35555555555555557,
+        0.4444444444444444,
+        0.5333333333333333,
+        0.6222222222222222,
+        0.7111111111111111,
+        0.7999999999999999,
+        0.8888888888888888,
+        0.9777777777777777,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/retrieve_line_v2-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.060238,
+                0.853966,
+                0.37419
+              ],
+              "rotationXYZW": [
+                0.759902,
+                0.110454,
+                0.133991,
+                -0.626415
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.120001,
+                0.820003,
+                0.209999
+              ],
+              "rotationXYZW": [
+                0.759902,
+                0.110454,
+                0.133991,
+                -0.626415
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.0,
+                -0.015,
+                0.01
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/retrieve_line_v2-004.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.065575,
+                0.847539,
+                0.382748
+              ],
+              "rotationXYZW": [
+                0.753083,
+                0.108123,
+                0.127981,
+                -0.636235
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.123552,
+                0.817809,
+                0.217102
+              ],
+              "rotationXYZW": [
+                0.753083,
+                0.108123,
+                0.127981,
+                -0.636235
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.000835,
+                -0.016531,
+                0.01167
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/retrieve_line_v2-008.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.075194,
+                0.834999,
+                0.397703
+              ],
+              "rotationXYZW": [
+                0.740039,
+                0.103753,
+                0.117392,
+                -0.654062
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.129864,
+                0.813128,
+                0.229725
+              ],
+              "rotationXYZW": [
+                0.740039,
+                0.103753,
+                0.117392,
+                -0.654062
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.002594,
+                -0.019755,
+                0.015188
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/retrieve_line_v2-012.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.086403,
+                0.81503,
+                0.41441
+              ],
+              "rotationXYZW": [
+                0.722347,
+                0.098555,
+                0.105261,
+                -0.676329
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.137092,
+                0.80333,
+                0.244182
+              ],
+              "rotationXYZW": [
+                0.722347,
+                0.098555,
+                0.105261,
+                -0.676329
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.005748,
+                -0.025539,
+                0.021497
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/retrieve_line_v2-016.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.097088,
+                0.793765,
+                0.429434
+              ],
+              "rotationXYZW": [
+                0.704258,
+                0.09325,
+                0.094158,
+                -0.697466
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.143849,
+                0.79204,
+                0.257695
+              ],
+              "rotationXYZW": [
+                0.704258,
+                0.09325,
+                0.094158,
+                -0.697466
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.009602,
+                -0.032603,
+                0.029203
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/retrieve_line_v2-020.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.096003,
+                0.804597,
+                0.424167
+              ],
+              "rotationXYZW": [
+                0.718194,
+                0.093221,
+                0.098089,
+                -0.682558
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.143674,
+                0.795547,
+                0.25291
+              ],
+              "rotationXYZW": [
+                0.718194,
+                0.093221,
+                0.098089,
+                -0.682558
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.011534,
+                -0.036146,
+                0.033068
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/retrieve_line_v2-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.082943,
+                0.865246,
+                0.386495
+              ],
+              "rotationXYZW": [
+                0.780098,
+                0.096086,
+                0.123747,
+                -0.605723
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.136314,
+                0.821151,
+                0.222511
+              ],
+              "rotationXYZW": [
+                0.780098,
+                0.096086,
+                0.123747,
+                -0.605723
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.011709,
+                -0.036467,
+                0.033418
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/retrieve_line_v2-028.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.064248,
+                0.942178,
+                0.32832
+              ],
+              "rotationXYZW": [
+                0.840286,
+                0.097107,
+                0.16041,
+                -0.508683
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.122348,
+                0.859655,
+                0.181699
+              ],
+              "rotationXYZW": [
+                0.840286,
+                0.097107,
+                0.16041,
+                -0.508683
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.009113,
+                -0.031708,
+                0.028227
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/retrieve_line_v2-032.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.061156,
+                0.984927,
+                0.288692
+              ],
+              "rotationXYZW": [
+                0.87474,
+                0.098492,
+                0.188097,
+                -0.435601
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.120998,
+                0.877933,
+                0.15964
+              ],
+              "rotationXYZW": [
+                0.87474,
+                0.098492,
+                0.188097,
+                -0.435601
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.005494,
+                -0.025072,
+                0.020987
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/retrieve_line_v2-036.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.065945,
+                1.004105,
+                0.267861
+              ],
+              "rotationXYZW": [
+                0.891891,
+                0.101839,
+                0.197727,
+                -0.393781
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.126001,
+                0.885003,
+                0.149999
+              ],
+              "rotationXYZW": [
+                0.891891,
+                0.101839,
+                0.197727,
+                -0.393781
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.0018,
+                -0.0183,
+                0.0136
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/retrieve_line_v2-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.084776,
+                0.975282,
+                0.272832
+              ],
+              "rotationXYZW": [
+                0.883715,
+                0.105305,
+                0.192544,
+                -0.413383
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.146242,
+                0.862067,
+                0.149999
+              ],
+              "rotationXYZW": [
+                0.883715,
+                0.105305,
+                0.192544,
+                -0.413383
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.000625,
+                -0.016146,
+                0.01125
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/retrieve_line_v2-044.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.105601,
+                0.93703,
+                0.279053
+              ],
+              "rotationXYZW": [
+                0.872276,
+                0.109574,
+                0.185681,
+                -0.438919
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.168643,
+                0.83189,
+                0.15
+              ],
+              "rotationXYZW": [
+                0.872276,
+                0.109574,
+                0.185681,
+                -0.438919
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                2.8e-05,
+                -0.015051,
+                0.010056
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htFishermans/v2/retrieve_line_v2-045.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                0.106871,
+                0.934627,
+                0.279429
+              ],
+              "rotationXYZW": [
+                0.871536,
+                0.10983,
+                0.185251,
+                -0.440505
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.17,
+                0.830003,
+                0.15
+              ],
+              "rotationXYZW": [
+                0.871536,
+                0.10983,
+                0.185251,
+                -0.440505
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.0,
+                -0.015,
+                0.01
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "mode": "work",
+      "fullBody": true,
+      "oneShot": true
+    }
+  },
+  "recipeBindings": {
+    "cast_float": "watch_float_v2"
+  },
+  "effects": [
+    {
+      "clip": "retrieve_line_v2",
+      "kind": "splash",
+      "anchor": "floatContact",
+      "socket": "ToolSocketR",
+      "prop": "fishingrod",
+      "tip": [
+        0,
+        0.0788,
+        0.8468
+      ],
+      "phase": 0.4666666666666666,
+      "expectedActor": [
+        -0.0892212752386389,
+        0.9637399687136986,
+        1.047979489070922
+      ]
+    }
+  ],
+  "fieldStageBindings": {
+    "gsFisherCatch": {
+      "prepare": {
+        "clip": "set_rod_at_bank_v2",
+        "oneShot": true,
+        "duration": 1.3
+      },
+      "outside": {
+        "clip": "watch_float_v2",
+        "loop": true
+      },
+      "post": {
+        "clip": "retrieve_line_v2",
+        "oneShot": true,
+        "duration": 1.5
+      }
+    }
+  },
+  "fieldBindings": {
+    "fish": {
+      "clip": "watch_float_v2",
+      "space": "actorAtBank",
+      "feet": [
+        0,
+        0,
+        0
+      ],
+      "yawDeg": 0,
+      "rodEye": [
+        0,
+        0.0788,
+        0.8468
+      ],
+      "lineEnd": "actualFishCell",
+      "plan": "scheme1.OutdoorMotion.Plan"
+    }
+  }
+}

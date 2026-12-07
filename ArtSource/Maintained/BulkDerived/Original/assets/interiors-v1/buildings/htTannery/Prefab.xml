@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='utf-8'?>
+<node id="1">
+  <attribute name="Name" value="Asset" />
+  <node id="3">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="Structure" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="4.59 0 0.2000003" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="4">
+      <attribute name="Model" value="Model;interiors-v1/buildings/htTannery/Meshes/Structure.mdl" />
+      <attribute name="Material" value="Material;scheme1-v5/shared/Materials/scheme1-v3-TimberAndStone.xml;scheme1-v3/shared/Materials/ForgedMetal.xml;scheme1-v3/shared/Materials/LeadedGlass.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="4">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="UpperGate" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="4.59 0 0.2000003" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="5">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htTannery/Meshes/UpperGate.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="5">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="RoofDryingStrip" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="4.59 0 0.2000003" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="6">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htTannery/Meshes/RoofDryingStrip.mdl" />
+      <attribute name="Material" value="Material;scheme1-v5/shared/Materials/scheme1-v3-TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="6">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="RoofTannery" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="4.59 0 0.2000003" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="7">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htTannery/Meshes/RoofTannery.mdl" />
+      <attribute name="Material" value="Material;scheme1-v5/shared/Materials/scheme1-v3-TimberAndStone.xml;scheme1-v3/shared/Materials/ForgedMetal.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="7">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="UpperEntrance" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="4.59 0 0.2000003" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="8">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htTannery/Meshes/UpperEntrance.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="8">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="Door" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="2.115 0 4.2" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="9">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htTannery/Meshes/Door.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml;scheme1-v3/shared/Materials/ForgedMetal.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="9">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="DoorRight" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="3.485 0 4.2" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="10">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htTannery/Meshes/DoorRight.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml;scheme1-v3/shared/Materials/ForgedMetal.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="10">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="UpperLanternFittings" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="4.59 0 0.2000003" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="11">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htTannery/Meshes/UpperLanternFittings.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/ForgedMetal.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="11">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="UpperLanternGlass" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="4.59 0 0.2000003" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="12">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htTannery/Meshes/UpperLanternGlass.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/AmberGlazing.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="12">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="FlameLantern" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="4.59 0 0.2000003" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="13">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htTannery/Meshes/FlameLantern.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/AmberGlazing.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="23">
+    <attribute name="Name" value="InteriorsV1" />
+    <attribute name="Position" value="0 0 0" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <component type="StaticModel" id="24">
+      <attribute name="Model" value="Model;interiors-v1/buildings/htTannery/Meshes/InteriorsV1.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml;scheme1-v3/shared/Materials/ForgedMetal.xml;scheme1-v3/shared/Materials/AmberGlazing.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+</node>

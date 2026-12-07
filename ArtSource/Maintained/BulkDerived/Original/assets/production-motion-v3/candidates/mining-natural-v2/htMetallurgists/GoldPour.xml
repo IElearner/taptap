@@ -1,0 +1,5 @@
+<material>
+  <technique name="Techniques/NoTexture.xml" />
+  <parameter name="MatDiffColor" value="1 0.32 0.04 1" />
+  <parameter name="MatEmissiveColor" value="1 0.20 0.009" />
+</material>

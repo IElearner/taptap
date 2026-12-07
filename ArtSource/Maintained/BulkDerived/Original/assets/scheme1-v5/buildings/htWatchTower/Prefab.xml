@@ -1,0 +1,186 @@
+<?xml version='1.0' encoding='utf-8'?>
+<node id="1">
+  <attribute name="Name" value="Asset" />
+  <node id="3">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="Structure" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="2.2 0 1.19" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="4">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htWatchTower/Meshes/Structure.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml;scheme1-v3/shared/Materials/ForgedMetal.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="4">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="UpperWatchFront" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="2.2 0 1.19" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="5">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htWatchTower/Meshes/UpperWatchFront.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="5">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="GearFloor" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="2.2 0 1.19" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="6">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htWatchTower/Meshes/GearFloor.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="6">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="Stair" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="2.2 0 1.19" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="7">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htWatchTower/Meshes/Stair.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="7">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="UpperLanding" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="2.2 0 1.19" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="8">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htWatchTower/Meshes/UpperLanding.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="8">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="GearLanding" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="2.2 0 1.19" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="9">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htWatchTower/Meshes/GearLanding.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml;scheme1-v3/shared/Materials/ForgedMetal.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="9">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="WatchDeck" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="2.2 0 1.19" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="10">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htWatchTower/Meshes/WatchDeck.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="10">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="RoofWatchFrame" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="2.2 0 1.19" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="11">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htWatchTower/Meshes/RoofWatchFrame.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="11">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="RoofWatch" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="2.2 0 1.19" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="12">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htWatchTower/Meshes/RoofWatch.mdl" />
+      <attribute name="Material" value="Material;scheme1-v5/shared/Materials/scheme1-v3-TimberAndStone.xml;scheme1-v3/shared/Materials/ForgedMetal.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="12">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="WatchSignalWall" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="2.2 0 1.19" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="13">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htWatchTower/Meshes/WatchSignalWall.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml;scheme1-v3/shared/Materials/ForgedMetal.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="13">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="UpperEntrance" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="2.2 0 1.19" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="14">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htWatchTower/Meshes/UpperEntrance.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="14">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="Door" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="0.8049998 0 3.05" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="15">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htWatchTower/Meshes/Door.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml;scheme1-v3/shared/Materials/ForgedMetal.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="15">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="FlameLantern" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="2.2 0 1.19" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="16">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htWatchTower/Meshes/FlameLantern.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/AmberGlazing.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+</node>

@@ -1,0 +1,494 @@
+{
+  "schema": "original-urho-derived-editable-validation-1",
+  "origin": "DERIVED_FROM_ORIGINAL_URHO_NOT_RECOVERED_SOURCE",
+  "originalAuthoringSourceRecovered": false,
+  "copiedAndRelocatedOutsideProject": true,
+  "requiresLegacyPrivate": false,
+  "representatives": [
+    {
+      "id": "actor-utSerf",
+      "creation": {
+        "id": "actor-utSerf",
+        "origin": "derived-editable-original-Urho",
+        "originalAuthoringSourceRecovered": false,
+        "vertexBuffers": 1,
+        "vertices": 7832,
+        "bones": 55,
+        "geometryGroups": 1,
+        "animations": 2,
+        "sourceMDLSHA256": "9f3002085a390429c3991a6191e8c546bfe6027f2073c0d240ac6c30f09dce9f",
+        "rendered": false
+      },
+      "roundtrip": {
+        "id": "actor-utSerf",
+        "sourceMDLSHA256": "9f3002085a390429c3991a6191e8c546bfe6027f2073c0d240ac6c30f09dce9f",
+        "exportedMDLSHA256": "9f3002085a390429c3991a6191e8c546bfe6027f2073c0d240ac6c30f09dce9f",
+        "unchangedModelByteExact": true,
+        "positionEdits": 0,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "tripo-cast-v1/utSerf/material.xml",
+            "sourceSHA256": "bce02efa3f8e78aed887ba1066d01364bbc76d5f345dcb9a38d118d13b3ebd33",
+            "exportedSHA256": "bce02efa3f8e78aed887ba1066d01364bbc76d5f345dcb9a38d118d13b3ebd33",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [
+          {
+            "source": "tripo-cast-v1/utSerf/posture/relaxed-actions/idle.ani",
+            "sample": "idle.npz",
+            "keyTimes": 49
+          },
+          {
+            "source": "tripo-cast-v1/playtest-blender-v2/carrier/walk.ani",
+            "sample": "walk.npz",
+            "keyTimes": 49
+          }
+        ],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      "roundtripAnimation": {
+        "schema": "derived-editable-native-reference-1",
+        "id": "actor-utSerf",
+        "animations": [
+          {
+            "source": "tripo-cast-v1/utSerf/posture/relaxed-actions/idle.ani",
+            "sourceSHA256": "1354616853cbb6ed3072cff34ba48497f2dfe6bf7eb88a7ac1c2304561a82f14",
+            "exportedSHA256": "68573581de913ea4a78c96ca0b2aa38e541161f3b73a6d5f1b686264ec3a79c6",
+            "samples": 49,
+            "bones": 55,
+            "maxJointPositionMM": 0.000924947122948097,
+            "maxJointAngleDegrees": 5.140133207101603e-05,
+            "nativeTrackChannelsAndKeyTimesPreserved": true,
+            "passed": true
+          },
+          {
+            "source": "tripo-cast-v1/playtest-blender-v2/carrier/walk.ani",
+            "sourceSHA256": "dd333590e229509508f93f02413dbbcb9f3aeea85cec5d6b4bf7f2ac1606c558",
+            "exportedSHA256": "accac58290b54555ad946ff9b7e03516658f99a2db8570aa2f1d4867c64de72b",
+            "samples": 49,
+            "bones": 55,
+            "maxJointPositionMM": 0.0009021568690791336,
+            "maxJointAngleDegrees": 7.472213098965839e-05,
+            "nativeTrackChannelsAndKeyTimesPreserved": true,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "runtimeChanged": false
+      },
+      "edit-proof": {
+        "id": "actor-utSerf",
+        "sourceMDLSHA256": "9f3002085a390429c3991a6191e8c546bfe6027f2073c0d240ac6c30f09dce9f",
+        "exportedMDLSHA256": "6004aa532b4495eb2a4e04db79ed27479a3215840f807e9c23e3e2e6089d992b",
+        "unchangedModelByteExact": false,
+        "positionEdits": 1,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "tripo-cast-v1/utSerf/material.xml",
+            "sourceSHA256": "bce02efa3f8e78aed887ba1066d01364bbc76d5f345dcb9a38d118d13b3ebd33",
+            "exportedSHA256": "bce02efa3f8e78aed887ba1066d01364bbc76d5f345dcb9a38d118d13b3ebd33",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [
+          {
+            "source": "tripo-cast-v1/utSerf/posture/relaxed-actions/idle.ani",
+            "sample": "idle.npz",
+            "keyTimes": 49
+          },
+          {
+            "source": "tripo-cast-v1/playtest-blender-v2/carrier/walk.ani",
+            "sample": "walk.npz",
+            "keyTimes": 49
+          }
+        ],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      "isolatedEditOnlyPositionAndBoundsBytes": true,
+      "edit-proofAnimation": {
+        "schema": "derived-editable-native-reference-1",
+        "id": "actor-utSerf",
+        "animations": [
+          {
+            "source": "tripo-cast-v1/utSerf/posture/relaxed-actions/idle.ani",
+            "sourceSHA256": "1354616853cbb6ed3072cff34ba48497f2dfe6bf7eb88a7ac1c2304561a82f14",
+            "exportedSHA256": "68573581de913ea4a78c96ca0b2aa38e541161f3b73a6d5f1b686264ec3a79c6",
+            "samples": 49,
+            "bones": 55,
+            "maxJointPositionMM": 0.000924947122948097,
+            "maxJointAngleDegrees": 5.140133207101603e-05,
+            "nativeTrackChannelsAndKeyTimesPreserved": true,
+            "passed": true
+          },
+          {
+            "source": "tripo-cast-v1/playtest-blender-v2/carrier/walk.ani",
+            "sourceSHA256": "dd333590e229509508f93f02413dbbcb9f3aeea85cec5d6b4bf7f2ac1606c558",
+            "exportedSHA256": "accac58290b54555ad946ff9b7e03516658f99a2db8570aa2f1d4867c64de72b",
+            "samples": 49,
+            "bones": 55,
+            "maxJointPositionMM": 0.0009021568690791336,
+            "maxJointAngleDegrees": 7.472213098965839e-05,
+            "nativeTrackChannelsAndKeyTimesPreserved": true,
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "runtimeChanged": false
+      }
+    },
+    {
+      "id": "tool-shears",
+      "creation": {
+        "id": "tool-shears",
+        "origin": "derived-editable-original-Urho",
+        "originalAuthoringSourceRecovered": false,
+        "vertexBuffers": 1,
+        "vertices": 1484,
+        "bones": 0,
+        "geometryGroups": 4,
+        "animations": 0,
+        "sourceMDLSHA256": "284561b998c18f4fbddf9f0d5a315b2f0ae512923c61a3ae40f19bd4e536446d",
+        "rendered": false
+      },
+      "roundtrip": {
+        "id": "tool-shears",
+        "sourceMDLSHA256": "284561b998c18f4fbddf9f0d5a315b2f0ae512923c61a3ae40f19bd4e536446d",
+        "exportedMDLSHA256": "284561b998c18f4fbddf9f0d5a315b2f0ae512923c61a3ae40f19bd4e536446d",
+        "unchangedModelByteExact": true,
+        "positionEdits": 0,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v4-tools/Materials/WorkshopIron.xml",
+            "sourceSHA256": "282aeec2837996bfc8a93c45c7024fec1494925ac92c9ba5185e029219182955",
+            "exportedSHA256": "282aeec2837996bfc8a93c45c7024fec1494925ac92c9ba5185e029219182955",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v4-tools/Materials/WorkshopHide.xml",
+            "sourceSHA256": "60e15820ad986260e8682ce058bd405d813c1e7e99df00d4b5deeec0df696885",
+            "exportedSHA256": "60e15820ad986260e8682ce058bd405d813c1e7e99df00d4b5deeec0df696885",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v4-tools/Materials/WorkshopSteel.xml",
+            "sourceSHA256": "b00297bd4cde8f21a6a696f5d926efd33cd5fedff00501d05914122d539300bb",
+            "exportedSHA256": "b00297bd4cde8f21a6a696f5d926efd33cd5fedff00501d05914122d539300bb",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v4-tools/Materials/WorkshopAlloy.xml",
+            "sourceSHA256": "5aed70402f718673d792dd78ab25a13dc48b0e3d6e415527bfe6783a6bb2986f",
+            "exportedSHA256": "5aed70402f718673d792dd78ab25a13dc48b0e3d6e415527bfe6783a6bb2986f",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      "edit-proof": {
+        "id": "tool-shears",
+        "sourceMDLSHA256": "284561b998c18f4fbddf9f0d5a315b2f0ae512923c61a3ae40f19bd4e536446d",
+        "exportedMDLSHA256": "f117b5e5a75e57fa9bb4e88008a09754f89c0d868d172ef5b94314211b4227b0",
+        "unchangedModelByteExact": false,
+        "positionEdits": 1,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v4-tools/Materials/WorkshopIron.xml",
+            "sourceSHA256": "282aeec2837996bfc8a93c45c7024fec1494925ac92c9ba5185e029219182955",
+            "exportedSHA256": "282aeec2837996bfc8a93c45c7024fec1494925ac92c9ba5185e029219182955",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v4-tools/Materials/WorkshopHide.xml",
+            "sourceSHA256": "60e15820ad986260e8682ce058bd405d813c1e7e99df00d4b5deeec0df696885",
+            "exportedSHA256": "60e15820ad986260e8682ce058bd405d813c1e7e99df00d4b5deeec0df696885",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v4-tools/Materials/WorkshopSteel.xml",
+            "sourceSHA256": "b00297bd4cde8f21a6a696f5d926efd33cd5fedff00501d05914122d539300bb",
+            "exportedSHA256": "b00297bd4cde8f21a6a696f5d926efd33cd5fedff00501d05914122d539300bb",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v4-tools/Materials/WorkshopAlloy.xml",
+            "sourceSHA256": "5aed70402f718673d792dd78ab25a13dc48b0e3d6e415527bfe6783a6bb2986f",
+            "exportedSHA256": "5aed70402f718673d792dd78ab25a13dc48b0e3d6e415527bfe6783a6bb2986f",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      "isolatedEditOnlyPositionAndBoundsBytes": true
+    },
+    {
+      "id": "building-inn-structure",
+      "creation": {
+        "id": "building-inn-structure",
+        "origin": "derived-editable-original-Urho",
+        "originalAuthoringSourceRecovered": false,
+        "vertexBuffers": 1,
+        "vertices": 46749,
+        "bones": 0,
+        "geometryGroups": 3,
+        "animations": 0,
+        "sourceMDLSHA256": "e54b811ae8cc560113a40477891c596bb96000a589251337d7b9c22fff4d7578",
+        "rendered": false
+      },
+      "roundtrip": {
+        "id": "building-inn-structure",
+        "sourceMDLSHA256": "e54b811ae8cc560113a40477891c596bb96000a589251337d7b9c22fff4d7578",
+        "exportedMDLSHA256": "e54b811ae8cc560113a40477891c596bb96000a589251337d7b9c22fff4d7578",
+        "unchangedModelByteExact": true,
+        "positionEdits": 0,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v3/shared/Materials/TimberAndStone.xml",
+            "sourceSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "exportedSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v3/shared/Materials/AmberGlazing.xml",
+            "sourceSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+            "exportedSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v3/shared/Materials/ForgedMetal.xml",
+            "sourceSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+            "exportedSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      "edit-proof": {
+        "id": "building-inn-structure",
+        "sourceMDLSHA256": "e54b811ae8cc560113a40477891c596bb96000a589251337d7b9c22fff4d7578",
+        "exportedMDLSHA256": "1e27bf7afabe4a470f2abb5357251fbfea87d9d221e555e85452dc76526f66d1",
+        "unchangedModelByteExact": false,
+        "positionEdits": 1,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v3/shared/Materials/TimberAndStone.xml",
+            "sourceSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "exportedSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v3/shared/Materials/AmberGlazing.xml",
+            "sourceSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+            "exportedSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v3/shared/Materials/ForgedMetal.xml",
+            "sourceSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+            "exportedSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      "isolatedEditOnlyPositionAndBoundsBytes": true
+    }
+  ],
+  "rendered": false,
+  "gpuLaunched": false,
+  "runtimeAssetsChanged": false,
+  "relocatedOpen": {
+    "schema": "derived-editable-relocation-open-1",
+    "scenes": [
+      {
+        "id": "actor-utSerf",
+        "derivedSceneSHA256": "1e0c6b4ca636b255717bf2821506ccdefd128a6f05d12f6bb29125a383c2d964",
+        "originalAuthoringSourceRecovered": false,
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "relativePath": "//../Original/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.jpg",
+            "insideMovedArchive": true,
+            "exists": true
+          },
+          {
+            "name": "0-normal.png",
+            "relativePath": "//../Original/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-normal.png",
+            "insideMovedArchive": true,
+            "exists": true
+          },
+          {
+            "name": "0-specular.png",
+            "relativePath": "//../Original/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-specular.png",
+            "insideMovedArchive": true,
+            "exists": true
+          }
+        ],
+        "libraries": 0,
+        "sourceUnchanged": true
+      },
+      {
+        "id": "building-inn-structure",
+        "derivedSceneSHA256": "325636eaf60fb530116441f3cd3204de7d4ccfb9ae45b0235b2953f6b51d076e",
+        "originalAuthoringSourceRecovered": false,
+        "images": [
+          {
+            "name": "TimberAndStone_D.png",
+            "relativePath": "//../Original/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+            "insideMovedArchive": true,
+            "exists": true
+          },
+          {
+            "name": "TimberAndStone_D.png.001",
+            "relativePath": "//../Original/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+            "insideMovedArchive": true,
+            "exists": true
+          },
+          {
+            "name": "TimberAndStone_D.png.002",
+            "relativePath": "//../Original/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+            "insideMovedArchive": true,
+            "exists": true
+          },
+          {
+            "name": "TimberAndStone_N.png",
+            "relativePath": "//../Original/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+            "insideMovedArchive": true,
+            "exists": true
+          },
+          {
+            "name": "TimberAndStone_N.png.001",
+            "relativePath": "//../Original/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+            "insideMovedArchive": true,
+            "exists": true
+          },
+          {
+            "name": "TimberAndStone_N.png.002",
+            "relativePath": "//../Original/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+            "insideMovedArchive": true,
+            "exists": true
+          }
+        ],
+        "libraries": 0,
+        "sourceUnchanged": true
+      },
+      {
+        "id": "tool-shears",
+        "derivedSceneSHA256": "7451aca95e083a11ffe29e20479c867fc333a2580211576bbb95c198dcab549f",
+        "originalAuthoringSourceRecovered": false,
+        "images": [
+          {
+            "name": "WorkshopColor.png",
+            "relativePath": "//../Original/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideMovedArchive": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopColor.png.001",
+            "relativePath": "//../Original/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideMovedArchive": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopColor.png.002",
+            "relativePath": "//../Original/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideMovedArchive": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopColor.png.003",
+            "relativePath": "//../Original/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideMovedArchive": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopNormal.png",
+            "relativePath": "//../Original/assets/scheme1-v4-tools/Textures/WorkshopNormal.png",
+            "insideMovedArchive": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopNormal.png.001",
+            "relativePath": "//../Original/assets/scheme1-v4-tools/Textures/WorkshopNormal.png",
+            "insideMovedArchive": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopNormal.png.002",
+            "relativePath": "//../Original/assets/scheme1-v4-tools/Textures/WorkshopNormal.png",
+            "insideMovedArchive": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopNormal.png.003",
+            "relativePath": "//../Original/assets/scheme1-v4-tools/Textures/WorkshopNormal.png",
+            "insideMovedArchive": true,
+            "exists": true
+          }
+        ],
+        "libraries": 0,
+        "sourceUnchanged": true
+      }
+    ],
+    "allRelativeDependenciesResolved": true,
+    "rendered": false,
+    "sourceUnchanged": true
+  },
+  "editableMaterialXmlProof": {
+    "selected": "scheme1-v4-tools/Materials/WorkshopIron.xml",
+    "exportedEditedXmlExact": true,
+    "originalModelUntouched": true,
+    "originalSourceXmlUntouched": true
+  },
+  "topologyChangeRejectedWithoutCandidate": true
+}

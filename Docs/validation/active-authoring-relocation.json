@@ -1,0 +1,1414 @@
+{
+  "schema": "active-authoring-relocation-1",
+  "archiveRelocatedOutsideProject": true,
+  "allArchiveFilesVerified": true,
+  "sourceScenes": 7,
+  "open": {
+    "schema": "production-source-open-1",
+    "blender": "5.1.2",
+    "files": [
+      {
+        "source": "LegacySource/docs/recovery/production-motion-v3/food/vine-live-shear-v3/actor.blend",
+        "sourceSHA256": "71f691e5f38934edb1a992a94b2f553dff614e660ae6071feedcc69c0d7d655c",
+        "objects": 8,
+        "armatures": 1,
+        "actions": [
+          {
+            "name": "basketAction",
+            "frames": [
+              1.0,
+              43.0
+            ]
+          },
+          {
+            "name": "shearsAction",
+            "frames": [
+              1.0,
+              43.0
+            ]
+          },
+          {
+            "name": "snip_grapes_v3 | biomechanical work cycle",
+            "frames": [
+              1.0,
+              43.0
+            ]
+          }
+        ],
+        "sceneFPS": 30,
+        "sceneFPSBase": 1.0,
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "packed": true,
+            "declaredPath": "//../../../../../assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-diffuse.jpg",
+            "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-diffuse.jpg",
+            "insideArchive": true,
+            "relativePath": "//../../../../../assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-diffuse.jpg"
+          },
+          {
+            "name": "0-diffuse.jpg.001",
+            "packed": true,
+            "declaredPath": "//../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "insideArchive": true,
+            "relativePath": "//../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg"
+          },
+          {
+            "name": "WorkshopColor.png",
+            "packed": true,
+            "declaredPath": "//../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "exactAssetMapping": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideArchive": true,
+            "relativePath": "//../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+          }
+        ],
+        "unresolvedImages": [],
+        "linkedLibraries": [],
+        "autoexec": false,
+        "rendered": false,
+        "saved": false,
+        "sourceUnchanged": true
+      },
+      {
+        "source": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htBrewery/htBrewery.blend",
+        "sourceSHA256": "33af63fbaa0fb47bb3270713baa5c44ef2cbce64ad6ba613a18f7feea71d2bc4",
+        "objects": 14,
+        "armatures": 1,
+        "actions": [
+          {
+            "name": "Fruit beneath press.001Action",
+            "frames": [
+              1.0,
+              97.0
+            ]
+          },
+          {
+            "name": "Fruit beneath pressAction",
+            "frames": [
+              1.0,
+              49.0
+            ]
+          },
+          {
+            "name": "ladleAction",
+            "frames": [
+              1.0,
+              49.0
+            ]
+          },
+          {
+            "name": "Marc haWork2@0.5Action",
+            "frames": [
+              1.0,
+              97.0
+            ]
+          },
+          {
+            "name": "Marc haWork2@0.8Action",
+            "frames": [
+              1.0,
+              145.0
+            ]
+          },
+          {
+            "name": "turn_marc_at_press_v2 | biomechanical work cycle",
+            "frames": [
+              1.0,
+              49.0
+            ]
+          }
+        ],
+        "sceneFPS": 30,
+        "sceneFPSBase": 1.0,
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "packed": true,
+            "declaredPath": "//../../../../../../assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-diffuse.jpg",
+            "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-diffuse.jpg",
+            "insideArchive": true,
+            "relativePath": "//../../../../../../assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-diffuse.jpg"
+          },
+          {
+            "name": "0-diffuse.jpg.001",
+            "packed": true,
+            "declaredPath": "//../../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "insideArchive": true,
+            "relativePath": "//../../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg"
+          },
+          {
+            "name": "TimberAndStone_D.png",
+            "packed": true,
+            "declaredPath": "//../../../../../../assets/scheme1-v4/shared/Textures/TimberAndStone_D.png",
+            "exactAssetMapping": "LegacySource/assets/scheme1-v4/shared/Textures/TimberAndStone_D.png",
+            "insideArchive": true,
+            "relativePath": "//../../../../../../assets/scheme1-v4/shared/Textures/TimberAndStone_D.png"
+          },
+          {
+            "name": "WorkshopColor.png",
+            "packed": true,
+            "declaredPath": "//../../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "exactAssetMapping": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideArchive": true,
+            "relativePath": "//../../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+          }
+        ],
+        "unresolvedImages": [],
+        "linkedLibraries": [],
+        "autoexec": false,
+        "rendered": false,
+        "saved": false,
+        "sourceUnchanged": true
+      },
+      {
+        "source": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/prepare.blend",
+        "sourceSHA256": "4ccefa9830fb206aae0f42b7da6b5ef230f30486fac9f973751c8c6cee305533",
+        "objects": 10,
+        "armatures": 1,
+        "actions": [
+          {
+            "name": "Line from rod eye to surface floatAction",
+            "frames": [
+              1.0,
+              40.0
+            ]
+          },
+          {
+            "name": "set_rod_at_bank_v2 | biomechanical work cycle",
+            "frames": [
+              1.0,
+              40.0
+            ]
+          },
+          {
+            "name": "Working rod eyeAction",
+            "frames": [
+              1.0,
+              40.0
+            ]
+          }
+        ],
+        "sceneFPS": 30,
+        "sceneFPSBase": 1.0,
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "packed": true,
+            "declaredPath": "//../../../../../../assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+            "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+            "insideArchive": true,
+            "relativePath": "//../../../../../../assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg"
+          },
+          {
+            "name": "0-diffuse.jpg.001",
+            "packed": true,
+            "declaredPath": "//../../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "insideArchive": true,
+            "relativePath": "//../../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg"
+          },
+          {
+            "name": "WorkshopColor.png",
+            "packed": true,
+            "declaredPath": "//../../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "exactAssetMapping": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideArchive": true,
+            "relativePath": "//../../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+          }
+        ],
+        "unresolvedImages": [],
+        "linkedLibraries": [],
+        "autoexec": false,
+        "rendered": false,
+        "saved": false,
+        "sourceUnchanged": true
+      },
+      {
+        "source": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/outside.blend",
+        "sourceSHA256": "72f8bbdbe46e5a1b4ddb899ecb04ac7b68fe4a1d001b2c71ec6d1810d8d41aa3",
+        "objects": 10,
+        "armatures": 1,
+        "actions": [
+          {
+            "name": "Line from rod eye to surface floatAction",
+            "frames": [
+              1.0,
+              151.0
+            ]
+          },
+          {
+            "name": "watch_float_v2 | biomechanical work cycle",
+            "frames": [
+              1.0,
+              151.0
+            ]
+          },
+          {
+            "name": "Working rod eyeAction",
+            "frames": [
+              1.0,
+              151.0
+            ]
+          }
+        ],
+        "sceneFPS": 30,
+        "sceneFPSBase": 1.0,
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "packed": true,
+            "declaredPath": "//../../../../../../assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+            "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+            "insideArchive": true,
+            "relativePath": "//../../../../../../assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg"
+          },
+          {
+            "name": "0-diffuse.jpg.001",
+            "packed": true,
+            "declaredPath": "//../../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "insideArchive": true,
+            "relativePath": "//../../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg"
+          },
+          {
+            "name": "WorkshopColor.png",
+            "packed": true,
+            "declaredPath": "//../../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "exactAssetMapping": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideArchive": true,
+            "relativePath": "//../../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+          }
+        ],
+        "unresolvedImages": [],
+        "linkedLibraries": [],
+        "autoexec": false,
+        "rendered": false,
+        "saved": false,
+        "sourceUnchanged": true
+      },
+      {
+        "source": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/post.blend",
+        "sourceSHA256": "3967e34d9d8a96c2efc0ef2c03b53f7dc1bba841a954272e4505988c610f8005",
+        "objects": 10,
+        "armatures": 1,
+        "actions": [
+          {
+            "name": "Line from rod eye to surface floatAction",
+            "frames": [
+              1.0,
+              46.0
+            ]
+          },
+          {
+            "name": "retrieve_line_v2 | biomechanical work cycle",
+            "frames": [
+              1.0,
+              46.0
+            ]
+          },
+          {
+            "name": "Working rod eyeAction",
+            "frames": [
+              1.0,
+              46.0
+            ]
+          }
+        ],
+        "sceneFPS": 30,
+        "sceneFPSBase": 1.0,
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "packed": true,
+            "declaredPath": "//../../../../../../assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+            "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+            "insideArchive": true,
+            "relativePath": "//../../../../../../assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg"
+          },
+          {
+            "name": "0-diffuse.jpg.001",
+            "packed": true,
+            "declaredPath": "//../../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "insideArchive": true,
+            "relativePath": "//../../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg"
+          },
+          {
+            "name": "WorkshopColor.png",
+            "packed": true,
+            "declaredPath": "//../../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "exactAssetMapping": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideArchive": true,
+            "relativePath": "//../../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+          }
+        ],
+        "unresolvedImages": [],
+        "linkedLibraries": [],
+        "autoexec": false,
+        "rendered": false,
+        "saved": false,
+        "sourceUnchanged": true
+      },
+      {
+        "source": "LegacySource/docs/recovery/production-motion-v3/animals-arms/husbandry-meat-v2/htSwine.blend",
+        "sourceSHA256": "15e2d94d58a99e37e301a1d27fceade90f74acb85aa6472cfd2f448fb6d1d6b7",
+        "objects": 18,
+        "armatures": 1,
+        "actions": [
+          {
+            "name": "enter_feed_trough",
+            "frames": [
+              1.0,
+              32.20000076293945
+            ]
+          },
+          {
+            "name": "feed_trough",
+            "frames": [
+              1.0,
+              69.16000366210938
+            ]
+          },
+          {
+            "name": "leave_feed_trough",
+            "frames": [
+              1.0,
+              32.20000076293945
+            ]
+          }
+        ],
+        "sceneFPS": 48,
+        "sceneFPSBase": 1.0,
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "packed": false,
+            "declaredPath": "//../../../../../assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-diffuse.jpg",
+            "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-diffuse.jpg",
+            "insideArchive": true,
+            "relativePath": "//../../../../../assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-diffuse.jpg"
+          },
+          {
+            "name": "0-diffuse.jpg.001",
+            "packed": false,
+            "declaredPath": "//../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "insideArchive": true,
+            "relativePath": "//../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg"
+          },
+          {
+            "name": "0-diffuse.jpg.002",
+            "packed": false,
+            "declaredPath": "/workspace/merchant-knights-reborn/assets/runtime-textures-v1/tripo-animals-v1/pig/90612849f4c9d3/Shared/0-diffuse.jpg",
+            "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-animals-v1/pig/90612849f4c9d3/Shared/0-diffuse.jpg",
+            "insideArchive": true,
+            "relativePath": "//../../../../../assets/runtime-textures-v1/tripo-animals-v1/pig/90612849f4c9d3/Shared/0-diffuse.jpg"
+          },
+          {
+            "name": "TimberAndStone_D.png",
+            "packed": false,
+            "declaredPath": "/workspace/merchant-knights-reborn/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+            "exactAssetMapping": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+            "insideArchive": true,
+            "relativePath": "//../../../../../assets/scheme1-v3/shared/Textures/TimberAndStone_D.png"
+          },
+          {
+            "name": "WorkshopColor.png",
+            "packed": false,
+            "declaredPath": "//../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "exactAssetMapping": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideArchive": true,
+            "relativePath": "//../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+          }
+        ],
+        "unresolvedImages": [],
+        "linkedLibraries": [],
+        "autoexec": false,
+        "rendered": false,
+        "saved": false,
+        "sourceUnchanged": true
+      },
+      {
+        "source": "LegacySource/docs/recovery/production-motion-v3/animals-arms/husbandry-meat-v2/htButchers.blend",
+        "sourceSHA256": "b6ba18fd64236a09db50fb08e2e8bcdb85f41c426e18d055f43273c8c0128392",
+        "objects": 12,
+        "armatures": 1,
+        "actions": [
+          {
+            "name": "enter_portion_meat",
+            "frames": [
+              1.0,
+              27.399999618530273
+            ]
+          },
+          {
+            "name": "leave_portion_meat",
+            "frames": [
+              1.0,
+              27.399999618530273
+            ]
+          },
+          {
+            "name": "portion_meat",
+            "frames": [
+              1.0,
+              56.68000030517578
+            ]
+          }
+        ],
+        "sceneFPS": 48,
+        "sceneFPSBase": 1.0,
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "packed": false,
+            "declaredPath": "//../../../../../assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-diffuse.jpg",
+            "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-diffuse.jpg",
+            "insideArchive": true,
+            "relativePath": "//../../../../../assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-diffuse.jpg"
+          },
+          {
+            "name": "0-diffuse.jpg.001",
+            "packed": false,
+            "declaredPath": "//../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "insideArchive": true,
+            "relativePath": "//../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg"
+          },
+          {
+            "name": "TimberAndStone_D.png",
+            "packed": false,
+            "declaredPath": "/workspace/merchant-knights-reborn/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+            "exactAssetMapping": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+            "insideArchive": true,
+            "relativePath": "//../../../../../assets/scheme1-v3/shared/Textures/TimberAndStone_D.png"
+          },
+          {
+            "name": "WorkshopColor.png",
+            "packed": false,
+            "declaredPath": "//../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "exactAssetMapping": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideArchive": true,
+            "relativePath": "//../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+          }
+        ],
+        "unresolvedImages": [],
+        "linkedLibraries": [],
+        "autoexec": false,
+        "rendered": false,
+        "saved": false,
+        "sourceUnchanged": true
+      }
+    ],
+    "complete": true,
+    "rendered": false,
+    "originalsSaved": false
+  },
+  "conversions": [
+    {
+      "schema": "maintained-native-conversion-1",
+      "source": "LegacySource/docs/recovery/production-motion-v3/food/vine-live-shear-v3/actor.blend",
+      "samples": 43,
+      "bones": 55,
+      "duration": 1.399999976158142,
+      "maxJointPositionMM": 0.001932099879041853,
+      "maxJointAngleDegrees": 0.00046667638445359956,
+      "originalAnimationSHA256": "8dc7f72d12a94fa50d5fdcd24750b151ab932c5e2921e189cbdd1fbb4e6da4a6",
+      "exportedSHA256": "3afa8fb04515353010587fe1edff450385132916370245c2afb9564cd69949b5",
+      "runtimeReplaced": false,
+      "sourceSceneRebuilt": false,
+      "passed": true,
+      "unityReimportVerified": false
+    },
+    {
+      "schema": "maintained-native-conversion-1",
+      "source": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htBrewery/htBrewery.blend",
+      "samples": 49,
+      "bones": 55,
+      "duration": 1.600000023841858,
+      "maxJointPositionMM": 0.0048989501017696075,
+      "maxJointAngleDegrees": 0.001467864321437446,
+      "originalAnimationSHA256": "6322581e1d0554820eaff4268703a9c7c17fe7ae5f30d35fe26c0a52feb34e1c",
+      "exportedSHA256": "3d5bad3b8722edbf762f04e94b922e07896d95256da27f828a25c6d90db3c9b2",
+      "runtimeReplaced": false,
+      "sourceSceneRebuilt": false,
+      "passed": true,
+      "unityReimportVerified": false
+    },
+    {
+      "schema": "maintained-native-conversion-1",
+      "source": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/prepare.blend",
+      "samples": 40,
+      "bones": 55,
+      "duration": 1.2999999523162842,
+      "maxJointPositionMM": 0.0018227396002119898,
+      "maxJointAngleDegrees": 0.00039909919268174673,
+      "originalAnimationSHA256": "e2ef738bbdb4b67c0e8bff6d9557ea8900b407985bf71390752ffe95c8996070",
+      "exportedSHA256": "1748d69929631d8d0eb2db53e2809ff4e812728adb07eb86256080344dc31dfa",
+      "runtimeReplaced": false,
+      "sourceSceneRebuilt": false,
+      "passed": true,
+      "unityReimportVerified": false
+    },
+    {
+      "schema": "maintained-native-conversion-1",
+      "source": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/outside.blend",
+      "samples": 151,
+      "bones": 55,
+      "duration": 5.0,
+      "maxJointPositionMM": 0.0016984132683799228,
+      "maxJointAngleDegrees": 0.00028389852765404035,
+      "originalAnimationSHA256": "348764daf83d52f68abb64b93b72dbf62d5941230590a9c4916ea39dd610409e",
+      "exportedSHA256": "e7bb81ecda7e59c47c31c0ac9818560e5825d8987c5e091b8166c84576ea8be1",
+      "runtimeReplaced": false,
+      "sourceSceneRebuilt": false,
+      "passed": true,
+      "unityReimportVerified": false
+    },
+    {
+      "schema": "maintained-native-conversion-1",
+      "source": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/post.blend",
+      "samples": 46,
+      "bones": 55,
+      "duration": 1.5,
+      "maxJointPositionMM": 0.001651989084050589,
+      "maxJointAngleDegrees": 0.0002926427534621539,
+      "originalAnimationSHA256": "a1b8cede2e82e205d30f9cd6ca3f6f4881629d3ed9055e409f102fdecc193589",
+      "exportedSHA256": "70876beaa15dee273784b616ad878b2b329b098a71186833aab54b3f59650f6f",
+      "runtimeReplaced": false,
+      "sourceSceneRebuilt": false,
+      "passed": true,
+      "unityReimportVerified": false
+    },
+    {
+      "schema": "maintained-native-conversion-1",
+      "source": "LegacySource/docs/recovery/production-motion-v3/animals-arms/husbandry-meat-v2/htSwine.blend",
+      "samples": 53,
+      "bones": 55,
+      "duration": 1.4199999570846558,
+      "maxJointPositionMM": 0.00030657689834581476,
+      "maxJointAngleDegrees": 5.388330252685819e-05,
+      "originalAnimationSHA256": "7bde409de7b0c133fb20eafb04351ce45345e3ecf6b633b7467c8237f030586c",
+      "exportedSHA256": "2a034d3f347fe9995d782932763c1ac6beee4242030b1990d2e44706fd176792",
+      "runtimeReplaced": false,
+      "sourceSceneRebuilt": false,
+      "passed": true,
+      "unityReimportVerified": false
+    },
+    {
+      "schema": "maintained-native-conversion-1",
+      "source": "LegacySource/docs/recovery/production-motion-v3/animals-arms/husbandry-meat-v2/htButchers.blend",
+      "samples": 43,
+      "bones": 55,
+      "duration": 1.159999966621399,
+      "maxJointPositionMM": 0.0004012267696812914,
+      "maxJointAngleDegrees": 7.301480412157034e-05,
+      "originalAnimationSHA256": "062ade26025ccc9dfaadd81766aa45105ea63a79f7be1913831a304ad55079ea",
+      "exportedSHA256": "e409a09717b8a9878c0fa1990a6fa9c5c2f33c46dbcbf01f3858968f0b6c5abf",
+      "runtimeReplaced": false,
+      "sourceSceneRebuilt": false,
+      "passed": true,
+      "unityReimportVerified": false
+    }
+  ],
+  "editableWorkspaces": [
+    {
+      "schema": "production-source-open-1",
+      "blender": "5.1.2",
+      "files": [
+        {
+          "source": "LegacySource/docs/recovery/production-motion-v3/food/vine-live-shear-v3/actor.blend",
+          "sourceSHA256": "71f691e5f38934edb1a992a94b2f553dff614e660ae6071feedcc69c0d7d655c",
+          "objects": 8,
+          "armatures": 1,
+          "actions": [
+            {
+              "name": "basketAction",
+              "frames": [
+                1.0,
+                43.0
+              ]
+            },
+            {
+              "name": "shearsAction",
+              "frames": [
+                1.0,
+                43.0
+              ]
+            },
+            {
+              "name": "snip_grapes_v3 | biomechanical work cycle",
+              "frames": [
+                1.0,
+                43.0
+              ]
+            }
+          ],
+          "sceneFPS": 30,
+          "sceneFPSBase": 1.0,
+          "images": [
+            {
+              "name": "0-diffuse.jpg",
+              "packed": true,
+              "declaredPath": "//../../../../../assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-diffuse.jpg",
+              "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-diffuse.jpg",
+              "insideArchive": true,
+              "relativePath": "//../../../../../assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-diffuse.jpg"
+            },
+            {
+              "name": "0-diffuse.jpg.001",
+              "packed": true,
+              "declaredPath": "//../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+              "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+              "insideArchive": true,
+              "relativePath": "//../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg"
+            },
+            {
+              "name": "WorkshopColor.png",
+              "packed": true,
+              "declaredPath": "//../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+              "exactAssetMapping": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+              "insideArchive": true,
+              "relativePath": "//../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+            }
+          ],
+          "unresolvedImages": [],
+          "linkedLibraries": [],
+          "autoexec": false,
+          "rendered": false,
+          "saved": false,
+          "editableCopy": "/private/var/folders/lq/v83ymd291q1969v1lnlwrmz80000gn/T/mk-active-production-moved-zji5iw_x/workspaces/0/Editable/actor-267a4f3de7.blend",
+          "reopenedGeometryRigActionSHA256": "1a20067cd6eea6b38699b1732442f088fa32bc6a3512218e30e893bcea3ba336",
+          "editableCopyReopened": true,
+          "sourceUnchanged": true
+        }
+      ],
+      "complete": true,
+      "rendered": false,
+      "originalsSaved": false
+    },
+    {
+      "schema": "production-source-open-1",
+      "blender": "5.1.2",
+      "files": [
+        {
+          "source": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htBrewery/htBrewery.blend",
+          "sourceSHA256": "33af63fbaa0fb47bb3270713baa5c44ef2cbce64ad6ba613a18f7feea71d2bc4",
+          "objects": 14,
+          "armatures": 1,
+          "actions": [
+            {
+              "name": "Fruit beneath press.001Action",
+              "frames": [
+                1.0,
+                97.0
+              ]
+            },
+            {
+              "name": "Fruit beneath pressAction",
+              "frames": [
+                1.0,
+                49.0
+              ]
+            },
+            {
+              "name": "ladleAction",
+              "frames": [
+                1.0,
+                49.0
+              ]
+            },
+            {
+              "name": "Marc haWork2@0.5Action",
+              "frames": [
+                1.0,
+                97.0
+              ]
+            },
+            {
+              "name": "Marc haWork2@0.8Action",
+              "frames": [
+                1.0,
+                145.0
+              ]
+            },
+            {
+              "name": "turn_marc_at_press_v2 | biomechanical work cycle",
+              "frames": [
+                1.0,
+                49.0
+              ]
+            }
+          ],
+          "sceneFPS": 30,
+          "sceneFPSBase": 1.0,
+          "images": [
+            {
+              "name": "0-diffuse.jpg",
+              "packed": true,
+              "declaredPath": "//../../../../../../assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-diffuse.jpg",
+              "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-diffuse.jpg",
+              "insideArchive": true,
+              "relativePath": "//../../../../../../assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-diffuse.jpg"
+            },
+            {
+              "name": "0-diffuse.jpg.001",
+              "packed": true,
+              "declaredPath": "//../../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+              "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+              "insideArchive": true,
+              "relativePath": "//../../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg"
+            },
+            {
+              "name": "TimberAndStone_D.png",
+              "packed": true,
+              "declaredPath": "//../../../../../../assets/scheme1-v4/shared/Textures/TimberAndStone_D.png",
+              "exactAssetMapping": "LegacySource/assets/scheme1-v4/shared/Textures/TimberAndStone_D.png",
+              "insideArchive": true,
+              "relativePath": "//../../../../../../assets/scheme1-v4/shared/Textures/TimberAndStone_D.png"
+            },
+            {
+              "name": "WorkshopColor.png",
+              "packed": true,
+              "declaredPath": "//../../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+              "exactAssetMapping": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+              "insideArchive": true,
+              "relativePath": "//../../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+            }
+          ],
+          "unresolvedImages": [],
+          "linkedLibraries": [],
+          "autoexec": false,
+          "rendered": false,
+          "saved": false,
+          "editableCopy": "/private/var/folders/lq/v83ymd291q1969v1lnlwrmz80000gn/T/mk-active-production-moved-zji5iw_x/workspaces/1/Editable/htBrewery-de4921a815.blend",
+          "reopenedGeometryRigActionSHA256": "e0c9c8bc5fa10d6de6b6a58098f7804490c97c72d731ec4cb9c7d92bbb3b7728",
+          "editableCopyReopened": true,
+          "sourceUnchanged": true
+        }
+      ],
+      "complete": true,
+      "rendered": false,
+      "originalsSaved": false
+    },
+    {
+      "schema": "production-source-open-1",
+      "blender": "5.1.2",
+      "files": [
+        {
+          "source": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/prepare.blend",
+          "sourceSHA256": "4ccefa9830fb206aae0f42b7da6b5ef230f30486fac9f973751c8c6cee305533",
+          "objects": 10,
+          "armatures": 1,
+          "actions": [
+            {
+              "name": "Line from rod eye to surface floatAction",
+              "frames": [
+                1.0,
+                40.0
+              ]
+            },
+            {
+              "name": "set_rod_at_bank_v2 | biomechanical work cycle",
+              "frames": [
+                1.0,
+                40.0
+              ]
+            },
+            {
+              "name": "Working rod eyeAction",
+              "frames": [
+                1.0,
+                40.0
+              ]
+            }
+          ],
+          "sceneFPS": 30,
+          "sceneFPSBase": 1.0,
+          "images": [
+            {
+              "name": "0-diffuse.jpg",
+              "packed": true,
+              "declaredPath": "//../../../../../../assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+              "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+              "insideArchive": true,
+              "relativePath": "//../../../../../../assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg"
+            },
+            {
+              "name": "0-diffuse.jpg.001",
+              "packed": true,
+              "declaredPath": "//../../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+              "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+              "insideArchive": true,
+              "relativePath": "//../../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg"
+            },
+            {
+              "name": "WorkshopColor.png",
+              "packed": true,
+              "declaredPath": "//../../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+              "exactAssetMapping": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+              "insideArchive": true,
+              "relativePath": "//../../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+            }
+          ],
+          "unresolvedImages": [],
+          "linkedLibraries": [],
+          "autoexec": false,
+          "rendered": false,
+          "saved": false,
+          "editableCopy": "/private/var/folders/lq/v83ymd291q1969v1lnlwrmz80000gn/T/mk-active-production-moved-zji5iw_x/workspaces/2/Editable/prepare-f4881eedf4.blend",
+          "reopenedGeometryRigActionSHA256": "2f8eba5db3b19d244a8200705701fba071177a905a95554f6f4111e368b06086",
+          "editableCopyReopened": true,
+          "sourceUnchanged": true
+        }
+      ],
+      "complete": true,
+      "rendered": false,
+      "originalsSaved": false
+    },
+    {
+      "schema": "production-source-open-1",
+      "blender": "5.1.2",
+      "files": [
+        {
+          "source": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/outside.blend",
+          "sourceSHA256": "72f8bbdbe46e5a1b4ddb899ecb04ac7b68fe4a1d001b2c71ec6d1810d8d41aa3",
+          "objects": 10,
+          "armatures": 1,
+          "actions": [
+            {
+              "name": "Line from rod eye to surface floatAction",
+              "frames": [
+                1.0,
+                151.0
+              ]
+            },
+            {
+              "name": "watch_float_v2 | biomechanical work cycle",
+              "frames": [
+                1.0,
+                151.0
+              ]
+            },
+            {
+              "name": "Working rod eyeAction",
+              "frames": [
+                1.0,
+                151.0
+              ]
+            }
+          ],
+          "sceneFPS": 30,
+          "sceneFPSBase": 1.0,
+          "images": [
+            {
+              "name": "0-diffuse.jpg",
+              "packed": true,
+              "declaredPath": "//../../../../../../assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+              "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+              "insideArchive": true,
+              "relativePath": "//../../../../../../assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg"
+            },
+            {
+              "name": "0-diffuse.jpg.001",
+              "packed": true,
+              "declaredPath": "//../../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+              "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+              "insideArchive": true,
+              "relativePath": "//../../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg"
+            },
+            {
+              "name": "WorkshopColor.png",
+              "packed": true,
+              "declaredPath": "//../../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+              "exactAssetMapping": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+              "insideArchive": true,
+              "relativePath": "//../../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+            }
+          ],
+          "unresolvedImages": [],
+          "linkedLibraries": [],
+          "autoexec": false,
+          "rendered": false,
+          "saved": false,
+          "editableCopy": "/private/var/folders/lq/v83ymd291q1969v1lnlwrmz80000gn/T/mk-active-production-moved-zji5iw_x/workspaces/3/Editable/outside-6d94a5b0e5.blend",
+          "reopenedGeometryRigActionSHA256": "115407c5f3f9f6ec4c27f0296f37931369d498e28b052f470c68a8a1519cded9",
+          "editableCopyReopened": true,
+          "sourceUnchanged": true
+        }
+      ],
+      "complete": true,
+      "rendered": false,
+      "originalsSaved": false
+    },
+    {
+      "schema": "production-source-open-1",
+      "blender": "5.1.2",
+      "files": [
+        {
+          "source": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/post.blend",
+          "sourceSHA256": "3967e34d9d8a96c2efc0ef2c03b53f7dc1bba841a954272e4505988c610f8005",
+          "objects": 10,
+          "armatures": 1,
+          "actions": [
+            {
+              "name": "Line from rod eye to surface floatAction",
+              "frames": [
+                1.0,
+                46.0
+              ]
+            },
+            {
+              "name": "retrieve_line_v2 | biomechanical work cycle",
+              "frames": [
+                1.0,
+                46.0
+              ]
+            },
+            {
+              "name": "Working rod eyeAction",
+              "frames": [
+                1.0,
+                46.0
+              ]
+            }
+          ],
+          "sceneFPS": 30,
+          "sceneFPSBase": 1.0,
+          "images": [
+            {
+              "name": "0-diffuse.jpg",
+              "packed": true,
+              "declaredPath": "//../../../../../../assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+              "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+              "insideArchive": true,
+              "relativePath": "//../../../../../../assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg"
+            },
+            {
+              "name": "0-diffuse.jpg.001",
+              "packed": true,
+              "declaredPath": "//../../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+              "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+              "insideArchive": true,
+              "relativePath": "//../../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg"
+            },
+            {
+              "name": "WorkshopColor.png",
+              "packed": true,
+              "declaredPath": "//../../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+              "exactAssetMapping": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+              "insideArchive": true,
+              "relativePath": "//../../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+            }
+          ],
+          "unresolvedImages": [],
+          "linkedLibraries": [],
+          "autoexec": false,
+          "rendered": false,
+          "saved": false,
+          "editableCopy": "/private/var/folders/lq/v83ymd291q1969v1lnlwrmz80000gn/T/mk-active-production-moved-zji5iw_x/workspaces/4/Editable/post-c23f2b342f.blend",
+          "reopenedGeometryRigActionSHA256": "1375828c35172bb546575a89399a816658b1944cbe6b25f001d98fa6cad8f7c1",
+          "editableCopyReopened": true,
+          "sourceUnchanged": true
+        }
+      ],
+      "complete": true,
+      "rendered": false,
+      "originalsSaved": false
+    },
+    {
+      "schema": "production-source-open-1",
+      "blender": "5.1.2",
+      "files": [
+        {
+          "source": "LegacySource/docs/recovery/production-motion-v3/animals-arms/husbandry-meat-v2/htSwine.blend",
+          "sourceSHA256": "15e2d94d58a99e37e301a1d27fceade90f74acb85aa6472cfd2f448fb6d1d6b7",
+          "objects": 18,
+          "armatures": 1,
+          "actions": [
+            {
+              "name": "enter_feed_trough",
+              "frames": [
+                1.0,
+                32.20000076293945
+              ]
+            },
+            {
+              "name": "feed_trough",
+              "frames": [
+                1.0,
+                69.16000366210938
+              ]
+            },
+            {
+              "name": "leave_feed_trough",
+              "frames": [
+                1.0,
+                32.20000076293945
+              ]
+            }
+          ],
+          "sceneFPS": 48,
+          "sceneFPSBase": 1.0,
+          "images": [
+            {
+              "name": "0-diffuse.jpg",
+              "packed": false,
+              "declaredPath": "//../../../../../assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-diffuse.jpg",
+              "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-diffuse.jpg",
+              "insideArchive": true,
+              "relativePath": "//../../../../../assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-diffuse.jpg"
+            },
+            {
+              "name": "0-diffuse.jpg.001",
+              "packed": false,
+              "declaredPath": "//../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+              "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+              "insideArchive": true,
+              "relativePath": "//../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg"
+            },
+            {
+              "name": "0-diffuse.jpg.002",
+              "packed": false,
+              "declaredPath": "/workspace/merchant-knights-reborn/assets/runtime-textures-v1/tripo-animals-v1/pig/90612849f4c9d3/Shared/0-diffuse.jpg",
+              "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-animals-v1/pig/90612849f4c9d3/Shared/0-diffuse.jpg",
+              "insideArchive": true,
+              "relativePath": "//../../../../../assets/runtime-textures-v1/tripo-animals-v1/pig/90612849f4c9d3/Shared/0-diffuse.jpg"
+            },
+            {
+              "name": "TimberAndStone_D.png",
+              "packed": false,
+              "declaredPath": "/workspace/merchant-knights-reborn/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+              "exactAssetMapping": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+              "insideArchive": true,
+              "relativePath": "//../../../../../assets/scheme1-v3/shared/Textures/TimberAndStone_D.png"
+            },
+            {
+              "name": "WorkshopColor.png",
+              "packed": false,
+              "declaredPath": "//../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+              "exactAssetMapping": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+              "insideArchive": true,
+              "relativePath": "//../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+            }
+          ],
+          "unresolvedImages": [],
+          "linkedLibraries": [],
+          "autoexec": false,
+          "rendered": false,
+          "saved": false,
+          "editableCopy": "/private/var/folders/lq/v83ymd291q1969v1lnlwrmz80000gn/T/mk-active-production-moved-zji5iw_x/workspaces/5/Editable/htSwine-a5b63c8896.blend",
+          "reopenedGeometryRigActionSHA256": "28d5885cd22a9efa7e4b1c6f011fe0e6d8649b2aebe8d2bad04e553ae31d3105",
+          "editableCopyReopened": true,
+          "sourceUnchanged": true
+        }
+      ],
+      "complete": true,
+      "rendered": false,
+      "originalsSaved": false
+    },
+    {
+      "schema": "production-source-open-1",
+      "blender": "5.1.2",
+      "files": [
+        {
+          "source": "LegacySource/docs/recovery/production-motion-v3/animals-arms/husbandry-meat-v2/htButchers.blend",
+          "sourceSHA256": "b6ba18fd64236a09db50fb08e2e8bcdb85f41c426e18d055f43273c8c0128392",
+          "objects": 12,
+          "armatures": 1,
+          "actions": [
+            {
+              "name": "enter_portion_meat",
+              "frames": [
+                1.0,
+                27.399999618530273
+              ]
+            },
+            {
+              "name": "leave_portion_meat",
+              "frames": [
+                1.0,
+                27.399999618530273
+              ]
+            },
+            {
+              "name": "portion_meat",
+              "frames": [
+                1.0,
+                56.68000030517578
+              ]
+            }
+          ],
+          "sceneFPS": 48,
+          "sceneFPSBase": 1.0,
+          "images": [
+            {
+              "name": "0-diffuse.jpg",
+              "packed": false,
+              "declaredPath": "//../../../../../assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-diffuse.jpg",
+              "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-diffuse.jpg",
+              "insideArchive": true,
+              "relativePath": "//../../../../../assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-diffuse.jpg"
+            },
+            {
+              "name": "0-diffuse.jpg.001",
+              "packed": false,
+              "declaredPath": "//../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+              "exactAssetMapping": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+              "insideArchive": true,
+              "relativePath": "//../../../../../assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg"
+            },
+            {
+              "name": "TimberAndStone_D.png",
+              "packed": false,
+              "declaredPath": "/workspace/merchant-knights-reborn/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+              "exactAssetMapping": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+              "insideArchive": true,
+              "relativePath": "//../../../../../assets/scheme1-v3/shared/Textures/TimberAndStone_D.png"
+            },
+            {
+              "name": "WorkshopColor.png",
+              "packed": false,
+              "declaredPath": "//../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+              "exactAssetMapping": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+              "insideArchive": true,
+              "relativePath": "//../../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+            }
+          ],
+          "unresolvedImages": [],
+          "linkedLibraries": [],
+          "autoexec": false,
+          "rendered": false,
+          "saved": false,
+          "editableCopy": "/private/var/folders/lq/v83ymd291q1969v1lnlwrmz80000gn/T/mk-active-production-moved-zji5iw_x/workspaces/6/Editable/htButchers-929f36e6cd.blend",
+          "reopenedGeometryRigActionSHA256": "bef9653827e12e118e9feed6db5081e331b4d06c0a2ee6efbdd9aac1187eeb6e",
+          "editableCopyReopened": true,
+          "sourceUnchanged": true
+        }
+      ],
+      "complete": true,
+      "rendered": false,
+      "originalsSaved": false
+    }
+  ],
+  "editableReopen": {
+    "schema": "production-editable-relocation-1",
+    "workspaces": [
+      {
+        "sourceWorkspace": "0",
+        "editableSHA256": "ab3c3d106541a0933728a80bedd11fa049c3be0c9f151deb96598fc06cfd9cd3",
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "0-diffuse.jpg.001",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopColor.png",
+            "relativePath": "//../Archive/LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          }
+        ],
+        "linkedLibraries": 0,
+        "originalUnchanged": true
+      },
+      {
+        "sourceWorkspace": "1",
+        "editableSHA256": "39b2b12be7a84bb1a47606ad977c995f3b3ee059276bae9376e7323a40b72015",
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "0-diffuse.jpg.001",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "TimberAndStone_D.png",
+            "relativePath": "//../Archive/LegacySource/assets/scheme1-v4/shared/Textures/TimberAndStone_D.png",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopColor.png",
+            "relativePath": "//../Archive/LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          }
+        ],
+        "linkedLibraries": 0,
+        "originalUnchanged": true
+      },
+      {
+        "sourceWorkspace": "2",
+        "editableSHA256": "eac96adcebd3ccebe334e12afc54106e4f9fe72d61b89ca94f8146935b39f084",
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "0-diffuse.jpg.001",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopColor.png",
+            "relativePath": "//../Archive/LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          }
+        ],
+        "linkedLibraries": 0,
+        "originalUnchanged": true
+      },
+      {
+        "sourceWorkspace": "3",
+        "editableSHA256": "00dbf28b7a552e316ab5f35dbb1f707da4fec14b01a2a406eb22e0c0e0d72236",
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "0-diffuse.jpg.001",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopColor.png",
+            "relativePath": "//../Archive/LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          }
+        ],
+        "linkedLibraries": 0,
+        "originalUnchanged": true
+      },
+      {
+        "sourceWorkspace": "4",
+        "editableSHA256": "5b772ec9027587a9d6c1e4aebe5e3d77c78aeaafc30358e78d3bfcefc0fe764f",
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "0-diffuse.jpg.001",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopColor.png",
+            "relativePath": "//../Archive/LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          }
+        ],
+        "linkedLibraries": 0,
+        "originalUnchanged": true
+      },
+      {
+        "sourceWorkspace": "5",
+        "editableSHA256": "faaf2f70c55aeffe983940f0fe483577965dac67c71d2e2b2bd2616a8a0a5107",
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "0-diffuse.jpg.001",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "0-diffuse.jpg.002",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-animals-v1/pig/90612849f4c9d3/Shared/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "TimberAndStone_D.png",
+            "relativePath": "//../Archive/LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopColor.png",
+            "relativePath": "//../Archive/LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          }
+        ],
+        "linkedLibraries": 0,
+        "originalUnchanged": true
+      },
+      {
+        "sourceWorkspace": "6",
+        "editableSHA256": "aae4d4dc27ae60bd4d5f0e7f3f2cf7d85cd5cd837c5abad4e41a263ae642daef",
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "0-diffuse.jpg.001",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "TimberAndStone_D.png",
+            "relativePath": "//../Archive/LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopColor.png",
+            "relativePath": "//../Archive/LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          }
+        ],
+        "linkedLibraries": 0,
+        "originalUnchanged": true
+      }
+    ],
+    "sceneCount": 7,
+    "allImagesRelativeAndInternal": true,
+    "rendered": false,
+    "saved": false
+  },
+  "rendered": false,
+  "requiresLegacyPrivate": false,
+  "unityReimportVerified": false
+}

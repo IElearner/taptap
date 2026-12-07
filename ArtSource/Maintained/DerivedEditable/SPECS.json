@@ -1,0 +1,38 @@
+{
+  "actor-utSerf": {
+    "id": "actor-utSerf",
+    "kind": "skinned-character",
+    "model": "tripo-cast-v1/utSerf/utSerf.mdl",
+    "materials": [
+      "tripo-cast-v1/utSerf/material.xml"
+    ],
+    "animations": [
+      "tripo-cast-v1/utSerf/posture/relaxed-actions/idle.ani",
+      "tripo-cast-v1/playtest-blender-v2/carrier/walk.ani"
+    ]
+  },
+  "tool-shears": {
+    "id": "tool-shears",
+    "kind": "multi-material-tool",
+    "model": "scheme1-v4-tools/Meshes/shears.mdl",
+    "materials": [
+      "scheme1-v4-tools/Materials/WorkshopIron.xml",
+      "scheme1-v4-tools/Materials/WorkshopHide.xml",
+      "scheme1-v4-tools/Materials/WorkshopSteel.xml",
+      "scheme1-v4-tools/Materials/WorkshopAlloy.xml"
+    ],
+    "animations": []
+  },
+  "building-inn-structure": {
+    "id": "building-inn-structure",
+    "kind": "static-building-piece",
+    "model": "inn-counter-v1/Meshes/Structure.mdl",
+    "materials": [
+      "scheme1-v3/shared/Materials/TimberAndStone.xml",
+      "scheme1-v3/shared/Materials/AmberGlazing.xml",
+      "scheme1-v3/shared/Materials/ForgedMetal.xml"
+    ],
+    "animations": [],
+    "adoptedPrefab": "inn-counter-v1/Prefab.xml"
+  }
+}

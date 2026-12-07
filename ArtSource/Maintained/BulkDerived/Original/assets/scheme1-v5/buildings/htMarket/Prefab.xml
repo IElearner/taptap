@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<node id="1">
+  <attribute name="Name" value="Asset" />
+  <node id="3">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="Structure" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="1.32 0 0.5200001" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="4">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htMarket/Meshes/Structure.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml;scheme1-v4/shared/Materials/Cloth.xml;scheme1-v4/shared/Materials/OiledTimber.xml;scheme1-v4/shared/Materials/Brass.xml;scheme1-v4/shared/Materials/ForgedMetal.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="4">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="RoofAwning" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="1.32 0 0.5200001" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="5">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htMarket/Meshes/RoofAwning.mdl" />
+      <attribute name="Material" value="Material;scheme1-v5/shared/Materials/scheme1-v4-Cloth.xml;scheme1-v4/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="5">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="MarketWallplates" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="1.32 0 0.5200001" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="6">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htMarket/Meshes/MarketWallplates.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="6">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="FlameLantern" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="1.32 0 0.5200001" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="7">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htMarket/Meshes/FlameLantern.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/AmberGlazing.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+</node>

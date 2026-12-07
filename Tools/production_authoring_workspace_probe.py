@@ -4,7 +4,7 @@ import hashlib
 import json
 import sys
 from pathlib import Path
-args=sys.argv[sys.argv.index('--')+1:];base=Path(args[0]).resolve();output=Path(args[1]);rows=[]
+args=sys.argv[sys.argv.index('--')+1:];base=Path(args[0]).resolve();output=Path(args[1]);expected=int(args[2])if len(args)>2 else 6;rows=[]
 for folder in sorted(base.iterdir()):
  if not folder.is_dir():continue
  paths=list((folder/'Editable').glob('*.blend'));assert len(paths)==1
@@ -18,6 +18,6 @@ for folder in sorted(base.iterdir()):
   images.append({'name':image.name,'relativePath':image.filepath,'insideRelocatedWorkspace':True,'exists':True})
  assert hashlib.sha256(path.read_bytes()).hexdigest()==before
  rows.append({'sourceWorkspace':folder.name,'editableSHA256':before,'images':images,'linkedLibraries':0,'originalUnchanged':True})
-assert len(rows)==6
-output.write_text(json.dumps({'schema':'production-editable-relocation-1','workspaces':rows,'sceneCount':6,'allImagesRelativeAndInternal':True,'rendered':False,'saved':False},indent=2)+'\n')
+assert len(rows)==expected
+output.write_text(json.dumps({'schema':'production-editable-relocation-1','workspaces':rows,'sceneCount':expected,'allImagesRelativeAndInternal':True,'rendered':False,'saved':False},indent=2)+'\n')
 print('PRODUCTION_EDITABLE_RELOCATION_PASS',len(rows))

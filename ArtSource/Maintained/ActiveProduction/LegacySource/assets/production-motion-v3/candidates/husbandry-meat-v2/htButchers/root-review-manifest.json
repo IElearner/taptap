@@ -1,0 +1,4069 @@
+{
+  "buildingKind": "htButchers",
+  "model": "tripo-cast-v1/utButcher/utButcher.mdl",
+  "sourceSHA256": "2af21ffb816a636b6b75eac7bc08c97a2fa9f7367c8a5315473cb7c1aa5eb41f",
+  "modelSHA256": "b44f9f7ca49d7faf0203a8fd7524307b51d8beea83a507d2008fa306124b1bb0",
+  "clips": {
+    "portion_meat": {
+      "file": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/portion_meat.ani",
+      "duration": 1.16,
+      "fullBody": true,
+      "mode": "work",
+      "phases": [
+        0.0,
+        0.23809523809523808,
+        0.5,
+        0.7619047619047619,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/portion_meat-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.3636,
+                0.8263,
+                0.1955
+              ],
+              "rotationXYZW": [
+                0.748809,
+                0.013767,
+                0.172286,
+                -0.639854
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.28641,
+                1.148442,
+                0.253439
+              ],
+              "rotationXYZW": [
+                0.737068,
+                0.090555,
+                0.035632,
+                -0.668775
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.015204,
+                0.558348,
+                0.05027
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/portion_meat-010.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.363543,
+                0.8262,
+                0.195429
+              ],
+              "rotationXYZW": [
+                0.748873,
+                0.01375,
+                0.172288,
+                -0.639779
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.363156,
+                1.11713,
+                0.268455
+              ],
+              "rotationXYZW": [
+                0.766617,
+                0.053698,
+                0.164314,
+                -0.618398
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.015295,
+                0.5584,
+                0.050141
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/portion_meat-021.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.378586,
+                0.852526,
+                0.214233
+              ],
+              "rotationXYZW": [
+                0.731819,
+                0.018269,
+                0.171867,
+                -0.659218
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.24339,
+                1.110348,
+                0.331658
+              ],
+              "rotationXYZW": [
+                -0.673108,
+                -0.047199,
+                -0.032235,
+                0.737333
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.008774,
+                0.544861,
+                0.083988
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/portion_meat-032.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.372269,
+                0.841471,
+                0.206336
+              ],
+              "rotationXYZW": [
+                0.739043,
+                0.016373,
+                0.172058,
+                -0.65111
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.221342,
+                1.116946,
+                0.282084
+              ],
+              "rotationXYZW": [
+                -0.635978,
+                -0.02293,
+                -0.019238,
+                0.771126
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.001334,
+                0.550546,
+                0.069775
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/portion_meat-042.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.3636,
+                0.8263,
+                0.1955
+              ],
+              "rotationXYZW": [
+                0.748809,
+                0.013767,
+                0.172286,
+                -0.639854
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.28641,
+                1.148442,
+                0.253439
+              ],
+              "rotationXYZW": [
+                0.737068,
+                0.090555,
+                0.035632,
+                -0.668775
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.015204,
+                0.558348,
+                0.05027
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "contact": 0.6728
+    },
+    "take_tool_htButchers_wtRawMeat_1": {
+      "file": "production-motion-v3/candidates/husbandry-meat/htButchers/take_tool_htButchers_wtRawMeat_1.ani",
+      "duration": 1.12,
+      "fullBody": true,
+      "mode": "transfer",
+      "phases": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/take_tool_htButchers_wtRawMeat_1-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043463,
+                0.238325,
+                0.957773,
+                0.154867
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.64,
+                0.075
+              ],
+              "rotationXYZW": [
+                0.527025,
+                -0.550328,
+                -0.260767,
+                0.592776
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/take_tool_htButchers_wtRawMeat_1-010.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.058377,
+                0.251713,
+                0.950629,
+                0.171864
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.2365,
+                0.8305,
+                0.2725
+              ],
+              "rotationXYZW": [
+                0.185885,
+                -0.652553,
+                -0.072118,
+                0.731041
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/take_tool_htButchers_wtRawMeat_1-020.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.073419,
+                0.26469,
+                0.942913,
+                0.188321
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.13,
+                1.005,
+                0.41
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/take_tool_htButchers_wtRawMeat_1-030.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.058377,
+                0.251713,
+                0.950629,
+                0.171864
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.2365,
+                0.858,
+                0.3025
+              ],
+              "rotationXYZW": [
+                0.145789,
+                -0.642906,
+                -0.041596,
+                0.750791
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/take_tool_htButchers_wtRawMeat_1-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043463,
+                0.238325,
+                0.957773,
+                0.154867
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.419276,
+                -0.583574,
+                -0.196578,
+                0.667088
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "oneShot": true,
+      "contact": 0.56
+    },
+    "return_tool_htButchers_wtRawMeat_1": {
+      "file": "production-motion-v3/candidates/husbandry-meat/htButchers/return_tool_htButchers_wtRawMeat_1.ani",
+      "duration": 1.07,
+      "fullBody": true,
+      "mode": "transfer",
+      "phases": [
+        0.0,
+        0.2564102564102564,
+        0.5,
+        0.7435897435897436,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/return_tool_htButchers_wtRawMeat_1-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043463,
+                0.238325,
+                0.957773,
+                0.154867
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.419276,
+                -0.583574,
+                -0.196578,
+                0.667088
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/return_tool_htButchers_wtRawMeat_1-010.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.058981,
+                0.252243,
+                0.95033,
+                0.172535
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.233504,
+                0.863946,
+                0.307732
+              ],
+              "rotationXYZW": [
+                0.137549,
+                -0.645304,
+                -0.038131,
+                0.750472
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/return_tool_htButchers_wtRawMeat_1-020.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.073419,
+                0.26469,
+                0.942913,
+                0.188321
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.13,
+                1.005,
+                0.41
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/return_tool_htButchers_wtRawMeat_1-030.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.058981,
+                0.252243,
+                0.95033,
+                0.172535
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.233504,
+                0.837503,
+                0.278886
+              ],
+              "rotationXYZW": [
+                0.175046,
+                -0.655011,
+                -0.066964,
+                0.732008
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/return_tool_htButchers_wtRawMeat_1-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043463,
+                0.238325,
+                0.957773,
+                0.154867
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.64,
+                0.075
+              ],
+              "rotationXYZW": [
+                0.527025,
+                -0.550328,
+                -0.260767,
+                0.592776
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "oneShot": true,
+      "contact": 0.535
+    },
+    "take_tool_htButchers_wtRawMeat_2": {
+      "file": "production-motion-v3/candidates/husbandry-meat/htButchers/take_tool_htButchers_wtRawMeat_2.ani",
+      "duration": 1.12,
+      "fullBody": true,
+      "mode": "transfer",
+      "phases": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/take_tool_htButchers_wtRawMeat_2-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.595,
+                0.13
+              ],
+              "rotationXYZW": [
+                0.05701,
+                0.111678,
+                0.973288,
+                0.192322
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.419276,
+                -0.583574,
+                -0.196578,
+                0.667088
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/take_tool_htButchers_wtRawMeat_2-010.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.232,
+                0.808,
+                0.3
+              ],
+              "rotationXYZW": [
+                0.020561,
+                0.510708,
+                0.855366,
+                0.084286
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.436569,
+                -0.599405,
+                -0.200308,
+                0.640311
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/take_tool_htButchers_wtRawMeat_2-020.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.13,
+                1.005,
+                0.41
+              ],
+              "rotationXYZW": [
+                0.0,
+                0.707107,
+                0.707107,
+                -0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                -0.455126,
+                0.613573,
+                0.204536,
+                -0.612008
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/take_tool_htButchers_wtRawMeat_2-030.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.232,
+                0.8355,
+                0.33
+              ],
+              "rotationXYZW": [
+                0.004585,
+                0.548179,
+                0.830906,
+                0.095259
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.436569,
+                -0.599405,
+                -0.200308,
+                0.640311
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/take_tool_htButchers_wtRawMeat_2-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043463,
+                0.238325,
+                0.957773,
+                0.154867
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.419276,
+                -0.583574,
+                -0.196578,
+                0.667088
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "oneShot": true,
+      "contact": 0.56
+    },
+    "return_tool_htButchers_wtRawMeat_2": {
+      "file": "production-motion-v3/candidates/husbandry-meat/htButchers/return_tool_htButchers_wtRawMeat_2.ani",
+      "duration": 1.07,
+      "fullBody": true,
+      "mode": "transfer",
+      "phases": [
+        0.0,
+        0.2564102564102564,
+        0.5,
+        0.7435897435897436,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/return_tool_htButchers_wtRawMeat_2-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043463,
+                0.238325,
+                0.957773,
+                0.154867
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.419276,
+                -0.583574,
+                -0.196578,
+                0.667088
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/return_tool_htButchers_wtRawMeat_2-010.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.229177,
+                0.842311,
+                0.334175
+              ],
+              "rotationXYZW": [
+                0.003699,
+                0.55688,
+                0.825434,
+                0.092353
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.437292,
+                -0.60001,
+                -0.20047,
+                0.639199
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/return_tool_htButchers_wtRawMeat_2-020.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.13,
+                1.005,
+                0.41
+              ],
+              "rotationXYZW": [
+                0.0,
+                0.707107,
+                0.707107,
+                -0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                -0.455126,
+                0.613573,
+                0.204536,
+                -0.612008
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/return_tool_htButchers_wtRawMeat_2-030.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.229177,
+                0.815868,
+                0.305329
+              ],
+              "rotationXYZW": [
+                0.018986,
+                0.521914,
+                0.84889,
+                0.081433
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.437292,
+                -0.60001,
+                -0.20047,
+                0.639199
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/return_tool_htButchers_wtRawMeat_2-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.595,
+                0.13
+              ],
+              "rotationXYZW": [
+                0.05701,
+                0.111678,
+                0.973288,
+                0.192322
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.419276,
+                -0.583574,
+                -0.196578,
+                0.667088
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "oneShot": true,
+      "contact": 0.535
+    },
+    "stock_htButchers_wtRawMeat_output_1": {
+      "file": "production-motion-v3/htButchers/stock_htButchers_wtRawMeat_output_1.ani",
+      "duration": 1.6,
+      "frames": [
+        {
+          "model": "production-motion-v3/htButchers/stock_htButchers_wtRawMeat_output_1-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.103355,
+                0.823821,
+                0.274758
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.103356,
+                0.836179,
+                0.295242
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011711,
+                0.785676,
+                0.339424
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/stock_htButchers_wtRawMeat_output_1-008.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.103355,
+                0.712164,
+                0.286425
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.103356,
+                0.724523,
+                0.306908
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011711,
+                0.67402,
+                0.351091
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/stock_htButchers_wtRawMeat_output_1-016.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.103355,
+                0.504801,
+                0.308091
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.103356,
+                0.51716,
+                0.328574
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011711,
+                0.466657,
+                0.372757
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/stock_htButchers_wtRawMeat_output_1-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.103355,
+                0.393144,
+                0.319758
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.103356,
+                0.405503,
+                0.340241
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011711,
+                0.355,
+                0.384424
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/stock_htButchers_wtRawMeat_output_1-032.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.131004,
+                0.490847,
+                0.270561
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.131004,
+                0.500002,
+                0.285734
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011711,
+                0.451101,
+                0.332572
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/stock_htButchers_wtRawMeat_output_1-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.182351,
+                0.672297,
+                0.179197
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.182352,
+                0.675501,
+                0.184507
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011711,
+                0.629575,
+                0.236276
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/stock_htButchers_wtRawMeat_output_1-048.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011711,
+                0.725677,
+                0.184424
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.16666666666666666,
+        0.3333333333333333,
+        0.5,
+        0.6666666666666666,
+        0.8333333333333333,
+        1.0
+      ],
+      "fullBody": true,
+      "mode": "transfer",
+      "cargoSocketOrigin": "mesh",
+      "contact": 0.8,
+      "oneShot": true,
+      "productionForward": true,
+      "transferTicks": 12,
+      "events": {
+        "attach": 0.8,
+        "detach": 0.8
+      }
+    },
+    "stock_htButchers_wtRawMeat_output_3": {
+      "file": "production-motion-v3/htButchers/stock_htButchers_wtRawMeat_output_3.ani",
+      "duration": 1.6,
+      "frames": [
+        {
+          "model": "production-motion-v3/htButchers/stock_htButchers_wtRawMeat_output_3-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.103355,
+                0.823821,
+                0.274758
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.103356,
+                0.836179,
+                0.295242
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011711,
+                0.785676,
+                0.339424
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/stock_htButchers_wtRawMeat_output_3-008.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.103355,
+                0.846979,
+                0.286425
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.103356,
+                0.859337,
+                0.306908
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011711,
+                0.808835,
+                0.351091
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/stock_htButchers_wtRawMeat_output_3-016.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.103355,
+                0.889986,
+                0.308091
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.103356,
+                0.902345,
+                0.328574
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011711,
+                0.851842,
+                0.372757
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/stock_htButchers_wtRawMeat_output_3-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.103355,
+                0.913144,
+                0.319758
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.103356,
+                0.925503,
+                0.340241
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011711,
+                0.875,
+                0.384424
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/stock_htButchers_wtRawMeat_output_3-032.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.131004,
+                0.876033,
+                0.270561
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.131004,
+                0.885187,
+                0.285734
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011711,
+                0.836286,
+                0.332572
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/stock_htButchers_wtRawMeat_output_3-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.182351,
+                0.807111,
+                0.179197
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.182352,
+                0.810316,
+                0.184507
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011711,
+                0.76439,
+                0.236276
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/stock_htButchers_wtRawMeat_output_3-048.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011711,
+                0.725677,
+                0.184424
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.16666666666666666,
+        0.3333333333333333,
+        0.5,
+        0.6666666666666666,
+        0.8333333333333333,
+        1.0
+      ],
+      "fullBody": true,
+      "mode": "transfer",
+      "cargoSocketOrigin": "mesh",
+      "contact": 0.8,
+      "oneShot": true,
+      "productionForward": true,
+      "transferTicks": 12,
+      "events": {
+        "attach": 0.8,
+        "detach": 0.8
+      }
+    },
+    "collectOutput_htButchers_wtRawMeat_wtRawMeat_1": {
+      "file": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_1.ani",
+      "duration": 1.6,
+      "frames": [
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_1-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011925,
+                0.71756,
+                0.160313
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_1-008.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.184074,
+                0.809845,
+                0.179361
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.190257,
+                0.809975,
+                0.178995
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.008833,
+                0.757471,
+                0.209491
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_1-016.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.135926,
+                0.883844,
+                0.271032
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.153592,
+                0.884215,
+                0.269986
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.003092,
+                0.83159,
+                0.300822
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_1-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.11,
+                0.923689,
+                0.320393
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.13385,
+                0.924191,
+                0.318981
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.0,
+                0.8715,
+                0.35
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_1-032.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.113092,
+                0.899334,
+                0.3114
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.130758,
+                0.899836,
+                0.309988
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.003092,
+                0.847145,
+                0.341007
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_1-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.118833,
+                0.854104,
+                0.294699
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.125016,
+                0.854606,
+                0.293287
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.008833,
+                0.801915,
+                0.324306
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_1-048.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.121925,
+                0.829749,
+                0.285706
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.121925,
+                0.830251,
+                0.284294
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011925,
+                0.77756,
+                0.315313
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.16666666666666666,
+        0.3333333333333333,
+        0.5,
+        0.6666666666666666,
+        0.8333333333333333,
+        1.0
+      ],
+      "fullBody": true,
+      "mode": "transfer",
+      "cargoSocketOrigin": "mesh",
+      "contact": 0.8,
+      "oneShot": true,
+      "productionForward": true,
+      "transferTicks": 12,
+      "events": {
+        "attach": 0.8,
+        "detach": 0.8
+      }
+    },
+    "collectOutput_htButchers_wtRawMeat_wtRawMeat_2": {
+      "file": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_2.ani",
+      "duration": 1.6,
+      "frames": [
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_2-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011925,
+                0.71756,
+                0.160313
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_2-008.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.187166,
+                0.809845,
+                0.200183
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.187166,
+                0.809975,
+                0.199817
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011925,
+                0.75747,
+                0.230313
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_2-016.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.144759,
+                0.883844,
+                0.330523
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.144759,
+                0.884215,
+                0.329477
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011925,
+                0.83159,
+                0.360313
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_2-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.121925,
+                0.923689,
+                0.400706
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.121925,
+                0.924191,
+                0.399294
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011925,
+                0.8715,
+                0.430313
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_2-032.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.121925,
+                0.899334,
+                0.370891
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.121925,
+                0.899836,
+                0.369479
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011925,
+                0.847145,
+                0.400498
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_2-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.121925,
+                0.854104,
+                0.315521
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.121925,
+                0.854606,
+                0.314109
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011925,
+                0.801915,
+                0.345127
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_2-048.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.121925,
+                0.829749,
+                0.285706
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.121925,
+                0.830251,
+                0.284294
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011925,
+                0.77756,
+                0.315313
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.16666666666666666,
+        0.3333333333333333,
+        0.5,
+        0.6666666666666666,
+        0.8333333333333333,
+        1.0
+      ],
+      "fullBody": true,
+      "mode": "transfer",
+      "cargoSocketOrigin": "mesh",
+      "contact": 0.8,
+      "oneShot": true,
+      "productionForward": true,
+      "transferTicks": 12,
+      "events": {
+        "attach": 0.8,
+        "detach": 0.8
+      }
+    },
+    "collectOutput_htButchers_wtRawMeat_wtRawMeat_3": {
+      "file": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_3.ani",
+      "duration": 1.6,
+      "frames": [
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_3-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011925,
+                0.71756,
+                0.160313
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_3-008.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.187166,
+                0.809845,
+                0.200183
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.187166,
+                0.809975,
+                0.199817
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011925,
+                0.75747,
+                0.230313
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_3-016.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.144759,
+                0.883844,
+                0.330523
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.144759,
+                0.884215,
+                0.329477
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011925,
+                0.83159,
+                0.360313
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_3-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.121925,
+                0.923689,
+                0.400706
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.121925,
+                0.924191,
+                0.399294
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011925,
+                0.8715,
+                0.430313
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_3-032.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.121925,
+                0.899334,
+                0.370891
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.121925,
+                0.899836,
+                0.369479
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011925,
+                0.847145,
+                0.400498
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_3-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.121925,
+                0.854104,
+                0.315521
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.121925,
+                0.854606,
+                0.314109
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011925,
+                0.801915,
+                0.345127
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htButchers/collectOutput_htButchers_wtRawMeat_wtRawMeat_3-048.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.121925,
+                0.829749,
+                0.285706
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.121925,
+                0.830251,
+                0.284294
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011925,
+                0.77756,
+                0.315313
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.16666666666666666,
+        0.3333333333333333,
+        0.5,
+        0.6666666666666666,
+        0.8333333333333333,
+        1.0
+      ],
+      "fullBody": true,
+      "mode": "transfer",
+      "cargoSocketOrigin": "mesh",
+      "contact": 0.8,
+      "oneShot": true,
+      "productionForward": true,
+      "transferTicks": 12,
+      "events": {
+        "attach": 0.8,
+        "detach": 0.8
+      }
+    },
+    "carry_tool_htButchers_wtRawMeat": {
+      "file": "production-motion-v3/candidates/husbandry-meat/htButchers/carry_tool_htButchers_wtRawMeat.ani",
+      "duration": 1.0,
+      "fullBody": true,
+      "mode": "carry",
+      "phases": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/carry_tool_htButchers_wtRawMeat-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043463,
+                0.238325,
+                0.957773,
+                0.154867
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.419276,
+                -0.583574,
+                -0.196578,
+                0.667088
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/carry_tool_htButchers_wtRawMeat-009.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.284,
+                0.658,
+                0.225
+              ],
+              "rotationXYZW": [
+                0.024208,
+                0.287649,
+                0.940248,
+                0.18057
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.293,
+                0.703,
+                0.1
+              ],
+              "rotationXYZW": [
+                0.440015,
+                -0.584794,
+                -0.212055,
+                0.647638
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.017467,
+                0.582706,
+                0.078086
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/carry_tool_htButchers_wtRawMeat-018.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043463,
+                0.238325,
+                0.957773,
+                0.154867
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.419276,
+                -0.583574,
+                -0.196578,
+                0.667088
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.003059,
+                0.585606,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/carry_tool_htButchers_wtRawMeat-027.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.264,
+                0.642,
+                0.155
+              ],
+              "rotationXYZW": [
+                0.064835,
+                0.235311,
+                0.965226,
+                0.093612
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.273,
+                0.687,
+                0.17
+              ],
+              "rotationXYZW": [
+                0.368313,
+                -0.596576,
+                -0.170665,
+                0.692326
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.007644,
+                0.584092,
+                0.077602
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/carry_tool_htButchers_wtRawMeat-036.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043463,
+                0.238325,
+                0.957773,
+                0.154867
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.419276,
+                -0.583574,
+                -0.196578,
+                0.667088
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "carry_tool_htButchers_wtRawMeat_idle": {
+      "file": "production-motion-v3/candidates/husbandry-meat/htButchers/carry_tool_htButchers_wtRawMeat_idle.ani",
+      "duration": 1,
+      "fullBody": true,
+      "mode": "carry",
+      "phases": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/carry_tool_htButchers_wtRawMeat_idle-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043463,
+                0.238325,
+                0.957773,
+                0.154867
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.419276,
+                -0.583574,
+                -0.196578,
+                0.667088
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/carry_tool_htButchers_wtRawMeat_idle-009.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043463,
+                0.238325,
+                0.957773,
+                0.154867
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.419276,
+                -0.583574,
+                -0.196578,
+                0.667088
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/carry_tool_htButchers_wtRawMeat_idle-018.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043463,
+                0.238325,
+                0.957773,
+                0.154867
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.419276,
+                -0.583574,
+                -0.196578,
+                0.667088
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/carry_tool_htButchers_wtRawMeat_idle-027.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043463,
+                0.238325,
+                0.957773,
+                0.154867
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.419276,
+                -0.583574,
+                -0.196578,
+                0.667088
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htButchers/carry_tool_htButchers_wtRawMeat_idle-036.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043463,
+                0.238325,
+                0.957773,
+                0.154867
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.419276,
+                -0.583574,
+                -0.196578,
+                0.667088
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "enter_portion_meat": {
+      "file": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/enter_portion_meat.ani",
+      "duration": 0.55,
+      "fullBody": true,
+      "mode": "transfer",
+      "phases": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/enter_portion_meat-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043463,
+                0.238325,
+                0.957773,
+                0.154867
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.419276,
+                -0.583574,
+                -0.196578,
+                0.667088
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/enter_portion_meat-006.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.299957,
+                0.660342,
+                0.205818
+              ],
+              "rotationXYZW": [
+                0.336988,
+                0.214551,
+                0.908911,
+                -0.119529
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.304705,
+                0.932721,
+                0.1325
+              ],
+              "rotationXYZW": [
+                0.077852,
+                -0.532356,
+                -0.181273,
+                0.823211
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.004877,
+                0.581332,
+                0.07381
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/enter_portion_meat-012.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.347422,
+                0.712994,
+                0.224037
+              ],
+              "rotationXYZW": [
+                0.698397,
+                0.089671,
+                0.467256,
+                -0.53467
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.32641,
+                1.170442,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.529296,
+                -0.260248,
+                -0.092244,
+                0.802251
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.009084,
+                0.571968,
+                0.06422
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/enter_portion_meat-018.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.366959,
+                0.790384,
+                0.21188
+              ],
+              "rotationXYZW": [
+                0.748809,
+                0.013767,
+                0.172286,
+                -0.639854
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.30641,
+                1.159442,
+                0.19172
+              ],
+              "rotationXYZW": [
+                0.737068,
+                0.090555,
+                0.035632,
+                -0.668775
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.013292,
+                0.562605,
+                0.054629
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/enter_portion_meat-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.3636,
+                0.8263,
+                0.1955
+              ],
+              "rotationXYZW": [
+                0.748809,
+                0.013767,
+                0.172286,
+                -0.639854
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.28641,
+                1.148442,
+                0.253439
+              ],
+              "rotationXYZW": [
+                0.737068,
+                0.090555,
+                0.035632,
+                -0.668775
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.015204,
+                0.558348,
+                0.05027
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "oneShot": true
+    },
+    "leave_portion_meat": {
+      "file": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/leave_portion_meat.ani",
+      "duration": 0.55,
+      "fullBody": true,
+      "mode": "transfer",
+      "phases": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/leave_portion_meat-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.3636,
+                0.8263,
+                0.1955
+              ],
+              "rotationXYZW": [
+                0.748809,
+                0.013767,
+                0.172286,
+                -0.639854
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.28641,
+                1.148442,
+                0.253439
+              ],
+              "rotationXYZW": [
+                0.737068,
+                0.090555,
+                0.035632,
+                -0.668775
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.015204,
+                0.558348,
+                0.05027
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/leave_portion_meat-006.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.366959,
+                0.790384,
+                0.21188
+              ],
+              "rotationXYZW": [
+                0.748809,
+                0.013767,
+                0.172286,
+                -0.639854
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.30641,
+                1.159442,
+                0.19172
+              ],
+              "rotationXYZW": [
+                0.737068,
+                0.090555,
+                0.035632,
+                -0.668775
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.013292,
+                0.562605,
+                0.054629
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/leave_portion_meat-012.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.347422,
+                0.712994,
+                0.224037
+              ],
+              "rotationXYZW": [
+                0.698397,
+                0.089671,
+                0.467256,
+                -0.53467
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.32641,
+                1.170442,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.529296,
+                -0.260248,
+                -0.092244,
+                0.802251
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.009084,
+                0.571968,
+                0.06422
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/leave_portion_meat-018.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.299957,
+                0.660342,
+                0.205818
+              ],
+              "rotationXYZW": [
+                0.336988,
+                0.214551,
+                0.908911,
+                -0.119529
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.304705,
+                0.932721,
+                0.1325
+              ],
+              "rotationXYZW": [
+                0.077852,
+                -0.532356,
+                -0.181273,
+                0.823211
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.004877,
+                0.581332,
+                0.07381
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/leave_portion_meat-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043463,
+                0.238325,
+                0.957773,
+                0.154867
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                0.419276,
+                -0.583574,
+                -0.196578,
+                0.667088
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002964,
+                0.585588,
+                0.07817
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "oneShot": true
+    }
+  },
+  "effects": [],
+  "effectAudit": {
+    "portion_meat": {
+      "phase": 0.6,
+      "socket": "ToolSocketR",
+      "tip": [
+        0,
+        -0.08758,
+        0.20694
+      ],
+      "prop": "cleaver",
+      "contactActor": [
+        -6.992422728568261e-05,
+        0.9899689509105745,
+        0.3901347118043925
+      ],
+      "expectedActor": [
+        -6.999999999979245e-05,
+        0.9899690000000001,
+        0.3901350000000001
+      ],
+      "binding": "workSurface"
+    }
+  },
+  "slotBindings": {
+    "wtRawMeat": {
+      "output_1": "stock_htButchers_wtRawMeat_output_1",
+      "output_2": "stock_htButchers_wtRawMeat_output_1",
+      "output_3": "stock_htButchers_wtRawMeat_output_3",
+      "output_4": "stock_htButchers_wtRawMeat_output_3"
+    }
+  },
+  "benchBindings": {
+    "wtRawMeat": {
+      "collectOutput": [
+        {
+          "clip": "collectOutput_htButchers_wtRawMeat_wtRawMeat_1",
+          "ware": "wtRawMeat",
+          "ordinal": 1,
+          "prop": "meat",
+          "scale": 1,
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "origin": [
+            -1.4148450000000004,
+            0.9465,
+            0.8198400000000003
+          ],
+          "handR": [
+            -1.2809953694951537,
+            0.9991907173916698,
+            0.7888212355674807
+          ],
+          "handL": [
+            -1.524844999403954,
+            0.9986890317089856,
+            0.7902332605683807
+          ],
+          "feet": [
+            -1.4148450000000004,
+            0.075,
+            0.46984000000000037
+          ],
+          "yawDeg": 0,
+          "routeMark": [
+            -1.4029201844495538,
+            0.9989398745503277,
+            0.7895272480679307
+          ]
+        },
+        {
+          "clip": "collectOutput_htButchers_wtRawMeat_wtRawMeat_2",
+          "ware": "wtRawMeat",
+          "ordinal": 2,
+          "prop": "meat",
+          "scale": 1,
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "origin": [
+            -1.1148450000000003,
+            0.9465,
+            0.9298400000000004
+          ],
+          "handR": [
+            -0.9809953694951536,
+            0.9991907173916698,
+            0.8988212355674808
+          ],
+          "handL": [
+            -1.2248449994039539,
+            0.9986890317089856,
+            0.9002332605683808
+          ],
+          "feet": [
+            -1.1029201844496,
+            0.075,
+            0.49952724806793
+          ],
+          "yawDeg": 0,
+          "routeMark": [
+            -1.1029201844495538,
+            0.9989398745503277,
+            0.8995272480679308
+          ]
+        },
+        {
+          "clip": "collectOutput_htButchers_wtRawMeat_wtRawMeat_3",
+          "ware": "wtRawMeat",
+          "ordinal": 3,
+          "prop": "meat",
+          "scale": 1,
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "origin": [
+            -1.7148450000000002,
+            0.9465,
+            0.9298400000000004
+          ],
+          "handR": [
+            -1.5809953694951535,
+            0.9991907173916698,
+            0.8988212355674808
+          ],
+          "handL": [
+            -1.8248449994039537,
+            0.9986890317089856,
+            0.9002332605683808
+          ],
+          "feet": [
+            -1.7029201844496,
+            0.075,
+            0.49952724806793
+          ],
+          "yawDeg": 0,
+          "routeMark": [
+            -1.7029201844495536,
+            0.9989398745503277,
+            0.8995272480679308
+          ]
+        }
+      ]
+    }
+  },
+  "carryBindings": {},
+  "stationRepairs": {
+    "wtRawMeat": {
+      "feet": [
+        -1.61,
+        0.075,
+        0.29
+      ],
+      "yawDeg": 0,
+      "contact": [
+        -1.4000700000000001,
+        1.064969,
+        0.7901350000000005
+      ],
+      "tools": {
+        "cleaver": {
+          "workGrip": [
+            -1.3833775751800839,
+            1.1839196288629956,
+            0.6004502660366773
+          ],
+          "workOrigin": [
+            -1.3833775751800839,
+            1.1839196288629956,
+            0.6004502660366773
+          ],
+          "workRotation": [
+            8.998511945829144,
+            -4.994685976541803,
+            0.0026122874724019128
+          ],
+          "workTarget": [
+            -1.3999761234954633,
+            1.0650502884670565,
+            0.7904212851623755
+          ],
+          "feet": [
+            -3.4,
+            0.075,
+            0.12
+          ],
+          "yawDeg": -90,
+          "attachPhase": 0.5,
+          "detachPhase": 0.5
+        },
+        "whetstone": {
+          "workGrip": [
+            -1.9899461753090615,
+            0.9299060656091485,
+            0.5059327620983455
+          ],
+          "workOrigin": [
+            -1.9899461753090615,
+            0.9299060656091485,
+            0.5059327620983455
+          ],
+          "workRotation": [
+            -7.2144279546594365,
+            -14.859034672436117,
+            -11.621907429936998
+          ],
+          "workTarget": [
+            -2.0019295696558674,
+            0.9564065119543922,
+            0.5660253956188677
+          ],
+          "feet": [
+            -3.4,
+            0.075,
+            0.12
+          ],
+          "yawDeg": -90,
+          "attachPhase": 0.5,
+          "detachPhase": 0.5
+        }
+      },
+      "carryClip": "carry_tool_htButchers_wtRawMeat"
+    }
+  },
+  "toolStations": {
+    "cleaver": {
+      "feet": [
+        -3.4,
+        0.075,
+        0.12
+      ],
+      "yawDeg": -90,
+      "attachPhase": 0.5,
+      "detachPhase": 0.5
+    },
+    "whetstone": {
+      "feet": [
+        -3.4,
+        0.075,
+        0.12
+      ],
+      "yawDeg": -90,
+      "attachPhase": 0.5,
+      "detachPhase": 0.5
+    }
+  },
+  "workTransitions": {
+    "wtRawMeat": {
+      "enterClip": "enter_portion_meat",
+      "leaveClip": "leave_portion_meat"
+    }
+  },
+  "workBoundaries": {
+    "portion_meat": {
+      "enter": "enter_portion_meat",
+      "exit": "leave_portion_meat"
+    }
+  }
+}

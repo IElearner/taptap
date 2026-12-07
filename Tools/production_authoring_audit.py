@@ -124,9 +124,13 @@ def archive(report,destination,image_evidence=None):
    image_map[source['source']]=mapping
  # Include exact original helper and parent writers read/exec-ed by the six
  # selected entries. These are not executed by the maintenance conversion.
- for name in ['early-playtest-v1/actor-motion/native_rig.py','production-motion-v3/wood-actions-v5/author.py','production-motion-v3/wood-actions-v5/package.py','production-motion-v3/wood-actions-v4/package.py','production-motion-v3/wood-close-v10/identity.py','production-motion-v3/stone-station-v4/package.py','production-motion-v3/woodcraft/author.py','woodcutter-blender-v1/author.py']:
+ for name in ['early-playtest-v1/actor-motion/native_rig.py','early-playtest-v1/actor-motion/bake.py','production-motion-v3/wood-actions-v5/author.py','production-motion-v3/wood-actions-v5/package.py','production-motion-v3/wood-actions-v4/package.py','production-motion-v3/wood-close-v10/identity.py','production-motion-v3/stone-station-v4/package.py','production-motion-v3/woodcraft/author.py','woodcutter-blender-v1/author.py']:
   original=SOURCE/'docs/recovery'/name
   if not original.is_file():original=ROOT.parent/'LegacyPrivate/LegacyPublish/docs/recovery'/name
+  if not original.is_file():
+   reference='reference/authoring-support/docs/recovery/'+name;candidate=ROOT.parent/'Handoff'/reference
+   expected=read(ROOT.parent/'Handoff/manifests/handoff-files.json')['files'].get(reference)
+   if expected and candidate.is_file():assert sha(candidate)==expected;original=candidate
   if not original.is_file():
    original=ROOT/'ArtSource/Maintained/LegacySource/docs/recovery'/name
    row=next((r for r in read(ROOT/'ArtSource/Maintained/MAINTENANCE_MANIFEST.json')['files'] if r['target']=='LegacySource/docs/recovery/'+name),None)

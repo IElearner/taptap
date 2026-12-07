@@ -1,0 +1,860 @@
+{
+  "buildingKind": "htBrewery",
+  "model": "tripo-cast-v1/utBrewer/utBrewer.mdl",
+  "sourceSHA256": "a8a8bd0d1ce6c09e94e403293948398be1839c62b92f23b49b5324e5bc164ea9",
+  "clips": {
+    "turn_marc_at_press_v2": {
+      "file": "production-motion-v3/candidates/htBrewery/v2/turn_marc_at_press_v2.ani",
+      "duration": 1.6,
+      "phases": [
+        0.0,
+        0.08333333333333333,
+        0.16666666666666666,
+        0.25,
+        0.3333333333333333,
+        0.41666666666666663,
+        0.5,
+        0.5833333333333333,
+        0.6666666666666666,
+        0.7499999999999999,
+        0.8333333333333333,
+        0.9166666666666665,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/htBrewery/v2/turn_marc_at_press_v2-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.240001,
+                0.985,
+                0.339996
+              ],
+              "rotationXYZW": [
+                0.707107,
+                -0.0,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.401115,
+                1.016332,
+                0.313866
+              ],
+              "rotationXYZW": [
+                0.753293,
+                0.472321,
+                0.409005,
+                -0.205371
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.0,
+                -0.024,
+                0.015
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htBrewery/v2/turn_marc_at_press_v2-004.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.23111,
+                0.975453,
+                0.348887
+              ],
+              "rotationXYZW": [
+                0.707107,
+                -0.0,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.409298,
+                0.997638,
+                0.339958
+              ],
+              "rotationXYZW": [
+                0.759549,
+                0.471505,
+                0.401546,
+                -0.19882
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.001675,
+                -0.025178,
+                0.017791
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htBrewery/v2/turn_marc_at_press_v2-008.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.220314,
+                0.962734,
+                0.359684
+              ],
+              "rotationXYZW": [
+                0.707107,
+                -0.0,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.418864,
+                0.966367,
+                0.379546
+              ],
+              "rotationXYZW": [
+                0.76989,
+                0.471775,
+                0.386723,
+                -0.187464
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.005314,
+                -0.027739,
+                0.023857
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htBrewery/v2/turn_marc_at_press_v2-012.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.220959,
+                0.959981,
+                0.359997
+              ],
+              "rotationXYZW": [
+                0.707107,
+                -0.0,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.411398,
+                0.950186,
+                0.396704
+              ],
+              "rotationXYZW": [
+                0.774799,
+                0.481499,
+                0.366644,
+                -0.182805
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.011268,
+                -0.031929,
+                0.03378
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htBrewery/v2/turn_marc_at_press_v2-016.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.223122,
+                0.95842,
+                0.359997
+              ],
+              "rotationXYZW": [
+                0.707107,
+                -0.0,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.38886,
+                0.944807,
+                0.404071
+              ],
+              "rotationXYZW": [
+                0.774789,
+                0.502346,
+                0.336132,
+                -0.185381
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.019678,
+                -0.037848,
+                0.047797
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htBrewery/v2/turn_marc_at_press_v2-020.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.224002,
+                0.958001,
+                0.359997
+              ],
+              "rotationXYZW": [
+                0.707107,
+                -0.0,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.359918,
+                0.944482,
+                0.395723
+              ],
+              "rotationXYZW": [
+                0.772701,
+                0.522555,
+                0.30632,
+                -0.189834
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.024944,
+                -0.041553,
+                0.056573
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htBrewery/v2/turn_marc_at_press_v2-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.224002,
+                0.958001,
+                0.359997
+              ],
+              "rotationXYZW": [
+                0.707107,
+                -0.0,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.31808,
+                0.947943,
+                0.336104
+              ],
+              "rotationXYZW": [
+                0.769751,
+                0.538986,
+                0.280167,
+                -0.196175
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.027,
+                -0.043,
+                0.06
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htBrewery/v2/turn_marc_at_press_v2-028.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.224002,
+                0.958001,
+                0.359997
+              ],
+              "rotationXYZW": [
+                0.707107,
+                -0.0,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.266046,
+                0.999489,
+                0.34046
+              ],
+              "rotationXYZW": [
+                0.757175,
+                0.536289,
+                0.324365,
+                -0.18403
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.023512,
+                -0.040545,
+                0.054186
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htBrewery/v2/turn_marc_at_press_v2-032.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.223975,
+                0.958038,
+                0.359997
+              ],
+              "rotationXYZW": [
+                0.707107,
+                -0.0,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.226702,
+                1.044621,
+                0.347443
+              ],
+              "rotationXYZW": [
+                0.746999,
+                0.521124,
+                0.373797,
+                -0.175209
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.017026,
+                -0.035981,
+                0.043377
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htBrewery/v2/turn_marc_at_press_v2-036.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.221167,
+                0.962842,
+                0.359997
+              ],
+              "rotationXYZW": [
+                0.707107,
+                -0.0,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.195221,
+                0.998247,
+                0.325904
+              ],
+              "rotationXYZW": [
+                0.783224,
+                0.442568,
+                0.407613,
+                -0.156668
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.00786,
+                -0.029531,
+                0.028099
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htBrewery/v2/turn_marc_at_press_v2-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.221483,
+                0.970053,
+                0.358515
+              ],
+              "rotationXYZW": [
+                0.707107,
+                -0.0,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.199907,
+                0.983208,
+                0.320162
+              ],
+              "rotationXYZW": [
+                0.789027,
+                0.416046,
+                0.424438,
+                -0.155547
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.002944,
+                -0.026072,
+                0.019907
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htBrewery/v2/turn_marc_at_press_v2-044.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.232478,
+                0.979734,
+                0.34752
+              ],
+              "rotationXYZW": [
+                0.707107,
+                -0.0,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.320539,
+                1.00263,
+                0.31701
+              ],
+              "rotationXYZW": [
+                0.767583,
+                0.449932,
+                0.417143,
+                -0.185388
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.000818,
+                -0.024576,
+                0.016364
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htBrewery/v2/turn_marc_at_press_v2-048.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.240001,
+                0.985,
+                0.339996
+              ],
+              "rotationXYZW": [
+                0.707107,
+                -0.0,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.401115,
+                1.016332,
+                0.313866
+              ],
+              "rotationXYZW": [
+                0.753293,
+                0.472321,
+                0.409005,
+                -0.205371
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.0,
+                -0.024,
+                0.015
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "mode": "work",
+      "fullBody": true
+    }
+  },
+  "recipeBindings": {
+    "stir_grape_press": "turn_marc_at_press_v2",
+    "stir_at_press_screw": "turn_marc_at_press_v2"
+  },
+  "effects": [],
+  "stationBindings": {
+    "wtWine": {
+      "feet": [
+        -6.0865,
+        2.92,
+        2.3825
+      ],
+      "yawDeg": 180
+    }
+  },
+  "stationRepairs": {
+    "wtWine": {
+      "feet": [
+        -6.0865,
+        2.92,
+        2.3825
+      ],
+      "yawDeg": 180,
+      "contact": [
+        -6.084196043690667,
+        3.929145349860191,
+        1.984342859238386
+      ],
+      "workpiece": {
+        "origin": [
+          -6.0865,
+          3.78,
+          1.9425
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": 1,
+        "bottomY": 3.78,
+        "topY": 3.979715,
+        "supportKind": "workSurface",
+        "supportY": 3.78,
+        "prop": "pressGrapes",
+        "mark": [
+          -6.0865,
+          3.78,
+          1.9425
+        ],
+        "showWhen": "materialPlaced",
+        "hideWhen": "materialConsumedOrCycleReleased"
+      },
+      "phaseStates": {
+        "start": [
+          {
+            "original": true,
+            "sourceWare": "wtGrapes"
+          },
+          {
+            "prop": "bareCopperPan",
+            "origin": [
+              -7.1165,
+              2.9225,
+              0.9225
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": 1,
+            "sourceWare": "wtGrapes"
+          }
+        ],
+        "phases": {
+          "haWork2": [
+            {
+              "original": true
+            },
+            {
+              "prop": "bareCopperPan",
+              "origin": [
+                -7.1165,
+                2.9225,
+                0.9225
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": 1
+            }
+          ],
+          "haWork2@0.5": [
+            {
+              "prop": "grapeMarc",
+              "origin": [
+                -6.081614,
+                3.78,
+                1.937132
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1.45,
+                1
+              ]
+            },
+            {
+              "prop": "pressGrapes",
+              "origin": [
+                -6.067161,
+                3.825,
+                1.953924
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": 0.68
+            },
+            {
+              "prop": "bareCopperPan",
+              "origin": [
+                -7.1165,
+                2.9225,
+                0.9225
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": 1
+            },
+            {
+              "prop": "grapeMarc",
+              "origin": [
+                -7.112933,
+                2.94773,
+                0.919118
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.73,
+                0.34,
+                0.63
+              ]
+            }
+          ],
+          "haWork2@0.8": [
+            {
+              "prop": "grapeMarc",
+              "origin": [
+                -6.081027,
+                3.78,
+                1.93681
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1.12,
+                3.28,
+                1.06
+              ]
+            },
+            {
+              "prop": "bareCopperPan",
+              "origin": [
+                -7.1165,
+                2.9225,
+                0.9225
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": 1
+            },
+            {
+              "prop": "grapeMarc",
+              "origin": [
+                -7.112933,
+                2.94773,
+                0.919118
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                0.73,
+                0.34,
+                0.63
+              ]
+            }
+          ]
+        },
+        "finished": [
+          {
+            "prop": "wineBarrel",
+            "origin": [
+              -5.63,
+              2.92,
+              2.3345
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": 1,
+            "outputWare": "wtWine",
+            "ordinal": 1
+          }
+        ]
+      },
+      "workTool": {
+        "id": "ladle",
+        "workGrip": [
+          -6.404580361929051,
+          3.8679427205007637,
+          2.046395729460963
+        ],
+        "workOrigin": [
+          -6.404580361929051,
+          3.8679427205007637,
+          2.046395729460963
+        ],
+        "workTarget": [
+          -6.084196043690667,
+          3.929145349860191,
+          1.984342859238386
+        ],
+        "workRotation": [
+          -20,
+          90,
+          50
+        ]
+      }
+    }
+  }
+}

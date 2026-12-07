@@ -30,7 +30,7 @@ for source in manifest['sources']:
   if inside:image.filepath='//'+os.path.relpath(root/mapped,path.parent)
   images.append({'name':image.name,'packed':packed,'declaredPath':value,'exactAssetMapping':mapped,'insideArchive':inside,'relativePath':image.filepath if inside else None})
  row={'source':name,'sourceSHA256':before,'objects':len(bpy.data.objects),'armatures':sum(o.type=='ARMATURE' for o in bpy.data.objects),
-  'actions':[{'name':a.name,'frames':list(a.frame_range)}for a in bpy.data.actions], 'images':images,
+  'actions':[{'name':a.name,'frames':list(a.frame_range)}for a in bpy.data.actions], 'sceneFPS':bpy.context.scene.render.fps,'sceneFPSBase':bpy.context.scene.render.fps_base,'images':images,
   'unresolvedImages':[i['name'] for i in images if not i['packed'] and not i['insideArchive']],
   'linkedLibraries':[lib.filepath for lib in bpy.data.libraries],'autoexec':bpy.context.preferences.filepaths.use_scripts_auto_execute,'rendered':False,'saved':False}
  if mapping:assert not row['unresolvedImages'] and not row['linkedLibraries'],name

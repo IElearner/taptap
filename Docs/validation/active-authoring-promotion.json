@@ -1,0 +1,19 @@
+{
+  "schema": "active-authoring-promotion-1",
+  "destination": "ArtSource/Maintained/ActiveProduction",
+  "sources": 7,
+  "verifiedClips": 7,
+  "productionBanksWithAllSelectedClipsRestored": [
+    "htVineyard",
+    "htBrewery",
+    "htFishermans"
+  ],
+  "files": 56,
+  "bytes": 92850137,
+  "manifestSHA256": "e3934c7a609984563b4be93f88de869a6eb345f50ccaaf9e1ded54a1ec4a42f2",
+  "parentDining94Unchanged": true,
+  "requiresLegacyPrivateForMaintainingTheseScenes": false,
+  "wholeGameComplete": false,
+  "runtimeChanged": false,
+  "gpuLaunched": false
+}

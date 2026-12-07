@@ -1,0 +1,12 @@
+{
+  "id": "tool-shears",
+  "origin": "derived-editable-original-Urho",
+  "originalAuthoringSourceRecovered": false,
+  "vertexBuffers": 1,
+  "vertices": 1484,
+  "bones": 0,
+  "geometryGroups": 4,
+  "animations": 0,
+  "sourceMDLSHA256": "284561b998c18f4fbddf9f0d5a315b2f0ae512923c61a3ae40f19bd4e536446d",
+  "rendered": false
+}

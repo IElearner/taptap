@@ -1,0 +1,225 @@
+<?xml version='1.0' encoding='utf-8'?>
+<node id="1">
+  <attribute name="Name" value="Asset" />
+  <node id="3">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="Structure" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="-0.7300001 0 1.72" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="4">
+      <attribute name="Model" value="Model;interiors-v1/buildings/htVineyard/Meshes/Structure.mdl" />
+      <attribute name="Material" value="Material;scheme1-v5/shared/Materials/scheme1-v4-TimberAndStone.xml;scheme1-v4/shared/Materials/ForgedMetal.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="4">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="RoofCellarFacade" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="-0.7300001 0 1.72" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="5">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htVineyard/Meshes/RoofCellarFacade.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml;scheme1-v4/shared/Materials/Dressed.xml;scheme1-v4/shared/Materials/LeadedGlass.xml;scheme1-v4/shared/Materials/ForgedMetal.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="5">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="Door" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="-1.07 0 4.2" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="6">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htVineyard/Meshes/Door.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml;scheme1-v4/shared/Materials/OiledTimber.xml;scheme1-v4/shared/Materials/Ironwork.xml;scheme1-v4/shared/Materials/BrightSteel.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="6">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="DoorRight" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="1.07 0 4.2" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="7">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htVineyard/Meshes/DoorRight.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml;scheme1-v4/shared/Materials/OiledTimber.xml;scheme1-v4/shared/Materials/Ironwork.xml;scheme1-v4/shared/Materials/BrightSteel.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="7">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="UpperCellarVault" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="-0.7300001 0 1.72" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="8">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htVineyard/Meshes/UpperCellarVault.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="8">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="Stair" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="-0.7300001 0 1.72" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="9">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htVineyard/Meshes/Stair.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="9">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="UpperLanding" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="-0.7300001 0 1.72" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="10">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htVineyard/Meshes/UpperLanding.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="10">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="RoofTerraceHouseFront" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="-0.7300001 0 1.72" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="11">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htVineyard/Meshes/RoofTerraceHouseFront.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml;scheme1-v4/shared/Materials/ForgedMetal.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="11">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="Roof" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="-0.7300001 0 1.72" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="12">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htVineyard/Meshes/Roof.mdl" />
+      <attribute name="Material" value="Material;scheme1-v5/shared/Materials/scheme1-v4-HewnTimber.xml;scheme1-v4/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="12">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="RoofTerraceChimney" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="-0.7300001 0 1.72" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="13">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htVineyard/Meshes/RoofTerraceChimney.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="13">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="MossOldGrapevines" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="-0.7300001 0 1.72" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="14">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htVineyard/Meshes/MossOldGrapevines.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml;scheme1-v4/shared/Materials/HewnTimber.xml;scheme1-v4/shared/Materials/OiledTimber.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="14">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="UpperTerraceCrown" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="-0.7300001 0 1.72" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="15">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htVineyard/Meshes/UpperTerraceCrown.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/Dressed.xml;scheme1-v4/shared/Materials/TimberAndStone.xml;scheme1-v4/shared/Materials/Mineral.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="15">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="MossCellarEdge" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="-0.7300001 0 1.72" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="16">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htVineyard/Meshes/MossCellarEdge.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="16">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="MossFootings" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="-0.7300001 0 1.72" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="17">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htVineyard/Meshes/MossFootings.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="17">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="FlameLantern" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="-0.7300001 0 1.72" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="18">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htVineyard/Meshes/FlameLantern.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/AmberGlazing.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="28">
+    <attribute name="Name" value="InteriorsV1" />
+    <attribute name="Position" value="0 0 0" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <component type="StaticModel" id="29">
+      <attribute name="Model" value="Model;interiors-v1/buildings/htVineyard/Meshes/InteriorsV1.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml;scheme1-v3/shared/Materials/ForgedMetal.xml;scheme1-v3/shared/Materials/AmberGlazing.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+</node>

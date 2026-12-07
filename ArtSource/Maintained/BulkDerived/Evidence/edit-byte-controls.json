@@ -1,0 +1,36 @@
+{
+  "schema": "bulk-derived-real-edit-controls-1",
+  "passed": true,
+  "controls": [
+    {
+      "id": "model-511a3e6bdd5d6ff3df",
+      "changedBytes": 3,
+      "onlyOriginalPositionsAndGlobalBoundsChanged": true,
+      "oneVertexEdited": true,
+      "bonesIndicesLODAndAllOtherChannelsBytePreserved": true,
+      "sourceSceneUnchanged": true,
+      "sourceSHA256": "f667d995bef1dde5fe5c199d7b6e3b8786043a9cef0f1a968cffd3b548ad9bfb",
+      "candidateSHA256": "b0fe9a13780cd26e39077336406e0c78d526d7284922660bb0516cb8abd1a8bc"
+    },
+    {
+      "id": "building-htInn-acca51db",
+      "oneNativeRootPositionChanged": true,
+      "allOtherXmlNodesAndComponentAttributesPreserved": true,
+      "models": [
+        {
+          "id": "model-ae72cb585a27f7daa9",
+          "changedBytes": 3,
+          "onlyOriginalPositionsAndGlobalBoundsChanged": true,
+          "oneVertexEdited": true,
+          "bonesIndicesLODAndAllOtherChannelsBytePreserved": true,
+          "sourceSceneUnchanged": true,
+          "sourceSHA256": "e54b811ae8cc560113a40477891c596bb96000a589251337d7b9c22fff4d7578",
+          "candidateSHA256": "1e27bf7afabe4a470f2abb5357251fbfea87d9d221e555e85452dc76526f66d1"
+        }
+      ],
+      "sourceSceneUnchanged": true
+    }
+  ],
+  "runtimeChanged": false,
+  "rendered": false
+}

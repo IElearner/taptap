@@ -1,0 +1,42 @@
+{
+  "schema": "bulk-derived-editable-validation-1",
+  "package": "ArtSource/Maintained/BulkDerived",
+  "manifestSHA256": "2faf40d1d8e4cca5c7834c7b3a60c2dda90326ae170abce7f581d35d673fbb67",
+  "immutableFiles": 2783,
+  "mutableEditableFiles": 630,
+  "summary": {
+    "mobileBindings": 33,
+    "buildingActorBindings": 35,
+    "buildingKinds": 35,
+    "completePrefabAssemblies": 35,
+    "modelSpecs": 522,
+    "uniqueOriginalMDLs": 522,
+    "materials": 73,
+    "productionBanks": 24,
+    "productionClipBindings": 665,
+    "sourceResolver": "actual SkinnedActors.Definition and AnimalModels.RiderLOD; current resolvedBuildings prefab per recipe + original ProductionMotion.ApplyInterior",
+    "modelByteExact": 522,
+    "completePrefabXmlByteExact": 35,
+    "prefabNodes": 475,
+    "prefabComponents": 440,
+    "renderedPartReferences": 438,
+    "relocatedIndependentScenes": 557,
+    "nativeAnimationModelCombinations": 41,
+    "nativeAnimationClipCombinations": 82,
+    "maxJointPositionMM": 0.0029748240413063885,
+    "maxJointAngleDegrees": 0.0018415018293050105,
+    "productionAll665ClipsReexportValidated": false,
+    "originalAuthoringSourceRecovered": false,
+    "runtimeAssetsChanged": false,
+    "rendered": false,
+    "independentOfLegacyPrivateAndHandoff": true,
+    "rawInputCounts": {
+      ".mdl": 522,
+      ".ani": 1882,
+      ".xml": 234,
+      ".png": 87,
+      ".jpg": 39,
+      ".dds": 0
+    }
+  }
+}

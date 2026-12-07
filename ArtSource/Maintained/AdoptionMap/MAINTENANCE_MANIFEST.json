@@ -1,0 +1,38 @@
+{
+  "schema": "merchant-knights-source-map-support-1",
+  "files": [
+    {
+      "target": "OriginalSupport/scripts/pipeline/building_exterior_lod.py",
+      "sha256": "4e07e7ff8ca34247174ea9e44e33620cec042e3c91e6079ba6766f080acbc7d8",
+      "bytes": 14475,
+      "kind": "verified original pipeline source; not generated substitute"
+    },
+    {
+      "target": "OriginalSupport/scripts/pipeline/cast_body_motion.py",
+      "sha256": "c79f2c7f809c130cba43572e89e697b933d9435a1b9a4b04c2920a7c7aa18329",
+      "bytes": 19395,
+      "kind": "verified original pipeline source; not generated substitute"
+    },
+    {
+      "target": "OriginalSupport/scripts/pipeline/cast_overview_motion.py",
+      "sha256": "064940429d275ab0963e7ad4fd87c198e96ef4cfa5e60e4ecb982084168b7217",
+      "bytes": 8547,
+      "kind": "verified original pipeline source; not generated substitute"
+    },
+    {
+      "target": "OriginalSupport/scripts/pipeline/cast_posed_lod.py",
+      "sha256": "c35a5d5b61e49a2f452619daf7ab0ac8842d9279588ba6315d5c864d78ec99c6",
+      "bytes": 4091,
+      "kind": "verified original pipeline source; not generated substitute"
+    },
+    {
+      "target": "CURRENT_SOURCE_MAP.json",
+      "sha256": "eedf95d1049eecea2ff74acd222d6ff9cd2ce8428f3936045da6a88c4322d484",
+      "bytes": 3067535,
+      "kind": "current adopted-to-original-source mapping and explicit gaps"
+    }
+  ],
+  "sources": [],
+  "wholeGameComplete": false,
+  "note": "Mapping and four verified original pipeline scripts only; no new editable scenes claimed"
+}

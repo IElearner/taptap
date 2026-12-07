@@ -1,0 +1,453 @@
+[
+  {
+    "id": "model-511a3e6bdd5d6ff3df",
+    "sourceMDLSHA256": "f667d995bef1dde5fe5c199d7b6e3b8786043a9cef0f1a968cffd3b548ad9bfb",
+    "exportedMDLSHA256": "b0fe9a13780cd26e39077336406e0c78d526d7284922660bb0516cb8abd1a8bc",
+    "unchangedModelByteExact": false,
+    "positionEdits": 1,
+    "uvEdits": 0,
+    "topologyPreserved": true,
+    "allOtherRawChannelsPreserved": true,
+    "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+    "materials": [
+      {
+        "path": "tripo-cast-v1/utKnight/material.xml",
+        "sourceSHA256": "4be12e445ee7d9ab45a6ff5cc55fb85df2cefbe435ff7303e4f7a99ec9aba0b1",
+        "exportedSHA256": "4be12e445ee7d9ab45a6ff5cc55fb85df2cefbe435ff7303e4f7a99ec9aba0b1",
+        "byteExact": true,
+        "fromEditableXml": true
+      }
+    ],
+    "animations": [
+      {
+        "source": "tripo-cast-v1/utKnight/posture/grip-posture-actions/idle.ani",
+        "sample": "idle.npz",
+        "keyTimes": 49
+      },
+      {
+        "source": "tripo-cast-v1/utKnight/posture/grip-posture-actions/walk.ani",
+        "sample": "walk.npz",
+        "keyTimes": 25
+      }
+    ],
+    "sourceSceneUnchanged": true,
+    "rendered": false,
+    "passed": true
+  },
+  {
+    "id": "building-htInn-acca51db",
+    "sourcePrefabSHA256": "beba5a69d6944cbae14d1d0ebd0f31a16f8ef64cf8f087abffc2a542a11207c4",
+    "exportedPrefabSHA256": "aaf3944070fca455e35117502641a640ed128256942b753d6e8705b5f47e6f1f",
+    "unchangedPrefabByteExact": false,
+    "editedTransformNodes": [
+      0
+    ],
+    "nodes": 15,
+    "components": 14,
+    "models": [
+      {
+        "id": "model-ae72cb585a27f7daa9",
+        "sourceMDLSHA256": "e54b811ae8cc560113a40477891c596bb96000a589251337d7b9c22fff4d7578",
+        "exportedMDLSHA256": "1e27bf7afabe4a470f2abb5357251fbfea87d9d221e555e85452dc76526f66d1",
+        "unchangedModelByteExact": false,
+        "positionEdits": 1,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v3/shared/Materials/TimberAndStone.xml",
+            "sourceSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "exportedSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v3/shared/Materials/AmberGlazing.xml",
+            "sourceSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+            "exportedSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v3/shared/Materials/ForgedMetal.xml",
+            "sourceSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+            "exportedSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      {
+        "id": "model-493c16af790b4a6f87",
+        "sourceMDLSHA256": "f46fa1afa71b87ae3e5f9f015e50f9f869455e3420615e855030239a7fcca470",
+        "exportedMDLSHA256": "f46fa1afa71b87ae3e5f9f015e50f9f869455e3420615e855030239a7fcca470",
+        "unchangedModelByteExact": true,
+        "positionEdits": 0,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v3/shared/Materials/TimberAndStone.xml",
+            "sourceSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "exportedSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      {
+        "id": "model-f933c903d801057cc8",
+        "sourceMDLSHA256": "f95bb776214ab8e2eed58245cf2c87d3a5176de91fd45dabdbb47cea90190672",
+        "exportedMDLSHA256": "f95bb776214ab8e2eed58245cf2c87d3a5176de91fd45dabdbb47cea90190672",
+        "unchangedModelByteExact": true,
+        "positionEdits": 0,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v3/shared/Materials/TimberAndStone.xml",
+            "sourceSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "exportedSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v3/shared/Materials/AmberGlazing.xml",
+            "sourceSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+            "exportedSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v3/shared/Materials/ForgedMetal.xml",
+            "sourceSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+            "exportedSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      {
+        "id": "model-6f2290b1b964c02f76",
+        "sourceMDLSHA256": "1c1c5a4665225f66a7ed056e7dfcc8fd538122e90bc6c8be3e7ce21da95285c6",
+        "exportedMDLSHA256": "1c1c5a4665225f66a7ed056e7dfcc8fd538122e90bc6c8be3e7ce21da95285c6",
+        "unchangedModelByteExact": true,
+        "positionEdits": 0,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v5/shared/Materials/scheme1-v3-TimberAndStone.xml",
+            "sourceSHA256": "6f7d7c0a9426f35c777a34dbd34e913e10dadccbc8795c418b7b408ab3bc5344",
+            "exportedSHA256": "6f7d7c0a9426f35c777a34dbd34e913e10dadccbc8795c418b7b408ab3bc5344",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      {
+        "id": "model-530d76e40d887de733",
+        "sourceMDLSHA256": "649771e9ba1ea6be76b0f1720cd6f9dc79d2f3cc051c9bd01e05e95a1815b234",
+        "exportedMDLSHA256": "649771e9ba1ea6be76b0f1720cd6f9dc79d2f3cc051c9bd01e05e95a1815b234",
+        "unchangedModelByteExact": true,
+        "positionEdits": 0,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v5/shared/Materials/scheme1-v3-TimberAndStone.xml",
+            "sourceSHA256": "6f7d7c0a9426f35c777a34dbd34e913e10dadccbc8795c418b7b408ab3bc5344",
+            "exportedSHA256": "6f7d7c0a9426f35c777a34dbd34e913e10dadccbc8795c418b7b408ab3bc5344",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v3/shared/Materials/AmberGlazing.xml",
+            "sourceSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+            "exportedSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v3/shared/Materials/ForgedMetal.xml",
+            "sourceSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+            "exportedSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      {
+        "id": "model-2703a7290a1d8eda4d",
+        "sourceMDLSHA256": "142a86a910f570ccdef598b1369be648bcf9284b18aa20215897e8cbdeeb399d",
+        "exportedMDLSHA256": "142a86a910f570ccdef598b1369be648bcf9284b18aa20215897e8cbdeeb399d",
+        "unchangedModelByteExact": true,
+        "positionEdits": 0,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v5/shared/Materials/scheme1-v3-TimberAndStone.xml",
+            "sourceSHA256": "6f7d7c0a9426f35c777a34dbd34e913e10dadccbc8795c418b7b408ab3bc5344",
+            "exportedSHA256": "6f7d7c0a9426f35c777a34dbd34e913e10dadccbc8795c418b7b408ab3bc5344",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v3/shared/Materials/AmberGlazing.xml",
+            "sourceSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+            "exportedSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v3/shared/Materials/ForgedMetal.xml",
+            "sourceSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+            "exportedSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      {
+        "id": "model-6337b35c77c613455b",
+        "sourceMDLSHA256": "b5435d8e93ef334db8144e2e41cb9fde216ea22ea8af2a08a7a372f5190895e8",
+        "exportedMDLSHA256": "b5435d8e93ef334db8144e2e41cb9fde216ea22ea8af2a08a7a372f5190895e8",
+        "unchangedModelByteExact": true,
+        "positionEdits": 0,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v3/shared/Materials/TimberAndStone.xml",
+            "sourceSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "exportedSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      {
+        "id": "model-dafd29f41d092f7a93",
+        "sourceMDLSHA256": "b9dc5c7c89f29d6376351415fa105200b2aeb6338dd2fc2350a76cf42778e1f4",
+        "exportedMDLSHA256": "b9dc5c7c89f29d6376351415fa105200b2aeb6338dd2fc2350a76cf42778e1f4",
+        "unchangedModelByteExact": true,
+        "positionEdits": 0,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v5/shared/Materials/scheme1-v3-TimberAndStone.xml",
+            "sourceSHA256": "6f7d7c0a9426f35c777a34dbd34e913e10dadccbc8795c418b7b408ab3bc5344",
+            "exportedSHA256": "6f7d7c0a9426f35c777a34dbd34e913e10dadccbc8795c418b7b408ab3bc5344",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      {
+        "id": "model-327ccbf346a05f302a",
+        "sourceMDLSHA256": "bb112604102246781a20faaa21dab3fa252b76f9fe57b1f16ec3f54f92f87cf8",
+        "exportedMDLSHA256": "bb112604102246781a20faaa21dab3fa252b76f9fe57b1f16ec3f54f92f87cf8",
+        "unchangedModelByteExact": true,
+        "positionEdits": 0,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v3/shared/Materials/TimberAndStone.xml",
+            "sourceSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "exportedSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      {
+        "id": "model-109ef80566b0ad44a1",
+        "sourceMDLSHA256": "01ad7065235abc74449370de4c6086109a0d11a422bb06dd601ba1a26160f12e",
+        "exportedMDLSHA256": "01ad7065235abc74449370de4c6086109a0d11a422bb06dd601ba1a26160f12e",
+        "unchangedModelByteExact": true,
+        "positionEdits": 0,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v3/shared/Materials/TimberAndStone.xml",
+            "sourceSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "exportedSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      {
+        "id": "model-8100bd1d5b124287aa",
+        "sourceMDLSHA256": "847fa303abb05b48f17537ed91470dbd4c00df751d1be30336563a150090e03e",
+        "exportedMDLSHA256": "847fa303abb05b48f17537ed91470dbd4c00df751d1be30336563a150090e03e",
+        "unchangedModelByteExact": true,
+        "positionEdits": 0,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v3/shared/Materials/AmberGlazing.xml",
+            "sourceSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+            "exportedSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      {
+        "id": "model-df1478a6e7acbd44bb",
+        "sourceMDLSHA256": "63245c82f4095072589b130cee9364a6939ccf703b505ab5b51406e68a1bf4d5",
+        "exportedMDLSHA256": "63245c82f4095072589b130cee9364a6939ccf703b505ab5b51406e68a1bf4d5",
+        "unchangedModelByteExact": true,
+        "positionEdits": 0,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v3/shared/Materials/ForgedMetal.xml",
+            "sourceSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+            "exportedSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v3/shared/Materials/TimberAndStone.xml",
+            "sourceSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "exportedSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      {
+        "id": "model-a6d4fd3c51c3d064cd",
+        "sourceMDLSHA256": "fbf8ed663b293ec7ac190171eff787290b4587e14af8f73e2eabf257c7eb3e99",
+        "exportedMDLSHA256": "fbf8ed663b293ec7ac190171eff787290b4587e14af8f73e2eabf257c7eb3e99",
+        "unchangedModelByteExact": true,
+        "positionEdits": 0,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v3/shared/Materials/TimberAndStone.xml",
+            "sourceSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "exportedSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v3/shared/Materials/ForgedMetal.xml",
+            "sourceSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+            "exportedSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+            "byteExact": true,
+            "fromEditableXml": true
+          },
+          {
+            "path": "scheme1-v3/shared/Materials/AmberGlazing.xml",
+            "sourceSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+            "exportedSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      },
+      {
+        "id": "model-c79fbd5f47e8975a3d",
+        "sourceMDLSHA256": "01849141728929e462501afc103021e2f935cd3ceb9e62b5720247e09bc4cb65",
+        "exportedMDLSHA256": "01849141728929e462501afc103021e2f935cd3ceb9e62b5720247e09bc4cb65",
+        "unchangedModelByteExact": true,
+        "positionEdits": 0,
+        "uvEdits": 0,
+        "topologyPreserved": true,
+        "allOtherRawChannelsPreserved": true,
+        "normalTangentPolicy": "original raw normal/tangent channels preserved; regeneration for edited geometry is not implemented",
+        "materials": [
+          {
+            "path": "scheme1-v3/shared/Materials/TimberAndStone.xml",
+            "sourceSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "exportedSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+            "byteExact": true,
+            "fromEditableXml": true
+          }
+        ],
+        "animations": [],
+        "sourceSceneUnchanged": true,
+        "rendered": false
+      }
+    ],
+    "sourceSceneUnchanged": true,
+    "allOriginalNonMeshComponentsAndAttributesPreserved": true,
+    "rendered": false,
+    "passed": true
+  }
+]

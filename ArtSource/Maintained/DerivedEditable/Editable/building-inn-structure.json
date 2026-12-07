@@ -1,0 +1,12 @@
+{
+  "id": "building-inn-structure",
+  "origin": "derived-editable-original-Urho",
+  "originalAuthoringSourceRecovered": false,
+  "vertexBuffers": 1,
+  "vertices": 46749,
+  "bones": 0,
+  "geometryGroups": 3,
+  "animations": 0,
+  "sourceMDLSHA256": "e54b811ae8cc560113a40477891c596bb96000a589251337d7b9c22fff4d7578",
+  "rendered": false
+}

@@ -1,0 +1,377 @@
+{
+  "schema": "merchant-knights-derived-editable-1",
+  "origin": "DERIVED_FROM_VERIFIED_ORIGINAL_URHO_NOT_RECOVERED_AUTHORING_SOURCE",
+  "originalAuthoringSourcesRecovered": false,
+  "specs": [
+    "actor-utSerf",
+    "tool-shears",
+    "building-inn-structure"
+  ],
+  "files": [
+    {
+      "target": "Original/assets/scheme1-v3/shared/Materials/ForgedMetal.xml",
+      "sha256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+      "bytes": 457,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "scheme1-v3/shared/Materials/ForgedMetal.xml"
+    },
+    {
+      "target": "Original/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+      "sha256": "93f370e8464347c18f1da64b5c6397f33c5b85f7e6cf585728afb7fdc928f51c",
+      "bytes": 20092935,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "scheme1-v3/shared/Textures/TimberAndStone_N.png"
+    },
+    {
+      "target": "Original/assets/scheme1-v3/shared/Textures/TimberAndStone_N.xml",
+      "sha256": "d3292bb13164945e66bc55f4ba60d7e228ef36ee6bdfef0efb86596a983a301a",
+      "bytes": 159,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "scheme1-v3/shared/Textures/TimberAndStone_N.xml"
+    },
+    {
+      "target": "Original/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+      "sha256": "cc2690a93dacfb25f8eedb6949ac3740dca1957ab5ce1474f1cbfb2aa5198a68",
+      "bytes": 18957738,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "scheme1-v3/shared/Textures/TimberAndStone_D.png"
+    },
+    {
+      "target": "Original/assets/scheme1-v3/shared/Textures/TimberAndStone_D.xml",
+      "sha256": "1d35fe0b015a13f5f41a53a4d2240249f83a9a4f5802b9145d72aa9116eba21d",
+      "bytes": 158,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "scheme1-v3/shared/Textures/TimberAndStone_D.xml"
+    },
+    {
+      "target": "Original/assets/scheme1-v3/shared/Materials/AmberGlazing.xml",
+      "sha256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+      "bytes": 540,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "scheme1-v3/shared/Materials/AmberGlazing.xml"
+    },
+    {
+      "target": "Original/assets/scheme1-v3/shared/Materials/TimberAndStone.xml",
+      "sha256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+      "bytes": 457,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "scheme1-v3/shared/Materials/TimberAndStone.xml"
+    },
+    {
+      "target": "Original/assets/inn-counter-v1/Meshes/Structure.mdl",
+      "sha256": "e54b811ae8cc560113a40477891c596bb96000a589251337d7b9c22fff4d7578",
+      "bytes": 2958694,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "inn-counter-v1/Meshes/Structure.mdl"
+    },
+    {
+      "target": "Original/assets/scheme1-v4-tools/Materials/WorkshopAlloy.xml",
+      "sha256": "5aed70402f718673d792dd78ab25a13dc48b0e3d6e415527bfe6783a6bb2986f",
+      "bytes": 442,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "scheme1-v4-tools/Materials/WorkshopAlloy.xml"
+    },
+    {
+      "target": "Original/assets/scheme1-v4-tools/Textures/WorkshopNormal.png",
+      "sha256": "0a06f95dcfff23a07b63b0a81fd37f5766775ed7b56f7627ce7da3cc73fe27a1",
+      "bytes": 4036378,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "scheme1-v4-tools/Textures/WorkshopNormal.png"
+    },
+    {
+      "target": "Original/assets/scheme1-v4-tools/Textures/WorkshopNormal.xml",
+      "sha256": "d5b77d041f4255494fe2f05ab6f0f675c579506037e40e84f1c23c6e9a330e02",
+      "bytes": 91,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "scheme1-v4-tools/Textures/WorkshopNormal.xml"
+    },
+    {
+      "target": "Original/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+      "sha256": "5917e290c2d0afac3fbd3b47c846230b588f9edb0b2c36a4e035400835dd19e8",
+      "bytes": 3044860,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "scheme1-v4-tools/Textures/WorkshopColor.png"
+    },
+    {
+      "target": "Original/assets/scheme1-v4-tools/Textures/WorkshopColor.xml",
+      "sha256": "8528ec995dd5dd8529800621bf0320f7bb69b903ee7e19be58a18b9c048dbc5d",
+      "bytes": 90,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "scheme1-v4-tools/Textures/WorkshopColor.xml"
+    },
+    {
+      "target": "Original/assets/scheme1-v4-tools/Materials/WorkshopSteel.xml",
+      "sha256": "b00297bd4cde8f21a6a696f5d926efd33cd5fedff00501d05914122d539300bb",
+      "bytes": 442,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "scheme1-v4-tools/Materials/WorkshopSteel.xml"
+    },
+    {
+      "target": "Original/assets/scheme1-v4-tools/Materials/WorkshopHide.xml",
+      "sha256": "60e15820ad986260e8682ce058bd405d813c1e7e99df00d4b5deeec0df696885",
+      "bytes": 439,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "scheme1-v4-tools/Materials/WorkshopHide.xml"
+    },
+    {
+      "target": "Original/assets/scheme1-v4-tools/Materials/WorkshopIron.xml",
+      "sha256": "282aeec2837996bfc8a93c45c7024fec1494925ac92c9ba5185e029219182955",
+      "bytes": 441,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "scheme1-v4-tools/Materials/WorkshopIron.xml"
+    },
+    {
+      "target": "Original/assets/scheme1-v4-tools/Meshes/shears.mdl",
+      "sha256": "284561b998c18f4fbddf9f0d5a315b2f0ae512923c61a3ae40f19bd4e536446d",
+      "bytes": 93930,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "scheme1-v4-tools/Meshes/shears.mdl"
+    },
+    {
+      "target": "Original/assets/tripo-cast-v1/playtest-blender-v2/carrier/walk.ani",
+      "sha256": "dd333590e229509508f93f02413dbbcb9f3aeea85cec5d6b4bf7f2ac1606c558",
+      "bytes": 59318,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "tripo-cast-v1/playtest-blender-v2/carrier/walk.ani"
+    },
+    {
+      "target": "Original/assets/tripo-cast-v1/utSerf/posture/relaxed-actions/idle.ani",
+      "sha256": "1354616853cbb6ed3072cff34ba48497f2dfe6bf7eb88a7ac1c2304561a82f14",
+      "bytes": 120098,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "tripo-cast-v1/utSerf/posture/relaxed-actions/idle.ani"
+    },
+    {
+      "target": "Original/assets/tripo-cast-v1/utSerf/material.xml",
+      "sha256": "bce02efa3f8e78aed887ba1066d01364bbc76d5f345dcb9a38d118d13b3ebd33",
+      "bytes": 598,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "tripo-cast-v1/utSerf/material.xml"
+    },
+    {
+      "target": "Original/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-specular.png",
+      "sha256": "1504ada981d8b08bfe8e30df37c37bc3e98105712e3c20a2b17bd5fc6882d0ab",
+      "bytes": 114279,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "runtime-textures-v1/tripo-cast-v1/utSerf/0-specular.png"
+    },
+    {
+      "target": "Original/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-specular.xml",
+      "sha256": "c1ce871d9a3181b04a17c065f8f08edacef78c95edd07cdd4ebb5f8a38151ef9",
+      "bytes": 105,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "runtime-textures-v1/tripo-cast-v1/utSerf/0-specular.xml"
+    },
+    {
+      "target": "Original/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-normal.png",
+      "sha256": "7e26c16f7278f929cef090b51e8efb29378b9d924a0433d8953c2087934c8a5b",
+      "bytes": 65407,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "runtime-textures-v1/tripo-cast-v1/utSerf/0-normal.png"
+    },
+    {
+      "target": "Original/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-normal.xml",
+      "sha256": "c1ce871d9a3181b04a17c065f8f08edacef78c95edd07cdd4ebb5f8a38151ef9",
+      "bytes": 105,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "runtime-textures-v1/tripo-cast-v1/utSerf/0-normal.xml"
+    },
+    {
+      "target": "Original/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.jpg",
+      "sha256": "f24b5a17f6876cdc4415919447df4b8afc790c04f6b6fc86f61f83abf1684485",
+      "bytes": 75584,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.jpg"
+    },
+    {
+      "target": "Original/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.xml",
+      "sha256": "e5ec541facf029a6501994cadb6efe3a70b1d5096cd0448c73e7883b933ee793",
+      "bytes": 104,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.xml"
+    },
+    {
+      "target": "Original/assets/tripo-cast-v1/utSerf/utSerf.mdl",
+      "sha256": "9f3002085a390429c3991a6191e8c546bfe6027f2073c0d240ac6c30f09dce9f",
+      "bytes": 706373,
+      "kind": "verified-original-Urho-input-not-original-Blender",
+      "original": "tripo-cast-v1/utSerf/utSerf.mdl"
+    },
+    {
+      "target": "maintenance-tools/native_editable_binary.py",
+      "sha256": "43b516c0856ef7e5f30f10a1a4f8cf246679d6087e8dc2e7544cfcde0187e4be",
+      "bytes": 3571,
+      "kind": "new faithful derived conversion adapter",
+      "original": null
+    },
+    {
+      "target": "maintenance-tools/native_editable_blender.py",
+      "sha256": "71a3969cd937ee41cf7615ae773d5c524496da35018761ed730317b076fe8ab7",
+      "bytes": 14704,
+      "kind": "new faithful derived conversion adapter",
+      "original": null
+    },
+    {
+      "target": "maintenance-tools/native_editable_numeric.py",
+      "sha256": "fa3233d9beba3bf288145d08bfd3d6d23a97fdb70ef3071468a7bd8402821ed2",
+      "bytes": 2986,
+      "kind": "new faithful derived conversion adapter",
+      "original": null
+    },
+    {
+      "target": "maintenance-tools/native_editable_maintain.py",
+      "sha256": "855eea4923d31aeb16f38547dc8115dca52b48ee52bb403d6a0eb9c24bd881a9",
+      "bytes": 2805,
+      "kind": "new faithful derived conversion adapter",
+      "original": null
+    },
+    {
+      "target": "maintenance-tools/original/native_rig.py",
+      "sha256": "ea4ae585ca43f66ab5fc7a35af977c24083691680b2d05a293ee4f48c63e3e8b",
+      "bytes": 4673,
+      "kind": "verified original numerical reference helper",
+      "original": "reference/authoring-support/docs/recovery/early-playtest-v1/actor-motion/native_rig.py"
+    },
+    {
+      "target": "LICENSE.original-project",
+      "sha256": "282751b8c98ee9e445346eb57a992c9ecbe25ed8dd554df046777313e19b10f9",
+      "bytes": 35181,
+      "kind": "original project license",
+      "original": null
+    },
+    {
+      "target": "SPECS.json",
+      "sha256": "9675f794c1f4b3095ecb7a34bb9c625552ced0e89b3436522b7f52b46271bf22",
+      "bytes": 1165,
+      "kind": "explicit derived conversion selection"
+    },
+    {
+      "target": "VALIDATION.json",
+      "sha256": "d919ff3585677665301fdd4f4f6bc53c948b41d96583fdb8a317b8077558cdff",
+      "bytes": 20265,
+      "kind": "CPU-only original-Urho numerical/byte-exact and edit/relocation evidence"
+    },
+    {
+      "target": "requirements-numeric.txt",
+      "sha256": "b1a0c4b6e571a19ffd3f71d95fbb5e48203c8d9f3b9cdde86f7c3b6f9643aa95",
+      "bytes": 27,
+      "kind": "tested optional numeric-reference environment"
+    },
+    {
+      "target": "README.md",
+      "sha256": "9a6fc778e7ccc791b2e709cf47387649e32ae90f5b26b332b0b6a1f81cf07b8a",
+      "bytes": 3464,
+      "kind": "explicit derived-source origin, maintenance entry and current limits"
+    }
+  ],
+  "currentRuntimeAssetsChanged": false,
+  "runtimeAdoptionAutomatic": false,
+  "wholeGameSourceComplete": false,
+  "validationPending": false,
+  "derivedWorkspaces": [
+    {
+      "target": "Editable/Materials/scheme1-v3/shared/Materials/AmberGlazing.xml",
+      "initialSHA256": "f7f2cea41cd117d6ece6fc2e91864fb790e9d9f6a0fe10abd1bf85b37e81cd07",
+      "bytes": 540,
+      "origin": "DERIVED_EDITABLE_OR_EDITABLE_XML_COPY_NOT_RECOVERED_ORIGINAL_SOURCE",
+      "mutableWorkspace": true
+    },
+    {
+      "target": "Editable/Materials/scheme1-v3/shared/Materials/ForgedMetal.xml",
+      "initialSHA256": "68d42e1abcab9e0fa89b97c77472c461796a125d2665faf5399fd36b22a12a76",
+      "bytes": 457,
+      "origin": "DERIVED_EDITABLE_OR_EDITABLE_XML_COPY_NOT_RECOVERED_ORIGINAL_SOURCE",
+      "mutableWorkspace": true
+    },
+    {
+      "target": "Editable/Materials/scheme1-v3/shared/Materials/TimberAndStone.xml",
+      "initialSHA256": "75d4793cbde57f185ab34f88a7ca30e1c4ab24f54894471e0ff05c7da6e27462",
+      "bytes": 457,
+      "origin": "DERIVED_EDITABLE_OR_EDITABLE_XML_COPY_NOT_RECOVERED_ORIGINAL_SOURCE",
+      "mutableWorkspace": true
+    },
+    {
+      "target": "Editable/Materials/scheme1-v4-tools/Materials/WorkshopAlloy.xml",
+      "initialSHA256": "5aed70402f718673d792dd78ab25a13dc48b0e3d6e415527bfe6783a6bb2986f",
+      "bytes": 442,
+      "origin": "DERIVED_EDITABLE_OR_EDITABLE_XML_COPY_NOT_RECOVERED_ORIGINAL_SOURCE",
+      "mutableWorkspace": true
+    },
+    {
+      "target": "Editable/Materials/scheme1-v4-tools/Materials/WorkshopHide.xml",
+      "initialSHA256": "60e15820ad986260e8682ce058bd405d813c1e7e99df00d4b5deeec0df696885",
+      "bytes": 439,
+      "origin": "DERIVED_EDITABLE_OR_EDITABLE_XML_COPY_NOT_RECOVERED_ORIGINAL_SOURCE",
+      "mutableWorkspace": true
+    },
+    {
+      "target": "Editable/Materials/scheme1-v4-tools/Materials/WorkshopIron.xml",
+      "initialSHA256": "282aeec2837996bfc8a93c45c7024fec1494925ac92c9ba5185e029219182955",
+      "bytes": 441,
+      "origin": "DERIVED_EDITABLE_OR_EDITABLE_XML_COPY_NOT_RECOVERED_ORIGINAL_SOURCE",
+      "mutableWorkspace": true
+    },
+    {
+      "target": "Editable/Materials/scheme1-v4-tools/Materials/WorkshopSteel.xml",
+      "initialSHA256": "b00297bd4cde8f21a6a696f5d926efd33cd5fedff00501d05914122d539300bb",
+      "bytes": 442,
+      "origin": "DERIVED_EDITABLE_OR_EDITABLE_XML_COPY_NOT_RECOVERED_ORIGINAL_SOURCE",
+      "mutableWorkspace": true
+    },
+    {
+      "target": "Editable/Materials/tripo-cast-v1/utSerf/material.xml",
+      "initialSHA256": "bce02efa3f8e78aed887ba1066d01364bbc76d5f345dcb9a38d118d13b3ebd33",
+      "bytes": 598,
+      "origin": "DERIVED_EDITABLE_OR_EDITABLE_XML_COPY_NOT_RECOVERED_ORIGINAL_SOURCE",
+      "mutableWorkspace": true
+    },
+    {
+      "target": "Editable/actor-utSerf.blend",
+      "initialSHA256": "1e0c6b4ca636b255717bf2821506ccdefd128a6f05d12f6bb29125a383c2d964",
+      "bytes": 1573052,
+      "origin": "DERIVED_EDITABLE_OR_EDITABLE_XML_COPY_NOT_RECOVERED_ORIGINAL_SOURCE",
+      "mutableWorkspace": true
+    },
+    {
+      "target": "Editable/actor-utSerf.json",
+      "initialSHA256": "2aa2ca177e7c19aa1d489084201760fd6b4c12a84727c7aae72eebd917ebf1d6",
+      "bytes": 327,
+      "origin": "DERIVED_EDITABLE_OR_EDITABLE_XML_COPY_NOT_RECOVERED_ORIGINAL_SOURCE",
+      "mutableWorkspace": true
+    },
+    {
+      "target": "Editable/building-inn-structure.blend",
+      "initialSHA256": "325636eaf60fb530116441f3cd3204de7d4ccfb9ae45b0235b2953f6b51d076e",
+      "bytes": 1532695,
+      "origin": "DERIVED_EDITABLE_OR_EDITABLE_XML_COPY_NOT_RECOVERED_ORIGINAL_SOURCE",
+      "mutableWorkspace": true
+    },
+    {
+      "target": "Editable/building-inn-structure.json",
+      "initialSHA256": "977a8f38966b1cb5cbbedb1364c198021c1a7a7a7d39c54a1764c0cc78612a14",
+      "bytes": 337,
+      "origin": "DERIVED_EDITABLE_OR_EDITABLE_XML_COPY_NOT_RECOVERED_ORIGINAL_SOURCE",
+      "mutableWorkspace": true
+    },
+    {
+      "target": "Editable/tool-shears.blend",
+      "initialSHA256": "7451aca95e083a11ffe29e20479c867fc333a2580211576bbb95c198dcab549f",
+      "bytes": 137966,
+      "origin": "DERIVED_EDITABLE_OR_EDITABLE_XML_COPY_NOT_RECOVERED_ORIGINAL_SOURCE",
+      "mutableWorkspace": true
+    },
+    {
+      "target": "Editable/tool-shears.json",
+      "initialSHA256": "bf26e1fc8d1771f1672829b1a9cceddc55b4fbc14d4f3558a56136225b48c923",
+      "bytes": 325,
+      "origin": "DERIVED_EDITABLE_OR_EDITABLE_XML_COPY_NOT_RECOVERED_ORIGINAL_SOURCE",
+      "mutableWorkspace": true
+    }
+  ],
+  "representativeRawModelRoundtripsByteExact": 3,
+  "representativeAnimationNativeReferencePassed": 2,
+  "relocatedIndependentOpenVerified": true,
+  "isolatedVertexAndMaterialEditsVerified": true,
+  "topologyUnsupportedChangeRejected": true,
+  "parentOriginal94ManifestSHA256": "d5f9baed3485ca273222ce77536bddba883d30d68356d658b9171e60176076ce"
+}

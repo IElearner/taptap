@@ -1,0 +1,58 @@
+{
+  "LegacySource/docs/recovery/production-motion-v3/food/vine-live-shear-v3/actor.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utVintner/utVintner.mdl",
+    "animation": "LegacySource/assets/production-motion-v3/candidates/htVineyard/v3/snip_grapes_v3.ani",
+    "animationSHA256": "8dc7f72d12a94fa50d5fdcd24750b151ab932c5e2921e189cbdd1fbb4e6da4a6",
+    "duration": 1.4,
+    "clip": "snip_grapes_v3",
+    "fps": 30
+  },
+  "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htBrewery/htBrewery.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utBrewer/utBrewer.mdl",
+    "animation": "LegacySource/assets/production-motion-v3/candidates/htBrewery/v2/turn_marc_at_press_v2.ani",
+    "animationSHA256": "6322581e1d0554820eaff4268703a9c7c17fe7ae5f30d35fe26c0a52feb34e1c",
+    "duration": 1.6,
+    "clip": "turn_marc_at_press_v2",
+    "fps": 30
+  },
+  "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/prepare.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utFisher/utFisher.mdl",
+    "animation": "LegacySource/assets/production-motion-v3/candidates/htFishermans/v2/set_rod_at_bank_v2.ani",
+    "animationSHA256": "e2ef738bbdb4b67c0e8bff6d9557ea8900b407985bf71390752ffe95c8996070",
+    "duration": 1.3,
+    "clip": "set_rod_at_bank_v2",
+    "fps": 30
+  },
+  "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/outside.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utFisher/utFisher.mdl",
+    "animation": "LegacySource/assets/production-motion-v3/candidates/htFishermans/v2/watch_float_v2.ani",
+    "animationSHA256": "348764daf83d52f68abb64b93b72dbf62d5941230590a9c4916ea39dd610409e",
+    "duration": 5.0,
+    "clip": "watch_float_v2",
+    "fps": 30
+  },
+  "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/post.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utFisher/utFisher.mdl",
+    "animation": "LegacySource/assets/production-motion-v3/candidates/htFishermans/v2/retrieve_line_v2.ani",
+    "animationSHA256": "a1b8cede2e82e205d30f9cd6ca3f6f4881629d3ed9055e409f102fdecc193589",
+    "duration": 1.5,
+    "clip": "retrieve_line_v2",
+    "fps": 30
+  },
+  "LegacySource/docs/recovery/production-motion-v3/animals-arms/husbandry-meat-v2/htSwine.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utAnimalBreeder/utAnimalBreeder.mdl",
+    "animation": "LegacySource/assets/production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough.ani",
+    "animationSHA256": "7bde409de7b0c133fb20eafb04351ce45345e3ecf6b633b7467c8237f030586c",
+    "duration": 1.42,
+    "clip": "feed_trough",
+    "fps": 48
+  },
+  "LegacySource/docs/recovery/production-motion-v3/animals-arms/husbandry-meat-v2/htButchers.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utButcher/utButcher.mdl",
+    "animation": "LegacySource/assets/production-motion-v3/candidates/husbandry-meat-v2/htButchers/portion_meat.ani",
+    "animationSHA256": "062ade26025ccc9dfaadd81766aa45105ea63a79f7be1913831a304ad55079ea",
+    "duration": 1.16,
+    "clip": "portion_meat",
+    "fps": 48
+  }
+}

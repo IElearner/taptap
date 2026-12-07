@@ -1,0 +1,735 @@
+{
+  "buildingKind": "htVineyard",
+  "model": "occupation-characters-v1/utVintner/utVintner.mdl",
+  "sourceSHA256": "726d1690fdb128160766733b38bb41da3439a31b13888caa03891c6d406cc3d0",
+  "clips": {
+    "snip_grapes_v3": {
+      "file": "production-motion-v3/candidates/htVineyard/v3/snip_grapes_v3.ani",
+      "duration": 1.4,
+      "phases": [
+        0.0,
+        0.09523809523809525,
+        0.1904761904761905,
+        0.28571428571428575,
+        0.380952380952381,
+        0.4761904761904762,
+        0.5714285714285715,
+        0.6666666666666667,
+        0.761904761904762,
+        0.8571428571428572,
+        0.9523809523809524,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/htVineyard/v3/snip_grapes_v3-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.27,
+                0.680004,
+                0.329999
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.327379,
+                0.677971,
+                0.2061
+              ],
+              "rotationXYZW": [
+                -0.516337,
+                -0.118026,
+                -0.119206,
+                0.839795
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.0,
+                -0.02,
+                0.008
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htVineyard/v3/snip_grapes_v3-004.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.259645,
+                0.668536,
+                0.334466
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.297715,
+                0.688889,
+                0.21267
+              ],
+              "rotationXYZW": [
+                -0.488857,
+                -0.108537,
+                -0.12549,
+                0.856441
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.001421,
+                -0.023553,
+                0.009816
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htVineyard/v3/snip_grapes_v3-008.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.237015,
+                0.647769,
+                0.340407
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.254776,
+                0.706028,
+                0.224423
+              ],
+              "rotationXYZW": [
+                -0.438131,
+                -0.111261,
+                -0.127036,
+                0.882907
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.004317,
+                -0.030793,
+                0.013517
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htVineyard/v3/snip_grapes_v3-012.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.186875,
+                0.621535,
+                0.343028
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.235983,
+                0.700443,
+                0.243281
+              ],
+              "rotationXYZW": [
+                -0.354924,
+                -0.219435,
+                -0.14051,
+                0.89785
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.00966,
+                -0.044149,
+                0.020343
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htVineyard/v3/snip_grapes_v3-016.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.128505,
+                0.595035,
+                0.346051
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.215396,
+                0.677532,
+                0.262186
+              ],
+              "rotationXYZW": [
+                -0.276523,
+                -0.340556,
+                -0.137974,
+                0.887986
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.015169,
+                -0.057923,
+                0.027383
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htVineyard/v3/snip_grapes_v3-020.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.089998,
+                0.576454,
+                0.357517
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.197758,
+                0.65521,
+                0.2641
+              ],
+              "rotationXYZW": [
+                -0.254826,
+                -0.366609,
+                -0.110366,
+                0.887964
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.017817,
+                -0.064544,
+                0.030767
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htVineyard/v3/snip_grapes_v3-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.091218,
+                0.578273,
+                0.355014
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.182981,
+                0.664746,
+                0.253987
+              ],
+              "rotationXYZW": [
+                -0.268966,
+                -0.367024,
+                -0.101384,
+                0.884687
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.016683,
+                -0.061708,
+                0.029317
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htVineyard/v3/snip_grapes_v3-028.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.108002,
+                0.590231,
+                0.346607
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.175855,
+                0.694859,
+                0.233498
+              ],
+              "rotationXYZW": [
+                -0.313415,
+                -0.342098,
+                -0.103414,
+                0.879799
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.012845,
+                -0.052113,
+                0.024413
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htVineyard/v3/snip_grapes_v3-032.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.202219,
+                0.635391,
+                0.34183
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.217956,
+                0.715938,
+                0.175691
+              ],
+              "rotationXYZW": [
+                -0.484179,
+                -0.152447,
+                -0.077245,
+                0.858117
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.006446,
+                -0.036115,
+                0.016236
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htVineyard/v3/snip_grapes_v3-036.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.247811,
+                0.66265,
+                0.336559
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.268126,
+                0.708102,
+                0.173945
+              ],
+              "rotationXYZW": [
+                -0.519832,
+                -0.107524,
+                -0.081638,
+                0.843534
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.002619,
+                -0.026548,
+                0.011347
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htVineyard/v3/snip_grapes_v3-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.267204,
+                0.677696,
+                0.330998
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.318508,
+                0.683256,
+                0.200248
+              ],
+              "rotationXYZW": [
+                -0.51734,
+                -0.115556,
+                -0.112915,
+                0.840391
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.000351,
+                -0.020877,
+                0.008448
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/htVineyard/v3/snip_grapes_v3-042.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.27,
+                0.680004,
+                0.329999
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.327379,
+                0.677971,
+                0.2061
+              ],
+              "rotationXYZW": [
+                -0.516337,
+                -0.118026,
+                -0.119206,
+                0.839795
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.0,
+                -0.02,
+                0.008
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "mode": "work",
+      "fullBody": true
+    }
+  },
+  "recipeBindings": {
+    "snip_grapes": "snip_grapes_v3"
+  },
+  "effects": [],
+  "fieldBindings": {
+    "pickGrapes": {
+      "clip": "snip_grapes_v3",
+      "space": "actorAtResource",
+      "feet": [
+        0,
+        0,
+        0
+      ],
+      "yawDeg": 0,
+      "contact": [
+        0.129584,
+        0.5175,
+        0.328319
+      ],
+      "plan": "scheme1.OutdoorMotion.Plan",
+      "toolTips": {
+        "ToolSocketR": [
+          0.0011997278779745102,
+          0.00586714968085289,
+          0.16391879320144653
+        ],
+        "ToolSocketL": [
+          0,
+          -0.193,
+          0
+        ]
+      }
+    }
+  },
+  "toolModelMotion": {
+    "clip": "snip_grapes_v3",
+    "prop": "shears",
+    "socket": "ToolSocketR",
+    "interpolation": "hold",
+    "restoreModel": "tripo-props-models-v1/shears/e07af2ae35b7-lod1/shears/shears.mdl",
+    "materials": [
+      "tripo-props-models-v1/shears/e07af2ae35b7-lod1/shears/material.xml"
+    ],
+    "keys": [
+      {
+        "phase": 0,
+        "closure": 0,
+        "model": "production-motion-v3/candidates/htVineyard/v3/spring_shears_000.mdl",
+        "gapM": 0.034713473047265415,
+        "cutPoint": [
+          -0.016096667386591434,
+          0.00452597183175385,
+          0.16445939987897873
+        ]
+      },
+      {
+        "phase": 0.36,
+        "closure": 0,
+        "model": "production-motion-v3/candidates/htVineyard/v3/spring_shears_000.mdl",
+        "gapM": 0.034713473047265415,
+        "cutPoint": [
+          -0.016096667386591434,
+          0.00452597183175385,
+          0.16445939987897873
+        ]
+      },
+      {
+        "phase": 0.4,
+        "closure": 0.25,
+        "model": "production-motion-v3/candidates/htVineyard/v3/spring_shears_025.mdl",
+        "gapM": 0.026041909678626098,
+        "cutPoint": [
+          -0.011768498419025976,
+          0.004862142796703941,
+          0.1645190704707382
+        ]
+      },
+      {
+        "phase": 0.44,
+        "closure": 0.5,
+        "model": "production-motion-v3/candidates/htVineyard/v3/spring_shears_050.mdl",
+        "gapM": 0.017364513979903462,
+        "cutPoint": [
+          -0.007440458793384024,
+          0.005197929855885892,
+          0.16444879843681234
+        ]
+      },
+      {
+        "phase": 0.47,
+        "closure": 0.75,
+        "model": "production-motion-v3/candidates/htVineyard/v3/spring_shears_075.mdl",
+        "gapM": 0.008683229335304217,
+        "cutPoint": [
+          -0.003116425512956862,
+          0.005533032215488597,
+          0.16424864672600265
+        ]
+      },
+      {
+        "phase": 0.5,
+        "closure": 1,
+        "model": "production-motion-v3/candidates/htVineyard/v3/spring_shears_100.mdl",
+        "gapM": 2.8723798142628337e-09,
+        "cutPoint": [
+          0.0011997280077977353,
+          0.005867149695046192,
+          0.16391879463168635
+        ]
+      },
+      {
+        "phase": 0.55,
+        "closure": 1,
+        "model": "production-motion-v3/candidates/htVineyard/v3/spring_shears_100.mdl",
+        "gapM": 2.8723798142628337e-09,
+        "cutPoint": [
+          0.0011997280077977353,
+          0.005867149695046192,
+          0.16391879463168635
+        ]
+      },
+      {
+        "phase": 0.59,
+        "closure": 0.75,
+        "model": "production-motion-v3/candidates/htVineyard/v3/spring_shears_075.mdl",
+        "gapM": 0.008683229335304217,
+        "cutPoint": [
+          -0.003116425512956862,
+          0.005533032215488597,
+          0.16424864672600265
+        ]
+      },
+      {
+        "phase": 0.63,
+        "closure": 0.5,
+        "model": "production-motion-v3/candidates/htVineyard/v3/spring_shears_050.mdl",
+        "gapM": 0.017364513979903462,
+        "cutPoint": [
+          -0.007440458793384024,
+          0.005197929855885892,
+          0.16444879843681234
+        ]
+      },
+      {
+        "phase": 0.67,
+        "closure": 0.25,
+        "model": "production-motion-v3/candidates/htVineyard/v3/spring_shears_025.mdl",
+        "gapM": 0.026041909678626098,
+        "cutPoint": [
+          -0.011768498419025976,
+          0.004862142796703941,
+          0.1645190704707382
+        ]
+      },
+      {
+        "phase": 0.71,
+        "closure": 0,
+        "model": "production-motion-v3/candidates/htVineyard/v3/spring_shears_000.mdl",
+        "gapM": 0.034713473047265415,
+        "cutPoint": [
+          -0.016096667386591434,
+          0.00452597183175385,
+          0.16445939987897873
+        ]
+      },
+      {
+        "phase": 1,
+        "closure": 0,
+        "model": "production-motion-v3/candidates/htVineyard/v3/spring_shears_000.mdl",
+        "gapM": 0.034713473047265415,
+        "cutPoint": [
+          -0.016096667386591434,
+          0.00452597183175385,
+          0.16445939987897873
+        ]
+      }
+    ]
+  }
+}

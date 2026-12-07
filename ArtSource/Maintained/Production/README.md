@@ -21,4 +21,4 @@ python3 maintenance-tools/maintain.py workspace --source 'LegacySource/docs/reco
 
 ## 精确边界
 
-`docs/recovery/woodcutter-blender-v1/author.py` 原早期场景生成脚本仍缺；其依赖关系见 MAINTENANCE_MANIFEST.json。现有源场景与原 native_rig 转换可独立维护，旧 author.py 的完整从零重建工作区未恢复。其余 20 个生产 bank、33 个基础角色网格、35 类建筑的制作源未由此补包证实完整，SOURCE_MAP.json 保留未完成状态。没有制作新动作、改变原曲线、提交、推送或授予新增公开分发许可。
+原早期 `woodcutter-blender-v1/author.py` 与 `early-playtest-v1/actor-motion/bake.py` 已从冻结 Handoff authoring-support 找回，原 SHA 与 handoff-files.json 相符；恢复证据见 MAINTENANCE_MANIFEST.json。现有源场景与原 native_rig 转换可独立维护，旧 author.py 的完整从零重建工作区未恢复。其余 20 个生产 bank、33 个基础角色网格、35 类建筑的制作源未由此补包证实完整，SOURCE_MAP.json 保留未完成状态。没有制作新动作、改变原曲线、提交、推送或授予新增公开分发许可。

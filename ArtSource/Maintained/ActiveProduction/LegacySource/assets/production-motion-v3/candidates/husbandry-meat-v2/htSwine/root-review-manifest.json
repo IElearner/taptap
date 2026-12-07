@@ -1,0 +1,3954 @@
+{
+  "buildingKind": "htSwine",
+  "model": "tripo-cast-v1/utAnimalBreeder/utAnimalBreeder.mdl",
+  "sourceSHA256": "cbfffb50fd5801cc1dd52c7237683cef1f43b7104b8d238fe065c9239041704b",
+  "modelSHA256": "00d544d2d1a97f5dfd491b1cdd557a26d79f709854b0420d119e85ef65a84ed7",
+  "clips": {
+    "feed_trough": {
+      "file": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough.ani",
+      "duration": 1.42,
+      "fullBody": true,
+      "mode": "work",
+      "phases": [
+        0.0,
+        0.2549019607843137,
+        0.5,
+        0.7450980392156863,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.33812,
+                0.8204,
+                0.24956
+              ],
+              "rotationXYZW": [
+                0.750148,
+                0.013407,
+                0.172315,
+                -0.638284
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.281597,
+                1.064133,
+                0.240431
+              ],
+              "rotationXYZW": [
+                -0.588509,
+                -0.05576,
+                -0.115487,
+                0.798255
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.029102,
+                0.49916,
+                0.067765
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough-013.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.357613,
+                0.872882,
+                0.27805
+              ],
+              "rotationXYZW": [
+                0.733188,
+                0.017911,
+                0.171905,
+                -0.657695
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.166573,
+                0.966429,
+                0.314988
+              ],
+              "rotationXYZW": [
+                -0.53743,
+                0.054304,
+                -0.0882,
+                0.836923
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.00511,
+                0.485665,
+                0.101504
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough-026.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.356876,
+                0.870898,
+                0.276973
+              ],
+              "rotationXYZW": [
+                0.733839,
+                0.017741,
+                0.171922,
+                -0.656969
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.271702,
+                0.972371,
+                0.402889
+              ],
+              "rotationXYZW": [
+                -0.377219,
+                0.257023,
+                -0.250938,
+                0.853624
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.006017,
+                0.486175,
+                0.100228
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough-039.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.339406,
+                0.823862,
+                0.251439
+              ],
+              "rotationXYZW": [
+                0.749045,
+                0.013704,
+                0.172291,
+                -0.639578
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.297925,
+                1.065399,
+                0.287186
+              ],
+              "rotationXYZW": [
+                -0.520863,
+                0.18224,
+                -0.12411,
+                0.824674
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.027519,
+                0.49827,
+                0.06999
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough-052.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.33812,
+                0.8204,
+                0.24956
+              ],
+              "rotationXYZW": [
+                0.750148,
+                0.013407,
+                0.172315,
+                -0.638284
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.281597,
+                1.064133,
+                0.240431
+              ],
+              "rotationXYZW": [
+                -0.588509,
+                -0.05576,
+                -0.115487,
+                0.798255
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.029102,
+                0.49916,
+                0.067765
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "contact": 0.7952
+    },
+    "take_tool_htSwine_wtPig_1": {
+      "file": "production-motion-v3/candidates/husbandry-meat/htSwine/take_tool_htSwine_wtPig_1.ani",
+      "duration": 1.12,
+      "fullBody": true,
+      "mode": "transfer",
+      "phases": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/take_tool_htSwine_wtPig_1-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043118,
+                -0.438712,
+                0.874442,
+                -0.202544
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.64,
+                0.075
+              ],
+              "rotationXYZW": [
+                -0.153797,
+                0.755591,
+                0.636471,
+                0.018261
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/take_tool_htSwine_wtPig_1-010.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.051229,
+                -0.431727,
+                0.881914,
+                -0.182252
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.2565,
+                0.813,
+                0.2675
+              ],
+              "rotationXYZW": [
+                -0.07566,
+                0.9756,
+                0.192997,
+                -0.072331
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/take_tool_htSwine_wtPig_1-020.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.060021,
+                -0.425522,
+                0.888229,
+                -0.162414
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.17,
+                0.97,
+                0.4
+              ],
+              "rotationXYZW": [
+                0.0,
+                1.0,
+                0.0,
+                -0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/take_tool_htSwine_wtPig_1-030.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.051229,
+                -0.431727,
+                0.881914,
+                -0.182252
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.2565,
+                0.8405,
+                0.2975
+              ],
+              "rotationXYZW": [
+                -0.067956,
+                0.984188,
+                0.134089,
+                -0.093686
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/take_tool_htSwine_wtPig_1-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043118,
+                -0.438712,
+                0.874442,
+                -0.202544
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                -0.129462,
+                0.867043,
+                0.479649,
+                -0.037581
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "oneShot": true,
+      "contact": 0.56
+    },
+    "return_tool_htSwine_wtPig_1": {
+      "file": "production-motion-v3/candidates/husbandry-meat/htSwine/return_tool_htSwine_wtPig_1.ani",
+      "duration": 1.07,
+      "fullBody": true,
+      "mode": "transfer",
+      "phases": [
+        0.0,
+        0.2564102564102564,
+        0.5,
+        0.7435897435897436,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/return_tool_htSwine_wtPig_1-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043118,
+                -0.438712,
+                0.874442,
+                -0.202544
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                -0.129462,
+                0.867043,
+                0.479649,
+                -0.037581
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/return_tool_htSwine_wtPig_1-010.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.051572,
+                -0.431462,
+                0.88219,
+                -0.181445
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.254273,
+                0.845773,
+                0.30254
+              ],
+              "rotationXYZW": [
+                -0.065099,
+                0.985703,
+                0.125494,
+                -0.091667
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/return_tool_htSwine_wtPig_1-020.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.060021,
+                -0.425522,
+                0.888229,
+                -0.162414
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.17,
+                0.97,
+                0.4
+              ],
+              "rotationXYZW": [
+                0.0,
+                1.0,
+                0.0,
+                -0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/return_tool_htSwine_wtPig_1-030.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.051572,
+                -0.431462,
+                0.88219,
+                -0.181445
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.254273,
+                0.81933,
+                0.273694
+              ],
+              "rotationXYZW": [
+                -0.072178,
+                0.9783,
+                0.180597,
+                -0.07145
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/return_tool_htSwine_wtPig_1-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043118,
+                -0.438712,
+                0.874442,
+                -0.202544
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.64,
+                0.075
+              ],
+              "rotationXYZW": [
+                -0.153797,
+                0.755591,
+                0.636471,
+                0.018261
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "oneShot": true,
+      "contact": 0.535
+    },
+    "stock_htSwine_wtSkin_input_1": {
+      "file": "production-motion-v3/htSwine/stock_htSwine_wtSkin_input_1.ani",
+      "duration": 1.6,
+      "frames": [
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_input_1-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.000869,
+                0.615019,
+                0.220058
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_input_1-008.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.193724,
+                0.737572,
+                0.219801
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.193724,
+                0.737604,
+                0.219058
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.000869,
+                0.582606,
+                0.309488
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_input_1-016.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.163498,
+                0.677347,
+                0.386573
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.163497,
+                0.67744,
+                0.384451
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.000869,
+                0.522412,
+                0.475571
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_input_1-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.147222,
+                0.644919,
+                0.476374
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.147221,
+                0.645044,
+                0.473509
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.000869,
+                0.49,
+                0.565
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_input_1-032.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.147222,
+                0.692887,
+                0.42713
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.147221,
+                0.693012,
+                0.424265
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.000869,
+                0.537968,
+                0.515756
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_input_1-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.147222,
+                0.78197,
+                0.335677
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.147221,
+                0.782095,
+                0.332812
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.000869,
+                0.627051,
+                0.424303
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_input_1-048.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.147222,
+                0.829937,
+                0.286432
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.147221,
+                0.830063,
+                0.283567
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.000869,
+                0.675019,
+                0.375059
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.16666666666666666,
+        0.3333333333333333,
+        0.5,
+        0.6666666666666666,
+        0.8333333333333333,
+        1.0
+      ],
+      "fullBody": true,
+      "mode": "transfer",
+      "cargoSocketOrigin": "mesh",
+      "contact": 0.8,
+      "oneShot": true,
+      "productionForward": true,
+      "transferTicks": 12,
+      "events": {
+        "attach": 0.8,
+        "detach": 0.8
+      }
+    },
+    "stock_htSwine_wtSkin_input_3": {
+      "file": "production-motion-v3/htSwine/stock_htSwine_wtSkin_input_3.ani",
+      "duration": 1.6,
+      "frames": [
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_input_3-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.00333,
+                0.614966,
+                0.234648
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_input_3-008.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.18754,
+                0.73762,
+                0.190215
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.18754,
+                0.737583,
+                0.190937
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.00333,
+                0.582567,
+                0.295225
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_input_3-016.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.14583,
+                0.677485,
+                0.302044
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.145829,
+                0.677381,
+                0.304107
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.00333,
+                0.522398,
+                0.407724
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_input_3-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.12337,
+                0.645105,
+                0.362259
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.123369,
+                0.644964,
+                0.365044
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.00333,
+                0.49,
+                0.4683
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_input_3-032.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.12337,
+                0.693059,
+                0.341868
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.123369,
+                0.692918,
+                0.344653
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.00333,
+                0.537954,
+                0.447909
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_input_3-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.12337,
+                0.782117,
+                0.303999
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.123369,
+                0.781976,
+                0.306784
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.00333,
+                0.627011,
+                0.41004
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_input_3-048.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.12337,
+                0.830071,
+                0.283607
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.123369,
+                0.829929,
+                0.286393
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.00333,
+                0.674966,
+                0.389648
+              ],
+              "rotationXYZW": [
+                -0.5,
+                0.5,
+                0.5,
+                0.5
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.16666666666666666,
+        0.3333333333333333,
+        0.5,
+        0.6666666666666666,
+        0.8333333333333333,
+        1.0
+      ],
+      "fullBody": true,
+      "mode": "transfer",
+      "cargoSocketOrigin": "mesh",
+      "contact": 0.8,
+      "oneShot": true,
+      "productionForward": true,
+      "transferTicks": 12,
+      "events": {
+        "attach": 0.8,
+        "detach": 0.8
+      }
+    },
+    "stock_htSwine_wtSkin_output_2": {
+      "file": "production-motion-v3/htSwine/stock_htSwine_wtSkin_output_2.ani",
+      "duration": 1.6,
+      "frames": [
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_output_2-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.170916,
+                0.83,
+                0.280921
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.170916,
+                0.83,
+                0.28908
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.008916,
+                0.822769,
+                0.386921
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_output_2-008.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.170916,
+                0.953727,
+                0.306349
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.170916,
+                0.953727,
+                0.314508
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.008916,
+                0.946496,
+                0.412349
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_output_2-016.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.170916,
+                1.183504,
+                0.353572
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.170916,
+                1.183504,
+                0.361731
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.008916,
+                1.176273,
+                0.459572
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_output_2-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.170916,
+                1.307231,
+                0.379
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.170916,
+                1.307231,
+                0.387159
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.008916,
+                1.3,
+                0.485
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_output_2-032.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.181049,
+                1.167949,
+                0.314444
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.181049,
+                1.167949,
+                0.320488
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.008916,
+                1.160718,
+                0.419387
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_output_2-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.199867,
+                0.909282,
+                0.194556
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.199867,
+                0.909282,
+                0.196671
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.008916,
+                0.902051,
+                0.297534
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_output_2-048.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.008916,
+                0.762769,
+                0.231921
+              ],
+              "rotationXYZW": [
+                -0.0,
+                0.707107,
+                0.707107,
+                0.0
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.16666666666666666,
+        0.3333333333333333,
+        0.5,
+        0.6666666666666666,
+        0.8333333333333333,
+        1.0
+      ],
+      "fullBody": true,
+      "mode": "transfer",
+      "cargoSocketOrigin": "mesh",
+      "contact": 0.8,
+      "oneShot": true,
+      "productionForward": true,
+      "transferTicks": 12,
+      "events": {
+        "attach": 0.8,
+        "detach": 0.8
+      }
+    },
+    "stock_htSwine_wtSkin_output_6": {
+      "file": "production-motion-v3/htSwine/stock_htSwine_wtSkin_output_6.ani",
+      "duration": 1.6,
+      "frames": [
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_output_6-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.128237,
+                0.83,
+                0.283681
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.128236,
+                0.83,
+                0.286319
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.001355,
+                0.822769,
+                0.447392
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_output_6-008.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.128237,
+                0.953727,
+                0.355653
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.128236,
+                0.953727,
+                0.358291
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.001355,
+                0.946496,
+                0.519364
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_output_6-016.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.128237,
+                1.183504,
+                0.489317
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.128236,
+                1.183504,
+                0.491955
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.001355,
+                1.176273,
+                0.653028
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_output_6-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.128237,
+                1.307231,
+                0.561289
+              ],
+              "rotationXYZW": [
+                0.707107,
+                0.0,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.128236,
+                1.307231,
+                0.563927
+              ],
+              "rotationXYZW": [
+                0.707107,
+                0.0,
+                -0.0,
+                -0.707107
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.001355,
+                1.3,
+                0.725
+              ],
+              "rotationXYZW": [
+                0.707107,
+                0.0,
+                -0.0,
+                -0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_output_6-032.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.149435,
+                1.167949,
+                0.449473
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.149434,
+                1.167949,
+                0.451427
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.001355,
+                1.160718,
+                0.612842
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_output_6-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.188802,
+                0.909282,
+                0.241816
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.188802,
+                0.909282,
+                0.2425
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.001355,
+                0.902051,
+                0.40455
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/stock_htSwine_wtSkin_output_6-048.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.001355,
+                0.762769,
+                0.292392
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.16666666666666666,
+        0.3333333333333333,
+        0.5,
+        0.6666666666666666,
+        0.8333333333333333,
+        1.0
+      ],
+      "fullBody": true,
+      "mode": "transfer",
+      "cargoSocketOrigin": "mesh",
+      "contact": 0.8,
+      "oneShot": true,
+      "productionForward": true,
+      "transferTicks": 12,
+      "events": {
+        "attach": 0.8,
+        "detach": 0.8
+      }
+    },
+    "placeMaterial_htSwine_wtSkin_wtCorn_1": {
+      "file": "production-motion-v3/htSwine/placeMaterial_htSwine_wtSkin_wtCorn_1.ani",
+      "duration": 1.6,
+      "frames": [
+        {
+          "model": "production-motion-v3/htSwine/placeMaterial_htSwine_wtSkin_wtCorn_1-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.140197,
+                0.83,
+                0.285371
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.140197,
+                0.83,
+                0.284629
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.003803,
+                0.664,
+                0.329344
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/placeMaterial_htSwine_wtSkin_wtCorn_1-008.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.141183,
+                0.854889,
+                0.301096
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.139211,
+                0.854889,
+                0.300354
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.002817,
+                0.688889,
+                0.345069
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/placeMaterial_htSwine_wtSkin_wtCorn_1-016.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.143014,
+                0.901111,
+                0.330301
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.13738,
+                0.901111,
+                0.329559
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.000986,
+                0.735111,
+                0.374274
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/placeMaterial_htSwine_wtSkin_wtCorn_1-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.144,
+                0.926,
+                0.346027
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.136393,
+                0.926,
+                0.345285
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.0,
+                0.76,
+                0.39
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/placeMaterial_htSwine_wtSkin_wtCorn_1-032.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.161111,
+                0.885556,
+                0.29002
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.155477,
+                0.885556,
+                0.28947
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.000986,
+                0.719556,
+                0.334089
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/placeMaterial_htSwine_wtSkin_wtCorn_1-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.192889,
+                0.810445,
+                0.186007
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.190917,
+                0.810445,
+                0.185815
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.002817,
+                0.644445,
+                0.230255
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/htSwine/placeMaterial_htSwine_wtSkin_wtCorn_1-048.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.003803,
+                0.604,
+                0.174344
+              ],
+              "rotationXYZW": [
+                0.5,
+                0.5,
+                0.5,
+                -0.5
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.16666666666666666,
+        0.3333333333333333,
+        0.5,
+        0.6666666666666666,
+        0.8333333333333333,
+        1.0
+      ],
+      "fullBody": true,
+      "mode": "transfer",
+      "cargoSocketOrigin": "mesh",
+      "contact": 0.8,
+      "oneShot": true,
+      "productionForward": true,
+      "transferTicks": 12,
+      "events": {
+        "attach": 0.8,
+        "detach": 0.8
+      }
+    },
+    "carry_tool_htSwine_wtPig": {
+      "file": "production-motion-v3/candidates/husbandry-meat/htSwine/carry_tool_htSwine_wtPig.ani",
+      "duration": 1.0,
+      "fullBody": true,
+      "mode": "carry",
+      "phases": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/carry_tool_htSwine_wtPig-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043118,
+                -0.438712,
+                0.874442,
+                -0.202544
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                -0.129462,
+                0.867043,
+                0.479649,
+                -0.037581
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/carry_tool_htSwine_wtPig-009.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.284,
+                0.658,
+                0.225
+              ],
+              "rotationXYZW": [
+                0.018161,
+                -0.365976,
+                0.912762,
+                -0.180548
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.293,
+                0.703,
+                0.1
+              ],
+              "rotationXYZW": [
+                -0.140477,
+                0.841433,
+                0.520837,
+                -0.031382
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.001789,
+                0.534374,
+                0.099538
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/carry_tool_htSwine_wtPig-018.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.0428,
+                -0.439188,
+                0.874243,
+                -0.202438
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                -0.129581,
+                0.866784,
+                0.480088,
+                -0.037533
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014451,
+                0.539575,
+                0.098362
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/carry_tool_htSwine_wtPig-027.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.264,
+                0.642,
+                0.155
+              ],
+              "rotationXYZW": [
+                0.085301,
+                -0.482563,
+                0.840796,
+                -0.230042
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.273,
+                0.687,
+                0.17
+              ],
+              "rotationXYZW": [
+                -0.114976,
+                0.898799,
+                0.420375,
+                -0.047187
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.003846,
+                0.541828,
+                0.096586
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/carry_tool_htSwine_wtPig-036.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043119,
+                -0.438712,
+                0.874442,
+                -0.202544
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                -0.129462,
+                0.867043,
+                0.479649,
+                -0.037581
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "carry_tool_htSwine_wtPig_idle": {
+      "file": "production-motion-v3/candidates/husbandry-meat/htSwine/carry_tool_htSwine_wtPig_idle.ani",
+      "duration": 1,
+      "fullBody": true,
+      "mode": "carry",
+      "phases": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/carry_tool_htSwine_wtPig_idle-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043118,
+                -0.438712,
+                0.874442,
+                -0.202544
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                -0.129462,
+                0.867043,
+                0.479649,
+                -0.037581
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/carry_tool_htSwine_wtPig_idle-009.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043118,
+                -0.438712,
+                0.874442,
+                -0.202544
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                -0.129462,
+                0.867043,
+                0.479649,
+                -0.037581
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/carry_tool_htSwine_wtPig_idle-018.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043118,
+                -0.438712,
+                0.874442,
+                -0.202544
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                -0.129462,
+                0.867043,
+                0.479649,
+                -0.037581
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/carry_tool_htSwine_wtPig_idle-027.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043118,
+                -0.438712,
+                0.874442,
+                -0.202544
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                -0.129462,
+                0.867043,
+                0.479649,
+                -0.037581
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/carry_tool_htSwine_wtPig_idle-036.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043118,
+                -0.438712,
+                0.874442,
+                -0.202544
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                -0.129462,
+                0.867043,
+                0.479649,
+                -0.037581
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "enter_feed_trough": {
+      "file": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/enter_feed_trough.ani",
+      "duration": 0.65,
+      "fullBody": true,
+      "mode": "transfer",
+      "phases": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/enter_feed_trough-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043118,
+                -0.438712,
+                0.874442,
+                -0.202544
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                -0.129462,
+                0.867043,
+                0.479649,
+                -0.037581
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/enter_feed_trough-006.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.306522,
+                0.661979,
+                0.209056
+              ],
+              "rotationXYZW": [
+                0.30601,
+                -0.358841,
+                0.786954,
+                -0.397863
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.3305,
+                0.890567,
+                0.1325
+              ],
+              "rotationXYZW": [
+                0.125573,
+                0.793866,
+                0.473785,
+                -0.359912
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.017154,
+                0.533045,
+                0.093584
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/enter_feed_trough-012.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.352839,
+                0.716759,
+                0.241629
+              ],
+              "rotationXYZW": [
+                0.666367,
+                -0.116074,
+                0.404835,
+                -0.615297
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.378,
+                1.086133,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.501134,
+                -0.339132,
+                -0.265858,
+                0.750449
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.022022,
+                0.51924,
+                0.083065
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/enter_feed_trough-018.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.353415,
+                0.789488,
+                0.253102
+              ],
+              "rotationXYZW": [
+                0.750148,
+                0.013407,
+                0.172315,
+                -0.638284
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.329798,
+                1.075133,
+                0.185216
+              ],
+              "rotationXYZW": [
+                -0.588509,
+                -0.05576,
+                -0.115487,
+                0.798255
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.026889,
+                0.505435,
+                0.072546
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/enter_feed_trough-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.33812,
+                0.8204,
+                0.24956
+              ],
+              "rotationXYZW": [
+                0.750148,
+                0.013407,
+                0.172315,
+                -0.638284
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.281597,
+                1.064133,
+                0.240431
+              ],
+              "rotationXYZW": [
+                -0.588509,
+                -0.05576,
+                -0.115487,
+                0.798255
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.029102,
+                0.49916,
+                0.067765
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "oneShot": true
+    },
+    "leave_feed_trough": {
+      "file": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/leave_feed_trough.ani",
+      "duration": 0.65,
+      "fullBody": true,
+      "mode": "transfer",
+      "phases": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/leave_feed_trough-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.33812,
+                0.8204,
+                0.24956
+              ],
+              "rotationXYZW": [
+                0.750148,
+                0.013407,
+                0.172315,
+                -0.638284
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.281597,
+                1.064133,
+                0.240431
+              ],
+              "rotationXYZW": [
+                -0.588509,
+                -0.05576,
+                -0.115487,
+                0.798255
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.029102,
+                0.49916,
+                0.067765
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/leave_feed_trough-006.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.353415,
+                0.789488,
+                0.253102
+              ],
+              "rotationXYZW": [
+                0.750148,
+                0.013407,
+                0.172315,
+                -0.638284
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.329798,
+                1.075133,
+                0.185216
+              ],
+              "rotationXYZW": [
+                -0.588509,
+                -0.05576,
+                -0.115487,
+                0.798255
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.026889,
+                0.505435,
+                0.072546
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/leave_feed_trough-012.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.352839,
+                0.716759,
+                0.241629
+              ],
+              "rotationXYZW": [
+                0.666367,
+                -0.116074,
+                0.404835,
+                -0.615297
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.378,
+                1.086133,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.501134,
+                -0.339132,
+                -0.265858,
+                0.750449
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.022022,
+                0.51924,
+                0.083065
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/leave_feed_trough-018.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.306522,
+                0.661979,
+                0.209056
+              ],
+              "rotationXYZW": [
+                0.30601,
+                -0.358841,
+                0.786954,
+                -0.397863
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.3305,
+                0.890567,
+                0.1325
+              ],
+              "rotationXYZW": [
+                0.125573,
+                0.793866,
+                0.473785,
+                -0.359912
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.017154,
+                0.533045,
+                0.093584
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/leave_feed_trough-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.274,
+                0.65,
+                0.19
+              ],
+              "rotationXYZW": [
+                0.043118,
+                -0.438712,
+                0.874442,
+                -0.202544
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.283,
+                0.695,
+                0.135
+              ],
+              "rotationXYZW": [
+                -0.129462,
+                0.867043,
+                0.479649,
+                -0.037581
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                -0.014942,
+                0.53932,
+                0.098365
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "oneShot": true
+    },
+    "pour_grain_into_pig_trough": {
+      "file": "production-motion-v3/candidates/husbandry-meat/htSwine/pour_grain_into_pig_trough.ani",
+      "duration": 1.6,
+      "frames": [
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/pour_grain_into_pig_trough-000.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.174056,
+                0.921018,
+                0.458366
+              ],
+              "rotationXYZW": [
+                -0.121869,
+                0.0,
+                -0.0,
+                0.992546
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.175109,
+                0.921917,
+                0.461657
+              ],
+              "rotationXYZW": [
+                -0.121869,
+                0.0,
+                -0.0,
+                0.992546
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.003837,
+                0.785468,
+                0.420384
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/pour_grain_into_pig_trough-008.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.173689,
+                0.909309,
+                0.461907
+              ],
+              "rotationXYZW": [
+                -0.121869,
+                0.0,
+                -0.0,
+                0.992546
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.173493,
+                0.906904,
+                0.464598
+              ],
+              "rotationXYZW": [
+                -0.121869,
+                0.0,
+                -0.0,
+                0.992546
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.003213,
+                0.79343,
+                0.380092
+              ],
+              "rotationXYZW": [
+                -0.575693,
+                0.0,
+                0.0,
+                0.817666
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/pour_grain_into_pig_trough-016.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.174713,
+                0.888457,
+                0.460022
+              ],
+              "rotationXYZW": [
+                -0.121869,
+                0.0,
+                -0.0,
+                0.992546
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.171013,
+                0.880484,
+                0.465341
+              ],
+              "rotationXYZW": [
+                -0.121869,
+                0.0,
+                -0.0,
+                0.992546
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.001461,
+                0.841971,
+                0.327551
+              ],
+              "rotationXYZW": [
+                -0.289898,
+                0.0,
+                0.0,
+                0.957058
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/pour_grain_into_pig_trough-024.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.17536,
+                0.876685,
+                0.45896
+              ],
+              "rotationXYZW": [
+                -0.121869,
+                0.0,
+                -0.0,
+                0.992546
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.170366,
+                0.867385,
+                0.461279
+              ],
+              "rotationXYZW": [
+                -0.121869,
+                0.0,
+                -0.0,
+                0.992546
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.000813,
+                0.877584,
+                0.318573
+              ],
+              "rotationXYZW": [
+                -0.121869,
+                0.0,
+                -0.0,
+                0.992546
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/pour_grain_into_pig_trough-032.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.184341,
+                0.849026,
+                0.373674
+              ],
+              "rotationXYZW": [
+                -0.121869,
+                0.0,
+                -0.0,
+                0.992546
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.180641,
+                0.842137,
+                0.375392
+              ],
+              "rotationXYZW": [
+                -0.121869,
+                0.0,
+                -0.0,
+                0.992546
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.001461,
+                0.803082,
+                0.239403
+              ],
+              "rotationXYZW": [
+                -0.289898,
+                0.0,
+                0.0,
+                0.957058
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/pour_grain_into_pig_trough-040.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.201019,
+                0.797659,
+                0.215286
+              ],
+              "rotationXYZW": [
+                -0.121869,
+                0.0,
+                -0.0,
+                0.992546
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.199725,
+                0.795248,
+                0.215887
+              ],
+              "rotationXYZW": [
+                -0.121869,
+                0.0,
+                -0.0,
+                0.992546
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.002663,
+                0.681777,
+                0.132426
+              ],
+              "rotationXYZW": [
+                -0.575693,
+                0.0,
+                0.0,
+                0.817666
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-v3/candidates/husbandry-meat/htSwine/pour_grain_into_pig_trough-048.mdl",
+          "sockets": {
+            "ToolSocketL": {
+              "position": [
+                -0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.121869,
+                0.0,
+                -0.0,
+                0.992546
+              ]
+            },
+            "ToolSocketR": {
+              "position": [
+                0.21,
+                0.77,
+                0.13
+              ],
+              "rotationXYZW": [
+                -0.121869,
+                0.0,
+                -0.0,
+                0.992546
+              ]
+            },
+            "CargoSocket": {
+              "position": [
+                0.003311,
+                0.634,
+                0.090372
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                -0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.16666666666666666,
+        0.3333333333333333,
+        0.5,
+        0.6666666666666666,
+        0.8333333333333333,
+        1.0
+      ],
+      "fullBody": true,
+      "mode": "transfer",
+      "cargoSocketOrigin": "mesh",
+      "contact": 0.8,
+      "oneShot": true,
+      "productionForward": true,
+      "transferTicks": 12,
+      "events": {
+        "attach": 0.8,
+        "detach": 0.8
+      }
+    }
+  },
+  "effects": [
+    {
+      "phase": 0.56,
+      "socket": "ToolSocketR",
+      "tip": [
+        0,
+        -0.05,
+        0.237
+      ],
+      "prop": "feedScoop",
+      "contactActor": [
+        0.20029147090416316,
+        0.8153390686600023,
+        0.5302804144022559
+      ],
+      "expectedActor": [
+        0.19999999999999984,
+        0.815,
+        0.5299999999999998
+      ],
+      "binding": "workSurface",
+      "kind": "chaff",
+      "anchor": "feedContact",
+      "clip": "feed_trough"
+    }
+  ],
+  "effectAudit": {
+    "feed_trough": {
+      "phase": 0.55,
+      "socket": "ToolSocketR",
+      "tip": [
+        0,
+        -0.05,
+        0.237
+      ],
+      "prop": "feedScoop",
+      "contactActor": [
+        5.338230091300744e-08,
+        0.7600001241056921,
+        0.38999989851350314
+      ],
+      "expectedActor": [
+        8.659739592076214e-17,
+        0.76,
+        0.3899999999999997
+      ],
+      "binding": "workSurface"
+    }
+  },
+  "slotBindings": {
+    "wtSkin": {
+      "input_1": "stock_htSwine_wtSkin_input_1",
+      "input_2": "stock_htSwine_wtSkin_input_1",
+      "input_3": "stock_htSwine_wtSkin_input_3",
+      "output_2": "stock_htSwine_wtSkin_output_2",
+      "output_4": "stock_htSwine_wtSkin_output_2",
+      "output_6": "stock_htSwine_wtSkin_output_6"
+    },
+    "wtPig": {
+      "input_1": "stock_htSwine_wtSkin_input_1",
+      "input_2": "stock_htSwine_wtSkin_input_1",
+      "input_3": "stock_htSwine_wtSkin_input_3",
+      "output_2": "stock_htSwine_wtSkin_output_2",
+      "output_4": "stock_htSwine_wtSkin_output_2",
+      "output_6": "stock_htSwine_wtSkin_output_6"
+    }
+  },
+  "benchBindings": {
+    "wtSkin": {
+      "placeMaterial": [
+        {
+          "clip": "pour_grain_into_pig_trough",
+          "ware": "wtCorn",
+          "ordinal": 1,
+          "prop": "sack",
+          "scale": 1.0,
+          "rotation": [
+            76.0,
+            -89.99999999999997,
+            6.3611093629270335e-15
+          ],
+          "origin": [
+            -1.878573094793368,
+            0.9275840429582439,
+            -1.4291865383344702
+          ],
+          "feedTarget": [
+            -2.276,
+            1.02,
+            -1.43
+          ],
+          "feedLipLocal": [
+            -0.0008134616655297577,
+            0.4079790711402893,
+            0.006475462112575769
+          ],
+          "routeMark": [
+            -2.276,
+            1.02,
+            -1.43
+          ],
+          "handR": [
+            -2.021279461670728,
+            0.9173849776693934,
+            -1.2596341108041815
+          ],
+          "handL": [
+            -2.018960752618458,
+            0.9266848117266561,
+            -1.605360146339517
+          ],
+          "feet": [
+            -1.56,
+            0.05,
+            -1.43
+          ],
+          "yawDeg": -90
+        }
+      ]
+    },
+    "wtPig": {
+      "placeMaterial": [
+        {
+          "clip": "pour_grain_into_pig_trough",
+          "ware": "wtCorn",
+          "ordinal": 1,
+          "prop": "sack",
+          "scale": 1.0,
+          "rotation": [
+            76.0,
+            -89.99999999999997,
+            6.3611093629270335e-15
+          ],
+          "origin": [
+            -1.878573094793368,
+            0.9275840429582439,
+            -1.4291865383344702
+          ],
+          "feedTarget": [
+            -2.276,
+            1.02,
+            -1.43
+          ],
+          "feedLipLocal": [
+            -0.0008134616655297577,
+            0.4079790711402893,
+            0.006475462112575769
+          ],
+          "routeMark": [
+            -2.276,
+            1.02,
+            -1.43
+          ],
+          "handR": [
+            -2.021279461670728,
+            0.9173849776693934,
+            -1.2596341108041815
+          ],
+          "handL": [
+            -2.018960752618458,
+            0.9266848117266561,
+            -1.605360146339517
+          ],
+          "feet": [
+            -1.56,
+            0.05,
+            -1.43
+          ],
+          "yawDeg": -90
+        }
+      ]
+    }
+  },
+  "carryBindings": {},
+  "stationRepairs": {
+    "wtPig": {
+      "feet": [
+        -1.73,
+        0.05,
+        -1.43
+      ],
+      "yawDeg": -90,
+      "contact": [
+        -2.26,
+        0.865,
+        -1.23
+      ],
+      "tools": {
+        "feedScoop": {
+          "workGrip": [
+            -2.1147683322323365,
+            1.0263873333151896,
+            -1.1221971790246583
+          ],
+          "workOrigin": [
+            -2.1147683322323365,
+            1.0263873333151896,
+            -1.1221971790246583
+          ],
+          "workRotation": [
+            36.834591122316965,
+            -112.37393430132151,
+            -61.711646935754224
+          ],
+          "workTarget": [
+            -2.260280414402256,
+            0.8653390686600023,
+            -1.2297085290958367
+          ],
+          "feet": [
+            -5.4,
+            0.09,
+            -0.46
+          ],
+          "yawDeg": 90,
+          "attachPhase": 0.5,
+          "detachPhase": 0.5
+        }
+      },
+      "animalWork": {
+        "carryAdult": false,
+        "scaleByAge": [
+          0.5,
+          0.625,
+          0.75,
+          0.875,
+          1
+        ],
+        "liveProp": "pig",
+        "feedContact": [
+          -2.26,
+          0.865,
+          -1.23
+        ],
+        "target": "fixedFeedTrough",
+        "anchors": [
+          [
+            -1.76,
+            0.05,
+            -2.56
+          ],
+          [
+            0.05,
+            0.05,
+            -2.64
+          ],
+          [
+            -0.75,
+            0.05,
+            -0.66
+          ],
+          [
+            0.47,
+            0.05,
+            0.69
+          ],
+          [
+            -1.66,
+            0.05,
+            0.73
+          ]
+        ]
+      },
+      "carryClip": "carry_tool_htSwine_wtPig"
+    }
+  },
+  "toolStations": {
+    "feedScoop": {
+      "feet": [
+        -5.4,
+        0.09,
+        -0.46
+      ],
+      "yawDeg": 90,
+      "attachPhase": 0.5,
+      "detachPhase": 0.5
+    }
+  },
+  "workTransitions": {
+    "wtPig": {
+      "enterClip": "enter_feed_trough",
+      "leaveClip": "leave_feed_trough"
+    }
+  },
+  "workBoundaries": {
+    "feed_trough": {
+      "enter": "enter_feed_trough",
+      "exit": "leave_feed_trough"
+    }
+  }
+}

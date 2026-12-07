@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<material>
+  <technique name="Techniques/PBR/PBRMetallicRoughDiffNormalSpec.xml" quality="0" loddistance="0" />
+  <texture unit="diffuse" name="runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-diffuse.jpg" />
+  <texture unit="normal" name="runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-normal.png" />
+  <texture unit="specular" name="runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-specular.png" />
+  <parameter name="MatDiffColor" value="1 1 1 1" />
+  <parameter name="TextureMetallicFactor" value="1" />
+  <parameter name="TextureRoughnessFactor" value="1" />
+</material>

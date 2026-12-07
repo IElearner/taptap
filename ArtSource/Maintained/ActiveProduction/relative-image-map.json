@@ -1,0 +1,41 @@
+{
+  "LegacySource/docs/recovery/production-motion-v3/food/vine-live-shear-v3/actor.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-diffuse.jpg",
+    "0-diffuse.jpg.001": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+  },
+  "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htBrewery/htBrewery.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-diffuse.jpg",
+    "0-diffuse.jpg.001": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v4/shared/Textures/TimberAndStone_D.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+  },
+  "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/prepare.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+    "0-diffuse.jpg.001": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+  },
+  "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/outside.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+    "0-diffuse.jpg.001": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+  },
+  "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/post.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+    "0-diffuse.jpg.001": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+  },
+  "LegacySource/docs/recovery/production-motion-v3/animals-arms/husbandry-meat-v2/htSwine.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-diffuse.jpg",
+    "0-diffuse.jpg.001": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+    "0-diffuse.jpg.002": "LegacySource/assets/runtime-textures-v1/tripo-animals-v1/pig/90612849f4c9d3/Shared/0-diffuse.jpg",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+  },
+  "LegacySource/docs/recovery/production-motion-v3/animals-arms/husbandry-meat-v2/htButchers.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-diffuse.jpg",
+    "0-diffuse.jpg.001": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png"
+  }
+}

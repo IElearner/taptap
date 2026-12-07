@@ -1,0 +1,223 @@
+{
+  "schema": "active-authoring-candidates-1",
+  "sources": [
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/food/vine-live-shear-v3/actor.blend",
+      "sha256": "71f691e5f38934edb1a992a94b2f553dff614e660ae6071feedcc69c0d7d655c",
+      "category": "production-body-animation",
+      "building": "htVineyard",
+      "model": "occupation-characters-v1/utVintner/utVintner.mdl",
+      "modelSHA256": "1f979cda076061bcbfa3291ca8267f40c5df88f615e9b3917c2d49872b772493",
+      "clips": [
+        {
+          "name": "snip_grapes_v3",
+          "file": "production-motion-v3/candidates/htVineyard/v3/snip_grapes_v3.ani",
+          "sha256": "8dc7f72d12a94fa50d5fdcd24750b151ab932c5e2921e189cbdd1fbb4e6da4a6",
+          "duration": 1.4
+        }
+      ],
+      "writer": {
+        "path": "LegacySource/docs/recovery/production-motion-v3/food/vine-live-shear-v3/actor.py",
+        "sha256": "5cb377a84d497624b6d1b1fbd8317383419e08658135d43fa81a7c5cf6c59c69"
+      },
+      "fps": 30,
+      "adoptionEvidence": [
+        {
+          "manifest": "production-motion-v3/candidates/htVineyard/v3/root-review-manifest.json",
+          "manifestSHA256": "14336e658c95778e404d8646d5caddf8842c14ba0ce5aaf07e219265318fd208",
+          "clipPointer": "/clips/snip_grapes_v3",
+          "writerScene": "docs/recovery/production-motion-v3/food/vine-live-shear-v3/actor.blend",
+          "kind": "original writer scene path; frozen binary exact; numeric native-key proof REQUIRED, not a declared source-hash field"
+        }
+      ],
+      "status": "unverified numeric candidate; not promoted"
+    },
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htBrewery/htBrewery.blend",
+      "sha256": "33af63fbaa0fb47bb3270713baa5c44ef2cbce64ad6ba613a18f7feea71d2bc4",
+      "category": "production-body-animation",
+      "building": "htBrewery",
+      "model": "tripo-cast-v1/utBrewer/utBrewer.mdl",
+      "modelSHA256": "7ab57891acc990c1a8e80b3119ba203d8c04b890e78e124f9050a6d76d7c2a87",
+      "clips": [
+        {
+          "name": "turn_marc_at_press_v2",
+          "file": "production-motion-v3/candidates/htBrewery/v2/turn_marc_at_press_v2.ani",
+          "sha256": "6322581e1d0554820eaff4268703a9c7c17fe7ae5f30d35fe26c0a52feb34e1c",
+          "duration": 1.6
+        }
+      ],
+      "writer": {
+        "path": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/author.py",
+        "sha256": "fd931a9c535f65715b3a1364b79e37a4154e0b6211adde1c7667b012e7cd8826"
+      },
+      "fps": 30,
+      "adoptionEvidence": [
+        {
+          "manifest": "production-motion-v3/candidates/htBrewery/v2/root-review-manifest.json",
+          "manifestSHA256": "6fc3bb5468ce7407e905de98e0d069d1c009b6eea22798e5455884a456902c66",
+          "clipPointer": "/clips/turn_marc_at_press_v2",
+          "writerScene": "docs/recovery/production-motion-v3/food/brew-fish-v2/htBrewery/htBrewery.blend",
+          "kind": "original writer scene path; frozen binary exact; numeric native-key proof REQUIRED, not a declared source-hash field"
+        }
+      ],
+      "status": "unverified numeric candidate; not promoted"
+    },
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/prepare.blend",
+      "sha256": "4ccefa9830fb206aae0f42b7da6b5ef230f30486fac9f973751c8c6cee305533",
+      "category": "production-body-animation",
+      "building": "htFishermans",
+      "model": "tripo-cast-v1/utFisher/utFisher.mdl",
+      "modelSHA256": "8f217d983faf9841f657f818e21f380f1f3d41626a2a4ceb2e6057468c21ea93",
+      "clips": [
+        {
+          "name": "set_rod_at_bank_v2",
+          "file": "production-motion-v3/candidates/htFishermans/v2/set_rod_at_bank_v2.ani",
+          "sha256": "e2ef738bbdb4b67c0e8bff6d9557ea8900b407985bf71390752ffe95c8996070",
+          "duration": 1.3
+        }
+      ],
+      "writer": {
+        "path": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/author.py",
+        "sha256": "fd931a9c535f65715b3a1364b79e37a4154e0b6211adde1c7667b012e7cd8826"
+      },
+      "fps": 30,
+      "adoptionEvidence": [
+        {
+          "manifest": "production-motion-v3/candidates/htFishermans/feedback-v3/manifest.json",
+          "manifestSHA256": "5b175a6e87aecec799c9a6beec768863362db6b3521e12db814f906aad14c4d2",
+          "clipPointer": "/clips/set_rod_at_bank_v2",
+          "writerScene": "docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/prepare.blend",
+          "kind": "original writer scene path; frozen binary exact; numeric native-key proof REQUIRED, not a declared source-hash field"
+        }
+      ],
+      "status": "unverified numeric candidate; not promoted"
+    },
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/outside.blend",
+      "sha256": "72f8bbdbe46e5a1b4ddb899ecb04ac7b68fe4a1d001b2c71ec6d1810d8d41aa3",
+      "category": "production-body-animation",
+      "building": "htFishermans",
+      "model": "tripo-cast-v1/utFisher/utFisher.mdl",
+      "modelSHA256": "8f217d983faf9841f657f818e21f380f1f3d41626a2a4ceb2e6057468c21ea93",
+      "clips": [
+        {
+          "name": "watch_float_v2",
+          "file": "production-motion-v3/candidates/htFishermans/v2/watch_float_v2.ani",
+          "sha256": "348764daf83d52f68abb64b93b72dbf62d5941230590a9c4916ea39dd610409e",
+          "duration": 5.0
+        }
+      ],
+      "writer": {
+        "path": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/author.py",
+        "sha256": "fd931a9c535f65715b3a1364b79e37a4154e0b6211adde1c7667b012e7cd8826"
+      },
+      "fps": 30,
+      "adoptionEvidence": [
+        {
+          "manifest": "production-motion-v3/candidates/htFishermans/feedback-v3/manifest.json",
+          "manifestSHA256": "5b175a6e87aecec799c9a6beec768863362db6b3521e12db814f906aad14c4d2",
+          "clipPointer": "/clips/watch_float_v2",
+          "writerScene": "docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/outside.blend",
+          "kind": "original writer scene path; frozen binary exact; numeric native-key proof REQUIRED, not a declared source-hash field"
+        }
+      ],
+      "status": "unverified numeric candidate; not promoted"
+    },
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/post.blend",
+      "sha256": "3967e34d9d8a96c2efc0ef2c03b53f7dc1bba841a954272e4505988c610f8005",
+      "category": "production-body-animation",
+      "building": "htFishermans",
+      "model": "tripo-cast-v1/utFisher/utFisher.mdl",
+      "modelSHA256": "8f217d983faf9841f657f818e21f380f1f3d41626a2a4ceb2e6057468c21ea93",
+      "clips": [
+        {
+          "name": "retrieve_line_v2",
+          "file": "production-motion-v3/candidates/htFishermans/v2/retrieve_line_v2.ani",
+          "sha256": "a1b8cede2e82e205d30f9cd6ca3f6f4881629d3ed9055e409f102fdecc193589",
+          "duration": 1.5
+        }
+      ],
+      "writer": {
+        "path": "LegacySource/docs/recovery/production-motion-v3/food/brew-fish-v2/author.py",
+        "sha256": "fd931a9c535f65715b3a1364b79e37a4154e0b6211adde1c7667b012e7cd8826"
+      },
+      "fps": 30,
+      "adoptionEvidence": [
+        {
+          "manifest": "production-motion-v3/candidates/htFishermans/feedback-v3/manifest.json",
+          "manifestSHA256": "5b175a6e87aecec799c9a6beec768863362db6b3521e12db814f906aad14c4d2",
+          "clipPointer": "/clips/retrieve_line_v2",
+          "writerScene": "docs/recovery/production-motion-v3/food/brew-fish-v2/htFishermans/post.blend",
+          "kind": "original writer scene path; frozen binary exact; numeric native-key proof REQUIRED, not a declared source-hash field"
+        }
+      ],
+      "status": "unverified numeric candidate; not promoted"
+    },
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/animals-arms/husbandry-meat-v2/htSwine.blend",
+      "sha256": "15e2d94d58a99e37e301a1d27fceade90f74acb85aa6472cfd2f448fb6d1d6b7",
+      "category": "production-body-animation",
+      "building": "htSwine",
+      "model": "tripo-cast-v1/utAnimalBreeder/utAnimalBreeder.mdl",
+      "modelSHA256": "00d544d2d1a97f5dfd491b1cdd557a26d79f709854b0420d119e85ef65a84ed7",
+      "clips": [
+        {
+          "name": "feed_trough",
+          "file": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough.ani",
+          "sha256": "7bde409de7b0c133fb20eafb04351ce45345e3ecf6b633b7467c8237f030586c",
+          "duration": 1.42
+        }
+      ],
+      "writer": {
+        "path": "LegacySource/docs/recovery/production-motion-v3/animals-arms/husbandry-meat-v2/author.py",
+        "sha256": "c6a099263d9ef038d9a84c44900a2543a0c70c9118b164c6e3d5b8d2214e66f3"
+      },
+      "fps": 48,
+      "adoptionEvidence": [
+        {
+          "manifest": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/root-review-manifest.json",
+          "manifestSHA256": "6b3cb69b6903b8c03398dd3eaff06c057040dca23313a0dee0b55bc5c4c31607",
+          "clipPointer": "/clips/feed_trough",
+          "writerScene": "docs/recovery/production-motion-v3/animals-arms/husbandry-meat-v2/htSwine.blend",
+          "kind": "original writer scene path; frozen binary exact; numeric native-key proof REQUIRED, not a declared source-hash field"
+        }
+      ],
+      "status": "unverified numeric candidate; not promoted"
+    },
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/animals-arms/husbandry-meat-v2/htButchers.blend",
+      "sha256": "b6ba18fd64236a09db50fb08e2e8bcdb85f41c426e18d055f43273c8c0128392",
+      "category": "production-body-animation",
+      "building": "htButchers",
+      "model": "tripo-cast-v1/utButcher/utButcher.mdl",
+      "modelSHA256": "b44f9f7ca49d7faf0203a8fd7524307b51d8beea83a507d2008fa306124b1bb0",
+      "clips": [
+        {
+          "name": "portion_meat",
+          "file": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/portion_meat.ani",
+          "sha256": "062ade26025ccc9dfaadd81766aa45105ea63a79f7be1913831a304ad55079ea",
+          "duration": 1.16
+        }
+      ],
+      "writer": {
+        "path": "LegacySource/docs/recovery/production-motion-v3/animals-arms/husbandry-meat-v2/author.py",
+        "sha256": "c6a099263d9ef038d9a84c44900a2543a0c70c9118b164c6e3d5b8d2214e66f3"
+      },
+      "fps": 48,
+      "adoptionEvidence": [
+        {
+          "manifest": "production-motion-v3/candidates/husbandry-meat-v2/htButchers/root-review-manifest.json",
+          "manifestSHA256": "400255db8b624c39c81b910199acd511dd89739aabc6f020a8485ca1087b9ae6",
+          "clipPointer": "/clips/portion_meat",
+          "writerScene": "docs/recovery/production-motion-v3/animals-arms/husbandry-meat-v2/htButchers.blend",
+          "kind": "original writer scene path; frozen binary exact; numeric native-key proof REQUIRED, not a declared source-hash field"
+        }
+      ],
+      "status": "unverified numeric candidate; not promoted"
+    }
+  ],
+  "promoted": false
+}

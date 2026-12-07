@@ -1,0 +1,16 @@
+{
+  "schema": "derived-editable-promotion-1",
+  "destination": "ArtSource/Maintained/DerivedEditable",
+  "origin": "DERIVED_FROM_VERIFIED_ORIGINAL_URHO_NOT_RECOVERED_AUTHORING_SOURCE",
+  "originalAuthoringSourcesRecovered": false,
+  "originalInputFiles": 27,
+  "immutableFiles": 37,
+  "derivedEditableScenes": 3,
+  "editableWorkspaceFiles": 14,
+  "runtimeAssetsChanged": false,
+  "original94ManifestUnchanged": true,
+  "requiresLegacyPrivateForMaintenance": false,
+  "all33RolesOr35BuildingsConverted": false,
+  "gpuLaunched": false,
+  "manifestSHA256": "de722c581ee916f1d4da3ec0f365ec6eee427906e27928c4a068151fb9b179ec"
+}

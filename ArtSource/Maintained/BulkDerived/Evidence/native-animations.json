@@ -1,0 +1,1236 @@
+{
+  "passed": true,
+  "models": 41,
+  "rows": [
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-0b4181d83e98c58bfa",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utRebel/posture/grip-posture-actions/idle.ani",
+          "sourceSHA256": "c051b8a0d32fae068ab591c6ea4d749a5e40ff2b5adc073d68161b66c01725fb",
+          "exportedSHA256": "4233acd732a8618c98ad4dc0c8d0c1a00430d04a6d5b8538e87bc94ed1f6e665",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0008379572338872881,
+          "maxJointAngleDegrees": 8.100430775510294e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utRebel/posture/grip-posture-actions/walk.ani",
+          "sourceSHA256": "3cfe9b7eacd67a67421e4b2e3c459213adf1d1eb9d761f14750e94fb4f4d2427",
+          "exportedSHA256": "cfcf230fe2e1091b00bcf4e19a93bb14e671d158df5f4bab26a8cd9bc81bb7f1",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.000804790791570793,
+          "maxJointAngleDegrees": 0.00013115451375216123,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-154d9dccb9dcacf5e2",
+      "animations": [
+        {
+          "source": "occupation-characters-v1/utMiller/relaxed-actions/idle.ani",
+          "sourceSHA256": "b12923037b24a93ec5aa58e2aee5977e524663a2545c8e853352e870a645819b",
+          "exportedSHA256": "618a013ba24574e43b02bdd5a6d3233c29c696369f4f2f190002b0da28afb658",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0009696822216416124,
+          "maxJointAngleDegrees": 4.5639786167338946e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "occupation-characters-v1/utMiller/relaxed-actions/walk.ani",
+          "sourceSHA256": "6d66a3c4e7199e198d628af05eeef2ecba82db439ea788474dfd79dcb9aef69e",
+          "exportedSHA256": "5667be9ac0e87692b7609da85cb7d354b4dedbc9c6c232931320e3577139397b",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0014735856337131808,
+          "maxJointAngleDegrees": 0.0018415018293050105,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-15f8dd1ed26f8d55a9",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utBrewer/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "899340dd5eeca773973ef38b94f28b3ad3ccfde836c2b9bec0c1370bf26f8edd",
+          "exportedSHA256": "31ec55eb2eca83af3e6fb76a7f046845ad8016ee48e2b8a95f856fb42b4717c7",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.001076247790966382,
+          "maxJointAngleDegrees": 5.25105980296781e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utBrewer/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "6ff6c278029122ab5c7d39bfcbd0e7e8143e03b6345a0341674ac7849997ba3e",
+          "exportedSHA256": "2787670f89a63084facac1f7449b1b0bbc50d5975e08f883a081354a57b78e6b",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0010269693641723045,
+          "maxJointAngleDegrees": 0.00024019059818868578,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-199f1ad4290d2f9ddf",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utBaker/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "2a88939ebc30bef2e654289d0644762727d894ada3af4b2a2285757cd473e4eb",
+          "exportedSHA256": "ec22b41547c9475a220d02291a69fd81ebede2ab9e0eee68f7ff19d6f11b72b5",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0008911347710814862,
+          "maxJointAngleDegrees": 5.9970428384588175e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utBaker/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "28e150b428b62dd489338a0853534f187b16ed59b33834abc404931524529d28",
+          "exportedSHA256": "ffcb991218f7a13a27828c374b810a6ee3809f0d9ef3130e9b87fecb08e6f828",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0006957735842885035,
+          "maxJointAngleDegrees": 0.00013912351798686426,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-1bdc7bd186930422bd",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utStonemason/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "63c96d763ca67dea04dbfccf789079adaab43a57e70a3b6f8cee3addd5c27a5a",
+          "exportedSHA256": "3b3f1645054e46840335284fc6492ea9753834e0435145e14027e2ae7b56b761",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0010260846910716635,
+          "maxJointAngleDegrees": 5.920093363690233e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utStonemason/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "4fe9ca8c1419a9e412a884fede738077b832a242e00db98e4c2e7324d87a785f",
+          "exportedSHA256": "eecc0cf3f0218adffa67f12226305dd1f717babe24d6c6213c7a4dc5b01b8515",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.000977905473146342,
+          "maxJointAngleDegrees": 0.000507919555706741,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-2171ef7b3d58c726e1",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utMilitia/posture/grip-posture-actions/idle.ani",
+          "sourceSHA256": "73b119c1fdfaf43ccee619257827542b64263ccc59804a2c2e47305e265103ec",
+          "exportedSHA256": "7bf835e58b6f54bef51dc5ebf370bec814d6fbfe2ceafa9c0ee9ab7f47e3394a",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0007038128432929271,
+          "maxJointAngleDegrees": 7.56212346708459e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utMilitia/posture/grip-posture-actions/walk.ani",
+          "sourceSHA256": "99730c2329481473ed570749c36547ddef1b1d05b3daf1bd41c0face18ca610a",
+          "exportedSHA256": "b529f4ec727739bc5c7bcae4cf0ef27f41bd2f56e058899a43f94be2d7ac72d5",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0008551290864362563,
+          "maxJointAngleDegrees": 0.0002142710717783636,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-29f44aa2bfbb20ab94",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utCarpenter/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "d59f275ce3e0a3dcc44395833fe171579edc3e9bc474b7a452e548b4486e0495",
+          "exportedSHA256": "857e5a9da68e368e31135c987e0af53a9bd01cf3bff9b3f3360202babf849396",
+          "samples": 49,
+          "bones": 56,
+          "maxJointPositionMM": 0.0008738093065078524,
+          "maxJointAngleDegrees": 5.805379438749174e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utCarpenter/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "73b0255914ec60bd49895ea187d41d0ec785f188a870686c8f87c20e1d121110",
+          "exportedSHA256": "71121ad647050c21dcfa35d0681887e8cfb58a60a64d18dc6a5b5092480b5c0b",
+          "samples": 25,
+          "bones": 56,
+          "maxJointPositionMM": 0.0008079006964791067,
+          "maxJointAngleDegrees": 4.2281296620937594e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-2e5d9eaca1bcd6fa55",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/woodcutter-blender-v1/idle.ani",
+          "sourceSHA256": "491475945ef0e571b4def2ded0ea02e92b2dd65521898fc978931363a04e3ccb",
+          "exportedSHA256": "efae4653229c37bba64f906774197dd20e357818fa03008c88ecb717db9ddcba",
+          "samples": 61,
+          "bones": 55,
+          "maxJointPositionMM": 0.0008692054431661279,
+          "maxJointAngleDegrees": 4.47342080587235e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/woodcutter-blender-v1/walk.ani",
+          "sourceSHA256": "65aa5a19ce55be7992fe9711d258a567380c22385e955d5f6e411fa94f46bd09",
+          "exportedSHA256": "3004990bc1c9d8377bca8898324c721404ab5dbd5d24d35e063d19291a847e74",
+          "samples": 31,
+          "bones": 55,
+          "maxJointPositionMM": 0.000792819677309601,
+          "maxJointAngleDegrees": 6.241543462024384e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-36c4c7499eec4c6745",
+      "animations": [
+        {
+          "source": "occupation-characters-v1/utWorksClerk/relaxed-actions/idle.ani",
+          "sourceSHA256": "25ed74d0572226c5df4e262b276df50e5a8f6a3534db14b4c5eb486055f71591",
+          "exportedSHA256": "b79885cf1dad16d87e0f10ef4e21a4102b74e0f63a2f27600762dde955d4647a",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0010258530755810028,
+          "maxJointAngleDegrees": 5.354904933147956e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "occupation-characters-v1/utWorksClerk/relaxed-actions/walk.ani",
+          "sourceSHA256": "60dc2a0aa21987634e3733f1a41194a7d61cc1f217f0e20693c562026a9693b3",
+          "exportedSHA256": "a30168d17bef30ef2636b28a775529a8b2fdccd1f2dcd496a94f71d575995785",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0011759802112717868,
+          "maxJointAngleDegrees": 0.0002283669741369467,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-408eec2ac0d94d0976",
+      "animations": [
+        {
+          "source": "occupation-characters-v1/utTownOfficer/relaxed-actions/idle.ani",
+          "sourceSHA256": "db4d5ab8e29e51cabc7c7ec3b28344bbcded8142f25a87895759ba14c0bd305c",
+          "exportedSHA256": "74c47f3c18c7f05ff242dde75b5a4840b6d63fd4b160b9a3b5a1ea4747e4e780",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0012592043795712118,
+          "maxJointAngleDegrees": 5.078560674133798e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "occupation-characters-v1/utTownOfficer/relaxed-actions/walk.ani",
+          "sourceSHA256": "edaa1dc23abca95f10d7b30a9626268749acc7d0c426fdbe2eee646cda3784ad",
+          "exportedSHA256": "b3b3ffba794b726cc442bef72e8ddf98d1c00d4d74669e2461cceb000b31b4bf",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0011295236900218469,
+          "maxJointAngleDegrees": 0.0006367817240628948,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-45e11c11e6a3e83577",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utSerf/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "1354616853cbb6ed3072cff34ba48497f2dfe6bf7eb88a7ac1c2304561a82f14",
+          "exportedSHA256": "68573581de913ea4a78c96ca0b2aa38e541161f3b73a6d5f1b686264ec3a79c6",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.000924947122948097,
+          "maxJointAngleDegrees": 5.140133207101603e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/playtest-blender-v2/carrier/walk.ani",
+          "sourceSHA256": "dd333590e229509508f93f02413dbbcb9f3aeea85cec5d6b4bf7f2ac1606c558",
+          "exportedSHA256": "accac58290b54555ad946ff9b7e03516658f99a2db8570aa2f1d4867c64de72b",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0009021568690791336,
+          "maxJointAngleDegrees": 7.472213098965839e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-4e2d8d0fab77b070ae",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utStonecutter/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "6099dc30f2464bdd3acbf086fe4860d1f160cbf0c3a114a82e13accd355b8b36",
+          "exportedSHA256": "c604d124ed8d9fa058a919441b2f65bc50d421c5cd95df33b1fcc30cd60f5df9",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0006654932573746954,
+          "maxJointAngleDegrees": 4.413864159250241e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utStonecutter/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "6a0b28c1447f0725f7e2ab209754b129ddc24e555dd0cb9a38524c4c9fa95cf2",
+          "exportedSHA256": "6e8b0059ebdcf281edc2d55039cfaab2be84d19f2c71fc7cd257ebf57ce5f297",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.000646623928016587,
+          "maxJointAngleDegrees": 8.578037050203873e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-511a3e6bdd5d6ff3df",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utKnight/posture/grip-posture-actions/idle.ani",
+          "sourceSHA256": "b52002653560c6798743d8b025db597f403785fe5f3da9601f43ab88ecaece65",
+          "exportedSHA256": "50213a583de4de60de8a06d949ac1059108f1648afe4bfb50cfe2a5f92e0de3c",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.000717948258853167,
+          "maxJointAngleDegrees": 9.146560213594121e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utKnight/posture/grip-posture-actions/walk.ani",
+          "sourceSHA256": "cbcadc7da2c123f0cd5442ebbd75d753eb2c700d62a497de734e2181b22bdfda",
+          "exportedSHA256": "5c20cdab3f0b0f9fb048a1fda7e8cbd2ea33fc7807652e3ddf6b4de363399e4e",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0008619326059350478,
+          "maxJointAngleDegrees": 0.0006976150663683433,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-52da44b26096d39b76",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utFarmer/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "23049bb1597c6b7238add525a387a8ef19d980db6a6ef4e3bb2737b36afcfdb4",
+          "exportedSHA256": "f1ea014317fe8548a48491166fe2df7adbc80947db53bd12d1774cf10ea52a1d",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0007507759937892842,
+          "maxJointAngleDegrees": 4.465758079794288e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utFarmer/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "b601172595c75d69f7568cd8a4a8bb1580e9e37d71449149fe642c1911b3f37d",
+          "exportedSHA256": "0a7347fd66dfe825555298f837aae13426e7120fe4e9e63f17ff6722a796103d",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0007290951792124876,
+          "maxJointAngleDegrees": 0.00010751339295903011,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-67c5a50465b9de3f48",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utWarrior/posture/grip-posture-actions/idle.ani",
+          "sourceSHA256": "4b108fa1e2b36fa924aa3b9d3a23b6366ca6e50ca3d8cb027ffcb9a06f10bffc",
+          "exportedSHA256": "101bc56af699c8ffadc914c346cec7c25104d2d5bf2a6725f15e490fc3dad2f9",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0008872600692237044,
+          "maxJointAngleDegrees": 8.129013121758773e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utWarrior/posture/grip-posture-actions/walk.ani",
+          "sourceSHA256": "de8d0a700b28caf1b08e77e45353dbb2e43b29bbafa07cb3d52cb3b6637ed9ad",
+          "exportedSHA256": "de88e68c1b1979fd21cbdb881bfacd805ddcfdd54b4bbee8d661b5a043b414c2",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0006419303287368116,
+          "maxJointAngleDegrees": 0.00046888113611836933,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-7b61dcc7a295e7bc19",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utAxeFighter/posture/grip-posture-actions/idle.ani",
+          "sourceSHA256": "7740e7027fff0c4cfb6069fb60b7de9465cf6c3328e65d24418673805f845478",
+          "exportedSHA256": "b33af2be379ed81ff19d988c791d0399a544369e187357a99cc17e63244df401",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0009355595412993698,
+          "maxJointAngleDegrees": 5.7354181323695405e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utAxeFighter/posture/grip-posture-actions/walk.ani",
+          "sourceSHA256": "35f9f07fa413211ba821dd7f2aba64be28d6d0baf59574906d6cce88060e2926",
+          "exportedSHA256": "93c6f2f688db1c789add4df484e772d86503c7dddb5c182b09aa7d3088f0007d",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0010226477075473757,
+          "maxJointAngleDegrees": 8.845218627317608e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-8d5569f57eba900f6a",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utSmith/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "9cc617f0ed28f5c8b06802a0cc4059499f9e2f294fd1febe9caad26478434514",
+          "exportedSHA256": "135e142989d045f3cb9e904f62572d53280f78c721d5e3a05592104115291205",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0007894455223559782,
+          "maxJointAngleDegrees": 5.469294890575182e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utSmith/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "fce1ece0916305699d22254e0d718931ab9d3133001f817c1c279a4e221f8326",
+          "exportedSHA256": "930e50a83f77b5047d6f98745d4ada42534019dbb016d9ed8402d186c53d3ec0",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.000705600676193814,
+          "maxJointAngleDegrees": 7.486482726319204e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-8f6d543d6bd8c5fa06",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utSwordFighter/posture/grip-posture-actions/idle.ani",
+          "sourceSHA256": "b9255783641a7aa33d302507a0f5d0ddff9e0235b68a1e910722b4f214d9fb58",
+          "exportedSHA256": "f614ce9e4f5c6fe881fe7d6c91e54d2d4c9234d3dd4d71d242ae2394cbc9c0de",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0005674035732264442,
+          "maxJointAngleDegrees": 6.888733839474887e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utSwordFighter/posture/grip-posture-actions/walk.ani",
+          "sourceSHA256": "36610e87df8e83cad2690650e01254d5afec44758732addaa788ca03d4d5ea88",
+          "exportedSHA256": "59647df05831fd6c49901b6ccea7cca4de32818f030c3318c9a0f1e29f5ceb8b",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0009927917910159342,
+          "maxJointAngleDegrees": 0.0006978569751553132,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-90ab3a37612eb16300",
+      "animations": [
+        {
+          "source": "occupation-characters-v1/utTanner/relaxed-actions/idle.ani",
+          "sourceSHA256": "bb173cb6146db64261f3ed7c068c1609cb0caaa16d91323c663a7001da36c21f",
+          "exportedSHA256": "223becca437832043ce6051f1bf9cce8a7fd6dfe9cebb74e59e13e894888bb74",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0009422896782475016,
+          "maxJointAngleDegrees": 4.491504015887896e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "occupation-characters-v1/utTanner/relaxed-actions/walk.ani",
+          "sourceSHA256": "b4c28b69832655ee83503d0bda9c5549cdfed94797acc925ff37e174a88f0c7f",
+          "exportedSHA256": "38fb674b052d1713fe8dbfb41633b295b236976be5c5769781b031ff9e0d96fb",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0007482122058224595,
+          "maxJointAngleDegrees": 7.716365360311695e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-935bcbdc646ef6f73d",
+      "animations": [
+        {
+          "source": "occupation-characters-v1/utVintner/relaxed-actions/idle.ani",
+          "sourceSHA256": "a55b1a3d6d1eec7cb2c096d5fab43b3e2b71ac1169a726ad63cd0ac38b87c1d6",
+          "exportedSHA256": "2c699aaa2cfd1a7d4f05d725a3c9c46790275e282b8a500aed33b08eda9ef75e",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0010208325056727879,
+          "maxJointAngleDegrees": 5.4732180139749455e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "occupation-characters-v1/utVintner/relaxed-actions/walk.ani",
+          "sourceSHA256": "4b1e0a7e9912b7891db50c8555ba6281b61ecc4444f39921b2941aa3f36f1e77",
+          "exportedSHA256": "e0debe8e8c5d141142a09c1da0c95d90aa0553e2d11bfcd37f7b7f7bb65eea9f",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0009756935218199504,
+          "maxJointAngleDegrees": 0.0011064511808242517,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-9465f5ca9c7a8fb735",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utForester/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "aedf44983f0eae7ce87c88480ef22094a2458020f75fe5dc6713a7795405e103",
+          "exportedSHA256": "d24d8ec6ec22409c24c2c68bb04c4985c33aa38319367fba89aaa50f5dc4b845",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.000933571803195701,
+          "maxJointAngleDegrees": 5.541274541641021e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utForester/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "bd8d677c545a46d59edd0671eee46dcd51d21416fe6eb1e870b64797dde854f1",
+          "exportedSHA256": "ac7287c07722b9d8a145db608a631b962ee5aa376ecc4270c96572b2ce13bfc0",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0008899357693036925,
+          "maxJointAngleDegrees": 0.001095038009656373,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-96066db506ccd43e17",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utRecruit/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "f31e7c511ac1c4a2eca8077947d39428015296c7601493fc57720ac3b93865e8",
+          "exportedSHA256": "8d9fa201aede5ad3f0357a250122c3d7a58cf8a07bd217dfb83be1adf23920fa",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.000701593293399744,
+          "maxJointAngleDegrees": 4.915692327253563e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utRecruit/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "3701bd225f7307ad70da3c869f944e0ff41c4fbd848a9b8c8b228ce7ff76087c",
+          "exportedSHA256": "81c213a4e8b94e0a8cc872e58321e71c22a3a6b8e562f74531df3a7d0d6b09bb",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0006129867355442307,
+          "maxJointAngleDegrees": 0.00015184914704315504,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-a40c5e53a250f3e1ae",
+      "animations": [
+        {
+          "source": "occupation-characters-v1/utBrineDrawer/relaxed-actions/idle.ani",
+          "sourceSHA256": "67d87debc7d58ad00331b2d7cc54994c32b73c18905f8e08659d324d7ca4fd8c",
+          "exportedSHA256": "f8b2861c3503fd7e6c516cbf74b12a8252e466a01f741b9e77c18a6e0fe2e18b",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0009097478310872914,
+          "maxJointAngleDegrees": 5.357240565041252e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "occupation-characters-v1/utBrineDrawer/relaxed-actions/walk.ani",
+          "sourceSHA256": "5d6c539cddc9f15b791e54e34eb9cde56a66295a5f5ca9c0a41d8575e858a9c8",
+          "exportedSHA256": "ca4c8f446483cac0267c097df734b85217bca7a8d482a05abe2c24b99838df87",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0007862027560955228,
+          "maxJointAngleDegrees": 6.400268243042081e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-af8ea7a28cd2ccfd80",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utBowman/posture/grip-posture-actions/idle.ani",
+          "sourceSHA256": "2a8c34151816fe2d9d71f3c33ff3938c7a16087cafe6552ca400bc75f6098117",
+          "exportedSHA256": "806206bb11cea446246a8e21b1e35f475111bd09b5b0dd5fe1722efda8eadfd9",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0006161087097632914,
+          "maxJointAngleDegrees": 6.501016424811002e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utBowman/posture/grip-posture-actions/walk.ani",
+          "sourceSHA256": "629f7668bc72400065c1f9cdc36f71dbb065b7ffdd31ca346a633e7df0220a92",
+          "exportedSHA256": "28f226e73e8b130a8916cbfed88af35bc647d56a91c03cf2bebcbee66cbbbdb3",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0007777408503065801,
+          "maxJointAngleDegrees": 0.00016899607614700844,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-b1e64bd1c306a0fe73",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utCrossbowman/posture/grip-posture-actions/idle.ani",
+          "sourceSHA256": "bce7c95c0cd3dc2166a6e1f78e6629bd8d31d8652f3f0e8ccaf3b3a040b17df1",
+          "exportedSHA256": "05e6010e84377dc79b9a91c182b91f5dfff999fa5a314d80cfe257c70851ba74",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0007777378450811377,
+          "maxJointAngleDegrees": 7.647024084993992e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utCrossbowman/posture/grip-posture-actions/walk.ani",
+          "sourceSHA256": "738c1369177485ced9ea7a05e864d0fa7ea8af457ee0068f796babcbb779f823",
+          "exportedSHA256": "84bfdbecfd4424cf55b669686071ed5b35aeaccecd687739b2ee16cf5b10deb7",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0009403240333217336,
+          "maxJointAngleDegrees": 8.630740044210444e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-b8def215809928680b",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utRogue/posture/grip-posture-actions/idle.ani",
+          "sourceSHA256": "aaf5e7953d7526ce2f1e63d12bc565b59b8544cf68f3116ad0f72e7aeeb7b6d1",
+          "exportedSHA256": "bd6577fce5bf3beec88368db80afd30e479023d4072d4041a4fef0ea570a4b60",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0006786279472520705,
+          "maxJointAngleDegrees": 9.013637195294906e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utRogue/posture/grip-posture-actions/walk.ani",
+          "sourceSHA256": "c4f3252c7763ce2bbfa39f34ef867cdebdd093bd7709462ae21578e71c070685",
+          "exportedSHA256": "65d388b78f03bde4df0e431d28585de7585682ae26a929325db2c8ebb331dbc1",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0007915799776059922,
+          "maxJointAngleDegrees": 8.328880052563156e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-c9cc21f251418422ec",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utSaltWorker/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "696b82a9b70e3787392a40708386a5b066024bd1a6e1d4ba7da3f22c3af8f323",
+          "exportedSHA256": "3ef9dd24285d5f7439872333aa2d4eb5b2bff7b7320aae08a32dd3f34efba4ed",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.001068676510279464,
+          "maxJointAngleDegrees": 4.88648367185263e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utSaltWorker/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "4fadc4a0494e35662d87df414bff1891e261643eeb5330a8bcb7caeaae8b1225",
+          "exportedSHA256": "0192b8b9067f269216a368d76617aa941b5725b5df6a73bf131728ebc70b1bea",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.000972463510769158,
+          "maxJointAngleDegrees": 5.600878916660017e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-d67fcbb976ff3b6345",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utButcher/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "a318e93384d178212ed5dbe38e819776c6e536174e4f91049c78a7da567e37ff",
+          "exportedSHA256": "50842c06767c98dda54a80376f8e34693a13e66fe5ab7dd6537fbf785157cf0e",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0009896038506874147,
+          "maxJointAngleDegrees": 4.4367565809720566e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utButcher/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "7b6290a359d4d303947b0a87a14c9d529378aac8db1ac7e9c3091dffd713b622",
+          "exportedSHA256": "ee5b9a163f45802389264ee14bdb494e9017201ccef0c244c888c63af95625ba",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0008695926286984171,
+          "maxJointAngleDegrees": 3.789900094448231e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-d6da4c0a4817394aa5",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utVagabond/posture/grip-posture-actions/idle.ani",
+          "sourceSHA256": "0004c91b3eaf2746c28b02d9bc56de7172f674eb914f68987f4bdc1d5af890e8",
+          "exportedSHA256": "a4d9fea27c5bc51cc6a4b64302864676dc7b78537b5203716a3d90e30e1b9fb1",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0007045520407055704,
+          "maxJointAngleDegrees": 0.0004009031932922835,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utVagabond/posture/grip-posture-actions/walk.ani",
+          "sourceSHA256": "5d53f34c9565eedd2ceb7854e35df7f75b1d4aa64a8efef2a9be5227af90db8d",
+          "exportedSHA256": "dd0c46b93138a7446a49e730dfc313f50207e436dbf037fa571a323c2fc96c69",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.002031261505073824,
+          "maxJointAngleDegrees": 0.0008751562674130975,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-d7e81fc6dedb945be3",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utMetallurgist/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "e627d0d18d5e2826e0926048142ffbc12f8b19e53406445b01337b7f1d985d12",
+          "exportedSHA256": "0279531c990096aa44cd37e9e107de573c196766c1f9948a7e72c5fafff7666f",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0008006787620287605,
+          "maxJointAngleDegrees": 6.780375004806291e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utMetallurgist/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "82afaa45e883848bb7aa834adda7463c980584a6e36edb469d2d22ed48a378e9",
+          "exportedSHA256": "18dcd93b1890e383087a7df1ebf15ffbb7a9e9ffa2583fd135018a20a9850c8f",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0007350352093287024,
+          "maxJointAngleDegrees": 7.73756517786556e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-dd0f1819f2850757d1",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utLanceCarrier/posture/grip-posture-actions/idle.ani",
+          "sourceSHA256": "043b3a5e0a19d4053c6b8ae98c5c84aff69ef32e82bbe4c006caffdc01a1182e",
+          "exportedSHA256": "365b92ed057850f544d568d68249f13f7b07cbb59c7c78316b66f6fa334af80e",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0009246421686163681,
+          "maxJointAngleDegrees": 7.703303174893938e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utLanceCarrier/posture/grip-posture-actions/walk.ani",
+          "sourceSHA256": "991a03dbddd03550e8fad1924be05382232536985c88a7a8caf856905c75e7bd",
+          "exportedSHA256": "6210b7dda0cd8467c0d3143e848c8566137f2ac027ee08edc1b84817746e2c07",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0007558529415483556,
+          "maxJointAngleDegrees": 0.0002713733228973112,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-e2135b05c381de5518",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utPikeman/posture/grip-posture-actions/idle.ani",
+          "sourceSHA256": "f84912c4416a9d65f37caa155f0a080b93a4ea0e6bea84bceba5be05dc4fcbbf",
+          "exportedSHA256": "03c19a87379686df3f4e8e641fd6dfd7ae4e7d45dfbc57419875c3468b774124",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0007450505333858129,
+          "maxJointAngleDegrees": 7.256971314231272e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utPikeman/posture/grip-posture-actions/walk.ani",
+          "sourceSHA256": "a843990b377073ed00fc4ef18ebb472c3df27befbf0272700fe8f8679cc20797",
+          "exportedSHA256": "fe21f807d36bafa9dcac0b14e6997d695b3daab07d8d6f72257953ef032291aa",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0008025389456389977,
+          "maxJointAngleDegrees": 0.00034030246565849116,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-e2dd1f8fca16634d77",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utBuilder/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "636519a7c1898d1031bd1de20731ffdba1ce4bdb73c55819d6bc8822295f0682",
+          "exportedSHA256": "405a5b07b4a580182b9f6242651e9a8529b2ba55d11fa77107a8598f0ed3360f",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0006998099896464666,
+          "maxJointAngleDegrees": 4.089713308387513e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utBuilder/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "720903282fd42f54e693e376522e1c11705a52c5097c4a5899d43d68641e42fd",
+          "exportedSHA256": "98d616d52f495b345a4f2dc6574f6cf9d00a30cf8d80c90d908485593beffca2",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0008835839088452304,
+          "maxJointAngleDegrees": 7.677108347015126e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-e5ec5eecb64fd70190",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utMiner/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "2cae751e6c6e2c51ba9e68d7b78e2699efe340890084d32a1a6b5c6636f791de",
+          "exportedSHA256": "64690d71e6805b5a3ef14e3909aa785d9dfd423eab770178416a9b2c16ba2129",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0008057040498827072,
+          "maxJointAngleDegrees": 5.444756867963478e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utMiner/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "33e9a65c6d373e86cdbc738ef08fba94f1e571879a0e9e9969719977d08d5d6d",
+          "exportedSHA256": "5de904c17b990268e89fdeddc6a66ce4b8ac427a51d68a30945bb569b7dd75d5",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0029748240413063885,
+          "maxJointAngleDegrees": 0.0011691714404371571,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-e737332f2073550aba",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utScout/posture/grip-posture-actions/idle.ani",
+          "sourceSHA256": "f17ef3dcb8001a127d4d8586f42fa23a19458aec1d1584d827c228d6e247c875",
+          "exportedSHA256": "15b215554ab5cc0463416877d1b52324bf07424b8e99e6f36b13a19c2b38e0e1",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0007126744045550856,
+          "maxJointAngleDegrees": 7.531119681571126e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utScout/posture/grip-posture-actions/walk.ani",
+          "sourceSHA256": "2c90d5bc065d4c3ec726894504feaa2e5cbbca860649e6bdf24eba9815a4cb53",
+          "exportedSHA256": "adfc940c54c3d5f465eb5b2fea3c71ca56c84a943d169b149d3c7952366e4626",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.000995246896432604,
+          "maxJointAngleDegrees": 0.0014306218120717946,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-e89a5ca896c710b15a",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utForester/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "aedf44983f0eae7ce87c88480ef22094a2458020f75fe5dc6713a7795405e103",
+          "exportedSHA256": "d24d8ec6ec22409c24c2c68bb04c4985c33aa38319367fba89aaa50f5dc4b845",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.000933571803195701,
+          "maxJointAngleDegrees": 5.541274541641021e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utForester/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "bd8d677c545a46d59edd0671eee46dcd51d21416fe6eb1e870b64797dde854f1",
+          "exportedSHA256": "ac7287c07722b9d8a145db608a631b962ee5aa376ecc4270c96572b2ce13bfc0",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0008899357693036925,
+          "maxJointAngleDegrees": 0.001095038009656373,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-f461423e3ed3064e87",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utFisher/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "7a08f0add7de1a46055d16cb0016b033370bc8a1ee94732003d72da2712ac66e",
+          "exportedSHA256": "848a7623b7ad7db28e93c1b347f91e4bbfc7357c06e239f25ffebc580cdad0fd",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0009112643390231542,
+          "maxJointAngleDegrees": 5.193329859542037e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utFisher/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "0399a9b82683f8f3d069969d36d675a4cb3d2e0dd8e85ab0be6f27342e9b0501",
+          "exportedSHA256": "dde9a1607d86878c1155ef2315446520965fc17da11007b2b6b399c0f0828251",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.001132823220220843,
+          "maxJointAngleDegrees": 0.00046646773918472345,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-f52ca2a471864b009a",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utMoneyChanger/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "dfdc266a5223b4f2d0bd462d657a7b6e5f8bc74e4820aefcf3a2a5248a22f99b",
+          "exportedSHA256": "7b1c2b0c8d1670aa008405cf97af8d077a66502c27729bac3c9d2a7f935875b9",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0014003403591562919,
+          "maxJointAngleDegrees": 5.477394529279087e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utMoneyChanger/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "8324a7c78ed5146bd0ea90a57f0875030cc6a308ea203441676995b3b417645c",
+          "exportedSHA256": "f07809855ff17f89be7e53c72ab053326d16323886b1dad24d6231dd7306b7fa",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.0009814514893641216,
+          "maxJointAngleDegrees": 0.00043810549552403445,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-f6ae5c3777461de0f0",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utBarbarian/posture/grip-posture-actions/idle.ani",
+          "sourceSHA256": "946068d97b9e649b77690d709829d9c604ced988f9f1ebfd569007c92289f523",
+          "exportedSHA256": "59637720c4325294a23751d9a9ba93b029d7c38080ef599715f93f7bc07d8a84",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0006189459380936965,
+          "maxJointAngleDegrees": 6.349196652496784e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utBarbarian/posture/grip-posture-actions/walk.ani",
+          "sourceSHA256": "66f7b65c8d0aea9b7476881e36559073d1a35b234fae4e090ddca3e08cadacf2",
+          "exportedSHA256": "8e937db31be265200f0f838e73049c0cf9530829390b905a3970ea72da2bd38a",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.000888653032676444,
+          "maxJointAngleDegrees": 0.00032378406814821014,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-f80541ea398dffe5e6",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/utAnimalBreeder/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "c26a0dbe206a375fcb803d40e8a57c6b1c8b3ca70091d0e3d737fa204be9b7fb",
+          "exportedSHA256": "ede1f7caa08206f6714d85b4c54e07602ac2540233056173e6e43ce10ebe0689",
+          "samples": 49,
+          "bones": 55,
+          "maxJointPositionMM": 0.0007733268211978875,
+          "maxJointAngleDegrees": 4.937181120901692e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/utAnimalBreeder/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "d6522f2181785936ad71ee4cee0cfcff3d9cbe7d644e5e8a58f6352ffa8d1976",
+          "exportedSHA256": "beb9003fbddc1ca81360b8481cd4f7066734acd5a2d33aaac66de5bf30f1e39e",
+          "samples": 25,
+          "bones": 55,
+          "maxJointPositionMM": 0.000617012027982749,
+          "maxJointAngleDegrees": 0.00010913562930192842,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    },
+    {
+      "schema": "derived-editable-native-reference-1",
+      "id": "model-fabe5444179bec8caf",
+      "animations": [
+        {
+          "source": "tripo-cast-v1/sawmill/posture/relaxed-actions/idle.ani",
+          "sourceSHA256": "f38e0f0d00c08d04a364096c7acd3b8b80582a8bfcd6ba00a89bd4e3f88d9c3e",
+          "exportedSHA256": "4268ab83986e533018acaa1ff19670be37fd6c1da4baf9a3d37690c45a227e2a",
+          "samples": 49,
+          "bones": 53,
+          "maxJointPositionMM": 0.0008738093065078524,
+          "maxJointAngleDegrees": 5.805379438749174e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        },
+        {
+          "source": "tripo-cast-v1/sawmill/posture/relaxed-actions/walk.ani",
+          "sourceSHA256": "616e891f444558e5cfeae2317e2e759eae4f68691f7073916aae72806b7a533f",
+          "exportedSHA256": "43dd0d8e757aa98b2cd9db091a1cd85cf0a52df7277866bc354501b4e6e07974",
+          "samples": 25,
+          "bones": 53,
+          "maxJointPositionMM": 0.0008079006964791067,
+          "maxJointAngleDegrees": 4.2281296620937594e-05,
+          "nativeTrackChannelsAndKeyTimesPreserved": true,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "runtimeChanged": false
+    }
+  ]
+}

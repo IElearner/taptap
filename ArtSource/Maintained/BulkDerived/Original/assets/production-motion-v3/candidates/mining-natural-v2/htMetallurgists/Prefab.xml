@@ -1,0 +1,211 @@
+<?xml version='1.0' encoding='utf-8'?>
+<node id="1">
+  <attribute name="Name" value="Asset" />
+  <node id="3">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="Structure" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="0.86 0 0.9700001" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="4">
+      <attribute name="Model" value="Model;interiors-v1/buildings/htMetallurgists/Meshes/Structure.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml;scheme1-v4/shared/Materials/Mineral.xml;scheme1-v4/shared/Materials/Earthenware.xml;scheme1-v4/shared/Materials/Ironwork.xml;scheme1-v4/shared/Materials/AgedCopper.xml;scheme1-v4/shared/Materials/Patinated.xml;scheme1-v4/shared/Materials/Dressed.xml;scheme1-v4/shared/Materials/ForgedMetal.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="4">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="Stair" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="0.86 0 0.9700001" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="5">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htMetallurgists/Meshes/Stair.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="5">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="UpperLanding" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="0.86 0 0.9700001" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="6">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htMetallurgists/Meshes/UpperLanding.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="6">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="UpperGallery" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="0.86 0 0.9700001" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="7">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htMetallurgists/Meshes/UpperGallery.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="7">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="RoofAssayFront" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="0.86 0 0.9700001" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="8">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htMetallurgists/Meshes/RoofAssayFront.mdl" />
+      <attribute name="Material" value="Material;scheme1-v5/shared/Materials/scheme1-v4-SplitSlate.xml;scheme1-v4/shared/Materials/HewnTimber.xml;scheme1-v4/shared/Materials/TimberAndStone.xml;scheme1-v4/shared/Materials/Cloth.xml;scheme1-v4/shared/Materials/ForgedMetal.xml;scheme1-v4/shared/Materials/Brass.xml;scheme1-v4/shared/Materials/LeadedGlass.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="8">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="RoofEast" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="0.86 0 0.9700001" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="9">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htMetallurgists/Meshes/RoofEast.mdl" />
+      <attribute name="Material" value="Material;scheme1-v5/shared/Materials/scheme1-v4-SplitSlate.xml;scheme1-v4/shared/Materials/HewnTimber.xml;scheme1-v4/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="9">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="RoofSecureArch" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="0.86 0 0.9700001" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="10">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htMetallurgists/Meshes/RoofSecureArch.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml;scheme1-v4/shared/Materials/Mineral.xml;scheme1-v4/shared/Materials/Dressed.xml;scheme1-v4/shared/Materials/ForgedMetal.xml;scheme1-v4/shared/Materials/Brass.xml;scheme1-v4/shared/Materials/Ironwork.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="10">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="RoofOreBins" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="0.86 0 0.9700001" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="11">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htMetallurgists/Meshes/RoofOreBins.mdl" />
+      <attribute name="Material" value="Material;scheme1-v5/shared/Materials/scheme1-v4-SplitSlate.xml;scheme1-v4/shared/Materials/HewnTimber.xml;scheme1-v4/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="11">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="Embers" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="-1.01 0.63 -1.16" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="12">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htMetallurgists/Meshes/Embers.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/TimberAndStone.xml;scheme1-v4/shared/Materials/AmberGlazing.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="12">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="RoofCopperApron" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="0.86 0 0.9700001" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="13">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htMetallurgists/Meshes/RoofCopperApron.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/AgedCopper.xml;scheme1-v4/shared/Materials/Patinated.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="13">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="Lever" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="-1.76 0.73 -0.1300001" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="14">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htMetallurgists/Meshes/Lever.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/ForgedMetal.xml;scheme1-v4/shared/Materials/TimberAndStone.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="14">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="UpperLanternFittings" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="0.86 0 0.9700001" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="15">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htMetallurgists/Meshes/UpperLanternFittings.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/ForgedMetal.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="15">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="UpperLanternGlass" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="0.86 0 0.9700001" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="16">
+      <attribute name="Model" value="Model;scheme1-v5/buildings/htMetallurgists/Meshes/UpperLanternGlass.mdl" />
+      <attribute name="Material" value="Material;scheme1-v4/shared/Materials/AmberGlazing.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="26">
+    <attribute name="Name" value="InteriorsV1" />
+    <attribute name="Position" value="0 0 0" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="1 1 1" />
+    <component type="StaticModel" id="27">
+      <attribute name="Model" value="Model;interiors-v1/buildings/htMetallurgists/Meshes/InteriorsV1.mdl" />
+      <attribute name="Material" value="Material;scheme1-v3/shared/Materials/TimberAndStone.xml;scheme1-v3/shared/Materials/ForgedMetal.xml;scheme1-v3/shared/Materials/AmberGlazing.xml" />
+      <attribute name="Cast Shadows" value="true" />
+    </component>
+  </node>
+  <node id="28">
+    <attribute name="Is Enabled" value="true" />
+    <attribute name="Name" value="GoldPour" />
+    <attribute name="Tags" />
+    <attribute name="Position" value="0 0 0" />
+    <attribute name="Rotation" value="1 0 0 0" />
+    <attribute name="Scale" value="0 0 0" />
+    <attribute name="Variables" />
+    <component type="StaticModel" id="29">
+      <attribute name="Model" value="Model;production-motion-v3/candidates/mining-natural-v2/htMetallurgists/GoldPour.mdl" />
+      <attribute name="Material" value="Material;production-motion-v3/candidates/mining-natural-v2/htMetallurgists/GoldPour.xml" />
+      <attribute name="Cast Shadows" value="false" />
+    </component>
+  </node>
+</node>
