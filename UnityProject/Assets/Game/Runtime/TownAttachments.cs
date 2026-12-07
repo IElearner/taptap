@@ -14,6 +14,7 @@ namespace MerchantKnights.Runtime
         private readonly Dictionary<string,Transform> sockets=new Dictionary<string,Transform>();
         private readonly Dictionary<string,Item> items=new Dictionary<string,Item>();
         public int Count=>items.Count;
+        public Transform Node(string key)=>items.TryGetValue(key,out var item)&&item.Node?item.Node.transform:null;
         public void Bind(UrhoImportedModel source){sockets.Clear();foreach(var bone in source.Bones)sockets.Add(bone.name,bone);}
         private static Quaternion Q(LuaTable value)=>new Quaternion(TownValues.Number(value[1L]),TownValues.Number(value[2L]),TownValues.Number(value[3L]),TownValues.Number(value[4L]));
         public void Apply(LuaTable records,TownAssetCatalog catalog,TownAssetStore store)

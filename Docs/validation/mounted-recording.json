@@ -1,0 +1,58 @@
+{
+  "status": "source-code-and-isolated-Lua-verified; Unity and live cavalry visual pending",
+  "sourceModules": [
+    "scheme1.SkinnedActors.Mounted/Create/Update",
+    "scheme1.Scene.renderActors livestock block",
+    "scheme1.MountMotion",
+    "scheme1.LeadingMotion",
+    "scheme1.AnimalModels"
+  ],
+  "recorder": "Tools/mounted_recording.lua",
+  "api": {
+    "Configure": "shared SDK; resets view-only nodes",
+    "BeginFrame": "before actors",
+    "AttachPose": "before animation/attachments: exact source cargo wtPig/wtHorse -> leading",
+    "UpdateActor": "id, original definition, pose, actual close readiness, inView; returns original riderRootOffsetNative",
+    "Frame": "mounts/followers id -> nodeKey, graph, riderRootOffsetNative/kind; row.animations file/time/layer/loop/fade; animated=true empty list means bind pose"
+  },
+  "runtime": "TownMountedView.Apply(frame, actual common actor-root resolver); horse sibling of rider; riderRootOffsetNative must be applied to person+weapon sockets only",
+  "verified": {
+    "Lua": "Tools/check_mounted_recording.lua passes 3 source rider roles + 2 led animals; original distance clock, stop/patrol, teleport guard, trail .95, near/far/hide/remove",
+    "math": "Tools/check_mounted_math.lua; source Urho Quaternion::FromRotationTo, preserve Euler and WXYZ",
+    "assets": "Tools/prepare_mounted_assets.py verifies active original gait SHA256/duration; default no Assets mutation",
+    "regression": "Tools/check_room_recording.lua 118 rooms/37 fixtures/84 seats/10 pigs/1235 draws and original world unchanged",
+    "mathNative": "Tools/check_mounted_math_native.py: 260 vector pairs vs compiled original Urho float equations, maximum component error 0",
+    "water": "Tools/check_source_water_level.lua: actual HeightView-created terrain waterY, cross-world guard and authority unchanged"
+  },
+  "pending": [
+    "Unity isolated test execution",
+    "Actual cavalry gameplay capture (300 review has zero cavalry)",
+    "Actual livestock cargo live capture",
+    "Rider feet/stirrups/grip/weapon contact in frame",
+    "Bow-string and fishing-line post-skeleton visible update"
+  ],
+  "mathReference": "https://github.com/urho3d/Urho3D/blob/master/Source/Urho3D/Math/Quaternion.cpp#L45",
+  "actorLines": {
+    "recorder": "Tools/actor_line_recording.lua",
+    "originalCalls": [
+      "Verbatim original SkinnedActors.Update bow setup",
+      "SkinnedActors.Attach",
+      "FishingLine.Update/Hide"
+    ],
+    "input": "Frame(animationActors, {string id:{attachments:{key:{prop,position,rotationXYZW,scale (world),enabled}},ToolSocketR:{position,rotationXYZW}}}, actual G.WaterY(world))",
+    "output": "{extras:{id:{nodeKey,graph}},attachments:{id:{attachmentKey:{nodeKey,graph}}}}; cleanup includes restored original fishing rod graph",
+    "runtime": "TownActorLines.Capture after rig.Apply; single VM call; TownActorLines.Apply before same ProductionObjects.EndFrame; same attachment:id:key binding avoids duplicate render ownership",
+    "staging": "prepare_mounted_assets.py --stage copies LegacyActorLines.lua.txt + LegacyMounted.lua.txt",
+    "pending": "Unity post-bone scene integration and live archery/fishing visible capture",
+    "verified": "Tools/check_actor_line_recording.lua passed actual original bow body/draw/relax and fishing eye/source cell/water/float/hide/model restore with restored original engine Box metadata",
+    "engineBuiltin": "Original MIT Models/Box.mdl from official local UrhoX Data.pak matches pinned Urho3D1.7.1/1.7 bytes; archived at ArtSource/EngineBuiltins; legacy UMDL descriptor-only UMD2 adapter by delivery, no replacement mesh"
+  },
+  "runtimeFiles": [
+    "TownMountedView.cs",
+    "TownMountedCatalog.cs",
+    "TownActorLines.cs",
+    "Editor/PrepareMountedCatalog.cs",
+    "Tests/Editor/MountedRecordingTests.cs",
+    "Tests/Editor/ActorLineRecordingTests.cs"
+  ]
+}

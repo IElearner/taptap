@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "scope": "isolated original final-frame contacts; not live Unity visual acceptance",
+  "command": "../Toolchain/bin/lua Tools/check_source_effect_recording.lua",
+  "testSHA256": "569f6c1c79fd98a1edb7303bec99483e108130f7781a5fd061ccf1cc86829d8e",
+  "stdout": "Original source effects PASS: source paid spark contact/emission/expiry/pause, 18-drop nursery nozzle/soil guard, scatter-seed release, linen pierced-hole interval; authority exact; isolated final frames, live visual pending\n",
+  "stderr": ""
+}

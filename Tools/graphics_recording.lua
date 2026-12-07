@@ -167,6 +167,13 @@ function G.Terrain(world)
  require('scheme1.KamStoneRoad').Update(environment.roads,world,environment.clip,changed)
  return G.Export()
 end
+-- This is the actual HeightView.Create environment used by terrain/water export.
+-- The foliage-only Environment scope deliberately omits HeightView, so it must
+-- never supply the fishing-line surface level.
+function G.WaterY(world)
+ assert(environment and (not world or environment.world==world),'Render source terrain before reading its water level')
+ return assert(environment.waterY,'Original HeightView has no water level')
+end
 local function text(value)return string.pack('<I4',#value)..value end
 function G.Export()
  local chunks={}
@@ -208,7 +215,7 @@ local function scopedEnvironment(fn)
  H.Create,H.Update,H.Fog,R.Create,R.Update=table.unpack(old)
  if not ok then error(value)end;return value
 end
-function G.Instances(world)
+function G.Instances(world,selection)
  local view=foliage and foliage.source==world and foliage.view or setmetatable({},{__index=world})
  -- This read-only rendering projection omits geological resources; no authority data is edited.
  view.resources={};for id,r in pairs(world.resources)do if r.kind=='tree'then view.resources[id]=r end end
@@ -217,13 +224,24 @@ function G.Instances(world)
   local state=scopedEnvironment(function()return require('scheme1.Environment').Create(scene,view,true,true)end)
   foliage={source=world,view=view,scene=scene,state=state}
  else scopedEnvironment(function()require('scheme1.Environment').Update(foliage.state)end)end
+ if selection then require('scheme1.Environment').SetDetail(foliage.state,selection.environmentDistant==true)end
  local rows={}
  for _,entry in pairs(foliage.state.groups)do
   local group=entry.drawable
+  if group.enabled~=false then
   for node in pairs(group.instances)do if not node.removed and node.enabled~=false and math.max(node.scale.x,node.scale.y,node.scale.z)>0 then
    local p,q,s=node.position,node.rotation,node.scale
    rows[node.id]={kind=entry.kind,model=group.model.path,position={p.x,p.y,p.z},rotation={q.x,q.y,q.z,q.w},scale={s.x,s.y,s.z},castShadows=group.castShadows==true}
   end end
+ end end
+ for kind,group in pairs(foliage.state.farGroups)do
+  if group.enabled~=false then
+   for node in pairs(group.instances)do if not node.removed and node.enabled~=false and math.max(node.scale.x,node.scale.y,node.scale.z)>0 then
+    local p,q,s=node.position,node.rotation,node.scale
+    -- Each original near/far group shares exactly the same instance nodes.
+    rows[node.id]={kind='@far:'..kind,model=group.model.path,position={p.x,p.y,p.z},rotation={q.x,q.y,q.z,q.w},scale={s.x,s.y,s.z},castShadows=group.castShadows==true}
+   end end
+  end
  end
  return require('platform.Codec').Encode({instances=rows},1)
 end
@@ -287,7 +305,17 @@ function G.InteractionGeometry(root)
   for _,child in ipairs(node.children)do visit(child,px,py,pz,sx,sy,sz,removed)end
  end
  root=root or interaction
- if root then visit(root,0,0,0,1,1,1,false)end
+ if root then
+  visit(root,0,0,0,1,1,1,false)
+  -- Removed drawables have now published their disabled delta. Retaining every
+  -- historical preview/groundwork mesh would make future exports grow forever.
+  local function prune(node)
+   for i=#node.children,1,-1 do local child=node.children[i]
+    if child.removed then table.remove(node.children,i)else prune(child)end
+   end
+  end
+  prune(root)
+ end
  return 'MKG2'..string.pack('<I4',#chunks)..table.concat(chunks)
 end
 -- Execute the adopted ConstructionView presentation. Engine prefab/range calls

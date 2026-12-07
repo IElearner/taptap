@@ -29,7 +29,7 @@ def main():
             failures.append(dict(file=name,type='content-mismatch'))
     print(json.dumps(dict(schema='merchant-knights-art-archive-verification-1',files=len(data['files']),
                           passed=not failures,failures=failures,requiresOriginalBackup=False,
-                          independentOpenVerified=False,wholeGameComplete=False),ensure_ascii=False))
+                          independentOpenVerified=bool(data.get('independentOpenVerified') and (base/data.get('independentOpenEvidence','OPEN_VALIDATION.json')).is_file()),wholeGameComplete=bool(data.get('wholeGameComplete'))),ensure_ascii=False))
     return 1 if failures else 0
 
 if __name__=='__main__':sys.exit(main())

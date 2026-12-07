@@ -1,0 +1,23 @@
+{
+  "schema": "live-formal-horizon-hold-1",
+  "processId": 42370,
+  "lastExecutedSnapshotTick": 1485920,
+  "nativeAuthorityNeverLoadedFromDiagnosticCopy": true,
+  "harnessOriginalLimit": 1500000,
+  "desiredHarnessLimit": 2500000,
+  "mainVmPreservedAlive": true,
+  "nativeTicksOrConditionOrWorldModified": false,
+  "osDebuggerAttachGranted": false,
+  "osDeveloperModeEnabled": false,
+  "harnessExtensionHelperSource": "Tools/gameplay_extend_horizon.c",
+  "helperSha256": "6b69ea6e1232a97d22bff4620d51c50f1927ee7af5c61d1eec0876f20a1dd7e8",
+  "helperSelfTest": {
+    "passed": true,
+    "matchedCaseAndOldLimitOnly": true,
+    "stackBalanced": true,
+    "authorityUnchanged": true
+  },
+  "futureRunsHaveExplicitExperimentLimitMacroControl": true,
+  "currentVmDoesNotHotReloadDriver": true,
+  "evidence": ".local-fixtures/gameplay-replay300-hzfocfnp/source-run/horizon-control.jsonl"
+}

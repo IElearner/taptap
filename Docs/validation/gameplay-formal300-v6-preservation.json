@@ -1,0 +1,43 @@
+{
+  "schema": "formal300-held-vm-preservation-1",
+  "heldTick": 1485920,
+  "population": 300,
+  "civilians": 240,
+  "military": 60,
+  "deaths": 0,
+  "formalVmPid": 42370,
+  "formalVmStatus": "SIGSTOP",
+  "newFormalReplayDirectory": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-6w38cqr0/source-run",
+  "newFormalReplayStartsFromNativeNewTick0": true,
+  "oldSnapshotOnlyUsedAsReadOnlyExactExpectedOutput": true,
+  "artifacts": {
+    "initial.json": {
+      "bytes": 469593,
+      "sha256": "aa6f22e2b861fc4f8648f93e6da21e366fee29bd762fe2661ca5e3f58a14b54c"
+    },
+    "commands.jsonl": {
+      "bytes": 1057860,
+      "sha256": "da56298507e68c42a9bce5eea23211ba0596e06748dce4618e99bef8b72563a1"
+    },
+    "events.jsonl": {
+      "bytes": 62894821,
+      "sha256": "b81d1c0e0dfaa50f857dd4fbd034b0dd82f9a87bb3512a5e42c33903e808e4b9"
+    },
+    "steering.jsonl": {
+      "bytes": 74280,
+      "sha256": "f45050ca8a77c3c30064e43343c7f7d6bbca6d5a14f65ed015c7c1157b41895c"
+    },
+    "progress.jsonl": {
+      "bytes": 2803433,
+      "sha256": "c7d295e47469a2bd5bd7f982bfaa3c3da64412e3d6b7e593d0227fc2ea027a2b"
+    },
+    "strategy-changes.jsonl": {
+      "bytes": 19367,
+      "sha256": "ccd3e1391fc9c3472b12f689ac48f0eff6822595a7e235d3f464db2a61827787"
+    },
+    "inspect-1485920.json": {
+      "bytes": 118742870,
+      "sha256": "b52dc6d9a536d99ed9567f7aab1e310c451f44b3e03d581788dbddd880e0399f"
+    }
+  }
+}

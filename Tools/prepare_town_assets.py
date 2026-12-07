@@ -88,6 +88,10 @@ prop_definitions.update(catalog['equipment'].get('environmentProps',{}))
 crops = json.loads((assets / 'crop-care-v1/catalog.json').read_text())
 for key, stage in crops['stages'].items():
     prop_definitions['wheat_' + key] = stage['near']
+for key, definition in list(prop_definitions.items()):
+    prop_definitions['@far:' + key] = catalog['environmentLOD'].get(key, definition)
+for key, definition in catalog['environmentLOD'].items():
+    prop_definitions['@far:' + key] = definition
 for key, definition in prop_definitions.items():
     if definition.get('model'):
         record = model_record(key, definition)

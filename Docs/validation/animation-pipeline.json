@@ -5,14 +5,15 @@
   "sourceComparison": {
     "gait": "Scene.updateActors calls Skinned.WalkStride and DistantActors.Distance before Actors.Update; adapter now invokes the original Distance function. Earlier fallback-only correction was incomplete.",
     "interiors": "Original World.Definition → CastStations.Definition → ProductionMotion.StationDefinition selects full prefab; ProductionMotion.ApplyInterior then replaces declared furniture. All 43 building/recipe selections are now staged.",
-    "rendering": "Offline executeMethod loop stays at Unity Time.frameCount=1. Actual SMR.bones match sampled Transform instances; foot rotates 22.48447 degrees and BakeMesh vertices move 0.266019m while first render caches the skin pose. Controlled forceMatrixRecalculationPerRender changes rendered silhouette at the same pose. Capture-only refresh added; ordinary player rendering still needs verification."
+    "rendering": "Offline executeMethod loop stays at Unity Time.frameCount=1. Actual SMR.bones match sampled Transform instances; foot rotates 22.48447 degrees and BakeMesh vertices move 0.266019m while first render caches the skin pose. Controlled forceMatrixRecalculationPerRender changes rendered silhouette at the same pose. Capture-only refresh added; ordinary player rendering still needs verification.",
+    "buildingMotion": "Door helpers + the complete original Buildings.Update motion loop + Buildings.Animate are reused; original ProductionMachineMotion.Apply is called after original workpiece update. New runtime capture compiled and ran; full tests pending."
   },
   "failedEvidence": [
     "../../Captures/ProductionMotion/baker-source-motion.mp4",
     "../../Captures/ProductionMotion/carrier-source-motion.mp4",
     "../../Captures/ProductionMotionResolved"
   ],
-  "unacceptedNewEvidence": "../../../Captures/ProductionMotionIntegrated",
+  "unacceptedNewEvidence": "../../../Captures/ProductionMotionClose",
   "independentQa": {
     "reviewer": "Astra, one explicitly requested review; subsequent default is Sol",
     "findings": [
@@ -49,7 +50,11 @@
   "remotePush": false,
   "visualReview": {
     "reviewer": "Sol/root",
-    "baker": "Dough now appears and deforms; current facade rail occludes contact. Needs close high-angle capture before acceptance.",
-    "carrier": "Actual frames show alternating feet on clear road; initial roof occlusion and actual player still require verification."
+    "baker": "Close high-angle frames show body behind the table, hands over the deforming dough. No obvious torso/table intersection in inspected frames; feet are partially obscured, other clips and real player pending.",
+    "carrier": "Close side frames show alternating left/right feet and changing support while carrying a barrel. Ground contact over turns/stairs and real player pending.",
+    "contactSheets": [
+      "../../../Captures/ProductionMotionClose/baker-sheet.png",
+      "../../../Captures/ProductionMotionClose/carrier-sheet.png"
+    ]
   }
 }

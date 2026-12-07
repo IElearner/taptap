@@ -30,12 +30,20 @@ local pose=upvalue(Scene.Update,'pose')
 local snapshot=upvalue(Scene.Update,'snapshotPositions')
 local state
 local skeletons,animationActors,recordAttachments
-local production,catalogData
+local production,catalogData,productionObjects,rooms,mounted,distantActors,readiness,transitions
 local fields={'position','mode','direction','nativeYaw','visible','time','distance','walkPhase','stairDirection',
  'carry','military','buildingKind','cargoSourceKind','cargoSourceRecipe','dineProgress','workElapsed',
  'workProgress','workCount','workTotal','timer','fieldAction','nativeMode'}
 local api={}
 function api.Production(recorder)production=recorder;if catalogData then production.Configure(catalogData)end end
+function api.ProductionObjects(recorder)productionObjects=recorder end
+function api.Rooms(recorder)rooms=recorder end
+function api.Mounted(recorder)mounted=recorder end
+function api.DistantActors(recorder) distantActors=recorder end
+function api.Readiness(recorder)readiness=recorder end
+function api.Transitions(recorder)transitions=recorder end
+function api.Camera(camera)assert(state).cameraInput=camera end
+function api.AnimationActors()return animationActors end
 function api.Attachments(recorder)recordAttachments=recorder end
 function api.Configure(data)
  catalogData=data;if production then production.Configure(data)end
@@ -53,6 +61,7 @@ local function animationActor(id,role,building)
  local definition=assert(Skinned.Definition(role,building),'Missing original actor definition '..role)
  local actor=animationActors[id]
  if not actor or actor.originalDefinition~=definition then
+  if actor and productionObjects then productionObjects.ReleaseActor(actor)end
   actor={role=role,horse=Skinned.Mounted(definition),definition=definition,originalDefinition=definition,layers={},stopped={},model={}}
   local controller={}
   function controller:PlayExclusive(file,layer,loop,fade)
@@ -70,6 +79,7 @@ local function animationActor(id,role,building)
     return{SetBoneWeight=function(_,name,weight)assert(weight==0);value.excluded[name]=true end}
    end end
   end
+  if transitions then transitions.Wrap(actor)end
   animationActors[id]=actor
  end
  return actor
@@ -107,7 +117,7 @@ local function animate(id,role,p)
   a.clipTime=carry.carryStart+phase*(carry.carryEnd-carry.carryStart)
  elseif groom then a.clipTime=groom.start+(p.workElapsed or p.time)%(groom['end']-groom.start)
  else a.clipTime=workTime or phaseTime(a,p,clip)end
- a.controller:SetTime(a.file,math.min(a.clipTime,clip.duration-.00001))
+ a.controller:SetSpeed(a.file,0);a.controller:SetTime(a.file,math.min(a.clipTime,clip.duration-.00001))
  upvalue(Skinned.Update,'stairPose')(a,p)
  upvalue(Skinned.Update,'bodyPose')(a,p)
  local layers={};for _,layer in pairs(a.layers)do layers[#layers+1]=layer end
@@ -124,21 +134,26 @@ local function animate(id,role,p)
   end
   supportOffset=(rest.seatHeightAboveFloor-clip.supportHeight)*supported
  end
+ local records=recordAttachments and recordAttachments(a,p,d,clip,d.sockets)
  if production then production.Actor(a,p)end
- return {attachments=recordAttachments and recordAttachments(a,p,d,clip,d.sockets),supportOffset=supportOffset,model=inn and d.seatedModel and d.seatedModel.model or d.model,clip=a.clip,layers=layers,stopped=a.stopped,stance=clip.stanceAdjustmentLocalNative}
+ local graphs=productionObjects and productionObjects.Actor(a,p,records,id)
+ return {attachments=records,objectGraphs=graphs,supportOffset=supportOffset,model=inn and d.seatedModel and d.seatedModel.model or d.model,clip=a.clip,layers=layers,stopped=a.stopped,stance=clip.stanceAdjustmentLocalNative}
 end
 function api.Attach(session)
+ if productionObjects then for _,actor in pairs(animationActors or{})do productionObjects.ReleaseActor(actor)end end
+ if mounted then mounted.Reset()end;if distantActors then distantActors.Reset()end
  state={native=session,world=session.view,accumulator=0,time=0,buildings={},options={releaseGame=true},appearances={}}
  snapshot(state)
  if skeletons then animationActors={}end
 end
 function api.State()return assert(state)end
 function api.BeforeStep()snapshot(assert(state,'Presentation is not attached'))end
-function api.Frame(alpha,paused)
+function api.Frame(alpha,paused,engineDelta,frameToken)
  local s=assert(state,'Presentation is not attached')
  s.world.paused=paused;s.accumulator=alpha*Native.wallStepSeconds
  s.time=s.world.tick*Game.stepSeconds+(paused and 0 or alpha*Game.stepSeconds)
  local frame={tick=s.world.tick,time=s.time,units={},buildings={},atmosphere=require('scheme1.Atmosphere').Sample(s.time)}
+ s.poses={}
  local seen={}
  for id,b in pairs(s.world.buildings)do
   local definition=World.Definition(b)
@@ -149,24 +164,67 @@ function api.Frame(alpha,paused)
   frame.buildings[id].bounds=definition.bounds
  end
  for id in pairs(s.buildings)do if not seen[id]then s.buildings[id]=nil end end
+ if s.cameraInput and __mk_frontend and __mk_frontend.TownVisualSelection then __mk_frontend.TownVisualSelection(s.cameraInput)end
+ if s.visualSelection then for id,row in pairs(frame.buildings)do row.visual=s.visualSelection.buildings[id]end end
  if production then production.Prepare(s)end
+ if productionObjects then productionObjects.Prepare(s)end
+ if rooms then rooms.BeforeActors(s)end
+ if mounted then mounted.BeginFrame()end
+ if distantActors then distantActors.Begin(s)end
+ if readiness then readiness.Begin(s)end
  for id,u in pairs(s.world.units)do
   if u.alive then
    local p=pose(s,u)
+   if rooms then rooms.AttachPose(s,id,p)end
+   if mounted then mounted.AttachPose(id,p)end
    -- Preserve the upstream phase accumulator shared by near and distant actors.
    local definition=Skinned.Definition(u.type,p.buildingKind)
    local stride=p.mode=='walk'and Skinned.WalkStride(definition,p)or nil
    require('scheme1.DistantActors').Distance(s,id,p,stride)
+   p.inView=p.visible~=false
+   if s.visualSelection then p.inView=s.visualSelection.actorInView[id]==true end
+   s.poses[id]=p
    local row={id=id,role=u.type,team=u.team}
    for _,key in ipairs(fields)do row[key]=p[key]end
-   if skeletons then row.animation=animate(id,u.type,p)end
+   if skeletons then
+   local wantsNear=p.inView and(not s.visualSelection or s.visualSelection.detailActors[id]==true)
+   local nearReady=wantsNear and(not readiness or readiness.Probe(id,definition,p))
+   local far=distantActors and distantActors.Actor(u,p,definition,p.inView and not nearReady)or{handled=false,ready=false}
+   row.wantsNear=wantsNear;row.nearVisible=false
+   local current=animationActors and animationActors[id]
+   if nearReady then
+    row.animation=animate(id,u.type,p);row.nearVisible=p.inView
+   elseif current and current.visible and p.inView and not far.ready then
+    row.animation=current.lastAnimation;row.nearVisible=true
+   else
+    if current then if productionObjects then productionObjects.ReleaseActor(current)end;current.visible=false end
+    row.animation=current and current.lastAnimation or{model=definition.model,clip='',layers={},attachments={}}
+   end
+   if mounted then row.riderRootOffset=mounted.UpdateActor(id,definition,p,row.nearVisible,p.inView)end
+   end
    frame.units[id]=row
   end
  end
+ for id,actor in pairs(animationActors or{})do if not frame.units[id]then if productionObjects then productionObjects.ReleaseActor(actor)end;animationActors[id]=nil end end
+ if distantActors then
+  frame.distantActors=distantActors.Frame()
+  if production and production.DistantMachines then production.DistantMachines(distantActors.State().distantMachinePoses)end
+ end
+ if readiness then frame.actorReadiness=readiness.Frame()end
+ if mounted then frame.mounted=mounted.Frame()end
+ if rooms then rooms.AfterActors(s,animationActors)end
+ if transitions then for id,actor in pairs(animationActors or{})do if actor.visible and frame.units[id]then
+  transitions.Update(actor,engineDelta or 0,frameToken)
+  local animation=frame.units[id].animation;animation.layers=transitions.Layers(actor);actor.lastAnimation=Codec.Clone(animation)
+ end end end
+ if not transitions then for id,actor in pairs(animationActors or{})do if actor.visible and frame.units[id]then actor.lastAnimation=Codec.Clone(frame.units[id].animation)end end end
  if production then
   frame.workpieces=production.Frame(s)
   for id,b in pairs(s.world.buildings)do frame.buildings[id].roofVisibility=production.Roofs(s,b);frame.buildings[id].nodes=production.Nodes(s.buildings[id])end
  end
+ if productionObjects then frame.productionObjects=productionObjects.Frame(s)end
+ if rooms then frame.rooms=rooms.Frame(s,animationActors)end
+ frame.visualSelection=s.visualSelection
  return Codec.Encode(frame,1)
 end
 return api

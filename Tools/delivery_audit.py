@@ -17,10 +17,7 @@ from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[1]
 GENERATED = ('UnityProject/Assets/Game/Imported/', 'UnityProject/Assets/Game/Calibration/')
-RESOURCE_NAMES = ('LegacyAuthority.lua.txt', 'LegacyPresentation.lua.txt', 'LegacyGraphics.lua.txt',
-                  'LegacyFrontend.lua.txt', 'LegacyInterface.lua.txt', 'LegacyAttachments.lua.txt',
-                  'LegacyProduction.lua.txt', 'LegacySpatial.lua.txt', 'AuthorityProbeExpected.json',
-                  'LegacyAuthorityDataHashes.json')
+from delivery_inputs import RESOURCE_NAMES, required_scripts, ignored_probes
 
 
 def sha(path):
@@ -53,15 +50,19 @@ def verify_hashes(base, records):
 
 
 def audit():
-    tracked = set(file_names('ls-files', '-z'))
-    public = sorted(tracked | set(file_names('ls-files', '--others', '--exclude-standard', '-z')))
+    context_path=os.environ.get('DELIVERY_SNAPSHOT_CONTEXT')
+    context=json.loads(Path(context_path).read_text()) if context_path else None
+    tracked=set(context['tracked']) if context else set(file_names('ls-files','-z'))
+    public=sorted(context['files']) if context else sorted(tracked|set(file_names('ls-files','--others','--exclude-standard','-z')))
     freeze = json.loads((ROOT / 'Docs/runtime-freeze.json').read_text())
     legacy = ROOT.parent / 'LegacyPrivate/LegacyPublish'
     backup = ROOT.parent / 'LegacyPrivate/BackupBundle'
     result = dict(schema='merchant-knights-delivery-audit-1',
                   createdAt=datetime.now(timezone.utc).isoformat(),
                   scope='worktree and current index; no remote or historical secret clearance',
-                  head=git('rev-parse', 'HEAD').strip(), blockers=[])
+                  head=context['head'] if context else git('rev-parse','HEAD').strip(),blockers=[])
+    result['requiredPreparationScripts']={'missing':[n for n in required_scripts() if not (ROOT/n).is_file()]}
+    if result['requiredPreparationScripts']['missing']:result['blockers'].append('missing-preparation-input-script')
     result['frozenBaseline'] = verify_hashes(legacy, freeze)
     transfer_path = backup / 'TRANSFER_MANIFEST.json'
     if transfer_path.is_file():
@@ -104,20 +105,17 @@ def audit():
     lfs = ROOT.parent / 'Toolchain/bin/git-lfs'
     executable = str(lfs) if lfs.exists() else shutil.which('git-lfs')
     if executable:
-        proc = subprocess.run([executable, 'ls-files', '--json'], cwd=ROOT, capture_output=True, text=True)
-        if proc.returncode == 0:
-            entries = json.loads(proc.stdout)['files']
-            bad = []
-            for row in entries:
-                p = ROOT / row['name']
-                if not p.is_file() or sha(p) != row['oid']:
-                    bad.append(row['name'])
-            result['lfs'] = dict(indexEntries=len(entries), missingOrDifferent=bad, passed=not bad,
-                                 verification='SHA256 of materialized worktree files versus index LFS OID; no fsck repair')
+        if context:
+            entries=context['lfsEntries'];status=0
         else:
-            result['lfs'] = dict(passed=False, errorType='git-lfs-ls-files-failed')
-    else:
-        result['lfs'] = dict(passed=False, errorType='git-lfs-unavailable')
+            proc=subprocess.run([executable,'ls-files','--json'],cwd=ROOT,capture_output=True,text=True)
+            status=proc.returncode;entries=json.loads(proc.stdout)['files'] if status==0 else []
+        if status==0:
+            bad=[row['name'] for row in entries if not (ROOT/row['name']).is_file() or sha(ROOT/row['name'])!=row['oid']]
+            result['lfs']=dict(indexEntries=len(entries),missingOrDifferent=bad,passed=not bad,
+                              verification='Materialized worktree SHA256 versus captured index LFS OID; no Git config/history copy or repair')
+        else:result['lfs']=dict(passed=False,errorType='git-lfs-ls-files-failed')
+    else:result['lfs']=dict(passed=False,errorType='git-lfs-unavailable')
     assets = [n for n in public if n.startswith('UnityProject/Assets/') and not n.endswith('.meta') and (ROOT/n).is_file()]
     expected_meta = set()
     for name in assets:
@@ -156,10 +154,8 @@ def audit():
             for label, pattern in patterns.items():
                 if pattern.search(raw):
                     sensitive.append(dict(file=n, type=label))
-    excluded = ['LegacyPrivate/probe', '.env', 'Captures/probe', '.local-fixtures/probe', '.local-evidence/probe',
-                'UnityProject/Assets/Game/Imported/probe', 'UnityProject/Assets/Game/Calibration/probe']
-    excluded += ['UnityProject/Assets/Game/Resources/' + n for n in RESOURCE_NAMES]
-    ignored = subprocess.run(['git', 'check-ignore', '--stdin'], input='\n'.join(excluded)+'\n', cwd=ROOT, capture_output=True, text=True).stdout.splitlines()
+    excluded=ignored_probes()
+    ignored=context['ignoredProbes'] if context else subprocess.run(['git','check-ignore','--stdin'],input='\n'.join(excluded)+'\n',cwd=ROOT,capture_output=True,text=True).stdout.splitlines()
     result['publicSurface'] = dict(candidateFiles=len(public), findings=sensitive,
                                   unexpectedlyVisibleIgnoredInputs=sorted(set(excluded)-set(ignored)),
                                   legacyPrivateTracked=sorted(n for n in tracked if n.startswith('LegacyPrivate/')),

@@ -1,0 +1,38 @@
+{
+  "nativeCheckPassed": true,
+  "nativeCodecLimitUnchanged": true,
+  "nativeSaveReadMessage": "原版经营3D进度未通过校验",
+  "nativeSaveReadSucceeded": false,
+  "nativeSaveWriteMessage": "新进度回读失败",
+  "nativeSaveWriteSucceeded": false,
+  "originalSizeRefusalReproduced": true,
+  "physicalWrittenSlots": [
+    {
+      "bytes": 78332946,
+      "slot": "original-sim-3d-normal-v1-1.json"
+    }
+  ],
+  "reader": {
+    "actualPayloadBytes": 78333934,
+    "authorityInput": false,
+    "independentExactTagReader": true,
+    "nativeDecodeAccepted": false,
+    "nativeDecodeFailure": "invalid save size",
+    "nativeMaxPayloadBytes": 67108864,
+    "originalEncodeRoundtripByteExact": true,
+    "readOnlyDiagnostic": true
+  },
+  "scope": "independent read-only capacity diagnosis of actual formal-run snapshot; never used as authority input",
+  "tick": 1180000,
+  "actualInputManifest": {
+    "scope": "immutable actual formal-run snapshot, copied for capacity diagnosis only; never formal authority input",
+    "actualInputSha256": "464dd663e274fd5bbed4304a8d2d46a28d631bf9531f495685f7f06f1ce83eaf",
+    "actualInputBytes": 78333934,
+    "input": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-hzfocfnp/source-run/capacity-diagnostic-input.json"
+  },
+  "retainedPhysicalSlotHashes": {
+    "original-sim-3d-normal-v1-1.json": "a601f566db3424fc6074e2365d85323028d95df5676f32f9431d35185c254573"
+  },
+  "reproducerSha256": "896a9848e45de09d275e6e4889e534b9dfd72abdd4719b31b81d1cd02d1711d2",
+  "m6StoragePassed": false
+}

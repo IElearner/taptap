@@ -1,0 +1,42 @@
+{
+  "schema": "formal300-first-actual-cohort-1",
+  "runDirectory": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-hzfocfnp/source-run",
+  "fromNativeNewTick0": true,
+  "historicalCheckpointLoadedAsInput": false,
+  "prefixVerification": {
+    "checkpointLoadedAsInput": false,
+    "exact": true,
+    "fromNativeNewTick0": true,
+    "tick": 990000
+  },
+  "initialPopulation": 9,
+  "actualNewBirths": 291,
+  "firstActualPopulation300Event": {
+    "kind": "birth",
+    "tick": 1264004,
+    "unitId": 65434
+  },
+  "firstSampleWith240Civilians60RealMilitia": {
+    "tick": 1269000,
+    "population": 300,
+    "civilians": 240,
+    "military": 60,
+    "hungerDeaths": 0,
+    "formations": 3,
+    "realBirths": 291,
+    "realEquips": 60,
+    "paidSchoolCopper": 2910
+  },
+  "actualPaidSchoolCopper": 2910,
+  "latestSample": {
+    "tick": 1283000,
+    "population": 300,
+    "civilians": 240,
+    "military": 60,
+    "hungerDeaths": 0,
+    "formations": 5
+  },
+  "stableRequirementsNotYetPassed": true,
+  "rulesChanged": false,
+  "stockPeopleConditionOrDeathPatched": false
+}

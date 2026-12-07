@@ -14,6 +14,7 @@ namespace MerchantKnights.Runtime
         private readonly Dictionary<string,GameObject> chunks=new Dictionary<string,GameObject>();
         private readonly Dictionary<string,Material> materials=new Dictionary<string,Material>();
         private TownAssetCatalog catalog;private TownAssetStore store;
+        public bool RemoveDisabledChunks;
         public int ChunkCount=>chunks.Count;
         public int VertexCount{get;private set;}
         public void Bind(TownAssetCatalog source,TownAssetStore assets){catalog=source;store=assets;}
@@ -33,12 +34,26 @@ namespace MerchantKnights.Runtime
         {
             foreach(var chunk in RecordedGeometry.Decode(stream))
             {
+                if(!chunk.Enabled&&RemoveDisabledChunks)
+                {
+                    if(chunks.TryGetValue(chunk.Name,out var removed))
+                    {
+                        removed.SetActive(false);removed.transform.SetParent(null,false);
+                        foreach(var filter in removed.GetComponentsInChildren<MeshFilter>(true))if(filter.sharedMesh)
+                        {
+                            VertexCount-=filter.sharedMesh.vertexCount;
+                            if(Application.isPlaying)Destroy(filter.sharedMesh);else DestroyImmediate(filter.sharedMesh);
+                        }
+                        if(Application.isPlaying)Destroy(removed);else DestroyImmediate(removed);chunks.Remove(chunk.Name);
+                    }
+                    continue;
+                }
                 if(!chunks.TryGetValue(chunk.Name,out var root)){root=new GameObject(chunk.Name);root.transform.SetParent(transform,false);chunks.Add(chunk.Name,root);}
                 root.SetActive(chunk.Enabled);if(!chunk.Enabled)continue;
                 foreach(var old in root.GetComponentsInChildren<MeshFilter>(true))
                 {
                     VertexCount-=old.sharedMesh.vertexCount;
-                    if(Application.isPlaying){Destroy(old.sharedMesh);Destroy(old.gameObject);}else{DestroyImmediate(old.sharedMesh);DestroyImmediate(old.gameObject);}
+                    if(Application.isPlaying){old.gameObject.SetActive(false);old.transform.SetParent(null,false);Destroy(old.sharedMesh);Destroy(old.gameObject);}else{DestroyImmediate(old.sharedMesh);DestroyImmediate(old.gameObject);}
                 }
                 foreach(var group in chunk.Groups)
                 {

@@ -1,0 +1,715 @@
+{
+  "schema": "formal-playthrough-audit-1",
+  "runs": [
+    {
+      "evidence": "gameplay-formal-conquest-novice-current-plan-v2.json",
+      "mode": "conquest",
+      "difficulty": "novice",
+      "currentPlayerPlan": true,
+      "passed": false,
+      "runs": [
+        {
+          "backend": "source",
+          "fromTick": 0,
+          "lastTick": 180000,
+          "result": "unfinished",
+          "population": 21,
+          "deaths": 0,
+          "acceptedCommands": 95,
+          "rejectedCommands": 0,
+          "nativeCheckPassed": true,
+          "completedObjectives": [
+            "supply"
+          ],
+          "objectiveCount": 2,
+          "eventCounts": {
+            "birth": 248,
+            "missionStarted": 1,
+            "deliveryReserved": 3817,
+            "buildingPlanned": 30,
+            "roadComplete": 205,
+            "pickup": 13558,
+            "gather": 555,
+            "fieldWorkContinued": 294,
+            "delivery": 11856,
+            "foundationPrepared": 36,
+            "consume": 8527,
+            "produce": 11090,
+            "constructionHit": 2300,
+            "sow": 340,
+            "buildingComplete": 36,
+            "enemyTrainingStarted": 30,
+            "enemyExtensionCompleted": 30,
+            "trained": 30,
+            "fieldComplete": 72,
+            "terrainLevelled": 316,
+            "foundationLevelled": 24,
+            "seekFood": 3663,
+            "innSeated": 3639,
+            "foodConsumed": 4603,
+            "conditionRestored": 4603,
+            "innExit": 3635,
+            "deliveryRetargeted": 83,
+            "deliveryDeferredForMeal": 50,
+            "objectiveComplete": 1,
+            "nurseryCareStarted": 13,
+            "seedlingsProduced": 13,
+            "seedlingPicked": 224,
+            "seedlingPlanted": 223,
+            "plant": 223,
+            "enemyGoldExchanged": 596,
+            "treePlanted": 44
+          },
+          "actualProduced": {
+            "wtTrunk": 409,
+            "wtCoal": 1137,
+            "wtIronOre": 325,
+            "wtCorn": 2521,
+            "wtTimber": 620,
+            "wtFlour": 2382,
+            "wtAxe": 122,
+            "wtIron": 260,
+            "wtBread": 4520,
+            "wtIronShield": 50,
+            "wtSword": 70,
+            "wtBow": 49,
+            "wtGoldOre": 630,
+            "wtGold": 596,
+            "wtIronArmor": 50
+          },
+          "actualFoodConsumed": {
+            "wtBread": 4587,
+            "wtCuredMeat": 16
+          },
+          "nativeMetrics": {
+            "civilianLosses": 0,
+            "delivered": 2068,
+            "kills": 0,
+            "meals": 407,
+            "militaryLosses": 0,
+            "planted": 223,
+            "produced": {
+              "wtAxe": 52,
+              "wtBow": 49,
+              "wtBread": 600,
+              "wtCorn": 333,
+              "wtFlour": 313,
+              "wtTimber": 376,
+              "wtTrunk": 222
+            },
+            "roads": 205,
+            "sold": 0,
+            "trained": 0
+          },
+          "saveContinuation": {
+            "continuedTick": 180025,
+            "difficulty": "novice",
+            "fromActualRunFinal": true,
+            "generations": [
+              {
+                "bytes": 15916088,
+                "generation": 1,
+                "slot": "original-sim-3d-normal-v1-1.json"
+              },
+              {
+                "bytes": 15916088,
+                "generation": 2,
+                "slot": "original-sim-3d-normal-v1-2.json"
+              }
+            ],
+            "mode": "conquest",
+            "nativeCheckPassed": true,
+            "passed": true,
+            "savedTick": 180000,
+            "worldActorsCargoExactAfter25Ticks": true
+          },
+          "commandsSha256": "aed7be697ac6f6442b047692840bc2df771e94658a786f66b845fccbdb8bc072",
+          "eventsSha256": "bff8ebdf82deb483d290a217e452ced3f47f9f702fc80415a6fae00f2448a385",
+          "productionJournalMatchesNativeMetrics": false,
+          "actualMealsMatchNativeMetrics": false,
+          "passed": false
+        }
+      ],
+      "independentPassed": false
+    },
+    {
+      "evidence": "gameplay-formal-conquest-novice-current-plan.json",
+      "mode": "conquest",
+      "difficulty": "novice",
+      "currentPlayerPlan": true,
+      "passed": false,
+      "runs": [
+        {
+          "backend": "source",
+          "fromTick": 0,
+          "lastTick": 120000,
+          "result": "unfinished",
+          "population": 21,
+          "deaths": 0,
+          "acceptedCommands": 94,
+          "rejectedCommands": 0,
+          "nativeCheckPassed": true,
+          "completedObjectives": [
+            "supply"
+          ],
+          "objectiveCount": 2,
+          "eventCounts": {
+            "birth": 248,
+            "missionStarted": 1,
+            "deliveryReserved": 2510,
+            "buildingPlanned": 30,
+            "roadComplete": 205,
+            "pickup": 9246,
+            "gather": 369,
+            "fieldWorkContinued": 223,
+            "delivery": 8128,
+            "foundationPrepared": 36,
+            "consume": 5608,
+            "produce": 7391,
+            "constructionHit": 2300,
+            "sow": 237,
+            "buildingComplete": 36,
+            "enemyTrainingStarted": 30,
+            "enemyExtensionCompleted": 30,
+            "trained": 30,
+            "fieldComplete": 72,
+            "terrainLevelled": 316,
+            "foundationLevelled": 24,
+            "seekFood": 2603,
+            "innSeated": 2598,
+            "foodConsumed": 3006,
+            "conditionRestored": 3006,
+            "innExit": 2602,
+            "deliveryRetargeted": 47,
+            "deliveryDeferredForMeal": 32,
+            "objectiveComplete": 1,
+            "nurseryCareStarted": 8,
+            "seedlingsProduced": 8,
+            "seedlingPicked": 143,
+            "seedlingPlanted": 143,
+            "plant": 143,
+            "enemyGoldExchanged": 281,
+            "treePlanted": 44
+          },
+          "actualProduced": {
+            "wtTrunk": 329,
+            "wtCoal": 811,
+            "wtIronOre": 319,
+            "wtCorn": 1649,
+            "wtTimber": 486,
+            "wtFlour": 1518,
+            "wtAxe": 107,
+            "wtIron": 255,
+            "wtBread": 2846,
+            "wtIronShield": 50,
+            "wtSword": 70,
+            "wtBow": 33,
+            "wtGoldOre": 316,
+            "wtGold": 281,
+            "wtIronArmor": 50
+          },
+          "actualFoodConsumed": {
+            "wtBread": 2990,
+            "wtCuredMeat": 16
+          },
+          "nativeMetrics": {
+            "civilianLosses": 0,
+            "delivered": 1371,
+            "kills": 0,
+            "meals": 264,
+            "militaryLosses": 0,
+            "planted": 143,
+            "produced": {
+              "wtAxe": 37,
+              "wtBow": 33,
+              "wtBread": 386,
+              "wtCorn": 226,
+              "wtFlour": 207,
+              "wtTimber": 242,
+              "wtTrunk": 142
+            },
+            "roads": 205,
+            "sold": 0,
+            "trained": 0
+          },
+          "saveContinuation": {
+            "continuedTick": 120025,
+            "difficulty": "novice",
+            "fromActualRunFinal": true,
+            "generations": [
+              {
+                "bytes": 11330450,
+                "generation": 1,
+                "slot": "original-sim-3d-normal-v1-1.json"
+              },
+              {
+                "bytes": 11330450,
+                "generation": 2,
+                "slot": "original-sim-3d-normal-v1-2.json"
+              }
+            ],
+            "mode": "conquest",
+            "nativeCheckPassed": true,
+            "passed": true,
+            "savedTick": 120000,
+            "worldActorsCargoExactAfter25Ticks": true
+          },
+          "commandsSha256": "03896051de7a051e239e1759add1ba8411889ee17ea3a8ba73885ba3094c2286",
+          "eventsSha256": "a5bcace9950e467a829c316bfaa9ec5eae336654cfbc829773beb59d92b96aaa",
+          "productionJournalMatchesNativeMetrics": false,
+          "actualMealsMatchNativeMetrics": false,
+          "passed": false
+        },
+        {
+          "backend": "bundle",
+          "fromTick": 0,
+          "lastTick": 120000,
+          "result": "unfinished",
+          "population": 21,
+          "deaths": 0,
+          "acceptedCommands": 94,
+          "rejectedCommands": 0,
+          "nativeCheckPassed": true,
+          "completedObjectives": [
+            "supply"
+          ],
+          "objectiveCount": 2,
+          "eventCounts": {
+            "birth": 248,
+            "missionStarted": 1,
+            "deliveryReserved": 2510,
+            "buildingPlanned": 30,
+            "roadComplete": 205,
+            "pickup": 9246,
+            "gather": 369,
+            "fieldWorkContinued": 223,
+            "delivery": 8128,
+            "foundationPrepared": 36,
+            "consume": 5608,
+            "produce": 7391,
+            "constructionHit": 2300,
+            "sow": 237,
+            "buildingComplete": 36,
+            "enemyTrainingStarted": 30,
+            "enemyExtensionCompleted": 30,
+            "trained": 30,
+            "fieldComplete": 72,
+            "terrainLevelled": 316,
+            "foundationLevelled": 24,
+            "seekFood": 2603,
+            "innSeated": 2598,
+            "foodConsumed": 3006,
+            "conditionRestored": 3006,
+            "innExit": 2602,
+            "deliveryRetargeted": 47,
+            "deliveryDeferredForMeal": 32,
+            "objectiveComplete": 1,
+            "nurseryCareStarted": 8,
+            "seedlingsProduced": 8,
+            "seedlingPicked": 143,
+            "seedlingPlanted": 143,
+            "plant": 143,
+            "enemyGoldExchanged": 281,
+            "treePlanted": 44
+          },
+          "actualProduced": {
+            "wtTrunk": 329,
+            "wtCoal": 811,
+            "wtIronOre": 319,
+            "wtCorn": 1649,
+            "wtTimber": 486,
+            "wtFlour": 1518,
+            "wtAxe": 107,
+            "wtIron": 255,
+            "wtBread": 2846,
+            "wtIronShield": 50,
+            "wtSword": 70,
+            "wtBow": 33,
+            "wtGoldOre": 316,
+            "wtGold": 281,
+            "wtIronArmor": 50
+          },
+          "actualFoodConsumed": {
+            "wtBread": 2990,
+            "wtCuredMeat": 16
+          },
+          "nativeMetrics": {
+            "civilianLosses": 0,
+            "delivered": 1371,
+            "kills": 0,
+            "meals": 264,
+            "militaryLosses": 0,
+            "planted": 143,
+            "produced": {
+              "wtAxe": 37,
+              "wtBow": 33,
+              "wtBread": 386,
+              "wtCorn": 226,
+              "wtFlour": 207,
+              "wtTimber": 242,
+              "wtTrunk": 142
+            },
+            "roads": 205,
+            "sold": 0,
+            "trained": 0
+          },
+          "saveContinuation": {
+            "continuedTick": 120025,
+            "difficulty": "novice",
+            "fromActualRunFinal": true,
+            "generations": [
+              {
+                "bytes": 11330450,
+                "generation": 1,
+                "slot": "original-sim-3d-normal-v1-1.json"
+              },
+              {
+                "bytes": 11330450,
+                "generation": 2,
+                "slot": "original-sim-3d-normal-v1-2.json"
+              }
+            ],
+            "mode": "conquest",
+            "nativeCheckPassed": true,
+            "passed": true,
+            "savedTick": 120000,
+            "worldActorsCargoExactAfter25Ticks": true
+          },
+          "commandsSha256": "03896051de7a051e239e1759add1ba8411889ee17ea3a8ba73885ba3094c2286",
+          "eventsSha256": "a5bcace9950e467a829c316bfaa9ec5eae336654cfbc829773beb59d92b96aaa",
+          "productionJournalMatchesNativeMetrics": false,
+          "actualMealsMatchNativeMetrics": false,
+          "passed": false
+        }
+      ],
+      "independentPassed": false
+    },
+    {
+      "evidence": "gameplay-formal-tutorial-novice-current-plan.json",
+      "mode": "tutorial",
+      "difficulty": "novice",
+      "currentPlayerPlan": true,
+      "passed": true,
+      "runs": [
+        {
+          "backend": "source",
+          "fromTick": 0,
+          "lastTick": 18180,
+          "result": "victory",
+          "population": 15,
+          "deaths": 0,
+          "acceptedCommands": 69,
+          "rejectedCommands": 0,
+          "nativeCheckPassed": true,
+          "completedObjectives": [
+            "road",
+            "wood",
+            "timber",
+            "food",
+            "field",
+            "bread",
+            "meals",
+            "forest"
+          ],
+          "objectiveCount": 8,
+          "eventCounts": {
+            "birth": 15,
+            "missionStarted": 1,
+            "deliveryReserved": 114,
+            "roadComplete": 44,
+            "objectiveComplete": 8,
+            "pickup": 110,
+            "foundationPrepared": 6,
+            "delivery": 108,
+            "consume": 74,
+            "constructionHit": 380,
+            "buildingComplete": 6,
+            "gather": 20,
+            "produce": 29,
+            "deliveryRetargeted": 2,
+            "fieldComplete": 12,
+            "sow": 24,
+            "fieldWorkContinued": 30,
+            "seekFood": 17,
+            "deliveryDeferredForMeal": 1,
+            "innSeated": 17,
+            "foodConsumed": 22,
+            "conditionRestored": 22,
+            "innExit": 17,
+            "nurseryCareStarted": 1,
+            "seedlingsProduced": 1,
+            "seedlingPicked": 11,
+            "seedlingPlanted": 11,
+            "plant": 11,
+            "missionVictory": 1
+          },
+          "actualProduced": {
+            "wtTrunk": 8,
+            "wtTimber": 16,
+            "wtCorn": 12,
+            "wtFlour": 5,
+            "wtBread": 8
+          },
+          "actualFoodConsumed": {
+            "wtBread": 14,
+            "wtCuredMeat": 8
+          },
+          "nativeMetrics": {
+            "civilianLosses": 0,
+            "delivered": 108,
+            "kills": 0,
+            "meals": 22,
+            "militaryLosses": 0,
+            "planted": 11,
+            "produced": {
+              "wtBread": 8,
+              "wtCorn": 12,
+              "wtFlour": 5,
+              "wtTimber": 16,
+              "wtTrunk": 8
+            },
+            "roads": 44,
+            "sold": 0,
+            "trained": 0
+          },
+          "saveContinuation": {
+            "continuedTick": 18205,
+            "difficulty": "novice",
+            "fromActualRunFinal": true,
+            "generations": [
+              {
+                "bytes": 777000,
+                "generation": 1,
+                "slot": "original-sim-3d-normal-v1-1.json"
+              },
+              {
+                "bytes": 777000,
+                "generation": 2,
+                "slot": "original-sim-3d-normal-v1-2.json"
+              }
+            ],
+            "mode": "tutorial",
+            "nativeCheckPassed": true,
+            "passed": true,
+            "result": "victory",
+            "savedTick": 18180,
+            "worldActorsCargoExactAfter25Ticks": true
+          },
+          "commandsSha256": "f1f848c991e6bfe98e41db6d11d67a0a1ebdb27011cee3e4c815e87fff7e10d2",
+          "eventsSha256": "7423bf07f066c122ed3289bc733f3a786990de931566dbcd37023d660d47ee4b",
+          "productionJournalMatchesNativeMetrics": true,
+          "actualMealsMatchNativeMetrics": true,
+          "passed": true
+        },
+        {
+          "backend": "bundle",
+          "fromTick": 0,
+          "lastTick": 18180,
+          "result": "victory",
+          "population": 15,
+          "deaths": 0,
+          "acceptedCommands": 69,
+          "rejectedCommands": 0,
+          "nativeCheckPassed": true,
+          "completedObjectives": [
+            "road",
+            "wood",
+            "timber",
+            "food",
+            "field",
+            "bread",
+            "meals",
+            "forest"
+          ],
+          "objectiveCount": 8,
+          "eventCounts": {
+            "birth": 15,
+            "missionStarted": 1,
+            "deliveryReserved": 114,
+            "roadComplete": 44,
+            "objectiveComplete": 8,
+            "pickup": 110,
+            "foundationPrepared": 6,
+            "delivery": 108,
+            "consume": 74,
+            "constructionHit": 380,
+            "buildingComplete": 6,
+            "gather": 20,
+            "produce": 29,
+            "deliveryRetargeted": 2,
+            "fieldComplete": 12,
+            "sow": 24,
+            "fieldWorkContinued": 30,
+            "seekFood": 17,
+            "deliveryDeferredForMeal": 1,
+            "innSeated": 17,
+            "foodConsumed": 22,
+            "conditionRestored": 22,
+            "innExit": 17,
+            "nurseryCareStarted": 1,
+            "seedlingsProduced": 1,
+            "seedlingPicked": 11,
+            "seedlingPlanted": 11,
+            "plant": 11,
+            "missionVictory": 1
+          },
+          "actualProduced": {
+            "wtTrunk": 8,
+            "wtTimber": 16,
+            "wtCorn": 12,
+            "wtFlour": 5,
+            "wtBread": 8
+          },
+          "actualFoodConsumed": {
+            "wtBread": 14,
+            "wtCuredMeat": 8
+          },
+          "nativeMetrics": {
+            "civilianLosses": 0,
+            "delivered": 108,
+            "kills": 0,
+            "meals": 22,
+            "militaryLosses": 0,
+            "planted": 11,
+            "produced": {
+              "wtBread": 8,
+              "wtCorn": 12,
+              "wtFlour": 5,
+              "wtTimber": 16,
+              "wtTrunk": 8
+            },
+            "roads": 44,
+            "sold": 0,
+            "trained": 0
+          },
+          "saveContinuation": {
+            "continuedTick": 18205,
+            "difficulty": "novice",
+            "fromActualRunFinal": true,
+            "generations": [
+              {
+                "bytes": 777000,
+                "generation": 1,
+                "slot": "original-sim-3d-normal-v1-1.json"
+              },
+              {
+                "bytes": 777000,
+                "generation": 2,
+                "slot": "original-sim-3d-normal-v1-2.json"
+              }
+            ],
+            "mode": "tutorial",
+            "nativeCheckPassed": true,
+            "passed": true,
+            "result": "victory",
+            "savedTick": 18180,
+            "worldActorsCargoExactAfter25Ticks": true
+          },
+          "commandsSha256": "f1f848c991e6bfe98e41db6d11d67a0a1ebdb27011cee3e4c815e87fff7e10d2",
+          "eventsSha256": "7423bf07f066c122ed3289bc733f3a786990de931566dbcd37023d660d47ee4b",
+          "productionJournalMatchesNativeMetrics": true,
+          "actualMealsMatchNativeMetrics": true,
+          "passed": true
+        }
+      ],
+      "independentPassed": true
+    },
+    {
+      "evidence": "gameplay-formal-tutorial-novice.json",
+      "mode": "tutorial",
+      "difficulty": "novice",
+      "currentPlayerPlan": false,
+      "passed": false,
+      "runs": [
+        {
+          "backend": "source",
+          "fromTick": 0,
+          "lastTick": 200,
+          "result": "unfinished",
+          "population": 9,
+          "deaths": 0,
+          "acceptedCommands": 3,
+          "rejectedCommands": 1,
+          "nativeCheckPassed": false,
+          "completedObjectives": [
+            "road"
+          ],
+          "objectiveCount": 8,
+          "eventCounts": {
+            "birth": 9,
+            "missionStarted": 1,
+            "deliveryReserved": 3,
+            "roadComplete": 2,
+            "objectiveComplete": 1,
+            "pickup": 1
+          },
+          "actualProduced": {},
+          "actualFoodConsumed": {},
+          "nativeMetrics": {
+            "civilianLosses": 0,
+            "delivered": 0,
+            "kills": 0,
+            "meals": 0,
+            "militaryLosses": 0,
+            "planted": 0,
+            "produced": {},
+            "roads": 2,
+            "sold": 0,
+            "trained": 0
+          },
+          "saveContinuation": null,
+          "commandsSha256": "4340a793f59ba1b6c3c57b83dd6684a7c5e52ba1d3ce92324f4ae8be10febaf5",
+          "eventsSha256": "7aee9182e54c5889322af5d1ca1752f640f02b536f53c7e477756c9de36dcad3",
+          "productionJournalMatchesNativeMetrics": true,
+          "actualMealsMatchNativeMetrics": true,
+          "passed": false
+        },
+        {
+          "backend": "bundle",
+          "fromTick": 0,
+          "lastTick": 200,
+          "result": "unfinished",
+          "population": 9,
+          "deaths": 0,
+          "acceptedCommands": 3,
+          "rejectedCommands": 1,
+          "nativeCheckPassed": false,
+          "completedObjectives": [
+            "road"
+          ],
+          "objectiveCount": 8,
+          "eventCounts": {
+            "birth": 9,
+            "missionStarted": 1,
+            "deliveryReserved": 3,
+            "roadComplete": 2,
+            "objectiveComplete": 1,
+            "pickup": 1
+          },
+          "actualProduced": {},
+          "actualFoodConsumed": {},
+          "nativeMetrics": {
+            "civilianLosses": 0,
+            "delivered": 0,
+            "kills": 0,
+            "meals": 0,
+            "militaryLosses": 0,
+            "planted": 0,
+            "produced": {},
+            "roads": 2,
+            "sold": 0,
+            "trained": 0
+          },
+          "saveContinuation": null,
+          "commandsSha256": "4340a793f59ba1b6c3c57b83dd6684a7c5e52ba1d3ce92324f4ae8be10febaf5",
+          "eventsSha256": "7aee9182e54c5889322af5d1ca1752f640f02b536f53c7e477756c9de36dcad3",
+          "productionJournalMatchesNativeMetrics": true,
+          "actualMealsMatchNativeMetrics": true,
+          "passed": false
+        }
+      ],
+      "independentPassed": false
+    }
+  ],
+  "note": "Historical policy failures remain separate evidence. Current-plan changes are player preview/placement choices only. Original Native.New, SourceCommand, Step, mission objectives, rules, numbers and save modules stay authoritative. This CLI evidence does not replace Unity UI or presentation acceptance."
+}

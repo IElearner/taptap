@@ -1,0 +1,18 @@
+{
+  "schema": "maintained-art-publication-scope-1",
+  "authorizationBasis": "Current user instruction to formally include these adopted project sources in the public-repository maintenance tree; no commit/push performed",
+  "scope": {
+    "blends": 94,
+    "verifiedInputAndSupportFiles": 468,
+    "bytes": 336424023,
+    "binaryLfsFiles": 406
+  },
+  "codeNotice": "Original project code notices preserved; LICENSE.original-project applies to project code; this does not relicense all artwork",
+  "specificThirdPartyRestrictionEvidence": [],
+  "privateMarkdownDocumentsCopied": 0,
+  "credentialFilesCopied": 0,
+  "embeddedBlenderTextBlocks": 0,
+  "highConfidencePublicationScanPassed": true,
+  "scanLimits": "Heuristic text blocks, ID properties and FONT text; not a license assignment or exhaustive steganographic scan",
+  "completeGameArtRightsCertification": false
+}

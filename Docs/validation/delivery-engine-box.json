@@ -1,0 +1,170 @@
+{
+  "schema": "delivery-engine-box-1",
+  "sourceArchive": "ArtSource/EngineBuiltins/Urho3D-1.7.1/Models/Box.mdl",
+  "sourceIsActualInstalledEngineResource": true,
+  "installedRuntime": {
+    "version": "urhox-runtime-macos-20261102-4dc7f17",
+    "commit": "4dc7f17581cef61568fa35b0c4733f16fb2a3d18",
+    "engineResTag": "1.36",
+    "package": "Autoload/Data.pak",
+    "packageSHA256": "30a3d5e7cc870857178a2f652c33b0dc851ec48b88b8de7ee37086e5eca30379",
+    "resource": "Models/Box.mdl",
+    "resourceSHA256": "03f75411a1d890c9ade21ebe46206cefca556674c40f0e599bcaae1c7418eba6",
+    "entrySdbmChecksum": 711110435,
+    "resourceBytes": 1436,
+    "byteIdenticalToUpstream171": true,
+    "sourceLocationTemplate": "~/.taptap-maker/runtime/<installed-runtime>/Autoload/Data.pak",
+    "notPartOfLegacyTransferManifest": true,
+    "buildMetadataCIURL": "https://github.com/taptap/urhox/actions/runs/41384989639"
+  },
+  "upstreamVersions": [
+    {
+      "tag": "1.7.1",
+      "url": "https://github.com/urho3d/Urho3D/blob/1.7.1/bin/Data/Models/Box.mdl",
+      "sha256": "03f75411a1d890c9ade21ebe46206cefca556674c40f0e599bcaae1c7418eba6",
+      "bytes": 1436,
+      "equalsActualInstalledResource": true,
+      "geometryComparison": {
+        "vertices": 24,
+        "vertexMask": 143,
+        "stride": 52,
+        "indices": 36,
+        "indexWidth": 2,
+        "boundsMin": [
+          -0.5,
+          -0.5,
+          -0.5
+        ],
+        "boundsMax": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "channelsEqualToInstalled": {
+          "positions": true,
+          "normals": true,
+          "colors": true,
+          "uv": true,
+          "tangents": true
+        },
+        "indicesByteIdentical": true,
+        "geometryTailByteIdentical": true,
+        "indexEntriesDifferentFromInstalled": 0,
+        "positionsMaxAbsDelta": 0.0,
+        "normalsMaxAbsDelta": 0.0,
+        "uvMaxAbsDelta": 0.0,
+        "tangentsMaxAbsDelta": 0.0
+      },
+      "gitBlobSHA1": "27a7f2cbc36f9e0d513b74712ee7caf5c0df7946"
+    },
+    {
+      "tag": "1.7",
+      "url": "https://github.com/urho3d/Urho3D/blob/1.7/bin/Data/Models/Box.mdl",
+      "sha256": "03f75411a1d890c9ade21ebe46206cefca556674c40f0e599bcaae1c7418eba6",
+      "bytes": 1436,
+      "equalsActualInstalledResource": true,
+      "geometryComparison": {
+        "vertices": 24,
+        "vertexMask": 143,
+        "stride": 52,
+        "indices": 36,
+        "indexWidth": 2,
+        "boundsMin": [
+          -0.5,
+          -0.5,
+          -0.5
+        ],
+        "boundsMax": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "channelsEqualToInstalled": {
+          "positions": true,
+          "normals": true,
+          "colors": true,
+          "uv": true,
+          "tangents": true
+        },
+        "indicesByteIdentical": true,
+        "geometryTailByteIdentical": true,
+        "indexEntriesDifferentFromInstalled": 0,
+        "positionsMaxAbsDelta": 0.0,
+        "normalsMaxAbsDelta": 0.0,
+        "uvMaxAbsDelta": 0.0,
+        "tangentsMaxAbsDelta": 0.0
+      },
+      "gitBlobSHA1": "27a7f2cbc36f9e0d513b74712ee7caf5c0df7946"
+    },
+    {
+      "tag": "1.6",
+      "url": "https://github.com/urho3d/Urho3D/blob/1.6/bin/Data/Models/Box.mdl",
+      "sha256": "7fe22479db6a2b01b2ffc17539c35a0e27ffeae6bff386267e195e50da9fa174",
+      "bytes": 1340,
+      "equalsActualInstalledResource": false,
+      "geometryComparison": {
+        "vertices": 24,
+        "vertexMask": 139,
+        "stride": 48,
+        "indices": 36,
+        "indexWidth": 2,
+        "boundsMin": [
+          -0.5,
+          -0.5,
+          -0.5
+        ],
+        "boundsMax": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "channelsEqualToInstalled": {
+          "positions": false,
+          "normals": false,
+          "colors": false,
+          "uv": true,
+          "tangents": false
+        },
+        "indicesByteIdentical": false,
+        "geometryTailByteIdentical": false,
+        "indexEntriesDifferentFromInstalled": 36,
+        "positionsMaxAbsDelta": 0.9999999701976776,
+        "normalsMaxAbsDelta": 1.0,
+        "uvMaxAbsDelta": 0.0,
+        "tangentsMaxAbsDelta": 1.0
+      },
+      "gitBlobSHA1": "c436cd8db90a65e9fa831f667fbcf0ae61968225"
+    }
+  ],
+  "license": "MIT",
+  "licenseSHA256": "97b83738c758e0870aa1c006eff920381464f564d205bf21163762490b2bdcca",
+  "conversion": {
+    "vertices": 24,
+    "stride": 52,
+    "indices": 36,
+    "indexWidth": 2,
+    "geometries": 1,
+    "meshLods": 1,
+    "skeletonBones": 0,
+    "boundsMin": [
+      -0.5,
+      -0.5,
+      -0.5
+    ],
+    "boundsMax": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "vertexPayloadSha256": "e7609dbdc3004c52d912a034dc859f3002f2b800d33b2f3f082b9eb25a67353d",
+    "indexPayloadSha256": "778e05f55eae14dd15ae0e1816266c449682ba47f7188731cd70c1163f00bc3f",
+    "entireVertexIndexGeometryTailByteIdentical": true,
+    "sourceSHA256": "03f75411a1d890c9ade21ebe46206cefca556674c40f0e599bcaae1c7418eba6",
+    "convertedSHA256": "a28fb2bff2fd1fef7e1a7222dfe16cd2599a86bf4fe64ceed792b3c6fc94c6f0",
+    "sourceFormat": "UMDL",
+    "convertedFormat": "UMD2",
+    "convertedBytes": 1456
+  },
+  "unityVerified": false,
+  "passed": true
+}

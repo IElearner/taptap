@@ -17,7 +17,7 @@ namespace MerchantKnights.Runtime
         {
             if(guides)Destroy(guides.gameObject);
             guides=new GameObject("OriginalPlacementGuides").AddComponent<TownTerrainView>();guides.transform.SetParent(transform,false);
-            guides.Bind(Resources.Load<TownAssetCatalog>("Town/catalog"),new TownAssetStore());
+            guides.RemoveDisabledChunks=true;guides.Bind(Resources.Load<TownAssetCatalog>("Town/catalog"),new TownAssetStore());
         }
         private void LateUpdate()
         {
@@ -37,7 +37,7 @@ namespace MerchantKnights.Runtime
         }
         private void Hit(Vector2 point,out string kind,out long id)
         {
-            kind=null;id=0;var ray=Session.CameraRig.Camera.ScreenPointToRay(point);float nearest=float.PositiveInfinity;
+            kind=null;id=0;var ray=Session.CameraRig.PointerRay(point);float nearest=float.PositiveInfinity;
             // Original Scene uses triangle raycasts, including occlusion by other geometry.
             foreach(var filter in Session.GetComponentsInChildren<MeshFilter>())
             {
@@ -63,7 +63,7 @@ namespace MerchantKnights.Runtime
             {
                 var row=(LuaTable)pair.Value;if(row.Get("visible")is bool visible&&!visible)continue;
                 var p=TownValues.Vector(row.Table("position"));var camera=Session.CameraRig.Camera;
-                var feet=camera.WorldToScreenPoint(p+Vector3.up*.2f);var head=camera.WorldToScreenPoint(p+Vector3.up*1.65f);
+                var feet=Session.CameraRig.DisplayPoint(p+Vector3.up*.2f);var head=Session.CameraRig.DisplayPoint(p+Vector3.up*1.65f);
                 Vector2 a=feet,b=head,d=b-a;float t=Mathf.Clamp01(Vector2.Dot(point-a,d)/Mathf.Max(1,d.sqrMagnitude));float distance=(point-a-d*t).sqrMagnitude;
                 float radius=Mathf.Max(8,Screen.height/Session.CameraRig.Span*.42f);radius=Mathf.Max(8,radius);
                 float depth=Vector3.Dot(p+Vector3.up*.9f-ray.origin,ray.direction);

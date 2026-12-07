@@ -1,0 +1,6807 @@
+{
+  "schema": "maintained-art-relative-open-1",
+  "blender": "5.1.2",
+  "files": [
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utAnimalBreeder/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBaker/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 28,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBuilder/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBuilder/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utButcher/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utButcher/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utCarpenter/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utCarpenter/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFarmer/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFarmer/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFisher/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFisher/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utForester/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMetallurgist/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMetallurgist/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiller/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiller/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiner/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiner/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMoneyChanger/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMoneyChanger/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 30,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utRecruit/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utRecruit/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSaltWorker/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSaltWorker/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSerf/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg.001",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png.001",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png.001",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 22,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 5,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSerf/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSmith/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSmith/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonecutter/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonecutter/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonemason/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTanner/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTownOfficer/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTownOfficer/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utVintner/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utVintner/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWoodcutter/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 28,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWoodcutter/dine_left/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWorksClerk/dine/seat.blend",
+      "category": "dining-seat-transition",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 7,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utAnimalBreeder/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utAnimalBreeder/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBaker/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBaker/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 28,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrewer/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 31,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 5,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrewer/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 31,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 5,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrineDrawer/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrineDrawer/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBuilder/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBuilder/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utButcher/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utButcher/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utCarpenter/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utCarpenter/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utFarmer/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utFarmer/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utFisher/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utFisher/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utForester/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utForester/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMetallurgist/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMetallurgist/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiller/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiller/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiner/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiner/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMoneyChanger/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMoneyChanger/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 30,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utRecruit/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utRecruit/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSaltWorker/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSaltWorker/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSerf/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSmith/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSmith/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonecutter/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonecutter/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonemason/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonemason/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utTanner/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utTanner/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utTownOfficer/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utTownOfficer/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utVintner/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utVintner/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utWoodcutter/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 28,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utWoodcutter/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 27,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utWorksClerk/dine/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 29,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utWorksClerk/dine_left/cycle.blend",
+      "category": "dining-spoon-cycle",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 28,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 3,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/htBakery.blend",
+      "category": "roof-authoring",
+      "images": [
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 30,
+      "meshes": 27,
+      "armatures": 0,
+      "actions": 0,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/htMill.blend",
+      "category": "roof-authoring",
+      "images": [
+        {
+          "name": "GuildSurfaces_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "GuildSurfaces_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png.001",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png.001",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 37,
+      "meshes": 34,
+      "armatures": 0,
+      "actions": 0,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/htStables.blend",
+      "category": "roof-authoring",
+      "images": [
+        {
+          "name": "GuildSurfaces_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "GuildSurfaces_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png.001",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png.001",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 26,
+      "meshes": 23,
+      "armatures": 0,
+      "actions": 0,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/htWoodcutters.blend",
+      "category": "roof-authoring",
+      "images": [
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 23,
+      "meshes": 20,
+      "armatures": 0,
+      "actions": 0,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    },
+    {
+      "source": "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/utSerf-dine-final.blend",
+      "category": "serf-dining-final",
+      "images": [
+        {
+          "name": "0-diffuse.jpg",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-diffuse.jpg.001",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-normal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "0-specular.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "ServedFood.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_D.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "TimberAndStone_N.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopColor.png.001",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        },
+        {
+          "name": "WorkshopNormal.png.001",
+          "packed": false,
+          "relative": true,
+          "insideArchive": true,
+          "exists": true
+        }
+      ],
+      "unresolvedImages": [],
+      "libraries": [],
+      "objects": 22,
+      "meshes": 5,
+      "armatures": 1,
+      "actions": 1,
+      "relativeImageMappingApplied": true,
+      "autoexec": false,
+      "sourceUnchanged": true,
+      "saved": false,
+      "rendered": false
+    }
+  ],
+  "complete": true,
+  "originalsSaved": false,
+  "rendered": false,
+  "sourceInventorySHA256": "71f02b0cf03d487e1a323907daf6b3f33523c458208ed2a5a56283a2eba19534",
+  "maintenanceWorkerSHA256": "d7645a9bceb14f3071b48c6dfd0ff9cc34be1ee661f2322bdc155460155efd7c",
+  "osReadDenyVerified": true,
+  "deniedRoots": [
+    "LegacyPrivate",
+    "Handoff",
+    "old ignored staging"
+  ],
+  "networkDisabled": true,
+  "threads": 1,
+  "blenderBackground": true,
+  "gpuRenderRequested": false,
+  "wholeGameComplete": false
+}

@@ -5,9 +5,12 @@ Only test scheduling and host file paths are adapted; native game rules stay unc
 import argparse,hashlib,json,os,subprocess,tarfile,tempfile,time
 from pathlib import Path,PurePosixPath
 G=Path(__file__).resolve().parents[1];P=G.parent;L=P/'LegacyPrivate/LegacyPublish';S=P/'LegacyPrivate/BackupBundle/LegacySource'
-p=argparse.ArgumentParser();p.add_argument('--replay-current',type=Path,help='Replay an immutable completed current-plan command journal with its actual current initial');p.add_argument('--plan-name',default='',help='Distinct current-plan attempt label');p.add_argument('--backend',choices=['source','bundle'],default='source');p.add_argument('--limit',type=int,default=364000);p.add_argument('--prepare-only',action='store_true');p.add_argument('--current-input-replay',action='store_true',help='Replay old legal tape on current formal New despite documented initial mismatch; never claim exact historical replay');p.add_argument('--current-plan',action='store_true',help='Use a separately recorded current-baseline public-command strategy');p.add_argument('--map-created-ids',action='store_true',help='Map public building references to actual planBuilding results; never change commands, coordinates or rules');a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--prefix-current',type=Path);p.add_argument('--branch-checkpoint',type=Path);p.add_argument('--codec-max-payload-bytes',type=int,choices=[67108864,268435456],default=67108864);p.add_argument('--checkpoint-every',type=int,default=10000);p.add_argument('--branch-at',type=int,default=0);p.add_argument('--replay-current',type=Path,help='Replay an immutable completed current-plan command journal with its actual current initial');p.add_argument('--plan-name',default='',help='Distinct current-plan attempt label');p.add_argument('--backend',choices=['source','bundle'],default='source');p.add_argument('--limit',type=int,default=364000);p.add_argument('--prepare-only',action='store_true');p.add_argument('--current-input-replay',action='store_true',help='Replay old legal tape on current formal New despite documented initial mismatch; never claim exact historical replay');p.add_argument('--current-plan',action='store_true',help='Use a separately recorded current-baseline public-command strategy');p.add_argument('--map-created-ids',action='store_true',help='Map public building references to actual planBuilding results; never change commands, coordinates or rules');a=p.parse_args()
+assert a.checkpoint_every>=10000 and a.checkpoint_every%10000==0
+assert not a.branch_checkpoint or a.prefix_current and a.branch_checkpoint.is_file()
 assert not a.map_created_ids or a.current_input_replay
 if a.current_plan:a.current_input_replay=True
+assert not a.prefix_current or a.current_plan and a.branch_at>0
 assert not a.plan_name or all(c.isalnum()or c=='-'for c in a.plan_name)
 original=S/'docs/recovery/peace300-zero-death-final';archive=original/'zero-death-v3-complete.tar.gz'
 def sha(b):return hashlib.sha256(b).hexdigest()
@@ -32,12 +35,13 @@ for name,h in manifest['sources'].items():assert sha((reference/name).read_bytes
 current={str(f.relative_to(L)):sha(f.read_bytes()) for f in (L/'scripts').rglob('*.lua')}
 diff={n:{'historical':manifest['sources'].get(n),'current':h}for n,h in current.items()if manifest['sources'].get(n)!=h}
 # Independent source identity and command chronology; no old checkpoint becomes game input.
-tapePath=(a.replay_current/'commands.jsonl').resolve()if a.replay_current else case/'commands.jsonl'
-initialPath=(a.replay_current/'initial.json').resolve()if a.replay_current else case/'initial.json'
+replayRun=a.replay_current or a.prefix_current
+tapePath=(replayRun/'commands.jsonl').resolve()if replayRun else case/'commands.jsonl'
+initialPath=(replayRun/'initial.json').resolve()if replayRun else case/'initial.json'
 commands=[json.loads(line)for line in tapePath.read_bytes().splitlines()]
 assert all(commands[i]['tick']<=commands[i+1]['tick']for i in range(len(commands)-1))
 out=work/(a.backend+'-run');out.mkdir();(out/'save').mkdir()
-meta={'schema':'formal-300-replay-1','status':'prepared','archiveSha256':index['archiveSha256'],'archiveMembersVerified':len(index['files']),'historicalSourcesVerified':len(manifest['sources']),'backend':a.backend,'currentSourceHashes':current,'currentVsHistoricalSourceChanges':diff,'referenceInitialSha256':sha(initialPath.read_bytes()),'commandsSha256':sha(tapePath.read_bytes()),'commands':len(commands),'limit':a.limit,'workDirectory':str(work),'runDirectory':str(out),'inputReplayOnDifferentCurrentInitial':a.current_input_replay,'publicBuildingIdentityMapping':a.map_created_ids,'currentPlan':a.current_plan,'currentPlanReplay':str(a.replay_current)if a.replay_current else None,'planName':a.plan_name,'rulesChanged':False,'resourcesOrPeopleInjected':False,'historicalCheckpointUsedAsInput':False,'replayRestoresAtTicks':[]if a.current_plan or a.replay_current else[281420,315520]}
+meta={'schema':'formal-300-replay-1','status':'prepared','archiveSha256':index['archiveSha256'],'archiveMembersVerified':len(index['files']),'historicalSourcesVerified':len(manifest['sources']),'backend':a.backend,'currentSourceHashes':current,'currentVsHistoricalSourceChanges':diff,'referenceInitialSha256':sha(initialPath.read_bytes()),'commandsSha256':sha(tapePath.read_bytes()),'commands':len(commands),'limit':a.limit,'workDirectory':str(work),'runDirectory':str(out),'inputReplayOnDifferentCurrentInitial':a.current_input_replay,'publicBuildingIdentityMapping':a.map_created_ids,'currentPlan':a.current_plan,'prefixCurrent':str(a.prefix_current)if a.prefix_current else None,'branchAt':a.branch_at,'currentPlanReplay':str(a.replay_current)if a.replay_current else None,'planName':a.plan_name,'rulesChanged':False,'resourcesOrPeopleInjected':False,'historicalCheckpointUsedAsInput':False,'replayRestoresAtTicks':[]if a.current_plan or a.replay_current else[281420,315520]}
 # Retain exact archived controller/auditors; replace live order polling with immutable command tape replay.
 driver=(case/'Run.generated.lua').read_text()
 old="dofile(CHECK_WORK..'/Host.lua')"
@@ -46,6 +50,7 @@ package.path=settings.legacy..'/scripts/?.lua;'..package.path
 cache={Exists=function(_,name)local f=io.open(settings.legacy..'/assets/'..name,'rb');if f then f:close();return true end;return false end,
 GetFile=function(_,name)local f=io.open(settings.legacy..'/assets/'..name,'rb');if not f then return nil end;return{ReadString=function()return f:read('*a')end,Close=function()f:close()end}end}
 if settings.backend=='bundle'then dofile(settings.bundle)end
+if settings.codecMaxPayloadBytes~=67108864 then require('platform.Codec').maxPayloadBytes=settings.codecMaxPayloadBytes end
 """
 assert driver.count(old)==1;driver=driver.replace(old,bootstrap)
 start=driver.index('local function poll()');end=driver.index('\nlocal function observe(e)',start)
@@ -76,25 +81,36 @@ local function poll()
 end
 """
 originalPoll=driver[start:end]
-driver=driver[:start]+(originalPoll if a.current_plan else poll)+driver[end:]
+if a.current_plan:
+ oldControl="local options=cjson.decode(data)"
+ assert originalPoll.count(oldControl)==1
+ originalPoll=originalPoll.replace(oldControl,oldControl+"\n if options.experimentLimit~=nil then assert(type(options.experimentLimit)=='number'and options.experimentLimit%1==0 and options.experimentLimit>=w.tick and options.experimentLimit<=10000000,'invalid experiment horizon');options.previousExperimentLimit=settings.limit;options.authorityChangedByHorizonControl=false;settings.limit=options.experimentLimit end")
+chosenPoll=originalPoll if a.current_plan else poll
+if a.prefix_current:chosenPoll=poll.replace('local function poll()','local function prefixPoll()')+originalPoll
+driver=driver[:start]+chosenPoll+driver[end:]
 old=""" if w.tick%20==0 then poll()end
  if not pauseController and w.tick%350==0 then
   for _,c in ipairs(Town.Orders(w,controller,foodWindow,stage~=nil))do public(c,'controller')end
  end"""
-assert driver.count(old)==1;driver=driver.replace(old,old if a.current_plan else' poll()')
+assert driver.count(old)==1
+schedule=old if a.current_plan else' poll()'
+if a.prefix_current:
+ schedule=" if w.tick<settings.branchAt then prefixPoll()else\n if w.tick==settings.branchAt then local actualBytes=Codec.Encode(E.snapshot(session),1);local expectedBytes=E.read(settings.branchCheckpoint);local matched=actualBytes==expectedBytes;actualBytes=nil;expectedBytes=nil;collectgarbage('collect');E.writeJson(dir..'/prefix-verification.json',{fromNativeNewTick0=true,tick=w.tick,exact=matched,checkpointLoadedAsInput=false});assert(matched,'replayed prefix differs from actual prior current run checkpoint')end\n"+old+"\n end"
+driver=driver.replace(old,schedule)
 old="E.save(session,dir..'/initial.json')";assert driver.count(old)==1
-driver=driver.replace(old,old+"\nlocal initialExact=Codec.Exact(E.snapshot(session),Codec.Decode(E.read(settings.referenceInitial)));E.writeJson(dir..'/initial-comparison.json',{exact=initialExact});assert(settings.currentInputReplay or initialExact,'current Native.New differs from historical formal initial state')")
+driver=driver.replace(old,old+"\nlocal initialExact=Codec.Exact(E.snapshot(session),Codec.Decode(E.read(settings.referenceInitial)));E.writeJson(dir..'/initial-comparison.json',{exact=initialExact});assert((settings.currentInputReplay and not settings.prefixReplay)or initialExact,'current Native.New differs from historical formal initial state')")
 # Sample/save on failure, retain current exact state and traceback for reproducibility.
 start=driver.index('local sample=progressSample()')
 driver=driver[:start]+"local replayOkay,replayError=xpcall(function()\n"+driver[start:]+"\nend,debug.traceback)\nif not replayOkay then\n E.save(session,dir..'/failure-native-state.json');E.writeJson(dir..'/failure.json',{tick=w.tick,error=replayError,commandsApplied=replayIndex and replayIndex-1 or nil,nativeCheck=Native.Check(session)});error(replayError)\nend\n"
 if a.current_plan:
  strategy=G/'Tools/gameplay_current_plan.lua'
  driver=driver.replace("local Town=dofile(settings.strategyEntry)","local Town=dofile(settings.strategyEntry);Town=dofile(settings.currentPlanEntry)(Town,settings)")
- driver=driver.replace(" if w.tick%5000==0 then", " if w.tick%10000==0 then E.save(session,dir..'/current-native-state.json')end\n if w.tick%5000==0 then")
+ driver=driver.replace(" if w.tick%5000==0 then", " if w.tick%settings.checkpointEvery==0 then E.save(session,dir..'/current-native-state.json')end\n if w.tick%5000==0 then")
+ meta['codecCapacityRepair']={'configuredBytes':a.codec_max_payload_bytes,'originalDefaultBytes':67108864,'publicConfigurationOnly':True,'frozenSourceChanged':False,'priorDefaultFailureEvidence':'gameplay-formal300-native-save-capacity.json'}
  meta['currentPlanSha256']=sha(strategy.read_bytes())
  frozenStrategy=work/'current-plan.lua';frozenStrategy.write_bytes(strategy.read_bytes())
 entry=work/'replay.generated.lua';entry.write_text(driver);meta['generatedDriverSha256']=sha(entry.read_bytes())
-settings={'projectDir':str(reference),'caseDir':str(out),'seed':17,'limit':a.limit,'strategyEntry':str(case/'Town.generated.lua'),'reference':str(reference),'legacy':str(L),'backend':a.backend,'bundle':str(G/'UnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt'),'commands':str(tapePath),'referenceInitial':str(initialPath),'currentInputReplay':a.current_input_replay,'mapCreatedIds':a.map_created_ids,'currentPlanEntry':str(work/'current-plan.lua'),'planName':a.plan_name,'currentReplay':bool(a.replay_current)}
+settings={'projectDir':str(reference),'caseDir':str(out),'seed':17,'limit':a.limit,'strategyEntry':str(case/'Town.generated.lua'),'reference':str(reference),'legacy':str(L),'backend':a.backend,'bundle':str(G/'UnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt'),'commands':str(tapePath),'referenceInitial':str(initialPath),'currentInputReplay':a.current_input_replay,'mapCreatedIds':a.map_created_ids,'currentPlanEntry':str(work/'current-plan.lua'),'planName':a.plan_name,'currentReplay':bool(replayRun),'prefixReplay':bool(a.prefix_current),'branchAt':a.branch_at,'checkpointEvery':a.checkpoint_every,'codecMaxPayloadBytes':a.codec_max_payload_bytes,'branchCheckpoint':str((a.branch_checkpoint or a.prefix_current/'current-native-state.json').resolve())if a.prefix_current else''}
 # JSON strings are valid Lua quoted strings for these paths; no shell expansion is used.
 def literal(x):
  if isinstance(x,str):return json.dumps(x,ensure_ascii=False)
@@ -109,7 +125,7 @@ start=time.monotonic();meta['status']='running';meta['startedAt']=time.strftime(
 with (out/'console.log').open('w')as log:
  result=subprocess.run([str(P/'Toolchain/bin/lua'),str(runner)],cwd=reference,stdout=log,stderr=subprocess.STDOUT)
 meta['exitCode']=result.returncode;meta['wallSeconds']=round(time.monotonic()-start,3)
-for name in ['report.json','failure.json','progress.json','initial-comparison.json','cpu.json']:
+for name in ['report.json','failure.json','progress.json','initial-comparison.json','cpu.json','prefix-verification.json']:
  f=out/name
  if f.exists():meta[name]=json.loads(f.read_text(errors='replace'))
 meta['consoleTail']=(out/'console.log').read_text(errors='replace')[-5000:]

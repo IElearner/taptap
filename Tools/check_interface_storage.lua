@@ -26,7 +26,10 @@ host.BackTown();host.Run(function()host.TownSave('quick')end)
 assert(snap().writeRequest.name=='save-quick');host.ResumeStorage(true);assert(snap().writeRequest.name=='slots');host.ResumeStorage(true);s=snap();assert(not s.writeRequest)
 -- Profile quality changes apply on map re-entry, while objective visibility is live.
 assert(state.options.quality=='high');Profile.Set('quality','low');host.RefreshTown();assert(state.options.quality=='high')
-host.StartTown(state,1280,960,1);assert(state.options.quality=='low')
+host.StartTown(state,1280,960,1);assert(state.options.quality=='high','Same-scene UI/load keeps the active profile')
+state={native=native,world=native.view,buildings={}}
+for id,b in pairs(state.world.buildings)do state.buildings[id]={building=b,definition=require('scheme1.World').Definition(b)}end
+host.StartTown(state,1280,960,1);assert(state.options.quality=='low','A new map entry reads the changed Profile')
 print('Original storage lifecycle PASS: acknowledged writes/failure, original save-error dialog, save+index sequencing, quality on re-entry')
 local native=require('scheme1.NativeSession')
 local Game=require('sim.Game')

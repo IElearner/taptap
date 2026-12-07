@@ -1,0 +1,479 @@
+{
+  "schema": "delivery-art-blend-publication-scan-1",
+  "files": [
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utAnimalBreeder/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBaker/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBuilder/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBuilder/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utButcher/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utButcher/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utCarpenter/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utCarpenter/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFarmer/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFarmer/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFisher/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFisher/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utForester/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMetallurgist/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMetallurgist/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiller/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiller/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiner/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiner/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMoneyChanger/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMoneyChanger/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utRecruit/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utRecruit/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSaltWorker/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSaltWorker/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSerf/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSerf/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSmith/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSmith/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonecutter/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonecutter/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonemason/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTanner/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTownOfficer/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTownOfficer/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utVintner/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utVintner/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWoodcutter/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWoodcutter/dine_left/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWorksClerk/dine/seat.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utAnimalBreeder/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utAnimalBreeder/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBaker/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBaker/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrewer/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrewer/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrineDrawer/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrineDrawer/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBuilder/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBuilder/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utButcher/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utButcher/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utCarpenter/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utCarpenter/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utFarmer/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utFarmer/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utFisher/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utFisher/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utForester/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utForester/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMetallurgist/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMetallurgist/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiller/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiller/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiner/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiner/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMoneyChanger/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMoneyChanger/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utRecruit/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utRecruit/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSaltWorker/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSaltWorker/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSerf/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSmith/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSmith/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonecutter/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonecutter/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonemason/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonemason/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utTanner/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utTanner/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utTownOfficer/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utTownOfficer/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utVintner/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utVintner/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utWoodcutter/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utWoodcutter/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utWorksClerk/dine/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/dining-repair-v1/spoon/utWorksClerk/dine_left/cycle.blend",
+      "types": [],
+      "stringsInspected": 7
+    },
+    {
+      "file": "LegacySource/docs/recovery/roof-redesign-v1/author/htBakery.blend",
+      "types": [],
+      "stringsInspected": 82
+    },
+    {
+      "file": "LegacySource/docs/recovery/roof-redesign-v1/author/htMill.blend",
+      "types": [],
+      "stringsInspected": 86
+    },
+    {
+      "file": "LegacySource/docs/recovery/roof-redesign-v1/author/htStables.blend",
+      "types": [],
+      "stringsInspected": 60
+    },
+    {
+      "file": "LegacySource/docs/recovery/roof-redesign-v1/author/htWoodcutters.blend",
+      "types": [],
+      "stringsInspected": 62
+    },
+    {
+      "file": "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/utSerf-dine-final.blend",
+      "types": [],
+      "stringsInspected": 7
+    }
+  ],
+  "passed": true,
+  "limits": "Heuristic text blocks, ID properties and FONT text; not a license assignment or exhaustive steganographic scan",
+  "rendered": false,
+  "saved": false
+}

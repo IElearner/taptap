@@ -1,10 +1,31 @@
 {
-  "schema": "merchant-knights-delivery-failure-smoke-1",
-  "case": "missing tracked Lua interpreter source in isolated snapshot",
-  "expected": "preflight fails before any generator",
-  "returncode": 1,
-  "generatorsRun": 0,
-  "passed": true,
-  "sourceWorktreeModified": false,
-  "unityLaunched": false
+  "schema": "merchant-knights-delivery-failure-smoke-2",
+  "isolatedOnly": true,
+  "sourceAssetsModified": false,
+  "unityLaunched": false,
+  "blenderLaunched": false,
+  "cases": [
+    {
+      "case": "missing-deposit-generator",
+      "passed": true,
+      "exitCode": 1,
+      "generatorsRun": 0,
+      "failureType": "missing-preparation-input-script"
+    },
+    {
+      "case": "missing-building-motion-bundle",
+      "passed": true,
+      "exitCode": 1,
+      "requiredInput": "UnityProject/Assets/Game/Resources/LegacyBuildingMotion.lua.txt",
+      "missingInputReported": true
+    },
+    {
+      "case": "missing-formal-editor-checkpoint",
+      "passed": true,
+      "exitCode": 1,
+      "requiredInput": ".local-fixtures/gameplay-regression/conquest-master/source/continued-exact2.json",
+      "missingInputReported": true
+    }
+  ],
+  "passed": true
 }

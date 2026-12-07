@@ -1,0 +1,14 @@
+{
+  "schema": "delivery-art-formal-promotion-1",
+  "sources": 94,
+  "files": 468,
+  "bytes": 336424023,
+  "missingSources": 10,
+  "restrictedFiles": [],
+  "unresolvedImages": [],
+  "applied": true,
+  "wholeGameComplete": false,
+  "animationConversionProfiles": 90,
+  "lfsBinaryFiles": 406,
+  "hashVerifiedFiles": 468
+}

@@ -56,6 +56,9 @@ cache={
   return{ReadString=function()return text end,Close=function()end}
  end
 }
+-- Confirmed source capacity bug: the writer can emit >64 MiB, then reject its
+-- own readback. Use its public configuration field; frozen source stays intact.
+require('platform.Codec').maxPayloadBytes=256*1024*1024
 return 'Lua 5.4.8 authority bundle ready'
 ''')
 resources = game / 'UnityProject/Assets/Game/Resources'
@@ -66,9 +69,28 @@ bundle.write_text(''.join(parts))
 # Preserve the adopted worker/cargo decision body verbatim, rather than reimplementing it.
 skinned_source = (legacy / 'scripts/scheme1/SkinnedActors.lua').read_text()
 attachment_body = skinned_source.split("    local field=s.mode=='work' and fieldAction(s)", 1)[1].split('\nend\nfunction M.Attach', 1)[0]
-attachment_source = (game / 'Tools/attachment_recording_prefix.lua').read_text() + "    local field=s.mode=='work' and fieldAction(s)" + attachment_body + "\n return a.recordedAttachments\nend\n"
+rest_dining = "    if (s.mode=='rest' or s.mode=='restStart')" + skinned_source.split("    if (s.mode=='rest' or s.mode=='restStart')", 1)[1].split('    if a.horse and a.horse.controller then', 1)[0]
+attachment_source = (game / 'Tools/attachment_recording_prefix.lua').read_text() + rest_dining + "    local field=s.mode=='work' and fieldAction(s)" + attachment_body + "\n return a.recordedAttachments\nend\n"
 (resources / 'LegacyAttachments.lua.txt').write_text(attachment_source)
 (resources / 'LegacyProduction.lua.txt').write_text((game / 'Tools/production_adapter.lua').read_text())
+# Execute the original building motion loop and its closed-over door helpers.
+# Keep it verbatim: hinge timing, machine clocks and flicker are authored behavior.
+building_source = (legacy / 'scripts/scheme1/Buildings.lua').read_text()
+motion_loop = ' for name,item in pairs(view.motion)do' + building_source.split(' for name,item in pairs(view.motion)do', 1)[1].split('\nend\nfunction B.Animate', 1)[0]
+motion_prefix = '''local B=require('scheme1.Buildings')
+local A=require('scheme1.Assets')
+local function original(fn,key)
+ for i=1,100 do local name,value=debug.getupvalue(fn,i);if name==key then return value end;if not name then break end end
+ error('Frozen building motion contract changed: '..key)
+end
+local updateDoors=original(B.Update,'updateDoors')
+local doorwayOccupied=original(updateDoors,'doorwayOccupied')
+return function(view,w,s,time)
+ local b,m=view.building,view.definition
+ if s.active and(not m.machine or s.actor and s.actor.machineOn)then view.machineTicks=b.visualWorkTicks or 0 end
+ updateDoors(view,w,b,m,s,false,time)
+'''
+(resources / 'LegacyBuildingMotion.lua.txt').write_text(motion_prefix + motion_loop + '\n B.Animate(view,time)\nend\n')
 (resources / 'LegacySpatial.lua.txt').write_text((game / 'Tools/spatial_math.lua').read_text())
 (resources / 'LegacyInterface.lua.txt').write_text((game / 'Tools/interface_adapter.lua').read_text())
 (resources / 'LegacyFrontend.lua.txt').write_text((game / 'Tools/frontend_adapter.lua').read_text())

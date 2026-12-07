@@ -19,9 +19,9 @@ python3 Tools/prepare_deposit_recording.py --stage
 ../Toolchain/bin/lua Tools/check_deposit_recording.lua
 ```
 
-准备工具先核验交接清单SHA256，再复制145份原XML/模型/纹理依赖（包括原施工atlas、石料与木板），生成47份解析XML的只读数据。默认不加 `--stage` 时只写本地夹具；加参数才更新忽略的Imported依赖、独立清单和Resources数据。任何已有不同的staged资产都会拒绝覆盖。
+准备工具先核验交接清单SHA256，再复制152份原XML/模型/纹理依赖（包括原施工atlas、石料与木板），生成54份解析XML的只读数据。默认不加 `--stage` 时只写本地夹具；加参数才更新忽略的Imported依赖、独立清单和Resources数据；纹理sidecar设置XML也按原件保留。任何已有不同的staged资产都会拒绝覆盖。
 
-Unity由主任务运行 `MerchantKnights.Editor.PrepareDepositCatalog.Run()`；构建入口需要在打包前调用它。新增 `DepositRecordingTests` 包含原300人矿藏完整记录/导入显示与不变帧检查、原桥/施工夹具检查。原ConstructionView把其atlas从PBR切到DiffNormal，专属catalog相应材料按该调用选择LegacyLit和normal map；不修改公共terrain材质映射。
+Unity由主任务运行 `MerchantKnights.Editor.PrepareDepositCatalog.Run()`；构建入口需要在打包前调用它。新增 `DepositRecordingTests` 包含原300人矿藏完整记录/导入显示与不变帧检查、原桥/施工夹具检查。原ConstructionView把其atlas从PBR切到DiffNormal，专属catalog相应材料按该调用选择LegacyConstructionNormal，复用LegacyLit光照并采样原RGB normal atlas；不修改公共terrain材质映射。
 
 资源为 `Resources/LegacyDeposits.lua.txt`（适配器副本）与 `LegacyDepositsData.json`（原XML数据），两者是生成物，忽略规则由主任务统一维护，其Unity.meta应跟踪。不得把XML数据当成已经权属确认的公开素材清单。
 

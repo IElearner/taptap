@@ -1,0 +1,12 @@
+{
+  "accepted": false,
+  "processExit": 137,
+  "renderedFrames": 360,
+  "ordinarySkinRefresh": true,
+  "sourceStateComparisonCompleted": false,
+  "observed": "Captured player feet alternate without forceMatrixRecalculationPerRender. Process terminated after rendering, before completing a second in-process authority comparison.",
+  "cause": "Not confirmed; memory pressure observed with concurrent full town renderer and Editor.",
+  "fix": "Export final authority snapshot then compare in an external frozen-source process after renderer exits; run heavy render jobs sequentially.",
+  "evidence": "../../../Captures/PlayerProduction",
+  "additionalIssue": "Player Gamma colour space differs from the Linear close Editor capture, visibly dark river; original colour pipeline needs verification."
+}

@@ -1,0 +1,4037 @@
+{
+  "version": 1,
+  "roles": {
+    "utVintner": {
+      "nativeReviewed": true,
+      "sourceSHA256": "726d1690fdb128160766733b38bb41da3439a31b13888caa03891c6d406cc3d0",
+      "definition": {
+        "role": "utVintner",
+        "sourceSHA256": "726d1690fdb128160766733b38bb41da3439a31b13888caa03891c6d406cc3d0",
+        "model": "occupation-characters-v1/utVintner/utVintner.mdl",
+        "materials": [
+          "occupation-characters-v1/utVintner/material.xml"
+        ],
+        "clips": {
+          "carry_generic": {
+            "mode": "carry_generic",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "sampledMaxGripErrorM": 2.0212918469683135e-07,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -0.0006208809867724943,
+            "soleLiftBySide": {
+              "Left": 0.07041899617159436,
+              "Right": 0.07036176646274474
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "carry_tool_htVineyard_wtGrapes": {
+            "mode": "carry_tool",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "building": "htVineyard",
+            "recipeKey": "wtGrapes",
+            "sampledMaxGripErrorM": 2.497889789080651e-07,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -0.0006208809867724943,
+            "soleLiftBySide": {
+              "Left": 0.07041899617159436,
+              "Right": 0.07036176646274474
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utVintner/work-posture-actions-v2/carry_tool_htVineyard_wtGrapes.ani"
+          },
+          "dine": {
+            "mode": "dine",
+            "duration": 3.0,
+            "events": {},
+            "frames": 73,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 2.781418345007992e-06,
+            "minGroundM": 2.106522936790728e-05,
+            "soleLiftBySide": {
+              "Left": 0.001009741746090814,
+              "Right": 0.0007397164893749642
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utVintner/work-posture-actions-v2/dine.ani"
+          },
+          "idle": {
+            "mode": "idle",
+            "duration": 2.0,
+            "events": {},
+            "frames": 49,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 6.964317103473543e-08,
+            "minGroundM": -2.5259794173004835e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 7.414469914274993e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utVintner/relaxed-actions/idle.ani"
+          },
+          "put_generic": {
+            "mode": "put_generic",
+            "duration": 1.5833333730697632,
+            "events": {
+              "detach": 0.7125
+            },
+            "frames": 39,
+            "sampledMaxGripErrorM": 2.6066386229598374e-07,
+            "maxFixedFootShiftM": 6.964317103473543e-08,
+            "minGroundM": -2.5259794173004835e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 7.414469914274993e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "rest_check_basket": {
+            "mode": "rest",
+            "duration": 3.0,
+            "events": {},
+            "frames": 73,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 2.781418345007992e-06,
+            "minGroundM": 2.106522936790728e-05,
+            "soleLiftBySide": {
+              "Left": 0.0010097637128682847,
+              "Right": 0.0007396021757856896
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utVintner/work-posture-actions-v2/rest_check_basket.ani"
+          },
+          "return_tool_htVineyard_wtGrapes_1": {
+            "mode": "return_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "detach": 0.86
+            },
+            "frames": 44,
+            "building": "htVineyard",
+            "recipeKey": "wtGrapes",
+            "sampledMaxGripErrorM": 0.0004760125740027303,
+            "maxFixedFootShiftM": 6.964317103473543e-08,
+            "minGroundM": -2.5259794173004835e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 7.414469914274993e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utVintner/work-posture-actions-v2/return_tool_htVineyard_wtGrapes_1.ani"
+          },
+          "return_tool_htVineyard_wtGrapes_2": {
+            "mode": "return_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "detach": 0.86
+            },
+            "frames": 44,
+            "building": "htVineyard",
+            "recipeKey": "wtGrapes",
+            "sampledMaxGripErrorM": 0.00047644979978223105,
+            "maxFixedFootShiftM": 6.964317103473543e-08,
+            "minGroundM": -2.5259794173004835e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 7.414469914274993e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utVintner/work-posture-actions-v3/return_tool_htVineyard_wtGrapes_2.ani"
+          },
+          "snip_grapes": {
+            "mode": "work",
+            "duration": 3.2083332538604736,
+            "events": {
+              "contact": 1.696566666666667
+            },
+            "frames": 78,
+            "building": "htVineyard",
+            "recipeKey": "wtGrapes",
+            "sampledMaxGripErrorM": 2.2940046069533605e-07,
+            "maxFixedFootShiftM": 2.3174332789310585e-06,
+            "minGroundM": -2.5259794173004835e-08,
+            "soleLiftBySide": {
+              "Left": 0.0010097516724377337,
+              "Right": 0.000738390275237615
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utVintner/work-posture-actions-v2/snip_grapes.ani"
+          },
+          "sow_seed": {
+            "mode": "work",
+            "duration": 3.2083332538604736,
+            "events": {
+              "contact": 1.696566666666667,
+              "releaseSeed": 1.696566666666667
+            },
+            "frames": 78,
+            "building": "htVineyard",
+            "recipeKey": "wtGrapes",
+            "sampledMaxGripErrorM": 0.0019364786595367737,
+            "maxFixedFootShiftM": 2.522877883491781e-06,
+            "minGroundM": -2.5259794173004835e-08,
+            "soleLiftBySide": {
+              "Left": 0.0010097665654956083,
+              "Right": 0.0007384540489560778
+            },
+            "stanceAdjustmentLocalNative": [
+              -0.07760284841060638,
+              0.0,
+              -0.14049381017684937
+            ]
+          },
+          "take_generic": {
+            "mode": "take_generic",
+            "duration": 1.5833333730697632,
+            "events": {
+              "attach": 0.8708333333333333
+            },
+            "frames": 39,
+            "sampledMaxGripErrorM": 2.6066386229598374e-07,
+            "maxFixedFootShiftM": 6.964317103473543e-08,
+            "minGroundM": -2.5259794173004835e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 7.414469914274993e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "take_tool_htVineyard_wtGrapes_1": {
+            "mode": "take_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "attach": 0.9316666666666668
+            },
+            "frames": 44,
+            "building": "htVineyard",
+            "recipeKey": "wtGrapes",
+            "sampledMaxGripErrorM": 0.0004760125740027303,
+            "maxFixedFootShiftM": 6.964317103473543e-08,
+            "minGroundM": -2.5259794173004835e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 7.414469914274993e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utVintner/work-posture-actions-v2/take_tool_htVineyard_wtGrapes_1.ani"
+          },
+          "take_tool_htVineyard_wtGrapes_2": {
+            "mode": "take_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "attach": 0.9316666666666668
+            },
+            "frames": 44,
+            "building": "htVineyard",
+            "recipeKey": "wtGrapes",
+            "sampledMaxGripErrorM": 0.00047644979978223105,
+            "maxFixedFootShiftM": 6.964317103473543e-08,
+            "minGroundM": -2.5259794173004835e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 7.414469914274993e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utVintner/work-posture-actions-v3/take_tool_htVineyard_wtGrapes_2.ani"
+          },
+          "walk": {
+            "mode": "walk",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -0.0006208809867724943,
+            "soleLiftBySide": {
+              "Left": 0.07041899617159436,
+              "Right": 0.07036176646274474
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utVintner/relaxed-actions/walk.ani"
+          },
+          "stairs_up": {
+            "file": "occupation-characters-v1/utVintner/town-motion/stairs_up.ani",
+            "duration": 1.0,
+            "mode": "walk",
+            "strideM": 0.64
+          },
+          "stairs_down": {
+            "file": "occupation-characters-v1/utVintner/town-motion/stairs_down.ani",
+            "duration": 1.0,
+            "mode": "walk",
+            "strideM": 0.64
+          },
+          "plant_vine": {
+            "file": "occupation-characters-v1/utVintner/town-motion/plant_vine.ani",
+            "duration": 2.8,
+            "mode": "work",
+            "events": {
+              "contact": 1.4
+            }
+          }
+        },
+        "clipAliases": {
+          "carry": "carry_generic",
+          "take": "take_generic",
+          "return": "put_generic",
+          "work": "snip_grapes",
+          "take_tool@htVineyard/wtGrapes": "take_tool_htVineyard_wtGrapes_1",
+          "take_tool": "take_tool_htVineyard_wtGrapes_1",
+          "carry_tool@htVineyard/wtGrapes": "carry_tool_htVineyard_wtGrapes",
+          "carry_tool": "carry_tool_htVineyard_wtGrapes",
+          "return_tool@htVineyard/wtGrapes": "return_tool_htVineyard_wtGrapes_1",
+          "return_tool": "return_tool_htVineyard_wtGrapes_1",
+          "rest": "rest_check_basket"
+        },
+        "sockets": {
+          "ToolSocketL": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          },
+          "ToolSocketR": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          },
+          "CargoSocket": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          }
+        },
+        "lodModel": "occupation-characters-v1/utVintner/utVintner-lod.mdl",
+        "lodMaterial": "occupation-characters-v1/utVintner/material.xml",
+        "lodTriangles": 850,
+        "sourceBones": 55,
+        "equipment": [],
+        "mounted": false,
+        "lodSockets": {},
+        "cargoGripSpanM": 0.33349978897484517,
+        "assetRoot": "occupation-characters-v1/utVintner/",
+        "animationRoot": "occupation-characters-v1/utVintner/",
+        "buildingKind": "htVineyard",
+        "simulationRole": "utFarmer",
+        "profileSHA256": "7dc147b91b6edb6f8b074815aa1db6bfcdb152a22baa2c1c53514d1b98cbe9cd",
+        "rackBank": {
+          "manifest": "occupation-characters-v1/utVintner/rack-transfer.json",
+          "animation": "occupation-characters-v1/utVintner/rack_transfer.ani",
+          "sourceSHA256": "726d1690fdb128160766733b38bb41da3439a31b13888caa03891c6d406cc3d0",
+          "animationSHA256": "f1925a7de7d78312d8bd8e5d5d72cbda169e3401a0104aacca8fa59256675e06"
+        },
+        "actionOverrides": {
+          "unit": "utVintner",
+          "baseSHA256": "726d1690fdb128160766733b38bb41da3439a31b13888caa03891c6d406cc3d0",
+          "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utVintner/seat-actions/utVintner.glb",
+          "sourceSHA256": "6d64f370a7e69f99b963f653f50123c2bcaf0f6519fca2147a8f8050317a2e2e",
+          "clips": {
+            "dine": {
+              "fit": {
+                "surfaceP08M": 0.09313410823089438,
+                "posteriorLowestM": 0.04662514883713542,
+                "soleFloorM": [
+                  0.0010095912730523522,
+                  0.0007931196276825194
+                ],
+                "posteriorVerticesOverSeat": 192,
+                "fullPosteriorDefinition": "Lowest hit of complete pelvis and upper-thigh weighted exterior triangles inside true seat top and posterior sagittal footprint.",
+                "rayGridSpacingM": 0.021,
+                "rayCount": 97,
+                "supportedGridPointsWithin20mm": 18,
+                "supportedAreaWithin20mmCm2": 79.38000000000001,
+                "fullPosteriorP03P08MedianM": [
+                  -0.00798439025878905,
+                  0.0010323333740234505,
+                  0.03165452122688295
+                ],
+                "pelvisPitchDegrees": -7.0,
+                "ankleTargetErrorM": 1.4518503485391745e-06,
+                "hipsHeightM": 0.5720000000000002,
+                "hipsForwardM": 0.19450003948807715,
+                "feetForwardFromStandM": 0.19950003948807715,
+                "seatHeightM": 0.36,
+                "mouthHeadLocalBlender": [
+                  0.16795217990875244,
+                  0.07108794152736664,
+                  -0.03535836562514305
+                ],
+                "utensilWorkingEndFromGripNative": [
+                  0,
+                  0.005,
+                  0.078
+                ]
+              },
+              "furniture": {
+                "seatSurfaceSHA256": "f32871f9b25bb27108da21c47f205570cf94a60164fe2870444bb09ac840dd04",
+                "surfaceCenterNative": [
+                  -9.92,
+                  0.425,
+                  3.429999
+                ],
+                "nativeSeatTopY": 0.425,
+                "relativeSeatHeightM": 0.36,
+                "seatFootprintCorners": [
+                  [
+                    -10.155,
+                    0.425,
+                    3.194499
+                  ],
+                  [
+                    -9.685,
+                    0.425,
+                    3.194499
+                  ],
+                  [
+                    -9.685,
+                    0.425,
+                    3.665499
+                  ],
+                  [
+                    -10.155,
+                    0.425,
+                    3.665499
+                  ]
+                ],
+                "yawDeg": 90
+              },
+              "duration": 3.0,
+              "steadySeconds": [
+                0.54,
+                2.46
+              ],
+              "animationSHA256": "54fd79af1ec54223bb5ebad5f5f68a68f2c367b2a579bd4cb466d1773f91179e",
+              "file": "occupation-characters-v1/utVintner/seat-actions/dine.ani"
+            },
+            "rest_check_basket": {
+              "fit": {
+                "surfaceP08M": 0.098909368999768,
+                "posteriorLowestM": 0.050036071129526904,
+                "soleFloorM": [
+                  0.001009779716591175,
+                  0.0007933005372114154
+                ],
+                "posteriorVerticesOverSeat": 204,
+                "fullPosteriorDefinition": "Lowest hit of complete pelvis and upper-thigh weighted exterior triangles inside true seat top and posterior sagittal footprint.",
+                "rayGridSpacingM": 0.021,
+                "rayCount": 104,
+                "supportedGridPointsWithin20mm": 20,
+                "supportedAreaWithin20mmCm2": 88.20000000000002,
+                "fullPosteriorP03P08MedianM": [
+                  -0.008467383980751163,
+                  0.0005837976932524392,
+                  0.03187520861625659
+                ],
+                "pelvisPitchDegrees": 0.0,
+                "ankleTargetErrorM": 1.8831112159944196e-06,
+                "hipsHeightM": 0.6020000000000003,
+                "hipsForwardM": 0.16450003948807715,
+                "feetForwardFromStandM": 0.21850003948807714,
+                "seatHeightM": 0.3900000000000001,
+                "mouthHeadLocalBlender": [
+                  0.16795217990875244,
+                  0.07108794152736664,
+                  -0.03535836562514305
+                ]
+              },
+              "furniture": {
+                "seatSurfaceSHA256": "03607891426a94fb8509f7667e48ff4f1473b15ad1d2998235a3d0d0a2015339",
+                "surfaceCenterNative": [
+                  2.29,
+                  3.39,
+                  -0.28
+                ],
+                "nativeSeatTopY": 3.39,
+                "relativeSeatHeightM": 0.39,
+                "seatFootprintCorners": [
+                  [
+                    1.62,
+                    3.39,
+                    -0.485
+                  ],
+                  [
+                    2.96,
+                    3.39,
+                    -0.485
+                  ],
+                  [
+                    2.96,
+                    3.39,
+                    -0.075
+                  ],
+                  [
+                    1.62,
+                    3.39,
+                    -0.075
+                  ]
+                ],
+                "yawDeg": 0
+              },
+              "duration": 3.0,
+              "steadySeconds": [
+                0.54,
+                2.46
+              ],
+              "animationSHA256": "c2ddff26883d4c6e60cbf937fa46926fd589c8b613c7779f4f13064aea4c9bee",
+              "file": "occupation-characters-v1/utVintner/seat-actions/rest_check_basket.ani"
+            }
+          }
+        },
+        "postureOverrides": {
+          "relaxed-actions": {
+            "unit": "utVintner",
+            "baseSHA256": "726d1690fdb128160766733b38bb41da3439a31b13888caa03891c6d406cc3d0",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utVintner/relaxed-actions/utVintner.glb",
+            "sourceSHA256": "217227223f2eff471f737088b9d21be246f9cf71964c0ece505342b7200da196",
+            "editableActions": "art-source/occupation-characters-v1/tripo/processed/utVintner/relaxed-actions/actions.blend",
+            "clips": {
+              "idle": {
+                "duration": 2.0,
+                "animationSHA256": "a55b1a3d6d1eec7cb2c096d5fab43b3e2b71ac1169a726ad63cd0ac38b87c1d6",
+                "review": {
+                  "Left": {
+                    "minPalmInwardDot": 0.99447,
+                    "maxPalmForwardDot": -0.00611,
+                    "minFingerDownDot": 0.94218,
+                    "minThumbForwardDot": 0.74366,
+                    "maxWristOffsetFromShoulderM": 0.09975,
+                    "wristHeightAtFirstFrameM": 0.62348,
+                    "maxForearmMetacarpalAngleDeg": 3.87606,
+                    "previousMaxForearmMetacarpalAngleDeg": 34.667
+                  },
+                  "Right": {
+                    "minPalmInwardDot": 0.99118,
+                    "maxPalmForwardDot": 0.00067,
+                    "minFingerDownDot": 0.92905,
+                    "minThumbForwardDot": 0.749,
+                    "maxWristOffsetFromShoulderM": 0.1118,
+                    "wristHeightAtFirstFrameM": 0.63685,
+                    "maxForearmMetacarpalAngleDeg": 3.73301,
+                    "previousMaxForearmMetacarpalAngleDeg": 29.824
+                  }
+                },
+                "file": "occupation-characters-v1/utVintner/relaxed-actions/idle.ani"
+              },
+              "walk": {
+                "duration": 1.0,
+                "animationSHA256": "4b1e0a7e9912b7891db50c8555ba6281b61ecc4444f39921b2941aa3f36f1e77",
+                "review": {
+                  "Left": {
+                    "minPalmInwardDot": 0.99394,
+                    "maxPalmForwardDot": 0.00212,
+                    "minFingerDownDot": 0.86701,
+                    "minThumbForwardDot": 0.66324,
+                    "maxWristOffsetFromShoulderM": 0.17151,
+                    "wristHeightAtFirstFrameM": 0.6254,
+                    "maxForearmMetacarpalAngleDeg": 6.78726,
+                    "previousMaxForearmMetacarpalAngleDeg": 43.593
+                  },
+                  "Right": {
+                    "minPalmInwardDot": 0.98756,
+                    "maxPalmForwardDot": 0.00647,
+                    "minFingerDownDot": 0.84921,
+                    "minThumbForwardDot": 0.67046,
+                    "maxWristOffsetFromShoulderM": 0.17266,
+                    "wristHeightAtFirstFrameM": 0.63857,
+                    "maxForearmMetacarpalAngleDeg": 5.96045,
+                    "previousMaxForearmMetacarpalAngleDeg": 37.0
+                  }
+                },
+                "file": "occupation-characters-v1/utVintner/relaxed-actions/walk.ani"
+              }
+            },
+            "maxAdditionalWristClearanceM": {
+              "idle": {
+                "Left": 0.0,
+                "Right": 0.0118
+              },
+              "walk": {
+                "Left": 0.005,
+                "Right": 0.0267
+              }
+            },
+            "medianForearmAxialContributionDeg": {
+              "Left": 6.394182608052063,
+              "Right": 5.05580371959355
+            }
+          },
+          "work-posture-actions": {
+            "unit": "utVintner",
+            "baseSHA256": "726d1690fdb128160766733b38bb41da3439a31b13888caa03891c6d406cc3d0",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utVintner/work-posture-actions/utVintner.glb",
+            "sourceSHA256": "d7d905f3c40ec0245d4a631e1c6b797898434b7ccc9e4aaee599bfe4e35f1f19",
+            "profileSHA256": "011d7b7a741ab64b4fa29897a2742cc069ba0e2a02b520c34189777dbaace430",
+            "approvedForRuntime": false,
+            "clips": {
+              "carry_tool_htVineyard_wtGrapes": {
+                "duration": 1.0,
+                "sourceAnimationSHA256": "db63bf48c7904e666853aeb046771fced2cd5b1976514068a5a8293bf3499ef1",
+                "animationSHA256": "f48fd76c29c5ae0e8c7cc34e1632e14b5bb892d08c3a31298beedc7cd8b614ab",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/carry_tool_htVineyard_wtGrapes.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "dine": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "54fd79af1ec54223bb5ebad5f5f68a68f2c367b2a579bd4cb466d1773f91179e",
+                "animationSHA256": "4556a1ac19c9b78ee600bce059ae68ba123a7e4124f5040d6aa4c6e32b273559",
+                "sourceAnimation": "art-source/occupation-characters-v1/tripo/processed/utVintner/seat-actions/dine.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "rest_check_basket": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "c2ddff26883d4c6e60cbf937fa46926fd589c8b613c7779f4f13064aea4c9bee",
+                "animationSHA256": "c31b80ed006de8b39fd9fb2f01a85f46a450cc0ea1e25f36e67ab87371c88387",
+                "sourceAnimation": "art-source/occupation-characters-v1/tripo/processed/utVintner/seat-actions/rest_check_basket.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "return_tool_htVineyard_wtGrapes_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "c9d7a2093f80add4a710a465c3c2a1f753dc60d12e096b35315e839581ab0cb9",
+                "animationSHA256": "272bf37c1217ce79dada6cdd5d53d997ba7a25574a2ba3cb27c59db40b69acb1",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/return_tool_htVineyard_wtGrapes_1.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "return_tool_htVineyard_wtGrapes_2": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "5a4d4b0ecb144146e53ea3f12145c35eb5e69d31eeedb56218a05e78a437e659",
+                "animationSHA256": "3f0363edfdaffe3e2419144432d9d7769ae7fbc31b7be1b7a91300149a20b0cc",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/return_tool_htVineyard_wtGrapes_2.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "snip_grapes": {
+                "duration": 3.2083332538604736,
+                "sourceAnimationSHA256": "d8040bd9387330fe3109a72b5862ad6afd1808902465fe89d080bd828c5b39e2",
+                "animationSHA256": "c785c4d0d2f715126f68d1dadbc6838d0f781572943b355ea09e9cd17e3b427f",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/snip_grapes.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "take_tool_htVineyard_wtGrapes_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "617ff442704cc949b778b435ba5ab125c7caa9465bb7b89284614fbf7ed78a83",
+                "animationSHA256": "95db5d5bd1f3d3b2c40a27f898b020fcca914c65d19913d8a2e9650ad14be94d",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/take_tool_htVineyard_wtGrapes_1.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "take_tool_htVineyard_wtGrapes_2": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "1a6040b2adae8406247bd616da0d7f4ed6bce370161f192331dad6e0111129c3",
+                "animationSHA256": "0f1c2f50fa137a29c842d0e241ce59e2aaaf819109721e536778844c6eb9b4ef",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/take_tool_htVineyard_wtGrapes_2.ani",
+                "maximumSocketDriftM": 0.0
+              }
+            },
+            "identicalToBase": [
+              "nodes",
+              "meshes",
+              "skins",
+              "materials",
+              "textures",
+              "images"
+            ],
+            "unchangedSourceBufferBytes": 7664852,
+            "changed": "arm and finger animation only"
+          },
+          "work-posture-actions-v2": {
+            "unit": "utVintner",
+            "baseSHA256": "726d1690fdb128160766733b38bb41da3439a31b13888caa03891c6d406cc3d0",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utVintner/work-posture-actions-v2/utVintner.glb",
+            "sourceSHA256": "8315331a89abeb59c782f52901cefd04a83d5e12ca1b17fd02790931144cdd5d",
+            "profileSHA256": "6c353754cdcac91f1a07751445420fbbd8b2c05ee999c7cfb7e8c010dc905493",
+            "approvedForRuntime": false,
+            "clips": {
+              "carry_tool_htVineyard_wtGrapes": {
+                "duration": 1.0,
+                "sourceAnimationSHA256": "db63bf48c7904e666853aeb046771fced2cd5b1976514068a5a8293bf3499ef1",
+                "animationSHA256": "bc78045dde6e7e827e4293fde309ec3106a22d982702937a0ac9da82f4f70784",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/carry_tool_htVineyard_wtGrapes.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "bc78045dde6e7e827e4293fde309ec3106a22d982702937a0ac9da82f4f70784"
+              },
+              "dine": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "54fd79af1ec54223bb5ebad5f5f68a68f2c367b2a579bd4cb466d1773f91179e",
+                "animationSHA256": "e3da03f46b25ae8c039456dc0c32b465938e9d334455139baf0879c083efba3c",
+                "sourceAnimation": "art-source/occupation-characters-v1/tripo/processed/utVintner/seat-actions/dine.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "e3da03f46b25ae8c039456dc0c32b465938e9d334455139baf0879c083efba3c"
+              },
+              "rest_check_basket": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "c2ddff26883d4c6e60cbf937fa46926fd589c8b613c7779f4f13064aea4c9bee",
+                "animationSHA256": "c466c6ca095c080dffa0cf1905b29a6732fbd9df4d971631b12191ce5632e093",
+                "sourceAnimation": "art-source/occupation-characters-v1/tripo/processed/utVintner/seat-actions/rest_check_basket.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "c466c6ca095c080dffa0cf1905b29a6732fbd9df4d971631b12191ce5632e093"
+              },
+              "return_tool_htVineyard_wtGrapes_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "c9d7a2093f80add4a710a465c3c2a1f753dc60d12e096b35315e839581ab0cb9",
+                "animationSHA256": "afd77efbfc8efde6bfd12fd66bbd79839a33c742814e6989016f09d892fb041d",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/return_tool_htVineyard_wtGrapes_1.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "b6c03328613f97482f3b49a83973f60c7231afb99d4d34ebf317972f3d8314e4"
+              },
+              "return_tool_htVineyard_wtGrapes_2": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "5a4d4b0ecb144146e53ea3f12145c35eb5e69d31eeedb56218a05e78a437e659",
+                "animationSHA256": "1423cb37de2b703dc08030a9ac9079b81753ea15a0e12bf73acb04e7fb200f3f",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/return_tool_htVineyard_wtGrapes_2.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "da245f1ce6a15f43459bb6ef07d416a61c05af2bdb0dac99d9c1f4fe090fab36"
+              },
+              "snip_grapes": {
+                "duration": 3.2083332538604736,
+                "sourceAnimationSHA256": "d8040bd9387330fe3109a72b5862ad6afd1808902465fe89d080bd828c5b39e2",
+                "animationSHA256": "b43af555019bc66016f14621b52020715cc94fc768720ab83b431dfa1b4f6dd5",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/snip_grapes.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "b43af555019bc66016f14621b52020715cc94fc768720ab83b431dfa1b4f6dd5"
+              },
+              "take_tool_htVineyard_wtGrapes_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "617ff442704cc949b778b435ba5ab125c7caa9465bb7b89284614fbf7ed78a83",
+                "animationSHA256": "48920e6b6c6dbac5dc1627f66ebcffbd4191c6d6d115590d7af989911ed6e772",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/take_tool_htVineyard_wtGrapes_1.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "279357ada6a3310012adfb14524e4b4f5fccf4e9cdd978507c0da402cfc957d0"
+              },
+              "take_tool_htVineyard_wtGrapes_2": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "1a6040b2adae8406247bd616da0d7f4ed6bce370161f192331dad6e0111129c3",
+                "animationSHA256": "d29efee8f3c120fc47c37a3b6d10974eb385d1452566585e7de2f2a8d70577a5",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/take_tool_htVineyard_wtGrapes_2.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "4cfc1d326f74b99f53f140b4d7be054dab10e24b81f74c9fa16069b5636f5a94"
+              }
+            },
+            "identicalToBase": [
+              "nodes",
+              "meshes",
+              "skins",
+              "materials",
+              "textures",
+              "images"
+            ],
+            "unchangedSourceBufferBytes": 7664852,
+            "changed": "arm and finger animation only",
+            "sourceCandidateGLB": "art-source/occupation-characters-v1/tripo/processed/utVintner/work-posture-true-surface/utVintner.glb",
+            "sourceCandidateGLBSHA256": "6a1876535e045db171b0a51fe5c209e00fccf222af2097fafd25f4fdeeb63595",
+            "effectivePropsSHA256": "5117c7dc06a32557a26181f127718b9075315b8a3452b6063ecbf69545f9ef31"
+          },
+          "work-posture-actions-v3": {
+            "unit": "utVintner",
+            "baseSHA256": "726d1690fdb128160766733b38bb41da3439a31b13888caa03891c6d406cc3d0",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utVintner/work-posture-actions-v3/utVintner.glb",
+            "sourceSHA256": "607083bdcbe6c9fff44ba49a7c2fbf53df767e473c0aea7a718a19f82100c34e",
+            "profileSHA256": "6c353754cdcac91f1a07751445420fbbd8b2c05ee999c7cfb7e8c010dc905493",
+            "approvedForRuntime": false,
+            "clips": {
+              "carry_tool_htVineyard_wtGrapes": {
+                "duration": 1.0,
+                "sourceAnimationSHA256": "db63bf48c7904e666853aeb046771fced2cd5b1976514068a5a8293bf3499ef1",
+                "animationSHA256": "bc78045dde6e7e827e4293fde309ec3106a22d982702937a0ac9da82f4f70784",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/carry_tool_htVineyard_wtGrapes.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "bc78045dde6e7e827e4293fde309ec3106a22d982702937a0ac9da82f4f70784"
+              },
+              "dine": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "54fd79af1ec54223bb5ebad5f5f68a68f2c367b2a579bd4cb466d1773f91179e",
+                "animationSHA256": "e3da03f46b25ae8c039456dc0c32b465938e9d334455139baf0879c083efba3c",
+                "sourceAnimation": "art-source/occupation-characters-v1/tripo/processed/utVintner/seat-actions/dine.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "e3da03f46b25ae8c039456dc0c32b465938e9d334455139baf0879c083efba3c"
+              },
+              "rest_check_basket": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "c2ddff26883d4c6e60cbf937fa46926fd589c8b613c7779f4f13064aea4c9bee",
+                "animationSHA256": "c466c6ca095c080dffa0cf1905b29a6732fbd9df4d971631b12191ce5632e093",
+                "sourceAnimation": "art-source/occupation-characters-v1/tripo/processed/utVintner/seat-actions/rest_check_basket.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "c466c6ca095c080dffa0cf1905b29a6732fbd9df4d971631b12191ce5632e093"
+              },
+              "return_tool_htVineyard_wtGrapes_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "c9d7a2093f80add4a710a465c3c2a1f753dc60d12e096b35315e839581ab0cb9",
+                "animationSHA256": "afd77efbfc8efde6bfd12fd66bbd79839a33c742814e6989016f09d892fb041d",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/return_tool_htVineyard_wtGrapes_1.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "afd77efbfc8efde6bfd12fd66bbd79839a33c742814e6989016f09d892fb041d"
+              },
+              "return_tool_htVineyard_wtGrapes_2": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "5a4d4b0ecb144146e53ea3f12145c35eb5e69d31eeedb56218a05e78a437e659",
+                "animationSHA256": "ce0dbd8256ab40d634082680feb7a1f0236d3765d3ad80a54fca08ec30c32d08",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/return_tool_htVineyard_wtGrapes_2.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "1423cb37de2b703dc08030a9ac9079b81753ea15a0e12bf73acb04e7fb200f3f"
+              },
+              "snip_grapes": {
+                "duration": 3.2083332538604736,
+                "sourceAnimationSHA256": "d8040bd9387330fe3109a72b5862ad6afd1808902465fe89d080bd828c5b39e2",
+                "animationSHA256": "b43af555019bc66016f14621b52020715cc94fc768720ab83b431dfa1b4f6dd5",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/snip_grapes.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "b43af555019bc66016f14621b52020715cc94fc768720ab83b431dfa1b4f6dd5"
+              },
+              "take_tool_htVineyard_wtGrapes_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "617ff442704cc949b778b435ba5ab125c7caa9465bb7b89284614fbf7ed78a83",
+                "animationSHA256": "48920e6b6c6dbac5dc1627f66ebcffbd4191c6d6d115590d7af989911ed6e772",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/take_tool_htVineyard_wtGrapes_1.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "48920e6b6c6dbac5dc1627f66ebcffbd4191c6d6d115590d7af989911ed6e772"
+              },
+              "take_tool_htVineyard_wtGrapes_2": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "1a6040b2adae8406247bd616da0d7f4ed6bce370161f192331dad6e0111129c3",
+                "animationSHA256": "eea2d6c5cc3b9a9fc0e959c749b2f82ae1d07745ef9d45edfb99a1686f380df4",
+                "sourceAnimation": "assets/occupation-characters-v1/utVintner/take_tool_htVineyard_wtGrapes_2.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "d29efee8f3c120fc47c37a3b6d10974eb385d1452566585e7de2f2a8d70577a5"
+              }
+            },
+            "identicalToBase": [
+              "nodes",
+              "meshes",
+              "skins",
+              "materials",
+              "textures",
+              "images"
+            ],
+            "unchangedSourceBufferBytes": 7664852,
+            "changed": "arm and finger animation only",
+            "sourceCandidateGLB": "art-source/occupation-characters-v1/tripo/processed/utVintner/work-posture-actions-v2/utVintner.glb",
+            "sourceCandidateGLBSHA256": "8315331a89abeb59c782f52901cefd04a83d5e12ca1b17fd02790931144cdd5d",
+            "effectivePropsSHA256": "5117c7dc06a32557a26181f127718b9075315b8a3452b6063ecbf69545f9ef31",
+            "stableLittleFingerNativeVertex": {
+              "return_tool_htVineyard_wtGrapes_2": 3507,
+              "take_tool_htVineyard_wtGrapes_2": 3507
+            }
+          }
+        }
+      }
+    },
+    "utMiller": {
+      "nativeReviewed": true,
+      "sourceSHA256": "2bb2002914c9a4459d5c5e4cfab95853f710973a9d7945ea6c66f6f6f609adfc",
+      "definition": {
+        "role": "utMiller",
+        "sourceSHA256": "2bb2002914c9a4459d5c5e4cfab95853f710973a9d7945ea6c66f6f6f609adfc",
+        "model": "occupation-characters-v1/utMiller/utMiller.mdl",
+        "materials": [
+          "occupation-characters-v1/utMiller/material.xml"
+        ],
+        "clips": {
+          "carry_generic": {
+            "mode": "carry_generic",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "sampledMaxGripErrorM": 2.3276357876976293e-07,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -0.00012138536028171538,
+            "soleLiftBySide": {
+              "Left": 0.06039870460215793,
+              "Right": 0.06053858564707992
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "carry_tool_htMill_wtFlour": {
+            "mode": "carry_tool",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "building": "htMill",
+            "recipeKey": "wtFlour",
+            "sampledMaxGripErrorM": 1.4136482746161726e-07,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -0.00012138536028171538,
+            "soleLiftBySide": {
+              "Left": 0.06039870460215793,
+              "Right": 0.06053858564707992
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utMiller/work-posture-actions/carry_tool_htMill_wtFlour.ani"
+          },
+          "dine": {
+            "mode": "dine",
+            "duration": 3.0,
+            "events": {},
+            "frames": 73,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 1.5388856451771626e-06,
+            "minGroundM": -4.354066310656435e-07,
+            "soleLiftBySide": {
+              "Left": 8.161100775554153e-07,
+              "Right": 3.1513090203855176e-06
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utMiller/work-posture-actions/dine.ani"
+          },
+          "idle": {
+            "mode": "idle",
+            "duration": 2.0,
+            "events": {},
+            "frames": 49,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 1.1920951692423985e-07,
+            "minGroundM": -1.0993756980118286e-07,
+            "soleLiftBySide": {
+              "Left": 7.69095701898953e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utMiller/relaxed-actions/idle.ani"
+          },
+          "machine_off_htMill": {
+            "mode": "machine",
+            "duration": 1.75,
+            "events": {
+              "leverChange": 0.875
+            },
+            "frames": 43,
+            "building": "htMill",
+            "recipeKey": "wtFlour",
+            "sampledMaxGripErrorM": 4.669772864399553e-06,
+            "maxFixedFootShiftM": 1.1920951692423985e-07,
+            "minGroundM": -1.0993756980118286e-07,
+            "soleLiftBySide": {
+              "Left": 7.69095701898953e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "machine_on_htMill": {
+            "mode": "machine",
+            "duration": 1.75,
+            "events": {
+              "leverChange": 0.875
+            },
+            "frames": 43,
+            "building": "htMill",
+            "recipeKey": "wtFlour",
+            "sampledMaxGripErrorM": 4.669772864399553e-06,
+            "maxFixedFootShiftM": 1.1920951692423985e-07,
+            "minGroundM": -1.0993756980118286e-07,
+            "soleLiftBySide": {
+              "Left": 7.69095701898953e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "put_generic": {
+            "mode": "put_generic",
+            "duration": 1.5833333730697632,
+            "events": {
+              "detach": 0.7125
+            },
+            "frames": 39,
+            "sampledMaxGripErrorM": 1.8189185285171422e-07,
+            "maxFixedFootShiftM": 1.1920951692423985e-07,
+            "minGroundM": -1.0993756980118286e-07,
+            "soleLiftBySide": {
+              "Left": 7.69095701898953e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "rest_lean_window": {
+            "mode": "rest",
+            "duration": 3.0,
+            "events": {},
+            "frames": 73,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 1.1920951692423985e-07,
+            "minGroundM": -1.0993756980118286e-07,
+            "soleLiftBySide": {
+              "Left": 7.69095701898953e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "return_tool_htMill_wtFlour_1": {
+            "mode": "return_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "detach": 0.86
+            },
+            "frames": 44,
+            "building": "htMill",
+            "recipeKey": "wtFlour",
+            "sampledMaxGripErrorM": 0.00036417860794223377,
+            "maxFixedFootShiftM": 1.1920951692423985e-07,
+            "minGroundM": -1.0993756980118286e-07,
+            "soleLiftBySide": {
+              "Left": 7.69095701898953e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utMiller/work-posture-actions-v2/return_tool_htMill_wtFlour_1.ani"
+          },
+          "scoop_grain": {
+            "mode": "work",
+            "duration": 3.2083332538604736,
+            "events": {
+              "contact": 1.4193666666666669
+            },
+            "frames": 78,
+            "building": "htMill",
+            "recipeKey": "wtFlour",
+            "sampledMaxGripErrorM": 4.188922881147443e-07,
+            "maxFixedFootShiftM": 1.1920951692423985e-07,
+            "minGroundM": -1.0993756980118286e-07,
+            "soleLiftBySide": {
+              "Left": 7.69095701898953e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utMiller/work-posture-actions-v2/scoop_grain.ani"
+          },
+          "take_generic": {
+            "mode": "take_generic",
+            "duration": 1.5833333730697632,
+            "events": {
+              "attach": 0.8708333333333333
+            },
+            "frames": 39,
+            "sampledMaxGripErrorM": 1.8189185285171422e-07,
+            "maxFixedFootShiftM": 1.1920951692423985e-07,
+            "minGroundM": -1.0993756980118286e-07,
+            "soleLiftBySide": {
+              "Left": 7.69095701898953e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "take_tool_htMill_wtFlour_1": {
+            "mode": "take_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "attach": 0.9316666666666668
+            },
+            "frames": 44,
+            "building": "htMill",
+            "recipeKey": "wtFlour",
+            "sampledMaxGripErrorM": 0.00036417860794223377,
+            "maxFixedFootShiftM": 1.1920951692423985e-07,
+            "minGroundM": -1.0993756980118286e-07,
+            "soleLiftBySide": {
+              "Left": 7.69095701898953e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utMiller/work-posture-actions-v2/take_tool_htMill_wtFlour_1.ani"
+          },
+          "walk": {
+            "mode": "walk",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -0.00012138536028171538,
+            "soleLiftBySide": {
+              "Left": 0.06039870460215793,
+              "Right": 0.06053858564707992
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utMiller/relaxed-actions/walk.ani"
+          },
+          "stairs_up": {
+            "file": "occupation-characters-v1/utMiller/town-motion/stairs_up.ani",
+            "duration": 1.0,
+            "mode": "walk",
+            "strideM": 0.64
+          },
+          "stairs_down": {
+            "file": "occupation-characters-v1/utMiller/town-motion/stairs_down.ani",
+            "duration": 1.0,
+            "mode": "walk",
+            "strideM": 0.64
+          }
+        },
+        "clipAliases": {
+          "carry": "carry_generic",
+          "take": "take_generic",
+          "return": "put_generic",
+          "machine_on@htMill": "machine_on_htMill",
+          "machine_on": "machine_on_htMill",
+          "machine_off@htMill": "machine_off_htMill",
+          "machine_off": "machine_off_htMill",
+          "work": "scoop_grain",
+          "take_tool@htMill/wtFlour": "take_tool_htMill_wtFlour_1",
+          "take_tool": "take_tool_htMill_wtFlour_1",
+          "carry_tool@htMill/wtFlour": "carry_tool_htMill_wtFlour",
+          "carry_tool": "carry_tool_htMill_wtFlour",
+          "return_tool@htMill/wtFlour": "return_tool_htMill_wtFlour_1",
+          "return_tool": "return_tool_htMill_wtFlour_1",
+          "rest": "rest_lean_window"
+        },
+        "sockets": {
+          "ToolSocketL": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          },
+          "ToolSocketR": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          },
+          "CargoSocket": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          }
+        },
+        "lodModel": "occupation-characters-v1/utMiller/utMiller-lod.mdl",
+        "lodMaterial": "occupation-characters-v1/utMiller/material.xml",
+        "lodTriangles": 850,
+        "sourceBones": 55,
+        "equipment": [],
+        "mounted": false,
+        "lodSockets": {},
+        "cargoGripSpanM": 0.4,
+        "assetRoot": "occupation-characters-v1/utMiller/",
+        "animationRoot": "occupation-characters-v1/utMiller/",
+        "buildingKind": "htMill",
+        "simulationRole": "utBaker",
+        "profileSHA256": "7dc147b91b6edb6f8b074815aa1db6bfcdb152a22baa2c1c53514d1b98cbe9cd",
+        "rackBank": {
+          "manifest": "occupation-characters-v1/utMiller/rack-transfer.json",
+          "animation": "occupation-characters-v1/utMiller/rack_transfer.ani",
+          "sourceSHA256": "2bb2002914c9a4459d5c5e4cfab95853f710973a9d7945ea6c66f6f6f609adfc",
+          "animationSHA256": "837e5ee2cd456c95d76888257105f9fa3165f07a1469d3d4aca7ca2409101248"
+        },
+        "actionOverrides": {
+          "unit": "utMiller",
+          "baseSHA256": "2bb2002914c9a4459d5c5e4cfab95853f710973a9d7945ea6c66f6f6f609adfc",
+          "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utMiller/seat-actions/utMiller.glb",
+          "sourceSHA256": "bad668d631184b98ec0bb271abe745797b3a24508647e4ca2d8e93f68dc2eec2",
+          "clips": {
+            "dine": {
+              "fit": {
+                "surfaceP08M": 0.14826426207057686,
+                "posteriorLowestM": 0.1365689274617361,
+                "soleFloorM": [
+                  1.5419206434158853e-05,
+                  -1.1467268211384773e-08
+                ],
+                "posteriorVerticesOverSeat": 22,
+                "fullPosteriorDefinition": "Lowest hit of complete pelvis and upper-thigh weighted exterior triangles inside true seat top and posterior sagittal footprint.",
+                "rayGridSpacingM": 0.021,
+                "rayCount": 128,
+                "supportedGridPointsWithin20mm": 44,
+                "supportedAreaWithin20mmCm2": 194.04000000000002,
+                "fullPosteriorP03P08MedianM": [
+                  -0.003958449661731707,
+                  0.0012189686298370497,
+                  0.0276037895679474
+                ],
+                "pelvisPitchDegrees": 19.0,
+                "ankleTargetErrorM": 1.3394477995779652e-06,
+                "hipsHeightM": 0.6200000000000002,
+                "hipsForwardM": 0.21309596781432627,
+                "feetForwardFromStandM": 0.32699999999999996,
+                "seatHeightM": 0.36,
+                "mouthHeadLocalBlender": [
+                  0.20740501582622528,
+                  0.0748254656791687,
+                  -0.029997847974300385
+                ],
+                "utensilWorkingEndFromGripNative": [
+                  0,
+                  0.005,
+                  0.078
+                ]
+              },
+              "furniture": {
+                "seatSurfaceSHA256": "f32871f9b25bb27108da21c47f205570cf94a60164fe2870444bb09ac840dd04",
+                "surfaceCenterNative": [
+                  -9.92,
+                  0.425,
+                  3.429999
+                ],
+                "nativeSeatTopY": 0.425,
+                "relativeSeatHeightM": 0.36,
+                "seatFootprintCorners": [
+                  [
+                    -10.155,
+                    0.425,
+                    3.194499
+                  ],
+                  [
+                    -9.685,
+                    0.425,
+                    3.194499
+                  ],
+                  [
+                    -9.685,
+                    0.425,
+                    3.665499
+                  ],
+                  [
+                    -10.155,
+                    0.425,
+                    3.665499
+                  ]
+                ],
+                "yawDeg": 90
+              },
+              "duration": 3.0,
+              "steadySeconds": [
+                0.54,
+                2.46
+              ],
+              "animationSHA256": "c5d1df98bb2c33fd08a282885b90c4a814d3bc3008a93760187be6ce64db4b68",
+              "file": "occupation-characters-v1/utMiller/seat-actions/dine.ani"
+            }
+          }
+        },
+        "postureOverrides": {
+          "relaxed-actions": {
+            "unit": "utMiller",
+            "baseSHA256": "2bb2002914c9a4459d5c5e4cfab95853f710973a9d7945ea6c66f6f6f609adfc",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utMiller/relaxed-actions/utMiller.glb",
+            "sourceSHA256": "dcad4cdf7ec94dad5d81f94fe3c75ec6d229a2d74bb63cd2d1cc4df712f9f1d5",
+            "editableActions": "art-source/occupation-characters-v1/tripo/processed/utMiller/relaxed-actions/actions.blend",
+            "clips": {
+              "idle": {
+                "duration": 2.0,
+                "animationSHA256": "b12923037b24a93ec5aa58e2aee5977e524663a2545c8e853352e870a645819b",
+                "review": {
+                  "Left": {
+                    "minPalmInwardDot": 0.98916,
+                    "maxPalmForwardDot": 0.00499,
+                    "minFingerDownDot": 0.96132,
+                    "minThumbForwardDot": 0.69982,
+                    "maxWristOffsetFromShoulderM": 0.10021,
+                    "wristHeightAtFirstFrameM": 0.66868,
+                    "maxForearmMetacarpalAngleDeg": 8.83932,
+                    "previousMaxForearmMetacarpalAngleDeg": 40.519
+                  },
+                  "Right": {
+                    "minPalmInwardDot": 0.98823,
+                    "maxPalmForwardDot": 0.01264,
+                    "minFingerDownDot": 0.95566,
+                    "minThumbForwardDot": 0.7253,
+                    "maxWristOffsetFromShoulderM": 0.10416,
+                    "wristHeightAtFirstFrameM": 0.66397,
+                    "maxForearmMetacarpalAngleDeg": 7.55685,
+                    "previousMaxForearmMetacarpalAngleDeg": 40.115
+                  }
+                },
+                "file": "occupation-characters-v1/utMiller/relaxed-actions/idle.ani"
+              },
+              "walk": {
+                "duration": 1.0,
+                "animationSHA256": "6d66a3c4e7199e198d628af05eeef2ecba82db439ea788474dfd79dcb9aef69e",
+                "review": {
+                  "Left": {
+                    "minPalmInwardDot": 0.98884,
+                    "maxPalmForwardDot": 0.01227,
+                    "minFingerDownDot": 0.89907,
+                    "minThumbForwardDot": 0.6117,
+                    "maxWristOffsetFromShoulderM": 0.155,
+                    "wristHeightAtFirstFrameM": 0.66909,
+                    "maxForearmMetacarpalAngleDeg": 12.18386,
+                    "previousMaxForearmMetacarpalAngleDeg": 49.707
+                  },
+                  "Right": {
+                    "minPalmInwardDot": 0.98772,
+                    "maxPalmForwardDot": 0.02019,
+                    "minFingerDownDot": 0.89118,
+                    "minThumbForwardDot": 0.64144,
+                    "maxWristOffsetFromShoulderM": 0.15771,
+                    "wristHeightAtFirstFrameM": 0.66484,
+                    "maxForearmMetacarpalAngleDeg": 10.75633,
+                    "previousMaxForearmMetacarpalAngleDeg": 46.534
+                  }
+                },
+                "file": "occupation-characters-v1/utMiller/relaxed-actions/walk.ani"
+              }
+            },
+            "maxAdditionalWristClearanceM": {
+              "idle": {
+                "Left": 0.0,
+                "Right": 0.0
+              },
+              "walk": {
+                "Left": 0.0,
+                "Right": 0.0
+              }
+            },
+            "medianForearmAxialContributionDeg": {
+              "Left": 4.1684396406307345,
+              "Right": 2.635556342545688
+            }
+          },
+          "work-posture-actions": {
+            "unit": "utMiller",
+            "baseSHA256": "2bb2002914c9a4459d5c5e4cfab95853f710973a9d7945ea6c66f6f6f609adfc",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utMiller/work-posture-actions/utMiller.glb",
+            "sourceSHA256": "6dc109320fdd65f64530873f76fa0672c3449d4c5f53a4bf39111651559c28ca",
+            "profileSHA256": "f4c3f506feb617be3ab804b87fbaa2ed706b778c7d0e06a239bfda7ce2f0bb65",
+            "approvedForRuntime": false,
+            "clips": {
+              "carry_tool_htMill_wtFlour": {
+                "duration": 1.0,
+                "sourceAnimationSHA256": "5a6de4fb3e66b2b14cc0f8cceed1530a95370cfc8be7813c3ee0568779acd6ac",
+                "animationSHA256": "8861c2ccacf79eea2a2de535a52910ca26ba8c8fbf8199a4b56f8a0366470e18",
+                "sourceAnimation": "assets/occupation-characters-v1/utMiller/carry_tool_htMill_wtFlour.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "dine": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "c5d1df98bb2c33fd08a282885b90c4a814d3bc3008a93760187be6ce64db4b68",
+                "animationSHA256": "b38f6732c52df58a7473c206e14dcc3aa74473f4813bb3604f14fe2d64b66fd2",
+                "sourceAnimation": "art-source/occupation-characters-v1/tripo/processed/utMiller/seat-actions/dine.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "return_tool_htMill_wtFlour_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "00071acf3486774294642a6d0b81fcc764249c59185cca06119664224ea2e209",
+                "animationSHA256": "13c8f518bdbd872fb68ebca950112eb77cef3cb7abc8e5c33ca933ed5a21141f",
+                "sourceAnimation": "assets/occupation-characters-v1/utMiller/return_tool_htMill_wtFlour_1.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "scoop_grain": {
+                "duration": 3.2083332538604736,
+                "sourceAnimationSHA256": "79343c51e64b6beb173bcec207c834b0b92b80c575e964613af83bb6939f4962",
+                "animationSHA256": "5b5f7d2caa65a346e2724026e58128037d7e5e8deb8076b0009e422a5f7a745a",
+                "sourceAnimation": "assets/occupation-characters-v1/utMiller/scoop_grain.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "take_tool_htMill_wtFlour_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "e57960bafdc639a6de87b90ed4050fc5a58016c1756951b0b4f0d911bcfeac26",
+                "animationSHA256": "8161ae8d2a2e69ae8b99b864a6891710bfd4b1267b53120372a0b1eab93952e0",
+                "sourceAnimation": "assets/occupation-characters-v1/utMiller/take_tool_htMill_wtFlour_1.ani",
+                "maximumSocketDriftM": 0.0
+              }
+            },
+            "identicalToBase": [
+              "nodes",
+              "meshes",
+              "skins",
+              "materials",
+              "textures",
+              "images"
+            ],
+            "unchangedSourceBufferBytes": 9930528,
+            "changed": "arm and finger animation only"
+          },
+          "work-posture-actions-v2": {
+            "unit": "utMiller",
+            "baseSHA256": "2bb2002914c9a4459d5c5e4cfab95853f710973a9d7945ea6c66f6f6f609adfc",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utMiller/work-posture-actions-v2/utMiller.glb",
+            "sourceSHA256": "0eb4fb17db82c99178884c241e0c71db28c1d7b11a1d4c85f1516e38bbd277d8",
+            "profileSHA256": "f4c3f506feb617be3ab804b87fbaa2ed706b778c7d0e06a239bfda7ce2f0bb65",
+            "approvedForRuntime": false,
+            "clips": {
+              "carry_tool_htMill_wtFlour": {
+                "duration": 1.0,
+                "sourceAnimationSHA256": "5a6de4fb3e66b2b14cc0f8cceed1530a95370cfc8be7813c3ee0568779acd6ac",
+                "animationSHA256": "8861c2ccacf79eea2a2de535a52910ca26ba8c8fbf8199a4b56f8a0366470e18",
+                "sourceAnimation": "assets/occupation-characters-v1/utMiller/carry_tool_htMill_wtFlour.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "8861c2ccacf79eea2a2de535a52910ca26ba8c8fbf8199a4b56f8a0366470e18"
+              },
+              "dine": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "c5d1df98bb2c33fd08a282885b90c4a814d3bc3008a93760187be6ce64db4b68",
+                "animationSHA256": "b38f6732c52df58a7473c206e14dcc3aa74473f4813bb3604f14fe2d64b66fd2",
+                "sourceAnimation": "art-source/occupation-characters-v1/tripo/processed/utMiller/seat-actions/dine.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "b38f6732c52df58a7473c206e14dcc3aa74473f4813bb3604f14fe2d64b66fd2"
+              },
+              "return_tool_htMill_wtFlour_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "00071acf3486774294642a6d0b81fcc764249c59185cca06119664224ea2e209",
+                "animationSHA256": "d741cff4e1c4bcea7471cc83570740ef9879acd05b271b753c3c7b9ed8acda1f",
+                "sourceAnimation": "assets/occupation-characters-v1/utMiller/return_tool_htMill_wtFlour_1.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "13c8f518bdbd872fb68ebca950112eb77cef3cb7abc8e5c33ca933ed5a21141f"
+              },
+              "scoop_grain": {
+                "duration": 3.2083332538604736,
+                "sourceAnimationSHA256": "79343c51e64b6beb173bcec207c834b0b92b80c575e964613af83bb6939f4962",
+                "animationSHA256": "ee899e99f00f06c1fda44c5a70f23aa822611e56abb090a8309bc97c1a3eb8f7",
+                "sourceAnimation": "assets/occupation-characters-v1/utMiller/scoop_grain.ani",
+                "maximumSocketDriftM": 0.03679062252823854,
+                "sourceCandidateAnimationSHA256": "5b5f7d2caa65a346e2724026e58128037d7e5e8deb8076b0009e422a5f7a745a"
+              },
+              "take_tool_htMill_wtFlour_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "e57960bafdc639a6de87b90ed4050fc5a58016c1756951b0b4f0d911bcfeac26",
+                "animationSHA256": "8b56a072c0ca15df99486d6431edc7abce5ed031a0c7a514564ad5ee05a31e6b",
+                "sourceAnimation": "assets/occupation-characters-v1/utMiller/take_tool_htMill_wtFlour_1.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "8161ae8d2a2e69ae8b99b864a6891710bfd4b1267b53120372a0b1eab93952e0"
+              }
+            },
+            "identicalToBase": [
+              "nodes",
+              "meshes",
+              "skins",
+              "materials",
+              "textures",
+              "images"
+            ],
+            "unchangedSourceBufferBytes": 9930528,
+            "changed": "arm and finger animation only",
+            "sourceCandidateGLB": "art-source/occupation-characters-v1/tripo/processed/utMiller/work-posture-actions/utMiller.glb",
+            "sourceCandidateGLBSHA256": "6dc109320fdd65f64530873f76fa0672c3449d4c5f53a4bf39111651559c28ca",
+            "effectivePropsSHA256": "5117c7dc06a32557a26181f127718b9075315b8a3452b6063ecbf69545f9ef31"
+          }
+        }
+      }
+    },
+    "utTanner": {
+      "nativeReviewed": true,
+      "sourceSHA256": "ba6a913464dafba3d2b6f750281a247ab1d014664d6e1ea26f4b1c731cb7bd8f",
+      "definition": {
+        "role": "utTanner",
+        "sourceSHA256": "ba6a913464dafba3d2b6f750281a247ab1d014664d6e1ea26f4b1c731cb7bd8f",
+        "model": "occupation-characters-v1/utTanner/utTanner.mdl",
+        "materials": [
+          "occupation-characters-v1/utTanner/material.xml"
+        ],
+        "clips": {
+          "carry_generic": {
+            "mode": "carry_generic",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "sampledMaxGripErrorM": 2.515605541487654e-07,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -0.00023307266808174354,
+            "soleLiftBySide": {
+              "Left": 0.07864331634442875,
+              "Right": 0.07862672886470749
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "carry_tool_htTannery_wtLeather": {
+            "mode": "carry_tool",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "building": "htTannery",
+            "recipeKey": "wtLeather",
+            "sampledMaxGripErrorM": 3.852029429289867e-07,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -0.00023307266808174354,
+            "soleLiftBySide": {
+              "Left": 0.07864331634442875,
+              "Right": 0.07862672886470749
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTanner/work-posture-actions/carry_tool_htTannery_wtLeather.ani"
+          },
+          "dine": {
+            "mode": "dine",
+            "duration": 3.0,
+            "events": {},
+            "frames": 73,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 2.482190678271094e-07,
+            "minGroundM": -0.004249857394017717,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTanner/work-posture-actions/dine.ani"
+          },
+          "flesh_hide": {
+            "mode": "work",
+            "duration": 3.2083332538604736,
+            "events": {
+              "contact": 1.5348666666666666
+            },
+            "frames": 78,
+            "building": "htTannery",
+            "recipeKey": "wtLeather",
+            "sampledMaxGripErrorM": 3.319064320232905e-07,
+            "maxFixedFootShiftM": 3.031578174847602e-08,
+            "minGroundM": 3.089621212343241e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 3.089621212343241e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTanner/work-posture-actions-v2/flesh_hide.ani"
+          },
+          "idle": {
+            "mode": "idle",
+            "duration": 2.0,
+            "events": {},
+            "frames": 49,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 3.031578174847602e-08,
+            "minGroundM": 3.089621212343241e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 3.089621212343241e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTanner/relaxed-actions/idle.ani"
+          },
+          "put_generic": {
+            "mode": "put_generic",
+            "duration": 1.5833333730697632,
+            "events": {
+              "detach": 0.7125
+            },
+            "frames": 39,
+            "sampledMaxGripErrorM": 2.1542358837725164e-07,
+            "maxFixedFootShiftM": 3.031578174847602e-08,
+            "minGroundM": 3.089621212343241e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 3.089621212343241e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "rest_check_hide": {
+            "mode": "rest",
+            "duration": 3.0,
+            "events": {},
+            "frames": 73,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 3.031578174847602e-08,
+            "minGroundM": 3.089621212343241e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 3.089621212343241e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTanner/work-posture-actions/rest_check_hide.ani"
+          },
+          "return_tool_htTannery_wtLeather_1": {
+            "mode": "return_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "detach": 0.86
+            },
+            "frames": 44,
+            "building": "htTannery",
+            "recipeKey": "wtLeather",
+            "sampledMaxGripErrorM": 0.0004399524092658607,
+            "maxFixedFootShiftM": 3.031578174847602e-08,
+            "minGroundM": 3.089621212343241e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 3.089621212343241e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTanner/work-posture-actions-v2/return_tool_htTannery_wtLeather_1.ani"
+          },
+          "take_generic": {
+            "mode": "take_generic",
+            "duration": 1.5833333730697632,
+            "events": {
+              "attach": 0.8708333333333333
+            },
+            "frames": 39,
+            "sampledMaxGripErrorM": 2.1542358837725164e-07,
+            "maxFixedFootShiftM": 3.031578174847602e-08,
+            "minGroundM": 3.089621212343241e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 3.089621212343241e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "take_tool_htTannery_wtLeather_1": {
+            "mode": "take_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "attach": 0.9316666666666668
+            },
+            "frames": 44,
+            "building": "htTannery",
+            "recipeKey": "wtLeather",
+            "sampledMaxGripErrorM": 0.0004399524092658607,
+            "maxFixedFootShiftM": 3.031578174847602e-08,
+            "minGroundM": 3.089621212343241e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 3.089621212343241e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTanner/work-posture-actions-v2/take_tool_htTannery_wtLeather_1.ani"
+          },
+          "walk": {
+            "mode": "walk",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -0.00023307266808174354,
+            "soleLiftBySide": {
+              "Left": 0.07864331634442875,
+              "Right": 0.07862672886470749
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTanner/relaxed-actions/walk.ani"
+          },
+          "stairs_up": {
+            "file": "occupation-characters-v1/utTanner/town-motion/stairs_up.ani",
+            "duration": 1.0,
+            "mode": "walk",
+            "strideM": 0.64
+          },
+          "stairs_down": {
+            "file": "occupation-characters-v1/utTanner/town-motion/stairs_down.ani",
+            "duration": 1.0,
+            "mode": "walk",
+            "strideM": 0.64
+          }
+        },
+        "clipAliases": {
+          "carry": "carry_generic",
+          "take": "take_generic",
+          "return": "put_generic",
+          "work": "flesh_hide",
+          "take_tool@htTannery/wtLeather": "take_tool_htTannery_wtLeather_1",
+          "take_tool": "take_tool_htTannery_wtLeather_1",
+          "carry_tool@htTannery/wtLeather": "carry_tool_htTannery_wtLeather",
+          "carry_tool": "carry_tool_htTannery_wtLeather",
+          "return_tool@htTannery/wtLeather": "return_tool_htTannery_wtLeather_1",
+          "return_tool": "return_tool_htTannery_wtLeather_1",
+          "rest": "rest_check_hide"
+        },
+        "sockets": {
+          "ToolSocketL": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          },
+          "ToolSocketR": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          },
+          "CargoSocket": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          }
+        },
+        "lodModel": "occupation-characters-v1/utTanner/utTanner-lod.mdl",
+        "lodMaterial": "occupation-characters-v1/utTanner/material.xml",
+        "lodTriangles": 850,
+        "sourceBones": 55,
+        "equipment": [],
+        "mounted": false,
+        "lodSockets": {},
+        "cargoGripSpanM": 0.3679997045696068,
+        "assetRoot": "occupation-characters-v1/utTanner/",
+        "animationRoot": "occupation-characters-v1/utTanner/",
+        "buildingKind": "htTannery",
+        "simulationRole": "utButcher",
+        "profileSHA256": "7dc147b91b6edb6f8b074815aa1db6bfcdb152a22baa2c1c53514d1b98cbe9cd",
+        "rackBank": {
+          "manifest": "occupation-characters-v1/utTanner/rack-transfer.json",
+          "animation": "occupation-characters-v1/utTanner/rack_transfer.ani",
+          "sourceSHA256": "ba6a913464dafba3d2b6f750281a247ab1d014664d6e1ea26f4b1c731cb7bd8f",
+          "animationSHA256": "fc642e7e3afd737fa6963bd69d84a37b7a78f069a856adcb7846c731b69b7895"
+        },
+        "actionOverrides": {
+          "unit": "utTanner",
+          "baseSHA256": "ba6a913464dafba3d2b6f750281a247ab1d014664d6e1ea26f4b1c731cb7bd8f",
+          "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utTanner/seat-actions/utTanner.glb",
+          "sourceSHA256": "6414cae9b49c63cbbe28dd2b1af06a96b04c398ff8f3e833a572d6804220a32a",
+          "clips": {
+            "dine": {
+              "fit": {
+                "surfaceP08M": 0.18532669118000558,
+                "posteriorLowestM": 0.09341584513966061,
+                "soleFloorM": [
+                  -0.0029950620170554887,
+                  -0.0029528094007393382
+                ],
+                "posteriorVerticesOverSeat": 240,
+                "fullPosteriorDefinition": "Lowest hit of complete pelvis and upper-thigh weighted exterior triangles inside true seat top and posterior sagittal footprint.",
+                "rayGridSpacingM": 0.021,
+                "rayCount": 118,
+                "supportedGridPointsWithin20mm": 40,
+                "supportedAreaWithin20mmCm2": 176.40000000000003,
+                "fullPosteriorP03P08MedianM": [
+                  -0.021510692238807666,
+                  0.0020850813388824585,
+                  0.040003820657730116
+                ],
+                "pelvisPitchDegrees": -16.0,
+                "ankleTargetErrorM": 2.0661092734131288e-07,
+                "hipsHeightM": 0.6600000000000003,
+                "hipsForwardM": 0.18825006034970282,
+                "feetForwardFromStandM": 0.4282500603497028,
+                "seatHeightM": 0.36,
+                "mouthHeadLocalBlender": [
+                  0.1725725382566452,
+                  0.0737631693482399,
+                  -0.0431431382894516
+                ],
+                "utensilWorkingEndFromGripNative": [
+                  0,
+                  0.005,
+                  0.078
+                ]
+              },
+              "furniture": {
+                "seatSurfaceSHA256": "f32871f9b25bb27108da21c47f205570cf94a60164fe2870444bb09ac840dd04",
+                "surfaceCenterNative": [
+                  -9.92,
+                  0.425,
+                  3.429999
+                ],
+                "nativeSeatTopY": 0.425,
+                "relativeSeatHeightM": 0.36,
+                "seatFootprintCorners": [
+                  [
+                    -10.155,
+                    0.425,
+                    3.194499
+                  ],
+                  [
+                    -9.685,
+                    0.425,
+                    3.194499
+                  ],
+                  [
+                    -9.685,
+                    0.425,
+                    3.665499
+                  ],
+                  [
+                    -10.155,
+                    0.425,
+                    3.665499
+                  ]
+                ],
+                "yawDeg": 90
+              },
+              "duration": 3.0,
+              "steadySeconds": [
+                0.54,
+                2.46
+              ],
+              "animationSHA256": "f670086b11e41d4f1125dbedcf373f3b99a09c0de75286a8ba7cbd8cdf905b37",
+              "file": "occupation-characters-v1/utTanner/seat-actions/dine.ani"
+            }
+          }
+        },
+        "postureOverrides": {
+          "relaxed-actions": {
+            "unit": "utTanner",
+            "baseSHA256": "ba6a913464dafba3d2b6f750281a247ab1d014664d6e1ea26f4b1c731cb7bd8f",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utTanner/relaxed-actions/utTanner.glb",
+            "sourceSHA256": "c200dcea23942f8cc383453d8986f3dc4079d9f68cf20ea17749b5035f82ed1a",
+            "editableActions": "art-source/occupation-characters-v1/tripo/processed/utTanner/relaxed-actions/actions.blend",
+            "clips": {
+              "idle": {
+                "duration": 2.0,
+                "animationSHA256": "bb173cb6146db64261f3ed7c068c1609cb0caaa16d91323c663a7001da36c21f",
+                "review": {
+                  "Left": {
+                    "minPalmInwardDot": 0.99242,
+                    "maxPalmForwardDot": 0.02513,
+                    "minFingerDownDot": 0.94242,
+                    "minThumbForwardDot": 0.82701,
+                    "maxWristOffsetFromShoulderM": 0.12959,
+                    "wristHeightAtFirstFrameM": 0.66765,
+                    "maxForearmMetacarpalAngleDeg": 7.43315,
+                    "previousMaxForearmMetacarpalAngleDeg": 41.062
+                  },
+                  "Right": {
+                    "minPalmInwardDot": 0.992,
+                    "maxPalmForwardDot": 0.01427,
+                    "minFingerDownDot": 0.93078,
+                    "minThumbForwardDot": 0.77214,
+                    "maxWristOffsetFromShoulderM": 0.13735,
+                    "wristHeightAtFirstFrameM": 0.67579,
+                    "maxForearmMetacarpalAngleDeg": 7.33672,
+                    "previousMaxForearmMetacarpalAngleDeg": 39.042
+                  }
+                },
+                "file": "occupation-characters-v1/utTanner/relaxed-actions/idle.ani"
+              },
+              "walk": {
+                "duration": 1.0,
+                "animationSHA256": "b4c28b69832655ee83503d0bda9c5549cdfed94797acc925ff37e174a88f0c7f",
+                "review": {
+                  "Left": {
+                    "minPalmInwardDot": 0.98624,
+                    "maxPalmForwardDot": 0.03607,
+                    "minFingerDownDot": 0.86074,
+                    "minThumbForwardDot": 0.75852,
+                    "maxWristOffsetFromShoulderM": 0.21119,
+                    "wristHeightAtFirstFrameM": 0.67072,
+                    "maxForearmMetacarpalAngleDeg": 10.89647,
+                    "previousMaxForearmMetacarpalAngleDeg": 50.104
+                  },
+                  "Right": {
+                    "minPalmInwardDot": 0.99049,
+                    "maxPalmForwardDot": 0.02446,
+                    "minFingerDownDot": 0.83951,
+                    "minThumbForwardDot": 0.68754,
+                    "maxWristOffsetFromShoulderM": 0.22233,
+                    "wristHeightAtFirstFrameM": 0.67924,
+                    "maxForearmMetacarpalAngleDeg": 10.85612,
+                    "previousMaxForearmMetacarpalAngleDeg": 48.077
+                  }
+                },
+                "file": "occupation-characters-v1/utTanner/relaxed-actions/walk.ani"
+              }
+            },
+            "maxAdditionalWristClearanceM": {
+              "idle": {
+                "Left": 0.0021,
+                "Right": 0.0017
+              },
+              "walk": {
+                "Left": 0.0288,
+                "Right": 0.0122
+              }
+            },
+            "medianForearmAxialContributionDeg": {
+              "Left": 0.27011151341516026,
+              "Right": 2.338932257812609
+            }
+          },
+          "work-posture-actions": {
+            "unit": "utTanner",
+            "baseSHA256": "ba6a913464dafba3d2b6f750281a247ab1d014664d6e1ea26f4b1c731cb7bd8f",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utTanner/work-posture-actions/utTanner.glb",
+            "sourceSHA256": "ab5d59c3c016d161341b62ccca6cfc6ffe6b3c24b7850d7b06d7c3d2e1942806",
+            "profileSHA256": "649abd921c9cd2f11fb973ab5507c05b97533f4edc2175356c6550fcecc3654e",
+            "approvedForRuntime": false,
+            "clips": {
+              "carry_tool_htTannery_wtLeather": {
+                "duration": 1.0,
+                "sourceAnimationSHA256": "b9d4f4d662e7f7ea45241e4a8ac3359ac6163f32b6addb1b19ec44a0792f0004",
+                "animationSHA256": "9acd0a5e193ef1b48bd548b89ced11474abfaac34e674ed7f9947e4a980d18a5",
+                "sourceAnimation": "assets/occupation-characters-v1/utTanner/carry_tool_htTannery_wtLeather.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "dine": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "f670086b11e41d4f1125dbedcf373f3b99a09c0de75286a8ba7cbd8cdf905b37",
+                "animationSHA256": "169def6979def2cd4ac966579e9efc1ebc481a493833934c9723d7874db7c3f4",
+                "sourceAnimation": "art-source/occupation-characters-v1/tripo/processed/utTanner/seat-actions/dine.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "flesh_hide": {
+                "duration": 3.2083332538604736,
+                "sourceAnimationSHA256": "9080dd0b06689003dc77ddc1e9e1df3f7f6f83e2a91180d05526af46e4a2d3a5",
+                "animationSHA256": "02690271650fcc1e0e76378e71d0e52040c6fad4679b6612633634d063b48090",
+                "sourceAnimation": "assets/occupation-characters-v1/utTanner/flesh_hide.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "rest_check_hide": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "432717564bd0487d8d805c37a2766f33c68a14c7e369a1f839f9d633c7348fa9",
+                "animationSHA256": "b6d5596ed6a179abf4470f59c5ccaadf861c64d6988e4f2c4502707cd1c81c1e",
+                "sourceAnimation": "assets/occupation-characters-v1/utTanner/rest_check_hide.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "return_tool_htTannery_wtLeather_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "ddb7e1513df46a3b08b4c616bcdff3f83803f55f61ea475bcbe5e9bf9b7bbe8a",
+                "animationSHA256": "321e4e3ac72f0aab48fcace177a320e88e165bfd98c9bc15e4860c805deea9fc",
+                "sourceAnimation": "assets/occupation-characters-v1/utTanner/return_tool_htTannery_wtLeather_1.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "take_tool_htTannery_wtLeather_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "aa30e07d8bf195044047bdb76880f18d120506fc3703eb6db7741a4c24d181c0",
+                "animationSHA256": "ba608a8f4cb151c869e21746c3c08bab58828acaa89a27d953003317faeda1af",
+                "sourceAnimation": "assets/occupation-characters-v1/utTanner/take_tool_htTannery_wtLeather_1.ani",
+                "maximumSocketDriftM": 0.0
+              }
+            },
+            "identicalToBase": [
+              "nodes",
+              "meshes",
+              "skins",
+              "materials",
+              "textures",
+              "images"
+            ],
+            "unchangedSourceBufferBytes": 8255984,
+            "changed": "arm and finger animation only"
+          },
+          "work-posture-actions-v2": {
+            "unit": "utTanner",
+            "baseSHA256": "ba6a913464dafba3d2b6f750281a247ab1d014664d6e1ea26f4b1c731cb7bd8f",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utTanner/work-posture-actions-v2/utTanner.glb",
+            "sourceSHA256": "2a93a6977759940f3e8ea5e0a856e9e1a81be1d7f199e232ab0b4a1716755a73",
+            "profileSHA256": "649abd921c9cd2f11fb973ab5507c05b97533f4edc2175356c6550fcecc3654e",
+            "approvedForRuntime": false,
+            "clips": {
+              "carry_tool_htTannery_wtLeather": {
+                "duration": 1.0,
+                "sourceAnimationSHA256": "b9d4f4d662e7f7ea45241e4a8ac3359ac6163f32b6addb1b19ec44a0792f0004",
+                "animationSHA256": "9acd0a5e193ef1b48bd548b89ced11474abfaac34e674ed7f9947e4a980d18a5",
+                "sourceAnimation": "assets/occupation-characters-v1/utTanner/carry_tool_htTannery_wtLeather.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "9acd0a5e193ef1b48bd548b89ced11474abfaac34e674ed7f9947e4a980d18a5"
+              },
+              "dine": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "f670086b11e41d4f1125dbedcf373f3b99a09c0de75286a8ba7cbd8cdf905b37",
+                "animationSHA256": "169def6979def2cd4ac966579e9efc1ebc481a493833934c9723d7874db7c3f4",
+                "sourceAnimation": "art-source/occupation-characters-v1/tripo/processed/utTanner/seat-actions/dine.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "169def6979def2cd4ac966579e9efc1ebc481a493833934c9723d7874db7c3f4"
+              },
+              "flesh_hide": {
+                "duration": 3.2083332538604736,
+                "sourceAnimationSHA256": "9080dd0b06689003dc77ddc1e9e1df3f7f6f83e2a91180d05526af46e4a2d3a5",
+                "animationSHA256": "2afc406abba4bb250499fd71128a26ad4e80c35e7ff11389bdb83693e5b58253",
+                "sourceAnimation": "assets/occupation-characters-v1/utTanner/flesh_hide.ani",
+                "maximumSocketDriftM": 0.0022792512704725852,
+                "sourceCandidateAnimationSHA256": "02690271650fcc1e0e76378e71d0e52040c6fad4679b6612633634d063b48090"
+              },
+              "rest_check_hide": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "432717564bd0487d8d805c37a2766f33c68a14c7e369a1f839f9d633c7348fa9",
+                "animationSHA256": "b6d5596ed6a179abf4470f59c5ccaadf861c64d6988e4f2c4502707cd1c81c1e",
+                "sourceAnimation": "assets/occupation-characters-v1/utTanner/rest_check_hide.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "b6d5596ed6a179abf4470f59c5ccaadf861c64d6988e4f2c4502707cd1c81c1e"
+              },
+              "return_tool_htTannery_wtLeather_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "ddb7e1513df46a3b08b4c616bcdff3f83803f55f61ea475bcbe5e9bf9b7bbe8a",
+                "animationSHA256": "15e5632af2a8340fcb70957a10486830e4ec7b35e15798abdd8f6d1f2b87c037",
+                "sourceAnimation": "assets/occupation-characters-v1/utTanner/return_tool_htTannery_wtLeather_1.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "321e4e3ac72f0aab48fcace177a320e88e165bfd98c9bc15e4860c805deea9fc"
+              },
+              "take_tool_htTannery_wtLeather_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "aa30e07d8bf195044047bdb76880f18d120506fc3703eb6db7741a4c24d181c0",
+                "animationSHA256": "3b05e745c50043607d01e0f9f67356a833799f23066dc3977a9bd578ab0e6289",
+                "sourceAnimation": "assets/occupation-characters-v1/utTanner/take_tool_htTannery_wtLeather_1.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "ba608a8f4cb151c869e21746c3c08bab58828acaa89a27d953003317faeda1af"
+              }
+            },
+            "identicalToBase": [
+              "nodes",
+              "meshes",
+              "skins",
+              "materials",
+              "textures",
+              "images"
+            ],
+            "unchangedSourceBufferBytes": 8255984,
+            "changed": "arm and finger animation only",
+            "sourceCandidateGLBSHA256": "ab5d59c3c016d161341b62ccca6cfc6ffe6b3c24b7850d7b06d7c3d2e1942806",
+            "effectivePropsSHA256": "5117c7dc06a32557a26181f127718b9075315b8a3452b6063ecbf69545f9ef31"
+          }
+        }
+      }
+    },
+    "utBrineDrawer": {
+      "nativeReviewed": true,
+      "sourceSHA256": "e0eeb8ed133f81578c9f2eda6a7384362662be72b32d1bb14f3358d7d3dd1a7f",
+      "definition": {
+        "role": "utBrineDrawer",
+        "sourceSHA256": "e0eeb8ed133f81578c9f2eda6a7384362662be72b32d1bb14f3358d7d3dd1a7f",
+        "model": "occupation-characters-v1/utBrineDrawer/utBrineDrawer.mdl",
+        "materials": [
+          "occupation-characters-v1/utBrineDrawer/material.xml"
+        ],
+        "clips": {
+          "carry_generic": {
+            "mode": "carry_generic",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "sampledMaxGripErrorM": 2.0485709734063626e-07,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -0.001945988963536413,
+            "soleLiftBySide": {
+              "Left": 0.07895454553849529,
+              "Right": 0.07889034443367975
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "carry_tool_htSaltWell_wtBrine": {
+            "mode": "carry_tool",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "building": "htSaltWell",
+            "recipeKey": "wtBrine",
+            "sampledMaxGripErrorM": 1.8189185285171422e-07,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -0.001945988963536413,
+            "soleLiftBySide": {
+              "Left": 0.07895454553849529,
+              "Right": 0.07889034443367975
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utBrineDrawer/work-posture-actions/carry_tool_htSaltWell_wtBrine.ani"
+          },
+          "dine": {
+            "mode": "dine",
+            "duration": 3.0,
+            "events": {},
+            "frames": 73,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 2.1948057442891922e-07,
+            "minGroundM": -8.217026080431511e-05,
+            "soleLiftBySide": {
+              "Left": 0.0012481665599225478,
+              "Right": 0.0012628807388477305
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utBrineDrawer/work-posture-actions/dine.ani"
+          },
+          "idle": {
+            "mode": "idle",
+            "duration": 2.0,
+            "events": {},
+            "frames": 49,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 9.065785275117371e-08,
+            "minGroundM": 8.506342397823774e-08,
+            "soleLiftBySide": {
+              "Left": 1.4452484806137811e-08,
+              "Right": 8.506342397823774e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utBrineDrawer/relaxed-actions/idle.ani"
+          },
+          "machine_off_htSaltWell": {
+            "mode": "machine",
+            "duration": 1.75,
+            "events": {
+              "leverChange": 0.875
+            },
+            "frames": 43,
+            "building": "htSaltWell",
+            "recipeKey": "wtBrine",
+            "sampledMaxGripErrorM": 6.19670212445754e-06,
+            "maxFixedFootShiftM": 9.065785275117371e-08,
+            "minGroundM": 8.506342397823774e-08,
+            "soleLiftBySide": {
+              "Left": 1.4452484806137811e-08,
+              "Right": 8.506342397823774e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "machine_on_htSaltWell": {
+            "mode": "machine",
+            "duration": 1.75,
+            "events": {
+              "leverChange": 0.875
+            },
+            "frames": 43,
+            "building": "htSaltWell",
+            "recipeKey": "wtBrine",
+            "sampledMaxGripErrorM": 6.19670212445754e-06,
+            "maxFixedFootShiftM": 9.065785275117371e-08,
+            "minGroundM": 8.506342397823774e-08,
+            "soleLiftBySide": {
+              "Left": 1.4452484806137811e-08,
+              "Right": 8.506342397823774e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "put_generic": {
+            "mode": "put_generic",
+            "duration": 1.5833333730697632,
+            "events": {
+              "detach": 0.7125
+            },
+            "frames": 39,
+            "sampledMaxGripErrorM": 1.9428737179048804e-07,
+            "maxFixedFootShiftM": 9.065785275117371e-08,
+            "minGroundM": 8.506342397823774e-08,
+            "soleLiftBySide": {
+              "Left": 1.4452484806137811e-08,
+              "Right": 8.506342397823774e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "rest_stretch_shoulders": {
+            "mode": "rest",
+            "duration": 3.0,
+            "events": {},
+            "frames": 73,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 9.065785275117371e-08,
+            "minGroundM": 8.506342397823774e-08,
+            "soleLiftBySide": {
+              "Left": 1.4452484806137811e-08,
+              "Right": 8.506342397823774e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "return_tool_htSaltWell_wtBrine_1": {
+            "mode": "return_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "detach": 0.86
+            },
+            "frames": 44,
+            "building": "htSaltWell",
+            "recipeKey": "wtBrine",
+            "sampledMaxGripErrorM": 0.0004635091382197871,
+            "maxFixedFootShiftM": 9.065785275117371e-08,
+            "minGroundM": 8.506342397823774e-08,
+            "soleLiftBySide": {
+              "Left": 1.4452484806137811e-08,
+              "Right": 8.506342397823774e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utBrineDrawer/work-posture-actions/return_tool_htSaltWell_wtBrine_1.ani"
+          },
+          "take_generic": {
+            "mode": "take_generic",
+            "duration": 1.5833333730697632,
+            "events": {
+              "attach": 0.8708333333333333
+            },
+            "frames": 39,
+            "sampledMaxGripErrorM": 1.9428737179048804e-07,
+            "maxFixedFootShiftM": 9.065785275117371e-08,
+            "minGroundM": 8.506342397823774e-08,
+            "soleLiftBySide": {
+              "Left": 1.4452484806137811e-08,
+              "Right": 8.506342397823774e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "take_tool_htSaltWell_wtBrine_1": {
+            "mode": "take_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "attach": 0.9316666666666668
+            },
+            "frames": 44,
+            "building": "htSaltWell",
+            "recipeKey": "wtBrine",
+            "sampledMaxGripErrorM": 0.0004635091382197871,
+            "maxFixedFootShiftM": 9.065785275117371e-08,
+            "minGroundM": 8.506342397823774e-08,
+            "soleLiftBySide": {
+              "Left": 1.4452484806137811e-08,
+              "Right": 8.506342397823774e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utBrineDrawer/work-posture-actions/take_tool_htSaltWell_wtBrine_1.ani"
+          },
+          "walk": {
+            "mode": "walk",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -0.001945988963536413,
+            "soleLiftBySide": {
+              "Left": 0.07895454553849529,
+              "Right": 0.07889034443367975
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utBrineDrawer/relaxed-actions/walk.ani"
+          },
+          "wind_brine": {
+            "mode": "work",
+            "duration": 3.2083332538604736,
+            "events": {
+              "contact": 1.6041666666666667
+            },
+            "frames": 78,
+            "building": "htSaltWell",
+            "recipeKey": "wtBrine",
+            "sampledMaxGripErrorM": 3.625608998714816e-07,
+            "maxFixedFootShiftM": 9.065785275117371e-08,
+            "minGroundM": 8.506342397823774e-08,
+            "soleLiftBySide": {
+              "Left": 1.4452484806137811e-08,
+              "Right": 8.506342397823774e-08
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utBrineDrawer/work-posture-actions/wind_brine.ani"
+          },
+          "stairs_up": {
+            "file": "occupation-characters-v1/utBrineDrawer/town-motion/stairs_up.ani",
+            "duration": 1.0,
+            "mode": "walk",
+            "strideM": 0.64
+          },
+          "stairs_down": {
+            "file": "occupation-characters-v1/utBrineDrawer/town-motion/stairs_down.ani",
+            "duration": 1.0,
+            "mode": "walk",
+            "strideM": 0.64
+          },
+          "rest_bench": {
+            "file": "occupation-characters-v1/utBrineDrawer/town-motion/rest_bench.ani",
+            "duration": 3.0,
+            "mode": "rest",
+            "supportHeight": 0.43
+          }
+        },
+        "clipAliases": {
+          "carry": "carry_generic",
+          "take": "take_generic",
+          "return": "put_generic",
+          "machine_on@htSaltWell": "machine_on_htSaltWell",
+          "machine_on": "machine_on_htSaltWell",
+          "machine_off@htSaltWell": "machine_off_htSaltWell",
+          "machine_off": "machine_off_htSaltWell",
+          "work": "wind_brine",
+          "take_tool@htSaltWell/wtBrine": "take_tool_htSaltWell_wtBrine_1",
+          "take_tool": "take_tool_htSaltWell_wtBrine_1",
+          "carry_tool@htSaltWell/wtBrine": "carry_tool_htSaltWell_wtBrine",
+          "carry_tool": "carry_tool_htSaltWell_wtBrine",
+          "return_tool@htSaltWell/wtBrine": "return_tool_htSaltWell_wtBrine_1",
+          "return_tool": "return_tool_htSaltWell_wtBrine_1",
+          "rest": "rest_stretch_shoulders"
+        },
+        "sockets": {
+          "ToolSocketL": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          },
+          "ToolSocketR": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          },
+          "CargoSocket": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          }
+        },
+        "lodModel": "occupation-characters-v1/utBrineDrawer/utBrineDrawer-lod.mdl",
+        "lodMaterial": "occupation-characters-v1/utBrineDrawer/material.xml",
+        "lodTriangles": 850,
+        "sourceBones": 55,
+        "equipment": [],
+        "mounted": false,
+        "lodSockets": {},
+        "cargoGripSpanM": 0.34499987204869,
+        "assetRoot": "occupation-characters-v1/utBrineDrawer/",
+        "animationRoot": "occupation-characters-v1/utBrineDrawer/",
+        "buildingKind": "htSaltWell",
+        "simulationRole": "utSaltWorker",
+        "profileSHA256": "7dc147b91b6edb6f8b074815aa1db6bfcdb152a22baa2c1c53514d1b98cbe9cd",
+        "rackBank": {
+          "manifest": "occupation-characters-v1/utBrineDrawer/rack-transfer.json",
+          "animation": "occupation-characters-v1/utBrineDrawer/rack_transfer.ani",
+          "sourceSHA256": "e0eeb8ed133f81578c9f2eda6a7384362662be72b32d1bb14f3358d7d3dd1a7f",
+          "animationSHA256": "43d82be6ec45efd9fb502e9199201469d8fcf0228e5cbe98e9449256d4cfdc39"
+        },
+        "actionOverrides": {
+          "unit": "utBrineDrawer",
+          "baseSHA256": "e0eeb8ed133f81578c9f2eda6a7384362662be72b32d1bb14f3358d7d3dd1a7f",
+          "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utBrineDrawer/seat-actions/utBrineDrawer.glb",
+          "sourceSHA256": "5f644018adad89e504e2eda2e34a1cae42cd956ecb68a94876b4eef08fbbdf30",
+          "clips": {
+            "dine": {
+              "fit": {
+                "surfaceP08M": 0.25248866488865773,
+                "posteriorLowestM": 0.18570955352814855,
+                "soleFloorM": [
+                  0.0013528986002976206,
+                  0.0012628661579863094
+                ],
+                "posteriorVerticesOverSeat": 108,
+                "fullPosteriorDefinition": "Lowest hit of complete pelvis and upper-thigh weighted exterior triangles inside true seat top and posterior sagittal footprint.",
+                "rayGridSpacingM": 0.021,
+                "rayCount": 114,
+                "supportedGridPointsWithin20mm": 41,
+                "supportedAreaWithin20mmCm2": 180.81000000000003,
+                "fullPosteriorP03P08MedianM": [
+                  -0.0029351818561553825,
+                  0.0012190854549408115,
+                  0.03905239641666414
+                ],
+                "pelvisPitchDegrees": 12.0,
+                "ankleTargetErrorM": 2.7028258364226004e-07,
+                "hipsHeightM": 0.6760000000000003,
+                "hipsForwardM": 0.21950001471489666,
+                "feetForwardFromStandM": 0.2565000147148967,
+                "seatHeightM": 0.36,
+                "mouthHeadLocalBlender": [
+                  0.22551867365837097,
+                  0.0037593930028378963,
+                  -1.0783424819749143e-08
+                ],
+                "utensilWorkingEndFromGripNative": [
+                  0,
+                  0.005,
+                  0.078
+                ]
+              },
+              "furniture": {
+                "seatSurfaceSHA256": "f32871f9b25bb27108da21c47f205570cf94a60164fe2870444bb09ac840dd04",
+                "surfaceCenterNative": [
+                  -9.92,
+                  0.425,
+                  3.429999
+                ],
+                "nativeSeatTopY": 0.425,
+                "relativeSeatHeightM": 0.36,
+                "seatFootprintCorners": [
+                  [
+                    -10.155,
+                    0.425,
+                    3.194499
+                  ],
+                  [
+                    -9.685,
+                    0.425,
+                    3.194499
+                  ],
+                  [
+                    -9.685,
+                    0.425,
+                    3.665499
+                  ],
+                  [
+                    -10.155,
+                    0.425,
+                    3.665499
+                  ]
+                ],
+                "yawDeg": 90
+              },
+              "duration": 3.0,
+              "steadySeconds": [
+                0.54,
+                2.46
+              ],
+              "animationSHA256": "668e7aec549729397fb9d24bd93cd9597243ab132d998afbb2515804464720eb",
+              "file": "occupation-characters-v1/utBrineDrawer/seat-actions/dine.ani"
+            }
+          }
+        },
+        "postureOverrides": {
+          "relaxed-actions": {
+            "unit": "utBrineDrawer",
+            "baseSHA256": "e0eeb8ed133f81578c9f2eda6a7384362662be72b32d1bb14f3358d7d3dd1a7f",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utBrineDrawer/relaxed-actions/utBrineDrawer.glb",
+            "sourceSHA256": "47992d3ef69cba905af9cd7f25fde17f83d81a1de89c1d064fd78fb16e59e7d2",
+            "editableActions": "art-source/occupation-characters-v1/tripo/processed/utBrineDrawer/relaxed-actions/actions.blend",
+            "clips": {
+              "idle": {
+                "duration": 2.0,
+                "animationSHA256": "67d87debc7d58ad00331b2d7cc54994c32b73c18905f8e08659d324d7ca4fd8c",
+                "review": {
+                  "Left": {
+                    "minPalmInwardDot": 0.98826,
+                    "maxPalmForwardDot": 0.01334,
+                    "minFingerDownDot": 0.92398,
+                    "minThumbForwardDot": 0.74377,
+                    "maxWristOffsetFromShoulderM": 0.12127,
+                    "wristHeightAtFirstFrameM": 0.70407,
+                    "maxForearmMetacarpalAngleDeg": 4.58004,
+                    "previousMaxForearmMetacarpalAngleDeg": 27.186
+                  },
+                  "Right": {
+                    "minPalmInwardDot": 0.98683,
+                    "maxPalmForwardDot": 0.00675,
+                    "minFingerDownDot": 0.92671,
+                    "minThumbForwardDot": 0.78144,
+                    "maxWristOffsetFromShoulderM": 0.12962,
+                    "wristHeightAtFirstFrameM": 0.67786,
+                    "maxForearmMetacarpalAngleDeg": 4.28896,
+                    "previousMaxForearmMetacarpalAngleDeg": 31.312
+                  }
+                },
+                "file": "occupation-characters-v1/utBrineDrawer/relaxed-actions/idle.ani"
+              },
+              "walk": {
+                "duration": 1.0,
+                "animationSHA256": "5d6c539cddc9f15b791e54e34eb9cde56a66295a5f5ca9c0a41d8575e858a9c8",
+                "review": {
+                  "Left": {
+                    "minPalmInwardDot": 0.97456,
+                    "maxPalmForwardDot": 0.01863,
+                    "minFingerDownDot": 0.82259,
+                    "minThumbForwardDot": 0.64171,
+                    "maxWristOffsetFromShoulderM": 0.19589,
+                    "wristHeightAtFirstFrameM": 0.70707,
+                    "maxForearmMetacarpalAngleDeg": 7.673,
+                    "previousMaxForearmMetacarpalAngleDeg": 35.585
+                  },
+                  "Right": {
+                    "minPalmInwardDot": 0.98313,
+                    "maxPalmForwardDot": 0.01349,
+                    "minFingerDownDot": 0.83897,
+                    "minThumbForwardDot": 0.69358,
+                    "maxWristOffsetFromShoulderM": 0.19589,
+                    "wristHeightAtFirstFrameM": 0.67862,
+                    "maxForearmMetacarpalAngleDeg": 6.57514,
+                    "previousMaxForearmMetacarpalAngleDeg": 37.534
+                  }
+                },
+                "file": "occupation-characters-v1/utBrineDrawer/relaxed-actions/walk.ani"
+              }
+            },
+            "maxAdditionalWristClearanceM": {
+              "idle": {
+                "Left": 0.0042,
+                "Right": 0.0138
+              },
+              "walk": {
+                "Left": 0.0402,
+                "Right": 0.0257
+              }
+            },
+            "medianForearmAxialContributionDeg": {
+              "Left": 2.5132949599207177,
+              "Right": 3.803445726623937
+            }
+          },
+          "work-posture-actions": {
+            "unit": "utBrineDrawer",
+            "baseSHA256": "e0eeb8ed133f81578c9f2eda6a7384362662be72b32d1bb14f3358d7d3dd1a7f",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utBrineDrawer/work-posture-actions/utBrineDrawer.glb",
+            "sourceSHA256": "c6876e83cd45ae93f6007d62ae21f2f0416b2eba3a7bc0c478df90286054ab2d",
+            "profileSHA256": "f4c3f506feb617be3ab804b87fbaa2ed706b778c7d0e06a239bfda7ce2f0bb65",
+            "approvedForRuntime": false,
+            "clips": {
+              "carry_tool_htSaltWell_wtBrine": {
+                "duration": 1.0,
+                "sourceAnimationSHA256": "34c0fd4e4bb919f2532015362eb2fa0f7687e62dfba22e9e4ebc59343cf690ef",
+                "animationSHA256": "2eb74e6e3b8124c834ccc6939d9e2e5be8bbe1c13b53854cd76ea6600561417b",
+                "sourceAnimation": "assets/occupation-characters-v1/utBrineDrawer/carry_tool_htSaltWell_wtBrine.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "dine": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "668e7aec549729397fb9d24bd93cd9597243ab132d998afbb2515804464720eb",
+                "animationSHA256": "211704a359af908fd96d5977cc77c9cd8b7a07c42a7eba2efa2b6ddffb5424d7",
+                "sourceAnimation": "art-source/occupation-characters-v1/tripo/processed/utBrineDrawer/seat-actions/dine.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "return_tool_htSaltWell_wtBrine_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "00d0821c244dc23a06472da0b60b2d38e4787524e8575ea1d5432b6c4bd2632d",
+                "animationSHA256": "5c2f8c429e8a2f4c178320f9fb1fdb51b64a068f0935ad6855b97dbef7fb0194",
+                "sourceAnimation": "assets/occupation-characters-v1/utBrineDrawer/return_tool_htSaltWell_wtBrine_1.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "take_tool_htSaltWell_wtBrine_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "1d4f6c8d82b3cc8447d52c7dfcb23a55d0cfe798fcd15cde0780c31f1a2c893e",
+                "animationSHA256": "eff8dbd67d1c496624b195eb25dc42b6d45cb4d1e843c1729e8c41051ca17d53",
+                "sourceAnimation": "assets/occupation-characters-v1/utBrineDrawer/take_tool_htSaltWell_wtBrine_1.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "wind_brine": {
+                "duration": 3.2083332538604736,
+                "sourceAnimationSHA256": "930ae780d6701cf7ab990a04c97566f683652493d3f30b0734e8b104d68b343d",
+                "animationSHA256": "006aff382b6a49b4da0b9165898df0703b7c26546266c525fc01f26eee8a8ccc",
+                "sourceAnimation": "assets/occupation-characters-v1/utBrineDrawer/wind_brine.ani",
+                "maximumSocketDriftM": 0.0
+              }
+            },
+            "identicalToBase": [
+              "nodes",
+              "meshes",
+              "skins",
+              "materials",
+              "textures",
+              "images"
+            ],
+            "unchangedSourceBufferBytes": 8491572,
+            "changed": "arm and finger animation only"
+          }
+        }
+      }
+    },
+    "utWorksClerk": {
+      "nativeReviewed": true,
+      "sourceSHA256": "d89d3dd5e998ad02e7913d5d03f6ae192d3e75a96fabec2c5381ca88e744417a",
+      "definition": {
+        "role": "utWorksClerk",
+        "sourceSHA256": "d89d3dd5e998ad02e7913d5d03f6ae192d3e75a96fabec2c5381ca88e744417a",
+        "model": "occupation-characters-v1/utWorksClerk/utWorksClerk.mdl",
+        "materials": [
+          "occupation-characters-v1/utWorksClerk/material.xml"
+        ],
+        "clips": {
+          "carry_generic": {
+            "mode": "carry_generic",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "sampledMaxGripErrorM": 1.8907453925087333e-07,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -0.0001846471227237509,
+            "soleLiftBySide": {
+              "Left": 0.08398859818373203,
+              "Right": 0.08392040982631617
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "carry_tool_htSchool_service": {
+            "mode": "carry_tool",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "building": "htSchool",
+            "recipeKey": "service",
+            "sampledMaxGripErrorM": 1.97686242482388e-07,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -0.0001846471227237509,
+            "soleLiftBySide": {
+              "Left": 0.08398859818373203,
+              "Right": 0.08392040982631617
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utWorksClerk/work-posture-actions/carry_tool_htSchool_service.ani"
+          },
+          "dine": {
+            "mode": "dine",
+            "duration": 3.0,
+            "events": {},
+            "frames": 73,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 3.110190506481428e-07,
+            "minGroundM": -1.3267968178388989e-05,
+            "soleLiftBySide": {
+              "Left": 0.0015461442147291968,
+              "Right": 0.0005497635814577656
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utWorksClerk/work-posture-actions/dine.ani"
+          },
+          "idle": {
+            "mode": "idle",
+            "duration": 2.0,
+            "events": {},
+            "frames": 49,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 4.470743574269538e-08,
+            "minGroundM": -3.381152913900509e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utWorksClerk/relaxed-actions/idle.ani"
+          },
+          "mark_lesson": {
+            "mode": "work",
+            "duration": 3.2083332538604736,
+            "events": {
+              "contact": 1.3500666666666667
+            },
+            "frames": 78,
+            "building": "htSchool",
+            "recipeKey": "service",
+            "sampledMaxGripErrorM": 2.5891605081065506e-07,
+            "maxFixedFootShiftM": 4.470743574269538e-08,
+            "minGroundM": -3.381152913900509e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utWorksClerk/work-posture-actions/mark_lesson.ani"
+          },
+          "put_generic": {
+            "mode": "put_generic",
+            "duration": 1.5833333730697632,
+            "events": {
+              "detach": 0.7125
+            },
+            "frames": 39,
+            "sampledMaxGripErrorM": 1.959941750461743e-07,
+            "maxFixedFootShiftM": 4.470743574269538e-08,
+            "minGroundM": -3.381152913900509e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "rest_stand": {
+            "mode": "rest",
+            "duration": 3.0,
+            "events": {},
+            "frames": 73,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 4.470743574269538e-08,
+            "minGroundM": -3.381152913900509e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "return_tool_htSchool_service_1": {
+            "mode": "return_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "detach": 0.86
+            },
+            "frames": 44,
+            "building": "htSchool",
+            "recipeKey": "service",
+            "sampledMaxGripErrorM": 0.00041274834387668695,
+            "maxFixedFootShiftM": 4.470743574269538e-08,
+            "minGroundM": -3.381152913900509e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utWorksClerk/work-posture-actions-v2/return_tool_htSchool_service_1.ani"
+          },
+          "return_tool_htSchool_service_2": {
+            "mode": "return_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "detach": 0.86
+            },
+            "frames": 44,
+            "building": "htSchool",
+            "recipeKey": "service",
+            "sampledMaxGripErrorM": 0.000441242633763245,
+            "maxFixedFootShiftM": 4.470743574269538e-08,
+            "minGroundM": -3.381152913900509e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utWorksClerk/work-posture-actions-v2/return_tool_htSchool_service_2.ani"
+          },
+          "take_generic": {
+            "mode": "take_generic",
+            "duration": 1.5833333730697632,
+            "events": {
+              "attach": 0.8708333333333333
+            },
+            "frames": 39,
+            "sampledMaxGripErrorM": 1.959941750461743e-07,
+            "maxFixedFootShiftM": 4.470743574269538e-08,
+            "minGroundM": -3.381152913900509e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "take_tool_htSchool_service_1": {
+            "mode": "take_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "attach": 0.9316666666666668
+            },
+            "frames": 44,
+            "building": "htSchool",
+            "recipeKey": "service",
+            "sampledMaxGripErrorM": 0.00041274834387668695,
+            "maxFixedFootShiftM": 4.470743574269538e-08,
+            "minGroundM": -3.381152913900509e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utWorksClerk/work-posture-actions-v2/take_tool_htSchool_service_1.ani"
+          },
+          "take_tool_htSchool_service_2": {
+            "mode": "take_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "attach": 0.9316666666666668
+            },
+            "frames": 44,
+            "building": "htSchool",
+            "recipeKey": "service",
+            "sampledMaxGripErrorM": 0.000441242633763245,
+            "maxFixedFootShiftM": 4.470743574269538e-08,
+            "minGroundM": -3.381152913900509e-08,
+            "soleLiftBySide": {
+              "Left": 0.0,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utWorksClerk/work-posture-actions-v2/take_tool_htSchool_service_2.ani"
+          },
+          "walk": {
+            "mode": "walk",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -0.0001846471227237509,
+            "soleLiftBySide": {
+              "Left": 0.08398859818373203,
+              "Right": 0.08392040982631617
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utWorksClerk/relaxed-actions/walk.ani"
+          },
+          "stairs_up": {
+            "file": "occupation-characters-v1/utWorksClerk/town-motion/stairs_up.ani",
+            "duration": 1.0,
+            "mode": "walk",
+            "strideM": 0.64
+          },
+          "stairs_down": {
+            "file": "occupation-characters-v1/utWorksClerk/town-motion/stairs_down.ani",
+            "duration": 1.0,
+            "mode": "walk",
+            "strideM": 0.64
+          },
+          "rest_bench": {
+            "file": "occupation-characters-v1/utWorksClerk/town-motion/rest_bench.ani",
+            "duration": 3.0,
+            "mode": "rest",
+            "supportHeight": 0.43
+          }
+        },
+        "clipAliases": {
+          "carry": "carry_generic",
+          "take": "take_generic",
+          "return": "put_generic",
+          "work": "mark_lesson",
+          "take_tool@htSchool/service": "take_tool_htSchool_service_1",
+          "take_tool": "take_tool_htSchool_service_1",
+          "carry_tool@htSchool/service": "carry_tool_htSchool_service",
+          "carry_tool": "carry_tool_htSchool_service",
+          "return_tool@htSchool/service": "return_tool_htSchool_service_1",
+          "return_tool": "return_tool_htSchool_service_1",
+          "rest": "rest_stand"
+        },
+        "sockets": {
+          "ToolSocketL": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          },
+          "ToolSocketR": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          },
+          "CargoSocket": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          }
+        },
+        "lodModel": "occupation-characters-v1/utWorksClerk/utWorksClerk-lod.mdl",
+        "lodMaterial": "occupation-characters-v1/utWorksClerk/material.xml",
+        "lodTriangles": 849,
+        "sourceBones": 55,
+        "equipment": [],
+        "mounted": false,
+        "lodSockets": {},
+        "cargoGripSpanM": 0.27600000548371495,
+        "assetRoot": "occupation-characters-v1/utWorksClerk/",
+        "animationRoot": "occupation-characters-v1/utWorksClerk/",
+        "buildingKind": "htSchool",
+        "simulationRole": "utRecruit",
+        "profileSHA256": "7dc147b91b6edb6f8b074815aa1db6bfcdb152a22baa2c1c53514d1b98cbe9cd",
+        "rackBank": {
+          "manifest": "occupation-characters-v1/utWorksClerk/rack-transfer.json",
+          "animation": "occupation-characters-v1/utWorksClerk/rack_transfer.ani",
+          "sourceSHA256": "d89d3dd5e998ad02e7913d5d03f6ae192d3e75a96fabec2c5381ca88e744417a",
+          "animationSHA256": "19fd4819768874da854002438b199e8528f617cc5d1ea06583881b3a71163c32"
+        },
+        "actionOverrides": {
+          "unit": "utWorksClerk",
+          "baseSHA256": "d89d3dd5e998ad02e7913d5d03f6ae192d3e75a96fabec2c5381ca88e744417a",
+          "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utWorksClerk/seat-actions/utWorksClerk.glb",
+          "sourceSHA256": "1068efdc0d7fe03d3efc210e04c748ec090ba46ef0ece94c45f4604a7a2789a6",
+          "clips": {
+            "dine": {
+              "fit": {
+                "surfaceP08M": 0.2194570589675081,
+                "posteriorLowestM": 0.18945228404766523,
+                "soleFloorM": [
+                  0.0015459955831188046,
+                  0.0010773657409893622
+                ],
+                "posteriorVerticesOverSeat": 78,
+                "fullPosteriorDefinition": "Lowest hit of complete pelvis and upper-thigh weighted exterior triangles inside true seat top and posterior sagittal footprint.",
+                "rayGridSpacingM": 0.021,
+                "rayCount": 99,
+                "supportedGridPointsWithin20mm": 33,
+                "supportedAreaWithin20mmCm2": 145.53000000000003,
+                "fullPosteriorP03P08MedianM": [
+                  -0.003553464412689196,
+                  0.0010441696643829477,
+                  0.03634472131729127
+                ],
+                "pelvisPitchDegrees": 0.0,
+                "ankleTargetErrorM": 2.3048681465175776e-07,
+                "hipsHeightM": 0.6200000000000002,
+                "hipsForwardM": 0.15499999999999997,
+                "feetForwardFromStandM": 0.13999999999999999,
+                "seatHeightM": 0.36,
+                "mouthHeadLocalBlender": [
+                  0.14192292094230652,
+                  0.09369222074747086,
+                  -0.008870194666087627
+                ],
+                "utensilWorkingEndFromGripNative": [
+                  0,
+                  0.005,
+                  0.078
+                ]
+              },
+              "furniture": {
+                "seatSurfaceSHA256": "f32871f9b25bb27108da21c47f205570cf94a60164fe2870444bb09ac840dd04",
+                "surfaceCenterNative": [
+                  -9.92,
+                  0.425,
+                  3.429999
+                ],
+                "nativeSeatTopY": 0.425,
+                "relativeSeatHeightM": 0.36,
+                "seatFootprintCorners": [
+                  [
+                    -10.155,
+                    0.425,
+                    3.194499
+                  ],
+                  [
+                    -9.685,
+                    0.425,
+                    3.194499
+                  ],
+                  [
+                    -9.685,
+                    0.425,
+                    3.665499
+                  ],
+                  [
+                    -10.155,
+                    0.425,
+                    3.665499
+                  ]
+                ],
+                "yawDeg": 90
+              },
+              "duration": 3.0,
+              "steadySeconds": [
+                0.54,
+                2.46
+              ],
+              "animationSHA256": "40ab8f30aea97e6b894ff399e078d390001d4b5794610ff065fd031fad6c0e3b",
+              "file": "occupation-characters-v1/utWorksClerk/seat-actions/dine.ani"
+            }
+          }
+        },
+        "postureOverrides": {
+          "relaxed-actions": {
+            "unit": "utWorksClerk",
+            "baseSHA256": "d89d3dd5e998ad02e7913d5d03f6ae192d3e75a96fabec2c5381ca88e744417a",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utWorksClerk/relaxed-actions/utWorksClerk.glb",
+            "sourceSHA256": "dcd723cda1eaa1240d9c4a8a49d44a1542469436c18f20ffb4998ef814d2202f",
+            "editableActions": "art-source/occupation-characters-v1/tripo/processed/utWorksClerk/relaxed-actions/actions.blend",
+            "clips": {
+              "idle": {
+                "duration": 2.0,
+                "animationSHA256": "25ed74d0572226c5df4e262b276df50e5a8f6a3534db14b4c5eb486055f71591",
+                "review": {
+                  "Left": {
+                    "minPalmInwardDot": 0.98403,
+                    "maxPalmForwardDot": 0.0163,
+                    "minFingerDownDot": 0.95355,
+                    "minThumbForwardDot": 0.70734,
+                    "maxWristOffsetFromShoulderM": 0.11254,
+                    "wristHeightAtFirstFrameM": 0.66931,
+                    "maxForearmMetacarpalAngleDeg": 6.05861,
+                    "previousMaxForearmMetacarpalAngleDeg": 39.297
+                  },
+                  "Right": {
+                    "minPalmInwardDot": 0.97969,
+                    "maxPalmForwardDot": 3e-05,
+                    "minFingerDownDot": 0.9188,
+                    "minThumbForwardDot": 0.72372,
+                    "maxWristOffsetFromShoulderM": 0.12364,
+                    "wristHeightAtFirstFrameM": 0.66356,
+                    "maxForearmMetacarpalAngleDeg": 5.43994,
+                    "previousMaxForearmMetacarpalAngleDeg": 40.357
+                  }
+                },
+                "file": "occupation-characters-v1/utWorksClerk/relaxed-actions/idle.ani"
+              },
+              "walk": {
+                "duration": 1.0,
+                "animationSHA256": "60dc2a0aa21987634e3733f1a41194a7d61cc1f217f0e20693c562026a9693b3",
+                "review": {
+                  "Left": {
+                    "minPalmInwardDot": 0.98049,
+                    "maxPalmForwardDot": 0.02499,
+                    "minFingerDownDot": 0.86943,
+                    "minThumbForwardDot": 0.58311,
+                    "maxWristOffsetFromShoulderM": 0.16692,
+                    "wristHeightAtFirstFrameM": 0.66946,
+                    "maxForearmMetacarpalAngleDeg": 9.66778,
+                    "previousMaxForearmMetacarpalAngleDeg": 46.178
+                  },
+                  "Right": {
+                    "minPalmInwardDot": 0.97719,
+                    "maxPalmForwardDot": 0.00951,
+                    "minFingerDownDot": 0.81751,
+                    "minThumbForwardDot": 0.60485,
+                    "maxWristOffsetFromShoulderM": 0.16911,
+                    "wristHeightAtFirstFrameM": 0.6648,
+                    "maxForearmMetacarpalAngleDeg": 7.76758,
+                    "previousMaxForearmMetacarpalAngleDeg": 46.72
+                  }
+                },
+                "file": "occupation-characters-v1/utWorksClerk/relaxed-actions/walk.ani"
+              }
+            },
+            "maxAdditionalWristClearanceM": {
+              "idle": {
+                "Left": 0.0104,
+                "Right": 0.0217
+              },
+              "walk": {
+                "Left": 0.0209,
+                "Right": 0.0274
+              }
+            },
+            "medianForearmAxialContributionDeg": {
+              "Left": 1.8788210625025679,
+              "Right": 5.072188053966739
+            }
+          },
+          "work-posture-actions": {
+            "unit": "utWorksClerk",
+            "baseSHA256": "d89d3dd5e998ad02e7913d5d03f6ae192d3e75a96fabec2c5381ca88e744417a",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utWorksClerk/work-posture-actions/utWorksClerk.glb",
+            "sourceSHA256": "5b4e1b114a51bce8ab21a1a47d486f52ae6ad9f7b04c4bbfa58ec59e2e8cfa82",
+            "profileSHA256": "f4c3f506feb617be3ab804b87fbaa2ed706b778c7d0e06a239bfda7ce2f0bb65",
+            "approvedForRuntime": false,
+            "clips": {
+              "carry_tool_htSchool_service": {
+                "duration": 1.0,
+                "sourceAnimationSHA256": "f7b7f128ac2fc49e5ad3f00950cb6ee49ee6c4f65bee3adb4dc5d1ecbdb8e731",
+                "animationSHA256": "dea9556273f04a9d7da92359781bd134adea4c0f550d531265fc88b0fb20795c",
+                "sourceAnimation": "assets/occupation-characters-v1/utWorksClerk/carry_tool_htSchool_service.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "dine": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "40ab8f30aea97e6b894ff399e078d390001d4b5794610ff065fd031fad6c0e3b",
+                "animationSHA256": "4e65cde1fb7733e029622d690d7a00ab47d61022ade4fb2158d0be56292c48b9",
+                "sourceAnimation": "art-source/occupation-characters-v1/tripo/processed/utWorksClerk/seat-actions/dine.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "mark_lesson": {
+                "duration": 3.2083332538604736,
+                "sourceAnimationSHA256": "2fa85fc259c8da623a5fb60b46e7990be1b2c8ecfd0b5b5126c4fd85c66cfaf1",
+                "animationSHA256": "d188cbf04a455cff62f387eddb693af800a635e525faf6c6cf524b92a320746d",
+                "sourceAnimation": "assets/occupation-characters-v1/utWorksClerk/mark_lesson.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "return_tool_htSchool_service_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "cb7a6e69f5c0ec1a3b60ae9a609817bf1364d38033507f87822b24667a050431",
+                "animationSHA256": "a90fabfbf8adbf5e2678912ba5076f0e45682b13e143f317a4e7f2a584c321c6",
+                "sourceAnimation": "assets/occupation-characters-v1/utWorksClerk/return_tool_htSchool_service_1.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "return_tool_htSchool_service_2": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "f809afc2cdf08edc0b7e7c98cceba5ce35cfddbccfec2b57616ec25cec74ee97",
+                "animationSHA256": "91c40c2bf000f532c0bbc45166c6754a638bf6262f14e0b1f5d3a2afe004cdca",
+                "sourceAnimation": "assets/occupation-characters-v1/utWorksClerk/return_tool_htSchool_service_2.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "take_tool_htSchool_service_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "7ed3d2b907bdd697ce211b00faf4687c4db796455c30f8908c65080a43e5a37c",
+                "animationSHA256": "4b2479eef67045c37e9de095e87c55809f884436191d616f75b1e0b15b0a708b",
+                "sourceAnimation": "assets/occupation-characters-v1/utWorksClerk/take_tool_htSchool_service_1.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "take_tool_htSchool_service_2": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "d3b1030777fcacc04a99fc28f5df45a01d478e3e7d38f9bd1b4d8f087435c9ce",
+                "animationSHA256": "ee28c7c304f933cc2b1d47b4e4cdf7ab10319c9da219277a40511599d495f6e0",
+                "sourceAnimation": "assets/occupation-characters-v1/utWorksClerk/take_tool_htSchool_service_2.ani",
+                "maximumSocketDriftM": 0.0
+              }
+            },
+            "identicalToBase": [
+              "nodes",
+              "meshes",
+              "skins",
+              "materials",
+              "textures",
+              "images"
+            ],
+            "unchangedSourceBufferBytes": 7614600,
+            "changed": "arm and finger animation only"
+          },
+          "work-posture-actions-v2": {
+            "unit": "utWorksClerk",
+            "baseSHA256": "d89d3dd5e998ad02e7913d5d03f6ae192d3e75a96fabec2c5381ca88e744417a",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utWorksClerk/work-posture-actions-v2/utWorksClerk.glb",
+            "sourceSHA256": "5344d04f6ae7cabfac7d53888837018f802e3f2f22f61560fca2913f478e4b93",
+            "profileSHA256": "f4c3f506feb617be3ab804b87fbaa2ed706b778c7d0e06a239bfda7ce2f0bb65",
+            "approvedForRuntime": false,
+            "clips": {
+              "carry_tool_htSchool_service": {
+                "duration": 1.0,
+                "sourceAnimationSHA256": "f7b7f128ac2fc49e5ad3f00950cb6ee49ee6c4f65bee3adb4dc5d1ecbdb8e731",
+                "animationSHA256": "dea9556273f04a9d7da92359781bd134adea4c0f550d531265fc88b0fb20795c",
+                "sourceAnimation": "assets/occupation-characters-v1/utWorksClerk/carry_tool_htSchool_service.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "dea9556273f04a9d7da92359781bd134adea4c0f550d531265fc88b0fb20795c"
+              },
+              "dine": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "40ab8f30aea97e6b894ff399e078d390001d4b5794610ff065fd031fad6c0e3b",
+                "animationSHA256": "4e65cde1fb7733e029622d690d7a00ab47d61022ade4fb2158d0be56292c48b9",
+                "sourceAnimation": "art-source/occupation-characters-v1/tripo/processed/utWorksClerk/seat-actions/dine.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "4e65cde1fb7733e029622d690d7a00ab47d61022ade4fb2158d0be56292c48b9"
+              },
+              "mark_lesson": {
+                "duration": 3.2083332538604736,
+                "sourceAnimationSHA256": "2fa85fc259c8da623a5fb60b46e7990be1b2c8ecfd0b5b5126c4fd85c66cfaf1",
+                "animationSHA256": "d188cbf04a455cff62f387eddb693af800a635e525faf6c6cf524b92a320746d",
+                "sourceAnimation": "assets/occupation-characters-v1/utWorksClerk/mark_lesson.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "d188cbf04a455cff62f387eddb693af800a635e525faf6c6cf524b92a320746d"
+              },
+              "return_tool_htSchool_service_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "cb7a6e69f5c0ec1a3b60ae9a609817bf1364d38033507f87822b24667a050431",
+                "animationSHA256": "6369690d59d8efde03065707778bd48699bb6472293894b88e0c59cc3948a184",
+                "sourceAnimation": "assets/occupation-characters-v1/utWorksClerk/return_tool_htSchool_service_1.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "a90fabfbf8adbf5e2678912ba5076f0e45682b13e143f317a4e7f2a584c321c6"
+              },
+              "return_tool_htSchool_service_2": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "f809afc2cdf08edc0b7e7c98cceba5ce35cfddbccfec2b57616ec25cec74ee97",
+                "animationSHA256": "7ad93f01cd678b768f293fda8aacaff0e1a4d8c1d162e3124d2cc2f8917bd96c",
+                "sourceAnimation": "assets/occupation-characters-v1/utWorksClerk/return_tool_htSchool_service_2.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "91c40c2bf000f532c0bbc45166c6754a638bf6262f14e0b1f5d3a2afe004cdca"
+              },
+              "take_tool_htSchool_service_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "7ed3d2b907bdd697ce211b00faf4687c4db796455c30f8908c65080a43e5a37c",
+                "animationSHA256": "340812ad1217082f350eb0f24ee162dbbd1d9fcb54f442f1d5a824437870c034",
+                "sourceAnimation": "assets/occupation-characters-v1/utWorksClerk/take_tool_htSchool_service_1.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "4b2479eef67045c37e9de095e87c55809f884436191d616f75b1e0b15b0a708b"
+              },
+              "take_tool_htSchool_service_2": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "d3b1030777fcacc04a99fc28f5df45a01d478e3e7d38f9bd1b4d8f087435c9ce",
+                "animationSHA256": "405afac5920160cc51dec6d8d3877ee995f6473646bc659dd17aaa915870d604",
+                "sourceAnimation": "assets/occupation-characters-v1/utWorksClerk/take_tool_htSchool_service_2.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "ee28c7c304f933cc2b1d47b4e4cdf7ab10319c9da219277a40511599d495f6e0"
+              }
+            },
+            "identicalToBase": [
+              "nodes",
+              "meshes",
+              "skins",
+              "materials",
+              "textures",
+              "images"
+            ],
+            "unchangedSourceBufferBytes": 7614600,
+            "changed": "arm and finger animation only",
+            "sourceCandidateGLB": "art-source/occupation-characters-v1/tripo/processed/utWorksClerk/work-posture-actions/utWorksClerk.glb",
+            "sourceCandidateGLBSHA256": "5b4e1b114a51bce8ab21a1a47d486f52ae6ad9f7b04c4bbfa58ec59e2e8cfa82",
+            "effectivePropsSHA256": "5117c7dc06a32557a26181f127718b9075315b8a3452b6063ecbf69545f9ef31"
+          }
+        }
+      }
+    },
+    "utTownOfficer": {
+      "nativeReviewed": true,
+      "sourceSHA256": "0240ea93a702499a46e01889f3899d3bf370020abbc59c40f712691e41f29dba",
+      "definition": {
+        "role": "utTownOfficer",
+        "sourceSHA256": "0240ea93a702499a46e01889f3899d3bf370020abbc59c40f712691e41f29dba",
+        "model": "occupation-characters-v1/utTownOfficer/utTownOfficer.mdl",
+        "materials": [
+          "occupation-characters-v1/utTownOfficer/material.xml"
+        ],
+        "clips": {
+          "carry_generic": {
+            "mode": "carry_generic",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "sampledMaxGripErrorM": 2.0647654623614278e-07,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -7.838861382876428e-05,
+            "soleLiftBySide": {
+              "Left": 0.062321173985975406,
+              "Right": 0.06227057087410249
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "carry_tool_htTownHall_service": {
+            "mode": "carry_tool",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "building": "htTownHall",
+            "recipeKey": "service",
+            "sampledMaxGripErrorM": 2.1747528790423905e-07,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -7.838861382876428e-05,
+            "soleLiftBySide": {
+              "Left": 0.062321173985975406,
+              "Right": 0.06227057087410249
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTownOfficer/work-posture-actions/carry_tool_htTownHall_service.ani"
+          },
+          "dine": {
+            "mode": "dine",
+            "duration": 3.0,
+            "events": {},
+            "frames": 73,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 2.817425598193116e-06,
+            "minGroundM": -0.00307568625214643,
+            "soleLiftBySide": {
+              "Left": 0.0008212483416238092,
+              "Right": 0.001308711762456784
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTownOfficer/work-posture-actions/dine.ani"
+          },
+          "idle": {
+            "mode": "idle",
+            "duration": 2.0,
+            "events": {},
+            "frames": 49,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 7.634800702065074e-08,
+            "minGroundM": -8.447127271965504e-08,
+            "soleLiftBySide": {
+              "Left": 7.542328780973939e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTownOfficer/relaxed-actions/idle.ani"
+          },
+          "put_generic": {
+            "mode": "put_generic",
+            "duration": 1.5833333730697632,
+            "events": {
+              "detach": 0.7125
+            },
+            "frames": 39,
+            "sampledMaxGripErrorM": 2.0267770452403194e-07,
+            "maxFixedFootShiftM": 7.634800702065074e-08,
+            "minGroundM": -8.447127271965504e-08,
+            "soleLiftBySide": {
+              "Left": 7.542328780973939e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "rest_lean_balcony": {
+            "mode": "rest",
+            "duration": 3.0,
+            "events": {},
+            "frames": 73,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 7.634800702065074e-08,
+            "minGroundM": -8.447127271965504e-08,
+            "soleLiftBySide": {
+              "Left": 7.542328780973939e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "return_tool_htTownHall_service_1": {
+            "mode": "return_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "detach": 0.86
+            },
+            "frames": 44,
+            "building": "htTownHall",
+            "recipeKey": "service",
+            "sampledMaxGripErrorM": 0.00046660352460245436,
+            "maxFixedFootShiftM": 7.634800702065074e-08,
+            "minGroundM": -8.447127271965504e-08,
+            "soleLiftBySide": {
+              "Left": 7.542328780973939e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTownOfficer/work-posture-actions-v2/return_tool_htTownHall_service_1.ani"
+          },
+          "return_tool_htTownHall_service_2": {
+            "mode": "return_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "detach": 0.86
+            },
+            "frames": 44,
+            "building": "htTownHall",
+            "recipeKey": "service",
+            "sampledMaxGripErrorM": 0.0004831560152764507,
+            "maxFixedFootShiftM": 7.634800702065074e-08,
+            "minGroundM": -8.447127271965504e-08,
+            "soleLiftBySide": {
+              "Left": 7.542328780973939e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTownOfficer/work-posture-actions-v2/return_tool_htTownHall_service_2.ani"
+          },
+          "sign_roll": {
+            "mode": "work",
+            "duration": 3.2083332538604736,
+            "events": {
+              "contact": 1.4193666666666669
+            },
+            "frames": 78,
+            "building": "htTownHall",
+            "recipeKey": "service",
+            "sampledMaxGripErrorM": 3.0067154708594447e-07,
+            "maxFixedFootShiftM": 7.634800702065074e-08,
+            "minGroundM": -8.447127271965504e-08,
+            "soleLiftBySide": {
+              "Left": 7.542328780973939e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTownOfficer/work-posture-actions/sign_roll.ani"
+          },
+          "take_generic": {
+            "mode": "take_generic",
+            "duration": 1.5833333730697632,
+            "events": {
+              "attach": 0.8708333333333333
+            },
+            "frames": 39,
+            "sampledMaxGripErrorM": 2.0267770452403194e-07,
+            "maxFixedFootShiftM": 7.634800702065074e-08,
+            "minGroundM": -8.447127271965504e-08,
+            "soleLiftBySide": {
+              "Left": 7.542328780973939e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "take_tool_htTownHall_service_1": {
+            "mode": "take_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "attach": 0.9316666666666668
+            },
+            "frames": 44,
+            "building": "htTownHall",
+            "recipeKey": "service",
+            "sampledMaxGripErrorM": 0.00046660352460245436,
+            "maxFixedFootShiftM": 7.634800702065074e-08,
+            "minGroundM": -8.447127271965504e-08,
+            "soleLiftBySide": {
+              "Left": 7.542328780973939e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTownOfficer/work-posture-actions-v2/take_tool_htTownHall_service_1.ani"
+          },
+          "take_tool_htTownHall_service_2": {
+            "mode": "take_tool",
+            "duration": 1.7916666269302368,
+            "events": {
+              "attach": 0.9316666666666668
+            },
+            "frames": 44,
+            "building": "htTownHall",
+            "recipeKey": "service",
+            "sampledMaxGripErrorM": 0.0004831560152764507,
+            "maxFixedFootShiftM": 7.634800702065074e-08,
+            "minGroundM": -8.447127271965504e-08,
+            "soleLiftBySide": {
+              "Left": 7.542328780973939e-08,
+              "Right": 0.0
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTownOfficer/work-posture-actions-v2/take_tool_htTownHall_service_2.ani"
+          },
+          "walk": {
+            "mode": "walk",
+            "duration": 1.0,
+            "events": {},
+            "frames": 25,
+            "sampledMaxGripErrorM": 0.0,
+            "maxFixedFootShiftM": 0.0,
+            "minGroundM": -7.838861382876428e-05,
+            "soleLiftBySide": {
+              "Left": 0.062321173985975406,
+              "Right": 0.06227057087410249
+            },
+            "stanceAdjustmentLocalNative": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "file": "occupation-characters-v1/utTownOfficer/relaxed-actions/walk.ani"
+          },
+          "stairs_up": {
+            "file": "occupation-characters-v1/utTownOfficer/town-motion/stairs_up.ani",
+            "duration": 1.0,
+            "mode": "walk",
+            "strideM": 0.64
+          },
+          "stairs_down": {
+            "file": "occupation-characters-v1/utTownOfficer/town-motion/stairs_down.ani",
+            "duration": 1.0,
+            "mode": "walk",
+            "strideM": 0.64
+          }
+        },
+        "clipAliases": {
+          "carry": "carry_generic",
+          "take": "take_generic",
+          "return": "put_generic",
+          "work": "sign_roll",
+          "take_tool@htTownHall/service": "take_tool_htTownHall_service_1",
+          "take_tool": "take_tool_htTownHall_service_1",
+          "carry_tool@htTownHall/service": "carry_tool_htTownHall_service",
+          "carry_tool": "carry_tool_htTownHall_service",
+          "return_tool@htTownHall/service": "return_tool_htTownHall_service_1",
+          "return_tool": "return_tool_htTownHall_service_1",
+          "rest": "rest_lean_balcony"
+        },
+        "sockets": {
+          "ToolSocketL": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          },
+          "ToolSocketR": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          },
+          "CargoSocket": {
+            "nativeCorrectionXYZW": [
+              0.7071067811865476,
+              0,
+              0,
+              0.7071067811865476
+            ]
+          }
+        },
+        "lodModel": "occupation-characters-v1/utTownOfficer/utTownOfficer-lod.mdl",
+        "lodMaterial": "occupation-characters-v1/utTownOfficer/material.xml",
+        "lodTriangles": 850,
+        "sourceBones": 55,
+        "equipment": [],
+        "mounted": false,
+        "lodSockets": {},
+        "cargoGripSpanM": 0.35649988749717676,
+        "assetRoot": "occupation-characters-v1/utTownOfficer/",
+        "animationRoot": "occupation-characters-v1/utTownOfficer/",
+        "buildingKind": "htTownHall",
+        "simulationRole": "utRecruit",
+        "profileSHA256": "7dc147b91b6edb6f8b074815aa1db6bfcdb152a22baa2c1c53514d1b98cbe9cd",
+        "rackBank": {
+          "manifest": "occupation-characters-v1/utTownOfficer/rack-transfer.json",
+          "animation": "occupation-characters-v1/utTownOfficer/rack_transfer.ani",
+          "sourceSHA256": "0240ea93a702499a46e01889f3899d3bf370020abbc59c40f712691e41f29dba",
+          "animationSHA256": "5210995249db935ad9b4a4b0d52e5dcc8e69146f1cbe01062c8a16857f9d2421"
+        },
+        "actionOverrides": {
+          "unit": "utTownOfficer",
+          "baseSHA256": "0240ea93a702499a46e01889f3899d3bf370020abbc59c40f712691e41f29dba",
+          "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utTownOfficer/seat-actions/utTownOfficer.glb",
+          "sourceSHA256": "e4eb609580b759ca66d87e746d8c73ec93fba380c06e65485238eaf7a1018f75",
+          "clips": {
+            "dine": {
+              "fit": {
+                "surfaceP08M": 0.09936699975884361,
+                "posteriorLowestM": 0.06369070963407386,
+                "soleFloorM": [
+                  -0.0028406610609136747,
+                  -0.0026436344510054367
+                ],
+                "posteriorVerticesOverSeat": 240,
+                "fullPosteriorDefinition": "Lowest hit of complete pelvis and upper-thigh weighted exterior triangles inside true seat top and posterior sagittal footprint.",
+                "rayGridSpacingM": 0.021,
+                "rayCount": 120,
+                "supportedGridPointsWithin20mm": 50,
+                "supportedAreaWithin20mmCm2": 220.50000000000003,
+                "fullPosteriorP03P08MedianM": [
+                  -0.001823032498359667,
+                  0.0009723412990570199,
+                  0.03806373417377473
+                ],
+                "pelvisPitchDegrees": 12.0,
+                "ankleTargetErrorM": 1.9773116606948817e-06,
+                "hipsHeightM": 0.5960000000000002,
+                "hipsForwardM": 0.17450055730342864,
+                "feetForwardFromStandM": 0.19950055730342864,
+                "seatHeightM": 0.36,
+                "mouthHeadLocalBlender": [
+                  0.17362545430660248,
+                  0.06260055303573608,
+                  -0.009138207882642746
+                ],
+                "utensilWorkingEndFromGripNative": [
+                  0,
+                  0.005,
+                  0.078
+                ]
+              },
+              "furniture": {
+                "seatSurfaceSHA256": "f32871f9b25bb27108da21c47f205570cf94a60164fe2870444bb09ac840dd04",
+                "surfaceCenterNative": [
+                  -9.92,
+                  0.425,
+                  3.429999
+                ],
+                "nativeSeatTopY": 0.425,
+                "relativeSeatHeightM": 0.36,
+                "seatFootprintCorners": [
+                  [
+                    -10.155,
+                    0.425,
+                    3.194499
+                  ],
+                  [
+                    -9.685,
+                    0.425,
+                    3.194499
+                  ],
+                  [
+                    -9.685,
+                    0.425,
+                    3.665499
+                  ],
+                  [
+                    -10.155,
+                    0.425,
+                    3.665499
+                  ]
+                ],
+                "yawDeg": 90
+              },
+              "duration": 3.0,
+              "steadySeconds": [
+                0.54,
+                2.46
+              ],
+              "animationSHA256": "c3d25183b8b2bfc8fa006fd380982f92c9e1cbd0c3964a436dd9ddfb0440eb95",
+              "file": "occupation-characters-v1/utTownOfficer/seat-actions/dine.ani"
+            }
+          }
+        },
+        "postureOverrides": {
+          "relaxed-actions": {
+            "unit": "utTownOfficer",
+            "baseSHA256": "0240ea93a702499a46e01889f3899d3bf370020abbc59c40f712691e41f29dba",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utTownOfficer/relaxed-actions/utTownOfficer.glb",
+            "sourceSHA256": "cc7e8bdec7b024ecda15066ab9f6e348054e7dcc6289733b24fb615474479235",
+            "editableActions": "art-source/occupation-characters-v1/tripo/processed/utTownOfficer/relaxed-actions/actions.blend",
+            "clips": {
+              "idle": {
+                "duration": 2.0,
+                "animationSHA256": "db4d5ab8e29e51cabc7c7ec3b28344bbcded8142f25a87895759ba14c0bd305c",
+                "review": {
+                  "Left": {
+                    "minPalmInwardDot": 0.9933,
+                    "maxPalmForwardDot": 0.01923,
+                    "minFingerDownDot": 0.93309,
+                    "minThumbForwardDot": 0.75694,
+                    "maxWristOffsetFromShoulderM": 0.10752,
+                    "wristHeightAtFirstFrameM": 0.63563,
+                    "maxForearmMetacarpalAngleDeg": 3.50436,
+                    "previousMaxForearmMetacarpalAngleDeg": 39.568
+                  },
+                  "Right": {
+                    "minPalmInwardDot": 0.99212,
+                    "maxPalmForwardDot": 0.01452,
+                    "minFingerDownDot": 0.92361,
+                    "minThumbForwardDot": 0.79135,
+                    "maxWristOffsetFromShoulderM": 0.11186,
+                    "wristHeightAtFirstFrameM": 0.63696,
+                    "maxForearmMetacarpalAngleDeg": 3.24308,
+                    "previousMaxForearmMetacarpalAngleDeg": 37.823
+                  }
+                },
+                "file": "occupation-characters-v1/utTownOfficer/relaxed-actions/idle.ani"
+              },
+              "walk": {
+                "duration": 1.0,
+                "animationSHA256": "edaa1dc23abca95f10d7b30a9626268749acc7d0c426fdbe2eee646cda3784ad",
+                "review": {
+                  "Left": {
+                    "minPalmInwardDot": 0.99236,
+                    "maxPalmForwardDot": 0.02656,
+                    "minFingerDownDot": 0.86878,
+                    "minThumbForwardDot": 0.68987,
+                    "maxWristOffsetFromShoulderM": 0.15667,
+                    "wristHeightAtFirstFrameM": 0.63711,
+                    "maxForearmMetacarpalAngleDeg": 5.45085,
+                    "previousMaxForearmMetacarpalAngleDeg": 47.863
+                  },
+                  "Right": {
+                    "minPalmInwardDot": 0.99254,
+                    "maxPalmForwardDot": 0.02165,
+                    "minFingerDownDot": 0.85711,
+                    "minThumbForwardDot": 0.72714,
+                    "maxWristOffsetFromShoulderM": 0.15593,
+                    "wristHeightAtFirstFrameM": 0.63887,
+                    "maxForearmMetacarpalAngleDeg": 4.29399,
+                    "previousMaxForearmMetacarpalAngleDeg": 46.145
+                  }
+                },
+                "file": "occupation-characters-v1/utTownOfficer/relaxed-actions/walk.ani"
+              }
+            },
+            "maxAdditionalWristClearanceM": {
+              "idle": {
+                "Left": 0.0124,
+                "Right": 0.0187
+              },
+              "walk": {
+                "Left": 0.0216,
+                "Right": 0.0181
+              }
+            },
+            "medianForearmAxialContributionDeg": {
+              "Left": 1.3061066501025236,
+              "Right": 2.2492088182474603
+            }
+          },
+          "work-posture-actions": {
+            "unit": "utTownOfficer",
+            "baseSHA256": "0240ea93a702499a46e01889f3899d3bf370020abbc59c40f712691e41f29dba",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utTownOfficer/work-posture-actions/utTownOfficer.glb",
+            "sourceSHA256": "02e3396914a7b93384b723b99373a733b372a203c52f00b83ad22c30590af8eb",
+            "profileSHA256": "f4c3f506feb617be3ab804b87fbaa2ed706b778c7d0e06a239bfda7ce2f0bb65",
+            "approvedForRuntime": false,
+            "clips": {
+              "carry_tool_htTownHall_service": {
+                "duration": 1.0,
+                "sourceAnimationSHA256": "1a8ec6c0895c6930d7ee7ed3d1eb4980692599304052fa6e8c4433f26700fea9",
+                "animationSHA256": "29f3d4f202b478ea0c81a9cb1fd52f49ba888cf8744c271a7d598192ed56bacf",
+                "sourceAnimation": "assets/occupation-characters-v1/utTownOfficer/carry_tool_htTownHall_service.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "dine": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "c3d25183b8b2bfc8fa006fd380982f92c9e1cbd0c3964a436dd9ddfb0440eb95",
+                "animationSHA256": "a260776e602b380dcc0ea9ced447e2c1eddda827128c32c199d6f728be997015",
+                "sourceAnimation": "art-source/occupation-characters-v1/tripo/processed/utTownOfficer/seat-actions/dine.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "return_tool_htTownHall_service_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "d4ddda07836b48bb3ac23a0720a0bf96aaee40ffac55ed53bc6f3ff76ba04312",
+                "animationSHA256": "8168a217d1728c34dfee910f9e8f73b107ce4c4982e58fbb18aaeff1071523db",
+                "sourceAnimation": "assets/occupation-characters-v1/utTownOfficer/return_tool_htTownHall_service_1.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "return_tool_htTownHall_service_2": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "9fd0f4e79a83b61a0f4f1fdfa0c171f3517710d03efc8ac2ce2a0b4eece646d9",
+                "animationSHA256": "94c56e2806b239249f841cb80ac6a3df4d8814faf29e071a350313f20a46e801",
+                "sourceAnimation": "assets/occupation-characters-v1/utTownOfficer/return_tool_htTownHall_service_2.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "sign_roll": {
+                "duration": 3.2083332538604736,
+                "sourceAnimationSHA256": "342352d18aff7ac8a008bb45abaec7f56b3939025028d2b326d6010a523f845a",
+                "animationSHA256": "5427b4ccb9a51f9eb0c087ee72a02e4d01adf08e5bd3f878f2ca65cb6d776c54",
+                "sourceAnimation": "assets/occupation-characters-v1/utTownOfficer/sign_roll.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "take_tool_htTownHall_service_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "81f6469120d727c1780e1bade09a81a5dc9f4af35d735afc03db7b85cc8115b5",
+                "animationSHA256": "227a92b488067b2460422d752858840ef20337f8065317e11213972b8ac446f9",
+                "sourceAnimation": "assets/occupation-characters-v1/utTownOfficer/take_tool_htTownHall_service_1.ani",
+                "maximumSocketDriftM": 0.0
+              },
+              "take_tool_htTownHall_service_2": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "6720e909e8d8a19df8f94c8958e6542ae730486c636c0f85bcaad851ec0fd280",
+                "animationSHA256": "064923936fff4bacb793289da83916aa08969fbe72d32722db78c241e5450387",
+                "sourceAnimation": "assets/occupation-characters-v1/utTownOfficer/take_tool_htTownHall_service_2.ani",
+                "maximumSocketDriftM": 0.0
+              }
+            },
+            "identicalToBase": [
+              "nodes",
+              "meshes",
+              "skins",
+              "materials",
+              "textures",
+              "images"
+            ],
+            "unchangedSourceBufferBytes": 7402424,
+            "changed": "arm and finger animation only"
+          },
+          "work-posture-actions-v2": {
+            "unit": "utTownOfficer",
+            "baseSHA256": "0240ea93a702499a46e01889f3899d3bf370020abbc59c40f712691e41f29dba",
+            "sourceGLB": "art-source/occupation-characters-v1/tripo/processed/utTownOfficer/work-posture-actions-v2/utTownOfficer.glb",
+            "sourceSHA256": "6e7d4f64142ae933da98cba41dcab0fce83602cfbfafc73d656ebc94177d1cda",
+            "profileSHA256": "f4c3f506feb617be3ab804b87fbaa2ed706b778c7d0e06a239bfda7ce2f0bb65",
+            "approvedForRuntime": false,
+            "clips": {
+              "carry_tool_htTownHall_service": {
+                "duration": 1.0,
+                "sourceAnimationSHA256": "1a8ec6c0895c6930d7ee7ed3d1eb4980692599304052fa6e8c4433f26700fea9",
+                "animationSHA256": "29f3d4f202b478ea0c81a9cb1fd52f49ba888cf8744c271a7d598192ed56bacf",
+                "sourceAnimation": "assets/occupation-characters-v1/utTownOfficer/carry_tool_htTownHall_service.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "29f3d4f202b478ea0c81a9cb1fd52f49ba888cf8744c271a7d598192ed56bacf"
+              },
+              "dine": {
+                "duration": 3.0,
+                "sourceAnimationSHA256": "c3d25183b8b2bfc8fa006fd380982f92c9e1cbd0c3964a436dd9ddfb0440eb95",
+                "animationSHA256": "a260776e602b380dcc0ea9ced447e2c1eddda827128c32c199d6f728be997015",
+                "sourceAnimation": "art-source/occupation-characters-v1/tripo/processed/utTownOfficer/seat-actions/dine.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "a260776e602b380dcc0ea9ced447e2c1eddda827128c32c199d6f728be997015"
+              },
+              "return_tool_htTownHall_service_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "d4ddda07836b48bb3ac23a0720a0bf96aaee40ffac55ed53bc6f3ff76ba04312",
+                "animationSHA256": "ed5767a5b4d8cc1cbdecd568ae0c4f351fc8889b94e93f30ff862398962792c2",
+                "sourceAnimation": "assets/occupation-characters-v1/utTownOfficer/return_tool_htTownHall_service_1.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "8168a217d1728c34dfee910f9e8f73b107ce4c4982e58fbb18aaeff1071523db"
+              },
+              "return_tool_htTownHall_service_2": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "9fd0f4e79a83b61a0f4f1fdfa0c171f3517710d03efc8ac2ce2a0b4eece646d9",
+                "animationSHA256": "1b5f4c7148a27aad87fe8120c1024fc5d38d29d438f251a520a39421be84f35e",
+                "sourceAnimation": "assets/occupation-characters-v1/utTownOfficer/return_tool_htTownHall_service_2.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "94c56e2806b239249f841cb80ac6a3df4d8814faf29e071a350313f20a46e801"
+              },
+              "sign_roll": {
+                "duration": 3.2083332538604736,
+                "sourceAnimationSHA256": "342352d18aff7ac8a008bb45abaec7f56b3939025028d2b326d6010a523f845a",
+                "animationSHA256": "5427b4ccb9a51f9eb0c087ee72a02e4d01adf08e5bd3f878f2ca65cb6d776c54",
+                "sourceAnimation": "assets/occupation-characters-v1/utTownOfficer/sign_roll.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "5427b4ccb9a51f9eb0c087ee72a02e4d01adf08e5bd3f878f2ca65cb6d776c54"
+              },
+              "take_tool_htTownHall_service_1": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "81f6469120d727c1780e1bade09a81a5dc9f4af35d735afc03db7b85cc8115b5",
+                "animationSHA256": "a69dd29c9382353e2f46de6e7af4ac26a49b637ce4cabf113d42d681c9acae42",
+                "sourceAnimation": "assets/occupation-characters-v1/utTownOfficer/take_tool_htTownHall_service_1.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "227a92b488067b2460422d752858840ef20337f8065317e11213972b8ac446f9"
+              },
+              "take_tool_htTownHall_service_2": {
+                "duration": 1.7916666269302368,
+                "sourceAnimationSHA256": "6720e909e8d8a19df8f94c8958e6542ae730486c636c0f85bcaad851ec0fd280",
+                "animationSHA256": "7fb5f842c0be687f6517ff15561d76a2bcfcffc338d7c126c50f2dfbfa2924ed",
+                "sourceAnimation": "assets/occupation-characters-v1/utTownOfficer/take_tool_htTownHall_service_2.ani",
+                "maximumSocketDriftM": 0.0,
+                "sourceCandidateAnimationSHA256": "064923936fff4bacb793289da83916aa08969fbe72d32722db78c241e5450387"
+              }
+            },
+            "identicalToBase": [
+              "nodes",
+              "meshes",
+              "skins",
+              "materials",
+              "textures",
+              "images"
+            ],
+            "unchangedSourceBufferBytes": 7402424,
+            "changed": "arm and finger animation only",
+            "sourceCandidateGLB": "art-source/occupation-characters-v1/tripo/processed/utTownOfficer/work-posture-actions/utTownOfficer.glb",
+            "sourceCandidateGLBSHA256": "02e3396914a7b93384b723b99373a733b372a203c52f00b83ad22c30590af8eb",
+            "effectivePropsSHA256": "5117c7dc06a32557a26181f127718b9075315b8a3452b6063ecbf69545f9ef31"
+          }
+        }
+      }
+    }
+  }
+}

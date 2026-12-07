@@ -1,0 +1,499 @@
+{
+  "schema": "formal300-current-plan-branch-proof-1",
+  "fromNativeNewTick0": true,
+  "checkpointLoadedAsInput": false,
+  "prefixVerification": {
+    "checkpointLoadedAsInput": false,
+    "exact": true,
+    "fromNativeNewTick0": true,
+    "tick": 990000
+  },
+  "oldRun": ".local-fixtures/gameplay-replay300-uqftdzxi/source-run",
+  "newRun": ".local-fixtures/gameplay-replay300-hzfocfnp/source-run",
+  "actualBranchCommands": [
+    {
+      "accepted": true,
+      "command": {
+        "kind": "planRoad",
+        "roadType": "stone",
+        "x": 22,
+        "y": 15
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "kind": "planRoad",
+        "roadType": "stone",
+        "x": 22,
+        "y": 14
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "kind": "planRoad",
+        "roadType": "stone",
+        "x": 22,
+        "y": 13
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "kind": "planRoad",
+        "roadType": "stone",
+        "x": 22,
+        "y": 12
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "kind": "planRoad",
+        "roadType": "stone",
+        "x": 22,
+        "y": 11
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "buildingId": 3,
+        "count": 16,
+        "kind": "setStockTarget",
+        "ware": "wtBread"
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "buildingId": 3,
+        "count": 12,
+        "kind": "setStockTarget",
+        "ware": "wtCuredMeat"
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "buildingId": 3,
+        "count": 8,
+        "kind": "setStockTarget",
+        "ware": "wtWine"
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "buildingId": 236,
+        "count": 16,
+        "kind": "setStockTarget",
+        "ware": "wtBread"
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "buildingId": 236,
+        "count": 12,
+        "kind": "setStockTarget",
+        "ware": "wtCuredMeat"
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "buildingId": 236,
+        "count": 8,
+        "kind": "setStockTarget",
+        "ware": "wtWine"
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "houseType": "htSaltWorks",
+        "kind": "planBuilding",
+        "x": 20,
+        "y": 76
+      },
+      "result": 30730,
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "kind": "planRoad",
+        "roadType": "stone",
+        "x": 33,
+        "y": 78
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "kind": "planRoad",
+        "roadType": "stone",
+        "x": 33,
+        "y": 79
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "kind": "planRoad",
+        "roadType": "stone",
+        "x": 33,
+        "y": 80
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "kind": "planRoad",
+        "roadType": "stone",
+        "x": 26,
+        "y": 79
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "kind": "planRoad",
+        "roadType": "stone",
+        "x": 25,
+        "y": 79
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "kind": "planRoad",
+        "roadType": "stone",
+        "x": 24,
+        "y": 79
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "kind": "planRoad",
+        "roadType": "stone",
+        "x": 23,
+        "y": 79
+      },
+      "source": "player",
+      "tick": 990000
+    },
+    {
+      "accepted": true,
+      "command": {
+        "kind": "planRoad",
+        "roadType": "stone",
+        "x": 22,
+        "y": 79
+      },
+      "source": "player",
+      "tick": 990000
+    }
+  ],
+  "branchCommandsAllAccepted": true,
+  "oldVictim": 504,
+  "oldVictimEvents": [
+    {
+      "kind": "seekFood",
+      "sourceId": 3,
+      "tick": 990975,
+      "unitId": 504
+    },
+    {
+      "kind": "innSeated",
+      "sourceId": 3,
+      "tick": 991433,
+      "unitId": 504
+    },
+    {
+      "kind": "innExit",
+      "sourceId": 3,
+      "tick": 991497,
+      "unitId": 504
+    },
+    {
+      "kind": "seekFood",
+      "sourceId": 3,
+      "tick": 991925,
+      "unitId": 504
+    },
+    {
+      "kind": "innSeated",
+      "sourceId": 3,
+      "tick": 992362,
+      "unitId": 504
+    },
+    {
+      "kind": "innExit",
+      "sourceId": 3,
+      "tick": 992406,
+      "unitId": 504
+    },
+    {
+      "kind": "seekFood",
+      "sourceId": 3,
+      "tick": 992834,
+      "unitId": 504
+    },
+    {
+      "kind": "innSeated",
+      "sourceId": 3,
+      "tick": 993271,
+      "unitId": 504
+    },
+    {
+      "kind": "innExit",
+      "sourceId": 3,
+      "tick": 993347,
+      "unitId": 504
+    },
+    {
+      "kind": "seekFood",
+      "sourceId": 3,
+      "tick": 993775,
+      "unitId": 504
+    },
+    {
+      "kind": "hungerDeath",
+      "tick": 994023,
+      "unitId": 504
+    }
+  ],
+  "newActualVictimEvents": [
+    {
+      "kind": "seekFood",
+      "sourceId": 3,
+      "tick": 990975,
+      "unitId": 504
+    },
+    {
+      "kind": "innSeated",
+      "sourceId": 3,
+      "tick": 991455,
+      "unitId": 504
+    },
+    {
+      "kind": "foodConsumed",
+      "quantity": 1,
+      "sourceId": 3,
+      "tick": 991468,
+      "unitId": 504,
+      "ware": "wtBread"
+    },
+    {
+      "kind": "conditionRestored",
+      "quantity": 1080.0,
+      "sourceId": 3,
+      "tick": 991468,
+      "unitId": 504,
+      "ware": "wtBread"
+    },
+    {
+      "kind": "innExit",
+      "sourceId": 3,
+      "tick": 991608,
+      "unitId": 504
+    },
+    {
+      "kind": "seekFood",
+      "sourceId": 3,
+      "tick": 999767,
+      "unitId": 504
+    },
+    {
+      "kind": "innSeated",
+      "sourceId": 3,
+      "tick": 999929,
+      "unitId": 504
+    },
+    {
+      "kind": "foodConsumed",
+      "quantity": 1,
+      "sourceId": 3,
+      "tick": 999946,
+      "unitId": 504,
+      "ware": "wtBread"
+    },
+    {
+      "kind": "conditionRestored",
+      "quantity": 1080.0,
+      "sourceId": 3,
+      "tick": 999946,
+      "unitId": 504,
+      "ware": "wtBread"
+    }
+  ],
+  "newRealRoadCompletions": [
+    {
+      "kind": "roadComplete",
+      "tick": 990503,
+      "unitId": 26981
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 990559,
+      "unitId": 11
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 990575,
+      "unitId": 12
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 990578,
+      "unitId": 26981
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 990581,
+      "unitId": 12679
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 990639,
+      "unitId": 13
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 990721,
+      "unitId": 11
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 990741,
+      "unitId": 12
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 991536,
+      "unitId": 26981
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 991626,
+      "unitId": 23960
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 991640,
+      "unitId": 8234
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 991658,
+      "unitId": 5941
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 991665,
+      "unitId": 12679
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 993169,
+      "unitId": 11
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 993213,
+      "unitId": 13
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 993225,
+      "unitId": 12
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 993231,
+      "unitId": 4263
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 993243,
+      "unitId": 572
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 993294,
+      "unitId": 12679
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 993410,
+      "unitId": 23960
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 993424,
+      "unitId": 5941
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 993486,
+      "unitId": 8234
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 993499,
+      "unitId": 23960
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 993584,
+      "unitId": 23960
+    },
+    {
+      "kind": "roadComplete",
+      "tick": 993589,
+      "unitId": 8234
+    }
+  ],
+  "lastComparedTick": 1000000,
+  "rulesChanged": false,
+  "stockPeopleOrConditionInjected": false
+}

@@ -15,7 +15,11 @@
     "loadedCamera": "Original Scene.Start focus upvalue, temporarily suppressing only cameraUpdate and Hud.Refresh engine effects; same workflowTown/Catalog.Keys ids[11] fallback, original W.Center/Bounds/BaseY/Orbit.Fit, source HUD side, then optional saved-camera override. Fresh menu entry resets source yaw/pitch defaults; in-town load keeps angles.",
     "iosDpr": "iOS-only Objective-C++ plugin reads UIScreen.mainScreen.scale, exposed through __Internal DllImport; actual point-to-device-pixel scale, no model/DPI heuristic.",
     "interactionDrawableIdentity": "Each interaction/construction node uses original recorder node ID in its export key. Previously repeated CellEdge/RoadPlan names collided in Unity chunk dictionaries, leaving only one edge/cell visible; terrain identity remains unchanged.",
-    "construction": "Original ConstructionView.Create/Update, Snapshot, Stage and dressing/stock/entrance selection run directly. Prefab and Ranges calls record commands for imported original assemblies; dedicated TownConstructionView applies original geometry/LOD prefix ranges and whole-installation/temporary-node behavior. Root is integrating catalog resources and shared session glue."
+    "construction": "Original ConstructionView.Create/Update, Snapshot, Stage and dressing/stock/entrance selection run directly. AssemblyVariant always near/boundNear, including effective roof overrides; inactive far/boundFar tables are not a requirement to import missing historical assets. Prefab and Ranges calls record commands for imported original assemblies; dedicated TownConstructionView applies original geometry/LOD prefix ranges, whole-installation rebase and temporary nodes. ResetConstruction republishes full geometry for a replacement renderer.",
+    "thoughtMarkers": "Effective Scene.updateView→game.UnitThoughts.Update is connected. Unity supplies only actual camera WorldToViewportPoint projections; original Lua computes Kind, view bounds, priority, overlap, max32, modal suppression, original bubble tree and resource icons.",
+    "dynamicMeshCleanup": "Interaction/Construction TownTerrainView removes disabled chunk meshes/roots/dictionary entries while sharing descriptor material cache. Recorder prunes removed nodes after emitting their disabled delta.",
+    "visualSelection": "Tools/interface_adapter.TownVisualSelection(camera, poses?) returns actual source selection maps: direct VisualQuality APIs, ProductionOverview.Select and Scene.inspectionObstructions; original building far/detail and actor ranking/exit hysteresis. TownVisualState returns the cached map. It selects desired rigs only; asset readiness, one preferred rig creation per frame, compatible distant pose replacement and ownership barriers remain renderer work.",
+    "sourceCamera": "Selection uses original Orbit.Frame and cameraUpdate side fallback 280 before HUD; active HUD side is converted with DPR, not Style.Scale. Returns cameraFrame, section eye=target+back*.84, near=.1 and source far=radius+span*.8+10. SceneSurface.Size determines nominal detail density; diagnostic resolution must not silently change it."
   },
   "verified_lua": [
     "Original menu pause/resume, display speed, build/recruit pages and save-slot write",
@@ -31,7 +35,10 @@
     "NativeSave legacy missing/corrupt/fallback generation selection; full subsequent Game.Restore+Native.Attach world matches original single-load chain exactly",
     "Quality fixed at map-entry and changed on re-entry; original Profile settings persist",
     "Loaded camera matches original pre/post-HUD focus chain exactly for formal and adopted 300-person worlds, desktop/portrait/3x DPR, missing/full/partial camera and prior camera angles",
-    "MKG2 decoding: every footprint edge and staged road cell has a unique drawable; original erase red edges, flag cloth/pole vertex counts, stable delta, cancel/undo disabled chunks; Native.Check"
+    "MKG2 decoding: every footprint edge and staged road cell has a unique drawable; original erase red edges, flag cloth/pole vertex counts, stable delta, cancel/undo disabled chunks; Native.Check",
+    "Real legal seed17 (11,8) construction proceeds prepare→delivered stock→source assembly stages→complete; frame/geometry export preserves entire authority/actors/cargo payload; reset republish verified",
+    "Adopted 300-person save has actual bread needs: original thought Kind/priority/overlap/cap/bubble tree and modal suppression match direct source Update; authority unchanged",
+    "120 quality/viewport/hysteresis/moving/inspection/section cases over formal and adopted 300-person worlds: original Scene ranking fragment/building expressions, original API selection maps and full authority equality; pre-HUD binding also verified"
   ],
   "commands": [
     "../Toolchain/bin/lua Tools/check_interface_adapter.lua",
@@ -40,7 +47,10 @@
     "../Toolchain/bin/lua Tools/check_interface_storage.lua",
     "../Toolchain/bin/lua Tools/check_interface_autosave.lua",
     "../Toolchain/bin/lua Tools/check_loaded_camera.lua",
-    "../Toolchain/bin/lua Tools/check_interaction_geometry.lua"
+    "../Toolchain/bin/lua Tools/check_interaction_geometry.lua",
+    "../Toolchain/bin/lua Tools/check_construction_recording.lua",
+    "../Toolchain/bin/lua Tools/check_unit_thoughts.lua",
+    "../Toolchain/bin/lua Tools/check_visual_selection.lua"
   ],
   "not_verified": [
     "Unity compilation and actual pointer/guide rendering (root manages serial Editor)",
@@ -54,9 +64,16 @@
     "Mini-game SDK nativeMenuInset still requires its platform menu rectangle integration",
     "Loaded camera Unity rendering/physical screen framing needs root Editor capture after TownSession.LoadSnapshot glue",
     "Construction assembly prefab/range import and dedicated Unity renderer integration pending root verification",
-    "No source world selection ring/soldier ground marker exists in the effective Scene/NormalPlay path; original HUD selection is retained, no new marker UX added"
+    "New InteractionGeometryTests (mesh release and real construction prefix renderer) pending root Editor run",
+    "Thought bubble screen rendering and room.hiddenByInspection parity need root capture/visibility integration",
+    "Core/TownSession must consume TownVisualSelection maps for environment, building detail, constructionDistant and desired actor rigs",
+    "cameraMoving must represent actual input+source .18s hold; following a unit must not be classified as a gesture",
+    "No low-detail renderer acceptance is implied by source desired-rig selection; compatible animated LOD/readiness/ownership must be integrated and visually verified"
   ],
   "references": {
     "iosScreenScale": "https://developer.apple.com/documentation/uikit/uiscreen/scale.md"
-  }
+  },
+  "source_absent": [
+    "Effective Scene/NormalPlay has no world selection highlight ring or soldier ground-selection marker. Selection appears in the original management/person/army HUD; no invented world markers were added."
+  ]
 }

@@ -23,7 +23,7 @@ namespace MerchantKnights.Runtime
         public void Bind(TownAssetCatalog source,TownAssetStore assets,Func<string,string> resolvePrefab,Func<string,string> resolveRanges)
         {
             catalog=source;store=assets;prefabResource=resolvePrefab;rangeJson=resolveRanges;
-            geometry=new GameObject("OriginalConstructionGeometry").AddComponent<TownTerrainView>();geometry.transform.SetParent(transform,false);geometry.Bind(catalog,store);
+            geometry=new GameObject("OriginalConstructionGeometry").AddComponent<TownTerrainView>();geometry.transform.SetParent(transform,false);geometry.RemoveDisabledChunks=true;geometry.Bind(catalog,store);
         }
         public IEnumerable<string> RequiredModels(LuaTable frame)
         {

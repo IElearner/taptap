@@ -1,0 +1,21 @@
+{
+  "schema": "delivery-engine-builtin-failure-smoke-1",
+  "positiveArchivePass": true,
+  "negativeCases": [
+    {
+      "file": "Models/Box.mdl",
+      "type": "changed-original-resource-rejected"
+    },
+    {
+      "file": "LICENSE",
+      "type": "changed-pinned-license-rejected"
+    },
+    {
+      "file": "Models/Box.mdl",
+      "type": "missing-original-resource-rejected"
+    }
+  ],
+  "currentAssetsUnmodified": true,
+  "fallbackCubeGenerated": false,
+  "passed": true
+}

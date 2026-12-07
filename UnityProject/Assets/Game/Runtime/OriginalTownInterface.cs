@@ -34,7 +34,7 @@ namespace MerchantKnights.Runtime
             state=value;panel.scale=TownValues.Number(value.Get("scale"));tree.SetDisplayMetrics(panel.scale,panel.targetTexture?new Rect(0,0,width,height):Screen.safeArea,width,height);tree.Render(value.Table("root"));dirty=true;
             var extra=value.Table("extra");bool paused=extra.Get("paused")is bool p&&p;if(Session.Paused!=paused)Session.SetPaused(paused);
             int speed=(int)extra.Integer("displaySpeed");if(Session.DisplaySpeed!=speed)Session.SetSpeed(speed);
-            if(Session.CameraRig){Session.CameraRig.SideInset=TownValues.Number(extra.Get("side"))*panel.scale;Session.CameraRig.Apply();}
+            if(Session.CameraRig){Session.CameraRig.SideInset=TownValues.Number(extra.Get("side"))*Mathf.Max(.5f,PixelRatio);Session.CameraRig.Apply();}
             foreach(LuaTable action in value.Table("actions").Values)Handle(action);
             if(Interaction)Interaction.Draw();minimap?.Refresh(document.rootVisualElement);
         }

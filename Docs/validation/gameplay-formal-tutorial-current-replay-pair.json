@@ -1,0 +1,104 @@
+{
+  "schema": "formal-playthrough-pair-1",
+  "mode": "tutorial",
+  "difficulty": "novice",
+  "sourceEvidence": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/Docs/validation/gameplay-formal-tutorial-novice-current-plan.json",
+  "bundleEvidence": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/Docs/validation/gameplay-formal-tutorial-novice-current-plan-bundle-replay.json",
+  "fromNativeNewTick0": true,
+  "snapshotLoadedAsInput": false,
+  "sourceFinishedTick": 18180,
+  "bundleFinishedTick": 18180,
+  "commands": 69,
+  "acceptedCommands": 69,
+  "events": 1115,
+  "actual4x3Placements": 0,
+  "placementErrors": [],
+  "actualOriginalCombatEventsFromFormedRoster": 0,
+  "eventCounts": {
+    "birth": 15,
+    "missionStarted": 1,
+    "deliveryReserved": 114,
+    "roadComplete": 44,
+    "objectiveComplete": 8,
+    "pickup": 110,
+    "foundationPrepared": 6,
+    "delivery": 108,
+    "consume": 74,
+    "constructionHit": 380,
+    "buildingComplete": 6,
+    "gather": 20,
+    "produce": 29,
+    "deliveryRetargeted": 2,
+    "fieldComplete": 12,
+    "sow": 24,
+    "fieldWorkContinued": 30,
+    "seekFood": 17,
+    "deliveryDeferredForMeal": 1,
+    "innSeated": 17,
+    "foodConsumed": 22,
+    "conditionRestored": 22,
+    "innExit": 17,
+    "nurseryCareStarted": 1,
+    "seedlingsProduced": 1,
+    "seedlingPicked": 11,
+    "seedlingPlanted": 11,
+    "plant": 11,
+    "missionVictory": 1
+  },
+  "artifacts": {
+    "initial.json": {
+      "source": "a208a86a3b85be215f349dce59eeff0cb4f0654298f93e1b25acda0aae028592",
+      "bundle": "a208a86a3b85be215f349dce59eeff0cb4f0654298f93e1b25acda0aae028592",
+      "exact": true,
+      "unchangedAfterRun": true
+    },
+    "final.json": {
+      "source": "1d40b80ecbc24a8b69f064086d6e29a5ee7ad8351bd17a9e3942485b652146f4",
+      "bundle": "1d40b80ecbc24a8b69f064086d6e29a5ee7ad8351bd17a9e3942485b652146f4",
+      "exact": true,
+      "unchangedAfterRun": true
+    },
+    "commands.jsonl": {
+      "source": "f1f848c991e6bfe98e41db6d11d67a0a1ebdb27011cee3e4c815e87fff7e10d2",
+      "bundle": "f1f848c991e6bfe98e41db6d11d67a0a1ebdb27011cee3e4c815e87fff7e10d2",
+      "exact": true,
+      "unchangedAfterRun": true
+    },
+    "events.jsonl": {
+      "source": "7423bf07f066c122ed3289bc733f3a786990de931566dbcd37023d660d47ee4b",
+      "bundle": "7423bf07f066c122ed3289bc733f3a786990de931566dbcd37023d660d47ee4b",
+      "exact": true,
+      "unchangedAfterRun": true
+    },
+    "formations.jsonl": {
+      "source": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bundle": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exact": true,
+      "unchangedAfterRun": true
+    },
+    "formation-combat.jsonl": {
+      "source": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bundle": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "exact": true,
+      "unchangedAfterRun": true
+    },
+    "save-continuation.json": {
+      "source": "2876eb66834aac3885bcb58504cf7453c0565be86b1450bf8460d21dc62e733a",
+      "bundle": "2876eb66834aac3885bcb58504cf7453c0565be86b1450bf8460d21dc62e733a",
+      "exact": true,
+      "unchangedAfterRun": true
+    }
+  },
+  "checks": {
+    "sourceVictory": true,
+    "bundleVictory": true,
+    "sourceAndBundleFrozenSourceHashesEqual": true,
+    "frozenSourceUnchangedDuringBothRuns": true,
+    "bundleUnchangedDuringReplay": true,
+    "allRequiredArtifactsByteExactAndUnchanged": true,
+    "immutableReplayAppliedEveryCommandAndExactTerminal": true,
+    "real4x3FormationAndCombatIfConquest": true
+  },
+  "passed": true,
+  "limitation": "CLI gameplay, exact replay and native save continuation evidence; does not replace Unity UI, rendering or platform acceptance."
+}

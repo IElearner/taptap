@@ -36,6 +36,7 @@ namespace MerchantKnights.Runtime
                 foreach(var entry in motion)if(names.TryGetValue((string)entry.Key,out var nodes))
                 {
                     var value=(LuaTable)entry.Value;var node=nodes[0];node.localPosition=TownValues.Vector(value.Table("position"));node.localScale=TownValues.Vector(value.Table("scale"));
+                    if(value.Get("enabled")is bool enabled)node.gameObject.SetActive(enabled);
                     var q=value.Table("rotation");node.localRotation=new Quaternion(TownValues.Number(q[1L]),TownValues.Number(q[2L]),TownValues.Number(q[3L]),TownValues.Number(q[4L]));
                 }
         }

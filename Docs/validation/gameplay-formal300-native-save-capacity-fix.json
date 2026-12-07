@@ -1,0 +1,207 @@
+{
+  "actorsExact": false,
+  "beforeCounts": {
+    "actors": 115,
+    "buildings": 128,
+    "cargo": 37,
+    "deliveries": 53985,
+    "events": 325561,
+    "units": 255
+  },
+  "cargoExact": true,
+  "configuredMaxPayloadBytes": 268435456,
+  "continuationReference": "independent original Game.Restore of the same actual state",
+  "continuedFromTick": 1180000,
+  "continuedTicks": 250,
+  "continuedToTick": 1180250,
+  "continuedWorldActorsCargoExact": true,
+  "default64MiBDecodeAccepted": false,
+  "defaultMaxPayloadBytes": 67108864,
+  "firstDifferences": [
+    {
+      "afterType": "nil",
+      "beforeType": "table",
+      "path": "actors.7.path"
+    },
+    {
+      "afterType": "number",
+      "beforeType": "nil",
+      "path": "actors.7.warehouseDoorVersion"
+    },
+    {
+      "afterType": "nil",
+      "beforeType": "number",
+      "path": "actors.7.index"
+    },
+    {
+      "afterType": "nil",
+      "beforeType": "table",
+      "path": "actors.7.traversal"
+    },
+    {
+      "afterType": "number",
+      "beforeType": "nil",
+      "path": "actors.23891.floorY"
+    },
+    {
+      "afterType": "number",
+      "beforeType": "nil",
+      "path": "actors.23891.x"
+    },
+    {
+      "afterType": "number",
+      "beforeType": "nil",
+      "path": "actors.23891.y"
+    },
+    {
+      "afterType": "number",
+      "beforeType": "nil",
+      "path": "actors.23891.warehouseDoorVersion"
+    },
+    {
+      "afterType": "number",
+      "beforeType": "nil",
+      "path": "actors.7383.floorY"
+    },
+    {
+      "afterType": "number",
+      "beforeType": "nil",
+      "path": "actors.7383.x"
+    },
+    {
+      "afterType": "number",
+      "beforeType": "nil",
+      "path": "actors.7383.y"
+    },
+    {
+      "afterType": "number",
+      "beforeType": "nil",
+      "path": "actors.7383.warehouseDoorVersion"
+    },
+    {
+      "afterType": "number",
+      "beforeType": "nil",
+      "path": "actors.21364.floorY"
+    },
+    {
+      "afterType": "number",
+      "beforeType": "nil",
+      "path": "actors.21364.x"
+    },
+    {
+      "afterType": "number",
+      "beforeType": "nil",
+      "path": "actors.21364.y"
+    },
+    {
+      "afterType": "number",
+      "beforeType": "nil",
+      "path": "actors.21364.warehouseDoorVersion"
+    },
+    {
+      "afterType": "number",
+      "beforeType": "nil",
+      "path": "actors.10986.warehouseDoorVersion"
+    },
+    {
+      "afterType": "nil",
+      "beforeType": "number",
+      "path": "actors.10986.index"
+    },
+    {
+      "afterType": "nil",
+      "beforeType": "table",
+      "path": "actors.10986.traversal"
+    },
+    {
+      "afterType": "table",
+      "beforeType": "nil",
+      "path": "actors.633.transferSlot"
+    },
+    {
+      "afterType": "number",
+      "beforeType": "nil",
+      "path": "actors.29902.warehouseDoorVersion"
+    },
+    {
+      "afterType": "nil",
+      "beforeType": "table",
+      "path": "actors.29902.traversal"
+    },
+    {
+      "afterType": "nil",
+      "beforeType": "number",
+      "path": "actors.29902.index"
+    },
+    {
+      "afterType": "number",
+      "beforeType": "nil",
+      "path": "actors.23864.floorY"
+    }
+  ],
+  "firstNativeSave": true,
+  "frozenSourceChanged": false,
+  "historyPruned": false,
+  "inputBytes": 78333934,
+  "nativeCheckAfter": true,
+  "nativeCheckBefore": true,
+  "nativeCheckErrors": {},
+  "navigationAfter": 7089,
+  "navigationBefore": 7088,
+  "navigationDerivedRevisionOnly": true,
+  "onlyPublicConfigurationChanged": true,
+  "originalCodecInputRoundtripByteExact": true,
+  "originalDefaultFailureRetained": true,
+  "passed": false,
+  "rejects256MiBPlusOne": true,
+  "rulesChanged": false,
+  "scope": "independent actual-snapshot storage regression; never used as formal authority input",
+  "secondNativeSave": true,
+  "slots": [
+    {
+      "actorsExact": true,
+      "bytes": 78333973,
+      "cargoExact": true,
+      "domain": "original-sim-3d-normal-v1",
+      "generation": 1,
+      "slot": "original-sim-3d-normal-v1-1.json",
+      "worldExact": true
+    },
+    {
+      "actorsExact": true,
+      "bytes": 78333973,
+      "cargoExact": true,
+      "domain": "original-sim-3d-normal-v1",
+      "generation": 2,
+      "slot": "original-sim-3d-normal-v1-2.json",
+      "worldExact": true
+    }
+  ],
+  "tick": 1180000,
+  "worldExactExceptDerivedNavigation": true,
+  "afterContinuationCounts": {
+    "actors": 109,
+    "buildings": 128,
+    "cargo": 40,
+    "deliveries": 54004,
+    "events": 325690,
+    "units": 255
+  },
+  "countsTimingNote": "First-attempt afterContinuationCounts were measured after250 real ticks; pre-step exact comparisons and each saved generation prove world/cargo preservation. No unobserved actor count is invented.",
+  "capacityRepairPassed": true,
+  "fullReadbackFidelityPassed": false,
+  "continuationAfterOriginalRestorePassed": true,
+  "actualInputManifest": {
+    "scope": "immutable actual formal-run snapshot, copied for capacity diagnosis only; never formal authority input",
+    "actualInputSha256": "464dd663e274fd5bbed4304a8d2d46a28d631bf9531f495685f7f06f1ce83eaf",
+    "actualInputBytes": 78333934,
+    "input": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-hzfocfnp/source-run/capacity-diagnostic-input.json"
+  },
+  "reproducerFirstAttemptSha256": "ee53b8a5baf98baf1027831384b60c6771e57b52809067a2b7cef6203067391a",
+  "retainedPhysicalSlotHashes": {
+    "original-sim-3d-normal-v1-2.json": "2c6bfdabae32d3d4196477436302747aac7822a5b49ad5b00d14073999d1f0e9",
+    "original-sim-3d-normal-v1-1.json": "e95b71d57b61e792f3246da1bcfcffff26fd4822e2f140a7b333381e44d73569"
+  },
+  "frozenCodecSourceUnchanged": true,
+  "frozenNativeInteriorSourceUnchanged": true
+}

@@ -1,0 +1,931 @@
+{
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utAnimalBreeder/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBaker/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBaker/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBaker/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBaker/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBuilder/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBuilder/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utButcher/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utButcher/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utCarpenter/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utCarpenter/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFarmer/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFarmer/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFisher/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFisher/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utForester/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utForester/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utForester/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utForester/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMetallurgist/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMetallurgist/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiller/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiller/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiner/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiner/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMoneyChanger/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMoneyChanger/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utRecruit/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utRecruit/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSaltWorker/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSaltWorker/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSerf/dine/seat.blend": {
+    "0-diffuse.jpg.001": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopColor.png.001": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png",
+    "WorkshopNormal.png.001": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSerf/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSmith/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSmith/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonecutter/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonecutter/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonemason/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonemason/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonemason/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonemason/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTanner/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTanner/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTanner/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTanner/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTownOfficer/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTownOfficer/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utVintner/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utVintner/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWoodcutter/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWoodcutter/dine_left/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWorksClerk/dine/seat.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utWorksClerk/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utWorksClerk/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utWorksClerk/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utAnimalBreeder/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utAnimalBreeder/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utBaker/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBaker/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBaker/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBaker/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utBaker/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBaker/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBaker/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBaker/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrewer/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrewer/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrineDrawer/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utBrineDrawer/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utBrineDrawer/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utBrineDrawer/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrineDrawer/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utBrineDrawer/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utBrineDrawer/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utBrineDrawer/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utBuilder/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utBuilder/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utButcher/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utButcher/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utCarpenter/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utCarpenter/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utFarmer/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utFarmer/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utFisher/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utFisher/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utForester/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utForester/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utForester/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utForester/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utForester/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utForester/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utForester/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utForester/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utMetallurgist/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utMetallurgist/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiller/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiller/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiner/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiner/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utMoneyChanger/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utMoneyChanger/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utRecruit/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utRecruit/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utSaltWorker/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utSaltWorker/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utSerf/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utSmith/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utSmith/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonecutter/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonecutter/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonemason/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonemason/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonemason/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonemason/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonemason/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonemason/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonemason/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonemason/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utTanner/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTanner/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTanner/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTanner/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utTanner/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTanner/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTanner/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTanner/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utTownOfficer/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utTownOfficer/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utVintner/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utVintner/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utWoodcutter/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utWoodcutter/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utWorksClerk/dine/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utWorksClerk/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utWorksClerk/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utWorksClerk/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utWorksClerk/dine_left/cycle.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utWorksClerk/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utWorksClerk/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utWorksClerk/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  },
+  "LegacySource/docs/recovery/roof-redesign-v1/author/htBakery.blend": {
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png"
+  },
+  "LegacySource/docs/recovery/roof-redesign-v1/author/htMill.blend": {
+    "GuildSurfaces_D.png": "LegacySource/assets/scheme1-v4/shared/Textures/GuildSurfaces_D.png",
+    "GuildSurfaces_N.png": "LegacySource/assets/scheme1-v4/shared/Textures/GuildSurfaces_N.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v4/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_D.png.001": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v4/shared/Textures/TimberAndStone_N.png",
+    "TimberAndStone_N.png.001": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png"
+  },
+  "LegacySource/docs/recovery/roof-redesign-v1/author/htStables.blend": {
+    "GuildSurfaces_D.png": "LegacySource/assets/scheme1-v4/shared/Textures/GuildSurfaces_D.png",
+    "GuildSurfaces_N.png": "LegacySource/assets/scheme1-v4/shared/Textures/GuildSurfaces_N.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v4/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_D.png.001": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v4/shared/Textures/TimberAndStone_N.png",
+    "TimberAndStone_N.png.001": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png"
+  },
+  "LegacySource/docs/recovery/roof-redesign-v1/author/htWoodcutters.blend": {
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png"
+  },
+  "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/utSerf-dine-final.blend": {
+    "0-diffuse.jpg": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.jpg",
+    "0-diffuse.jpg.001": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.jpg",
+    "0-normal.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-normal.png",
+    "0-specular.png": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-specular.png",
+    "ServedFood.png": "LegacySource/assets/dining-food-v2/Textures/ServedFood.png",
+    "TimberAndStone_D.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+    "TimberAndStone_N.png": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+    "WorkshopColor.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopColor.png.001": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+    "WorkshopNormal.png": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png",
+    "WorkshopNormal.png.001": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopNormal.png"
+  }
+}

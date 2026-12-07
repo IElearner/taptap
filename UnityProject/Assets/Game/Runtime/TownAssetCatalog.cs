@@ -23,6 +23,7 @@ namespace MerchantKnights.Runtime
         public TownBuildingAsset[] Buildings;
         public TownActorAsset[] Actors, AlternateActors;
         public TownResource[] Animations, Materials, Props;
+        public TownResource[] ReadinessMaterials;
         public TownConstructionAsset[] Construction;
         public string ConstructionPrefab(string path)=>ConstructionEntry(path).Resource;
         public string ConstructionRanges(string path)=>ConstructionEntry(path).RangeJson;

@@ -1,6 +1,6 @@
 {
   "schema": "merchant-knights-delivery-preparation-1",
-  "createdAt": "2026-12-07T11:58:28.093016+00:00",
+  "createdAt": "2026-12-07T13:33:56.340143+00:00",
   "prepared": false,
   "unityLaunched": false,
   "blenderLaunched": false,
@@ -8,10 +8,13 @@
   "steps": [],
   "preflight": {
     "schema": "merchant-knights-delivery-audit-1",
-    "createdAt": "2026-12-07T11:58:28.110335+00:00",
+    "createdAt": "2026-12-07T13:33:56.373759+00:00",
     "scope": "worktree and current index; no remote or historical secret clearance",
-    "head": "479a4aaad59c29902bf237a6ef0f860513587c8a",
+    "head": "2fd34f7f6865e407296a60badaf3a428f75a9bf7",
     "blockers": [],
+    "requiredPreparationScripts": {
+      "missing": []
+    },
     "frozenBaseline": {
       "expected": 388,
       "missing": [],
@@ -73,29 +76,19 @@
       "indexEntries": 14,
       "missingOrDifferent": [],
       "passed": true,
-      "verification": "SHA256 of materialized worktree files versus index LFS OID; no fsck repair"
+      "verification": "Materialized worktree SHA256 versus captured index LFS OID; no Git config/history copy or repair"
     },
     "unityMeta": {
       "missing": [],
       "notYetTracked": [
-        "UnityProject/Assets/Game/Editor/CaptureProductionMotion.cs.meta",
-        "UnityProject/Assets/Game/Editor/CaptureTownInterface.cs.meta",
-        "UnityProject/Assets/Game/Editor/CaptureWalkProbes.cs.meta",
-        "UnityProject/Assets/Game/Editor/DiagnoseSkinning.cs.meta",
-        "UnityProject/Assets/Game/Runtime/OriginalTownInterface.cs.meta",
-        "UnityProject/Assets/Game/Runtime/TownAttachments.cs.meta",
-        "UnityProject/Assets/Game/Runtime/TownInteraction.cs.meta",
-        "UnityProject/Assets/Game/Runtime/TownMinimapView.cs.meta",
-        "UnityProject/Assets/Game/Tests/Editor/FormalGameplayTests.cs.meta",
-        "UnityProject/Assets/Game/Tests/Editor/InterfaceTests.cs.meta",
-        "UnityProject/Assets/Game/Tests/Editor/PresentationRegressionTests.cs.meta",
-        "UnityProject/Assets/Game/Tests/Editor/ProductionAttachmentTests.cs.meta"
+        "UnityProject/Assets/Game/Runtime/LegacyConstructionNormal.shader.meta",
+        "UnityProject/Assets/Game/Tests/Editor/InteractionGeometryTests.cs.meta"
       ],
       "unexplainedOrphan": [],
       "generatedTreeMetas": "Ignored with generated trees; Unity import required after preparation. Imported assets GUID stability is not proven by this static check."
     },
     "publicSurface": {
-      "candidateFiles": 436,
+      "candidateFiles": 508,
       "findings": [],
       "unexpectedlyVisibleIgnoredInputs": [],
       "legacyPrivateTracked": [],
@@ -127,7 +120,11 @@
       "rights": "Per-asset public redistribution evidence is not recorded in a complete reviewed manifest. AGPL code and integrity hashes do not license all binary assets."
     },
     "previousPreparation": {
-      "scriptDrift": [],
+      "scriptDrift": [
+        "Tools/prepare_native_authority.py",
+        "Tools/export_legacy_catalog.lua",
+        "Tools/prepare_town_assets.py"
+      ],
       "scope": "Script hashes only; dependent adapter/runtime changes still require fresh preparation and Unity validation."
     },
     "releaseBlockers": [

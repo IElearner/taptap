@@ -1,0 +1,214 @@
+{
+  "actorId": 5,
+  "actualSnapshotTick": 113,
+  "allOtherOriginalWorldActorsCargoFieldsExact": true,
+  "codecCapacityChanged": false,
+  "continuationDifferences": [
+    {
+      "after": "16,10true:17:obstacles:1",
+      "before": "16,10true:16:obstacles:1",
+      "path": "state.world.units.5._pathTarget"
+    },
+    {
+      "after": "22,10true:17:obstacles:1",
+      "before": "22,10true:16:obstacles:1",
+      "path": "state.world.units.6._pathTarget"
+    },
+    {
+      "after": "22,10true:17:obstacles:1",
+      "before": "22,10true:16:obstacles:1",
+      "path": "state.world.units.7._pathTarget"
+    },
+    {
+      "after": "9,10:17:obstacles:1",
+      "before": "9,10:16:obstacles:1",
+      "path": "state.world.units.7._sourceRouteToken"
+    },
+    {
+      "after": "9,10true:17:obstacles:1",
+      "before": "9,10true:16:obstacles:1",
+      "path": "state.world.units.8._pathTarget"
+    },
+    {
+      "after": "9,10:17:obstacles:1",
+      "before": "9,10:16:obstacles:1",
+      "path": "state.world.units.8._sourceRouteToken"
+    },
+    {
+      "after": "14,15false:17:obstacles:1",
+      "before": "14,15false:16:obstacles:1",
+      "path": "state.world.units.9._pathTarget"
+    },
+    {
+      "after": "11,17false:17:obstacles:1",
+      "before": "11,17false:16:obstacles:1",
+      "path": "state.world.units.10._pathTarget"
+    },
+    {
+      "after": "13,18false:17:obstacles:1",
+      "before": "13,18false:16:obstacles:1",
+      "path": "state.world.units.11._pathTarget"
+    },
+    {
+      "after": "14,14false:17:obstacles:1",
+      "before": "14,14false:16:obstacles:1",
+      "path": "state.world.units.12._pathTarget"
+    }
+  ],
+  "continuedActualTicks": 250,
+  "continuedOriginalRestoreReferenceWholeWorldActorsCargoExact": true,
+  "continuedToTick": 363,
+  "continuedWholeWorldActorsCargoExactExceptDerivedNavigationRevision": false,
+  "formalChallengeInputUsed": false,
+  "fromNativeNewTick0": true,
+  "frozenSourceChanged": false,
+  "gameplayRulesChanged": false,
+  "legacyFixture": {
+    "actualCurrentDoor": [
+      -0.9965,
+      0.09,
+      4.2
+    ],
+    "oldReadActor": {
+      "atStep": false,
+      "direction": "N",
+      "distance": 4.0,
+      "equipmentVersion": 2,
+      "finished": false,
+      "floorY": 0.09,
+      "frontLayoutVersion": 1,
+      "house": 1,
+      "key": "pickup:150:",
+      "mode": "walk",
+      "point": [
+        -0.9965,
+        0.09,
+        4.2
+      ],
+      "queue": [
+        {
+          "at": [
+            0.48,
+            0.09,
+            -1.183335
+          ],
+          "data": {
+            "slot": {
+              "carryClip": "carry_coinStack-770b8",
+              "clip": "rack_d3ae24c6f6",
+              "displayIndex": 3,
+              "feet": [
+                0.48,
+                0.09,
+                -1.183335
+              ],
+              "handL": [
+                0.49653,
+                1.03,
+                -1.590335
+              ],
+              "handR": [
+                0.46347,
+                1.03,
+                -1.590335
+              ],
+              "origin": [
+                0.483,
+                1.03,
+                -1.5985
+              ],
+              "prop": "coinStack",
+              "rotation": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "serviceBay": true,
+              "serviceKind": "htStore",
+              "surface": 1.03,
+              "ware": "wtCopper",
+              "yawDeg": 180
+            },
+            "ware": "wtCopper"
+          },
+          "duration": 6,
+          "mode": "take"
+        }
+      ],
+      "shelfAccess": {
+        "enterTick": 103,
+        "feet": [
+          0.48,
+          0.09,
+          -1.183335
+        ],
+        "held": true,
+        "tick": 103,
+        "unit": 5
+      },
+      "step": 1,
+      "timer": 0,
+      "toolsHeld": {},
+      "updated": 113,
+      "walkYaw": 180.0,
+      "warehouseDoorVersion": 1,
+      "x": -14.235714285714,
+      "y": 60.0
+    },
+    "oldReadStillMigrates": true,
+    "onlyFixtureChanges": [
+      "remove warehouseDoorVersion",
+      "put actor.point and first queue.at at authentic old threshold[-5.6,.09,4.2]"
+    ],
+    "sourceOfWorldAndActor": "same actual tick113 run",
+    "syntheticLegacyLayout": true
+  },
+  "modernActorEntryPoints": [
+    "scheme1.NativeInterior.Ready",
+    "scheme1.NativeInterior.Hydrate"
+  ],
+  "modernGenerations": [
+    {
+      "bytes": 480313,
+      "generation": 1,
+      "slot": "original-sim-3d-normal-v1-1.json",
+      "worldActorsCargoExact": true
+    },
+    {
+      "bytes": 480313,
+      "generation": 2,
+      "slot": "original-sim-3d-normal-v1-2.json",
+      "worldActorsCargoExact": true
+    }
+  ],
+  "modernPathIndexTraversalPreserved": true,
+  "modernSaveReadNavigationRevisionIncrementOnly": true,
+  "modernSaveReadWorldActorsCargoExactExceptDerivedNavigationRevision": true,
+  "nativeCheckErrors": {},
+  "nativeCheckPassed": true,
+  "onlyIntentionalOriginalOracleDifferences": [
+    {
+      "actorId": 5,
+      "after": 1,
+      "field": "warehouseDoorVersion"
+    }
+  ],
+  "oracleRegenerationRequired": "Any golden/original oracle serializing newly created htStore actors now intentionally gains warehouseDoorVersion=1. Regenerate with this explicitly installed adapter on both sides; do not silently ignore it. Frozen unadapted baseline and bug reproducer remain unchanged.",
+  "originalCodecMaxPayloadBytes": 67108864,
+  "passed": true,
+  "restoreSlotsFunctionUnchanged": true,
+  "schema": "storage-compatibility-marker-1",
+  "uninterruptedComparisonLimitation": "Original Game.Restore invalidates navigationRevision and regenerates revision-bearing _pathTarget/_sourceRouteToken values. All raw differences are retained here; no field is silently excluded.",
+  "fixtureSha256": "3555b1d5d9023c2e9e0d5d19499887222b7897f424f6710525e3aaab48e59bbd",
+  "adapterSha256": "434dd31a9d0cc3bcf810afea5a4d597bf0bffdf81d10092f8c763749b0007171",
+  "frozenSourceHashes": {
+    "../LegacyPrivate/LegacyPublish/scripts/scheme1/NativeInterior.lua": "818c9b308ae8809017759ad8669ab12435d0d0a3d67ea233d9680dba8ca3e64a",
+    "../LegacyPrivate/LegacyPublish/scripts/scheme1/NativeSession.lua": "ebd1b3ac93229ab7908c194df81cb55f0d67d24cfd86db9e45267e21ddc062a0",
+    "../LegacyPrivate/LegacyPublish/scripts/scheme1/NativeSave.lua": "73448beebc83c567eaa56e203577021cdb42ef5360db88858cac65fb56e9210d"
+  }
+}

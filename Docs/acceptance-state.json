@@ -3,7 +3,7 @@
   "status": "in-progress",
   "baseline": "v1.2.29 · 20261206.02",
   "baselineBuildPublished": false,
-  "localUnityCommit": null,
+  "localUnityCommit": "2fd34f7 (earlier checkpoint; current integration remains under validation)",
   "remoteUnityCommit": null,
   "machineReport": "../../Reports/environment.json",
   "editorVersion": "2022.3.62f1c1",
@@ -38,30 +38,49 @@
       "status": "in-progress",
       "evidence": [
         "validation/presentation-api.json",
-        "validation/town-integration.json"
+        "validation/town-integration.json",
+        "validation/full-actor-pipeline.json",
+        "validation/production-object-recording.json",
+        "validation/room-recording.json",
+        "validation/mounted-recording.json",
+        "validation/pose-transitions.json",
+        "validation/player-visual-first-attempt.json",
+        "validation/complete-animation-editor.json"
       ]
     },
     "M4-ui-environment": {
       "status": "in-progress",
       "evidence": [
         "validation/town-integration.json",
-        "validation/road-shader-conversion.json"
+        "validation/road-shader-conversion.json",
+        "validation/town-interaction-coverage.json",
+        "validation/deposit-recording.json"
       ]
     },
     "M5-formal-gameplay": {
-      "status": "not-started",
-      "evidence": []
+      "status": "in-progress",
+      "evidence": [
+        "validation/gameplay-formal-tutorial-novice-current-plan.json",
+        "validation/gameplay-formal-playthrough-audit.json"
+      ]
     },
     "M6-population-300": {
       "status": "in-progress",
       "evidence": [
-        "validation/town-integration.json"
+        "validation/town-integration.json",
+        "validation/gameplay-formal300-v6-first300.json",
+        "validation/gameplay-formal300-economy-v6-held.json",
+        "validation/gameplay-formal300-v6-preservation.json",
+        "validation/gameplay-formal300-native-save-capacity.json",
+        "validation/gameplay-formal300-native-save-capacity-fix.json"
       ]
     },
     "M7-builds-devices": {
       "status": "in-progress",
       "evidence": [
-        "validation/town-integration.json"
+        "validation/town-integration.json",
+        "validation/delivery-preparation.json",
+        "validation/delivery-failure-smoke.json"
       ]
     },
     "M8-delivery": {
@@ -70,7 +89,24 @@
     }
   },
   "blockers": [],
-  "differences": [],
+  "differences": [
+    {
+      "kind": "confirmed-original-bug",
+      "subject": "Native Codec capacity",
+      "original": "64MiB read cap rejects the original writer’s real 75–78MiB formal 300-person saves",
+      "adaptation": "Use the original public Codec.maxPayloadBytes=256MiB, matched by ExactSaveCodec.MaxPayloadBytes; original source files remain frozen. No history pruning or simulation changes."
+    },
+    {
+      "kind": "confirmed-original-bug-under-review",
+      "subject": "modern warehouse actor save restoration",
+      "detail": "New NativeInterior.row omits warehouseDoorVersion; original RestoreSlots mistakes modern rows for old layouts and clears their active path. No repair yet."
+    },
+    {
+      "kind": "rendering-under-validation",
+      "subject": "actual current UrhoX HDR/ACES/IBL and Unity output",
+      "detail": "Current source render path is being traced; significant lighting/color differences are not accepted as engine differences."
+    }
+  ],
   "zeroDeathHonorGrantedByFixture": false,
   "platforms": {
     "mac-native": "partial development player: 4 buildings/9 actors/100 ticks passed; complete migrated game pending",
@@ -93,5 +129,13 @@
     "desktop 1920x1080 and 1280x960",
     "mobile landscape 844x390",
     "mobile portrait 390x844"
-  ]
+  ],
+  "currentValidation": {
+    "date": "2026-12-08",
+    "latestEditorSuite": "../../Reports/complete-animation-full-tests.xml",
+    "latestEditorSuiteStatus": "65/66 in full run; remaining actual async readiness test passed targeted retest after EditMode driver correction. All 66 cases passed across these runs, before night/money.",
+    "sourceAnimationIntegration": "passed read-only Lua near/far queue handoff; completion mocked in CLI, actual Unity completion is separately tested",
+    "wholeMigrationAccepted": false,
+    "remotePushAuthorizedAfterWholeAcceptance": true
+  }
 }

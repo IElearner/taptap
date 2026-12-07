@@ -10,6 +10,16 @@
       "status": "failed",
       "planName": "v2",
       "planSha256": "0dcf45d6c38fb195c8f101db12d999afc3228bde91d8ef65b5676200a32efe1d",
+      "actualPublicCommandOutcomes": {
+        "accepted": 405,
+        "rejected": 7
+      },
+      "actualRejectionReasons": {
+        "地块不可规划": 7
+      },
+      "strategyIntentIsNotExecution": true,
+      "nominalPlayerSecondsAtCurrentDisplay1x": 8102.400000000001,
+      "nominalPlayerSecondsAtCurrentDisplay2x": 4051.2000000000003,
       "tick": 81024,
       "population": 64,
       "civilians": 64,
@@ -137,7 +147,11 @@
       },
       "passed": false,
       "humanDeaths": 1,
-      "nativeCheckPassed": true
+      "nativeCheckPassed": true,
+      "gameplayPassed": false,
+      "nativeSavePassed": false,
+      "nativeSaveReadbackExact": false,
+      "saveFailure": null
     },
     {
       "evidence": "gameplay-formal300-source-current-plan-v3.json",
@@ -145,6 +159,16 @@
       "status": "failed",
       "planName": "v3",
       "planSha256": "def99443534a7a10ab210a1a6eea4495667a3ab537a550cc1f992ee0e3b662fb",
+      "actualPublicCommandOutcomes": {
+        "accepted": 628,
+        "rejected": 9
+      },
+      "actualRejectionReasons": {
+        "地块不可规划": 9
+      },
+      "strategyIntentIsNotExecution": true,
+      "nominalPlayerSecondsAtCurrentDisplay1x": 21501.7,
+      "nominalPlayerSecondsAtCurrentDisplay2x": 10750.85,
       "tick": 215017,
       "population": 69,
       "civilians": 69,
@@ -289,26 +313,622 @@
       },
       "passed": false,
       "humanDeaths": 1,
-      "nativeCheckPassed": true
+      "nativeCheckPassed": true,
+      "gameplayPassed": false,
+      "nativeSavePassed": false,
+      "nativeSaveReadbackExact": false,
+      "saveFailure": null
     },
     {
       "evidence": "gameplay-formal300-source-current-plan-v4.json",
       "runDirectory": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-sb6612lo/source-run",
-      "status": "running",
+      "status": "failed",
       "planName": "v4",
       "planSha256": "e5a78e77b093fc0e9192c56893dee07e46ee3a1de3c122fd3781b5c4bf5354ba",
-      "tick": 559000,
-      "population": 118,
-      "civilians": 118,
+      "actualPublicCommandOutcomes": {
+        "accepted": 1233,
+        "rejected": 69
+      },
+      "actualRejectionReasons": {
+        "地块不可规划": 68,
+        "占地不可建设": 1
+      },
+      "strategyIntentIsNotExecution": true,
+      "nominalPlayerSecondsAtCurrentDisplay1x": 68949.7,
+      "nominalPlayerSecondsAtCurrentDisplay2x": 34474.85,
+      "tick": 689497,
+      "population": 141,
+      "civilians": 141,
+      "military": 0,
+      "hungerDeaths": 1,
+      "formations": 0,
+      "peopleWithTwoMeals": 0,
+      "stock": {
+        "wtBread": 156,
+        "wtCuredMeat": 132,
+        "wtSaltFish": 0,
+        "wtWine": 5
+      },
+      "firstDeath": {
+        "actorPosition": {
+          "x": 66,
+          "y": 56.4
+        },
+        "actorType": "utSerf",
+        "conditionPace": 8,
+        "event": {
+          "kind": "hungerDeath",
+          "tick": 689497,
+          "unitId": 4272
+        },
+        "minimumCondition": 360,
+        "nearestInns": [
+          {
+            "distance": 0.60000000000001,
+            "door": {
+              "x": 66,
+              "y": 57
+            },
+            "food": {
+              "wtBread": 5,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 9642,
+            "seatsOccupied": 1
+          },
+          {
+            "distance": 5.164,
+            "door": {
+              "x": 61,
+              "y": 56
+            },
+            "food": {
+              "wtBread": 8,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 2
+            },
+            "id": 6880,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 17.886,
+            "door": {
+              "x": 50,
+              "y": 61
+            },
+            "food": {
+              "wtBread": 8,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 4742,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 23.396,
+            "door": {
+              "x": 49,
+              "y": 72
+            },
+            "food": {
+              "wtBread": 8,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 5666,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 27.68,
+            "door": {
+              "x": 58,
+              "y": 32
+            },
+            "food": {
+              "wtBread": 6,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 2
+            },
+            "id": 12859,
+            "seatsOccupied": 1
+          },
+          {
+            "distance": 41.804,
+            "door": {
+              "x": 26,
+              "y": 52
+            },
+            "food": {
+              "wtBread": 8,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 871,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 44.08,
+            "door": {
+              "x": 38,
+              "y": 89
+            },
+            "food": {
+              "wtBread": 5,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 15313,
+            "seatsOccupied": 1
+          },
+          {
+            "distance": 45.954,
+            "door": {
+              "x": 28,
+              "y": 37
+            },
+            "food": {
+              "wtBread": 7,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 1127,
+            "seatsOccupied": 1
+          },
+          {
+            "distance": 46.574,
+            "door": {
+              "x": 20,
+              "y": 55
+            },
+            "food": {
+              "wtBread": 6,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 8113,
+            "seatsOccupied": 1
+          },
+          {
+            "distance": 57.464,
+            "door": {
+              "x": 21,
+              "y": 26
+            },
+            "food": {
+              "wtBread": 8,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 236,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 64.44,
+            "door": {
+              "x": 22,
+              "y": 10
+            },
+            "food": {
+              "wtBread": 8,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 3,
+            "seatsOccupied": 0
+          }
+        ],
+        "firstPreceding": {
+          "action": "walk",
+          "condition": 100.0,
+          "conditionTicker": 321495,
+          "hunger": {
+            "id": "hunger:4272:32",
+            "innId": 9642,
+            "phase": "travel"
+          },
+          "pathLength": 85,
+          "position": {
+            "x": 59.848,
+            "y": 66.0
+          },
+          "state": "seekingFood",
+          "tick": 688704,
+          "type": "utSerf",
+          "unitId": 4272
+        },
+        "lastPreceding": {
+          "action": "walk",
+          "condition": 1.0,
+          "conditionTicker": 322287,
+          "doorHouseId": 9642,
+          "hunger": {
+            "id": "hunger:4272:32",
+            "innId": 9642,
+            "phase": "enterInn"
+          },
+          "inDoorway": true,
+          "position": {
+            "x": 66,
+            "y": 56.4
+          },
+          "state": "seekingFood",
+          "tick": 689496,
+          "type": "utSerf",
+          "unitId": 4272
+        }
+      },
+      "passed": false,
+      "humanDeaths": 1,
+      "nativeCheckPassed": true,
+      "gameplayPassed": false,
+      "nativeSavePassed": false,
+      "nativeSaveReadbackExact": false,
+      "saveFailure": null
+    },
+    {
+      "evidence": "gameplay-formal300-source-current-plan-v5.json",
+      "runDirectory": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-uqftdzxi/source-run",
+      "status": "failed",
+      "planName": "v5",
+      "planSha256": "6f767f439b8d0818e3c27306315bacaa1d6fb4924e2dd396e12a167df67b579f",
+      "actualPublicCommandOutcomes": {
+        "accepted": 1688,
+        "rejected": 263
+      },
+      "actualRejectionReasons": {
+        "地块不可规划": 70,
+        "占地不可建设": 2,
+        "仍有就餐者": 171,
+        "请等待搬运工完成进出门和交接": 20
+      },
+      "strategyIntentIsNotExecution": true,
+      "nominalPlayerSecondsAtCurrentDisplay1x": 99402.3,
+      "nominalPlayerSecondsAtCurrentDisplay2x": 49701.15,
+      "tick": 994023,
+      "population": 216,
+      "civilians": 192,
+      "military": 24,
+      "hungerDeaths": 1,
+      "formations": 1,
+      "peopleWithTwoMeals": 0,
+      "stock": {
+        "wtBread": 167,
+        "wtCuredMeat": 280,
+        "wtSaltFish": 0,
+        "wtWine": 4
+      },
+      "firstDeath": {
+        "actorPosition": {
+          "x": 6.0,
+          "y": 13.404
+        },
+        "actorType": "utStonecutter",
+        "conditionPace": 8,
+        "event": {
+          "kind": "hungerDeath",
+          "tick": 994023,
+          "unitId": 504
+        },
+        "minimumCondition": 360,
+        "nearestInns": [
+          {
+            "distance": 17.39564,
+            "door": {
+              "x": 22,
+              "y": 10
+            },
+            "food": {
+              "wtBread": 3,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 1
+            },
+            "id": 3,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 20.16436,
+            "door": {
+              "x": 21,
+              "y": 26
+            },
+            "food": {
+              "wtBread": 6,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 236,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 32.616,
+            "door": {
+              "x": 28,
+              "y": 37
+            },
+            "food": {
+              "wtBread": 6,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 1127,
+            "seatsOccupied": 1
+          },
+          {
+            "distance": 46.796,
+            "door": {
+              "x": 26,
+              "y": 52
+            },
+            "food": {
+              "wtBread": 7,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 871,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 47.336,
+            "door": {
+              "x": 20,
+              "y": 55
+            },
+            "food": {
+              "wtBread": 6,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 8113,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 59.62436,
+            "door": {
+              "x": 58,
+              "y": 32
+            },
+            "food": {
+              "wtBread": 7,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 12859,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 65.636,
+            "door": {
+              "x": 50,
+              "y": 61
+            },
+            "food": {
+              "wtBread": 7,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 4742,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 72.46436,
+            "door": {
+              "x": 61,
+              "y": 56
+            },
+            "food": {
+              "wtBread": 7,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 1
+            },
+            "id": 6880,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 76.226,
+            "door": {
+              "x": 49,
+              "y": 72
+            },
+            "food": {
+              "wtBread": 8,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 5666,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 77.87436,
+            "door": {
+              "x": 66,
+              "y": 57
+            },
+            "food": {
+              "wtBread": 8,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 9642,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 81.916,
+            "door": {
+              "x": 58,
+              "y": 74
+            },
+            "food": {
+              "wtBread": 6,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 24861,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 89.946,
+            "door": {
+              "x": 41,
+              "y": 89
+            },
+            "food": {
+              "wtBread": 6,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 19267,
+            "seatsOccupied": 1
+          },
+          {
+            "distance": 92.48436,
+            "door": {
+              "x": 72,
+              "y": 78
+            },
+            "food": {
+              "wtBread": 6,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 26382,
+            "seatsOccupied": 1
+          },
+          {
+            "distance": 97.25436,
+            "door": {
+              "x": 78,
+              "y": 75
+            },
+            "food": {
+              "wtBread": 7,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 21199,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 98.15436,
+            "door": {
+              "x": 83,
+              "y": 65
+            },
+            "food": {
+              "wtBread": 8,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 22866,
+            "seatsOccupied": 0
+          }
+        ],
+        "firstPreceding": {
+          "action": "walk",
+          "condition": 90.0,
+          "conditionTicker": 958409,
+          "hunger": {
+            "id": "hunger:504:103",
+            "innId": 3,
+            "phase": "travel"
+          },
+          "pathLength": 4,
+          "position": {
+            "x": 18.904,
+            "y": 10.0
+          },
+          "state": "seekingFood",
+          "tick": 993232,
+          "type": "utStonecutter",
+          "unitId": 504,
+          "workplaceId": 464
+        },
+        "lastPreceding": {
+          "action": "walk",
+          "condition": 1.0,
+          "conditionTicker": 959199,
+          "hunger": {
+            "id": "hunger:504:104",
+            "innId": 3,
+            "phase": "travel"
+          },
+          "pathLength": 20,
+          "position": {
+            "x": 6.0,
+            "y": 13.404
+          },
+          "state": "seekingFood",
+          "tick": 994022,
+          "type": "utStonecutter",
+          "unitId": 504,
+          "workplaceId": 464
+        }
+      },
+      "passed": false,
+      "humanDeaths": 1,
+      "nativeCheckPassed": true,
+      "gameplayPassed": false,
+      "nativeSavePassed": false,
+      "nativeSaveReadbackExact": false,
+      "saveFailure": null
+    },
+    {
+      "evidence": "gameplay-formal300-source-current-plan-v6.json",
+      "runDirectory": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-hzfocfnp/source-run",
+      "status": "running",
+      "planName": "v6",
+      "planSha256": "117ebcfac3cb1a63c161e36989ff7f7986b60ad9e3badc49c92761910fd22724",
+      "actualPublicCommandOutcomes": {
+        "accepted": 1225,
+        "rejected": 96
+      },
+      "actualRejectionReasons": {
+        "地块不可规划": 68,
+        "占地不可建设": 1,
+        "仍有就餐者": 26,
+        "请等待搬运工完成进出门和交接": 1
+      },
+      "strategyIntentIsNotExecution": true,
+      "nominalPlayerSecondsAtCurrentDisplay1x": 73900.0,
+      "nominalPlayerSecondsAtCurrentDisplay2x": 36950.0,
+      "tick": 739000,
+      "population": 137,
+      "civilians": 137,
       "military": 0,
       "hungerDeaths": 0,
       "formations": 0,
       "peopleWithTwoMeals": 0,
       "stock": {
-        "wtBread": 135,
-        "wtCuredMeat": 4,
+        "wtBread": 154,
+        "wtCuredMeat": 173,
         "wtSaltFish": 0,
-        "wtWine": 9
+        "wtWine": 2
       }
     },
     {
@@ -317,6 +937,16 @@
       "status": "failed",
       "planName": "",
       "planSha256": "179a668090961d1a630a10e1dc74cdddece3159dc4421e354d32f2547721a4b5",
+      "actualPublicCommandOutcomes": {
+        "accepted": 645,
+        "rejected": 5
+      },
+      "actualRejectionReasons": {
+        "地块会与房屋实体边缘相交": 5
+      },
+      "strategyIntentIsNotExecution": true,
+      "nominalPlayerSecondsAtCurrentDisplay1x": 16593.5,
+      "nominalPlayerSecondsAtCurrentDisplay2x": 8296.75,
       "tick": 165935,
       "population": 52,
       "civilians": 52,
@@ -436,7 +1066,11 @@
       },
       "passed": false,
       "humanDeaths": 1,
-      "nativeCheckPassed": true
+      "nativeCheckPassed": true,
+      "gameplayPassed": false,
+      "nativeSavePassed": false,
+      "nativeSaveReadbackExact": false,
+      "saveFailure": null
     }
   ],
   "note": "Every failed attempt remains a separate formal Native.New0 run. Public player policy changes and manual public orders are recorded; no historical checkpoint is used as game input."

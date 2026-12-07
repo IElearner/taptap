@@ -1,0 +1,37 @@
+{
+  "status": "controller numeric/source-call verified; Unity sampling tests and final scene visual pending",
+  "sources": {
+    "frozenGame": "scheme1.SkinnedActors.Update/stairPose/bodyPose, Scene.updateView/Update",
+    "engine": "Urho3D 1.7.1 AnimationController/AnimationState/AnimatedModel + Container/Sort.h",
+    "archive": "ArtSource/EngineBuiltins/Urho3D-1.7.1/AnimationReference/provenance.json",
+    "integrity": "Tools/prepare_pose_transition_assets.py verifies fixed-tag Git blob SHAs, restoring original CRLF for hash only"
+  },
+  "api": {
+    "Configure": "T.Configure(sharedSDK); original durations from SDK.Reference(Animation,path)",
+    "Wrap": "T.Wrap(actor) after controller creation, before first native-source playback command",
+    "Update": "T.Update(actor, unmultiplied engine frame seconds, unique visual-update token), after all pose/controller commands; includes paused town, excludes disabled actor node",
+    "Layers": "T.Layers(actor) produces ordered current AND outgoing states with original time/weight/retained masks",
+    "Runtime": "OriginalPoseTransition.Sample(sampler,layers,catalog,store); resets bind once, sequential SampleLayer weights, no normalization"
+  },
+  "semantics": [
+    "New animated-model states start weight0, speed1; original caller immediately sets speed0; missing SetSpeed0 asserts to prevent double clock.",
+    "Play of the same resource reuses time/weight/mask, changes target/fade/loop/layer; PlayExclusive fades only other states on same layer.",
+    "Fades use float32 +/- engineDelta/fadeTime clamped to target. No game speed factor, no clip-time advance.",
+    "Pause stops source pose time; source Scene continues ScenePostUpdate, so current fades finish in engine time. SetCompositeEnabled false disables source controller and freezes its fade.",
+    "Source Skeleton.ResetSilent precedes ordered states; first partial state also mixes with bind pose. Weights are sequential, not normalized.",
+    "Bone masks remain on fading-out states and same-file replay; original sort, including quicksort above16 states, is retained.",
+    "Stop/StopAll only set targets; zero fade resolves at original controller Update, then zero-weight states remove.",
+    "Duplicate ReadFrame/Camera.Render token does not consume visual delta twice. Warm/inspect reads use delta0."
+  ],
+  "verified": {
+    "controller": "Tools/check_original_pose_transition.lua passed source semantics scenarios",
+    "nativeOracle": "Tools/check_original_pose_transition_native.py compiled unmodified archived controller method bodies + Sort.h; 725 commands,129 snapshots; byte-identical time/weight/order",
+    "actualSourceCalls": "Tools/check_original_pose_dining.lua runs actual frozen SkinnedActors.Update: serf seat/meal/wine bridge/rise, fisher actual rest station cot enter/doze/exit; isolated source actors",
+    "referenceIntegrity": "5 original MIT reference files verify fixed-tag Git blob hashes"
+  },
+  "pending": [
+    "Unity OriginalPoseTransitionTests (2 tests): bind-first sequential partial weights/masks and NativeLua controller/frame guard",
+    "Final live sit/rise/course-change capture with all post-skeleton attachment and room stages",
+    "Original-engine visual event-order comparison; numeric controller oracle does not constitute GPU reference capture"
+  ]
+}

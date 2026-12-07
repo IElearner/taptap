@@ -12,6 +12,7 @@ namespace MerchantKnights.Runtime
         private sealed class Item{public string Prop;public GameObject Node;}
         private readonly Dictionary<string,Item> items=new Dictionary<string,Item>();
         public int VisibleCount=>items.Values.Count(x=>x.Node&&x.Node.activeInHierarchy);
+        public Transform Node(string key)=>items.TryGetValue(key,out var item)&&item.Node?item.Node.transform:null;
         public void Apply(LuaTable records,TownAssetCatalog catalog,TownAssetStore store,Func<long,TownBuildingView> building)
         {
             var live=new HashSet<string>();

@@ -1,0 +1,30 @@
+{
+  "schema": "merchant-knights-deposit-stream-integrity-1",
+  "streams": [
+    {
+      "file": "review-deposits.mkg",
+      "sha256": "f47934442eb6846b66f634db2a7a5ffd6aa8a8a51819c9582682b85eb9921c73",
+      "chunks": 109,
+      "enabledChunks": 109,
+      "vertices": 143505,
+      "allFinite": true,
+      "independentNamespace": true
+    },
+    {
+      "file": "bridge-roadwork.mkg",
+      "sha256": "32a9e1d80782587c9c5b8918c9694f2cc73cbb2b27d00ecbb06a36a4e52c87ee",
+      "chunks": 115,
+      "enabledChunks": 6,
+      "vertices": 3456,
+      "allFinite": true,
+      "independentNamespace": true
+    }
+  ],
+  "tools": {
+    "Tools/deposit_recording.lua": "667589af462ee695cbfe00bb3afb4a72aa91fac7ad07c6a57c96757cb1f1eed6",
+    "Tools/check_deposit_recording.lua": "55023f0287c9e19927c6cb2d63e6af7f9a30834f19e97c1d7b3d3a3143e36b9f",
+    "Tools/prepare_deposit_recording.py": "c860250200c6ed53a3d6878ee98819fcabf26e828de1b6383361a1557eb47763"
+  },
+  "unityVerified": false,
+  "sourceDependencyFiles": 152
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "legacy-reference-diagnosis-1",
+  "screenshotGoalPassed": false,
+  "actualPngVerified": false,
+  "nativeGpuProcessesStopped": true,
+  "nativeRenderer": "Metal",
+  "nativeInitializedComponents": {
+    "Octree": 1,
+    "SkinTextureBuffer": 1,
+    "Zone": 1,
+    "Light": 1,
+    "AnimatedModel": 1,
+    "AnimationController": 1,
+    "Camera": 1
+  },
+  "luaErrors": 0,
+  "missingDefaultResource": [
+    "Cube/Day/DaySpecularHDR_QualityLow.dds"
+  ],
+  "iblDisabledInControlledScene": true,
+  "fullOriginalGameScene": false,
+  "attempts": [
+    {
+      "type": "CLI screenshot",
+      "seconds": 2.55274175,
+      "frames": 90,
+      "capturedLogObserved": true,
+      "actualPng": false
+    },
+    {
+      "type": "persistent Image poll",
+      "seconds": 2.514681125,
+      "frames": 120,
+      "actualPng": false,
+      "status": "not-exercised: EndRendering subscription omitted"
+    }
+  ],
+  "correctedSourceEndRenderingPatternPrepared": true,
+  "correctedPatternGpuRun": false,
+  "selectedSourceFilesUnchanged": {
+    "tripo-cast-v1/utButcher/utButcher.mdl": true,
+    "production-motion-v3/candidates/husbandry-meat-v2/htButchers/portion_meat.ani": true,
+    "tripo-cast-v1/utButcher/material.xml": true
+  },
+  "inference": "CLI may save before async readback; not established by a pixel capture",
+  "colorSpaceConclusion": "unverified",
+  "postureGripConclusion": "unverified",
+  "noFurtherGpuRunDuringRootUnityCompilation": true
+}

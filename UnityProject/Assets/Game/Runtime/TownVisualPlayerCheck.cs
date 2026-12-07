@@ -1,0 +1,93 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using MerchantKnights.Core;
+using UnityEngine;
+
+namespace MerchantKnights.Runtime
+{
+    // Opt-in real player-frame evidence. Does not change ordinary game launches.
+    public sealed class TownVisualPlayerCheck:MonoBehaviour
+    {
+        private string output;private TownSession session;private int firstFrame,lastFrame;private bool professions;
+        private readonly List<object> records=new List<object>();
+        private void Awake()
+        {
+            string option=System.Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith("--town-visual-check=",StringComparison.Ordinal));
+            if(option==null){enabled=false;return;}
+            output=Path.GetFullPath(option.Substring("--town-visual-check=".Length));Directory.CreateDirectory(output);
+            professions=System.Environment.GetCommandLineArgs().Contains("--town-visual-professions");
+            session=GetComponent<TownSession>();session.AutoStart=false;session.BundledReview=true;session.EnableOriginalInterface=false;session.enabled=false;
+            var input=GetComponent<TownInput>();if(input)input.enabled=false;
+        }
+        private IEnumerator Start()
+        {
+            var stack=new Stack<IEnumerator>();stack.Push(Run());
+            while(stack.Count>0)
+            {
+                bool moved=false;object next=null;Exception failure=null;
+                try{moved=stack.Peek().MoveNext();if(moved)next=stack.Peek().Current;}catch(Exception error){failure=error;}
+                if(failure!=null){File.WriteAllText(Path.Combine(output,"result.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{passed=false,error=failure.ToString()}));Debug.LogException(failure);Application.Quit(1);yield break;}
+                if(!moved){stack.Pop();continue;}if(next is IEnumerator nested){stack.Push(nested);continue;}yield return next;
+            }
+            Application.Quit(0);
+        }
+        private IEnumerator Run()
+        {
+            yield return session.Initialize();session.SetPaused(false);firstFrame=Time.frameCount;
+            foreach(var skin in session.GetComponentsInChildren<SkinnedMeshRenderer>())
+                if(skin.forceMatrixRecalculationPerRender)throw new InvalidOperationException("Player test must use ordinary skin refresh.");
+            long initialTick=session.Tick;
+            var world=((LuaTable)ExactSaveCodec.Decode(session.Authority.Snapshot()).Data).Table("world");
+            if(professions)
+            {
+                var cases=session.PoseFrame.Table("units").GroupBy(x=>{var row=(LuaTable)x.Value;return row.Get("role")+"|"+row.Get("buildingKind")+"|"+row.Get("mode")+"|"+row.Table("animation").Get("clip");})
+                    .OrderBy(x=>x.Key,StringComparer.Ordinal).Select(x=>new{Key=x.Key,Id=(long)x.First().Key}).ToArray();
+                foreach(var item in cases)
+                {
+                    if(!session.PoseFrame.Table("units").ContainsKey(item.Id))continue;
+                    var original=(LuaTable)world.Table("units")[item.Id];long building=original.Get("inBuildingId")is long inside?inside:original.Get("workplaceId")is long workplace?workplace:0;
+                    if(building>0)session.InspectBuilding(building);
+                    yield return Record(item.Id,"profession-"+records.Count.ToString("D3"),30,55,90);
+                }
+            }
+            else
+            {
+                long baker=1731,building=((LuaTable)world.Table("units")[baker]).Integer("workplaceId");session.InspectBuilding(building);
+                yield return Record(baker,"baker",30,65,180);
+                long carrier=(long)session.PoseFrame.Table("units").First(x=>((LuaTable)x.Value).Get("carry")is string&&((LuaTable)x.Value).Get("role")as string=="utSerf").Key;
+                yield return Record(carrier,"carrier",110,25,180);
+            }
+            session.Authority.Check();lastFrame=Time.frameCount;
+            if(lastFrame-firstFrame<360)throw new InvalidOperationException("Capture did not advance actual player frames.");
+            File.WriteAllText(Path.Combine(output,"final-snapshot.exact2.json"),session.Authority.Snapshot());
+            // Compare in an external source process after releasing the rendered
+            // town, rather than retaining another complete authority VM here.
+            File.WriteAllText(Path.Combine(output,"result.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{passed=false,renderCapturePassed=true,firstFrame,lastFrame,initialTick,finalTick=session.Tick,cases=records,ordinarySkinRefresh=true,sourceStateExact=false,externalSourceComparisonPending=true,fullMigrationAccepted=false},Newtonsoft.Json.Formatting.Indented));
+            Debug.Log("TOWN_VISUAL_PLAYER_CHECK_PASS "+output);
+        }
+        private IEnumerator Record(long unit,string label,float yaw,float pitch,int count)
+        {
+            var camera=session.CameraRig.Camera;var rig=session.CameraRig;rig.Span=3;rig.SideInset=0;rig.Yaw=yaw;rig.Pitch=pitch;
+            string directory=Path.Combine(output,label+"-frames");Directory.CreateDirectory(directory);
+            var target=RenderTexture.GetTemporary(1280,720,24,RenderTextureFormat.ARGB32,RenderTextureReadWrite.sRGB);var previous=RenderTexture.active;var image=new Texture2D(1280,720,TextureFormat.RGB24,false);
+            try
+            {
+                camera.targetTexture=target;camera.aspect=1280f/720;
+                var samples=new List<object>();
+                for(int i=0;i<count;i++)
+                {
+                    session.Advance(1d/30);var row=(LuaTable)session.PoseFrame.Table("units")[unit];rig.Focus=TownValues.Vector(row.Table("position"))+Vector3.up*.85f;rig.Apply();
+                    yield return null;
+                    camera.Render();RenderTexture.active=target;image.ReadPixels(new Rect(0,0,1280,720),0,0);image.Apply();File.WriteAllBytes(Path.Combine(directory,i.ToString("D4")+".png"),image.EncodeToPNG());
+                    if(i%15==0)samples.Add(new{i,tick=session.Tick,role=row.Get("role"),building=row.Get("buildingKind"),mode=row.Get("mode"),clip=row.Table("animation").Get("clip")});
+                }
+                records.Add(new{unit,label,frames=count,samples});File.WriteAllText(Path.Combine(output,"index.json"),Newtonsoft.Json.JsonConvert.SerializeObject(records,Newtonsoft.Json.Formatting.Indented));
+            }
+            finally{camera.targetTexture=null;RenderTexture.active=previous;RenderTexture.ReleaseTemporary(target);Destroy(image);}
+        }
+    }
+}

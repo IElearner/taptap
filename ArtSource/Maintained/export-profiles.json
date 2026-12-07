@@ -1,0 +1,632 @@
+{
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utAnimalBreeder/dine/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utAnimalBreeder/utAnimalBreeder.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utAnimalBreeder/dine.ani",
+    "animationSHA256": "158352691c50cbbc13b86654d7be8754c67fafb46d4a5d345951fc81a4d0d905",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBaker/dine_left/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utBaker/utBaker.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utBaker/dine_left.ani",
+    "animationSHA256": "8f1e0be618543cd6d53076f852160727824fcb0d059df4148c44b50f14f2e286",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBuilder/dine/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utBuilder/utBuilder.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utBuilder/dine.ani",
+    "animationSHA256": "5789f1bce1fd2334e80708ac758d8975d4e6fb0aed5574810fb6eca89097df4b",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBuilder/dine_left/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utBuilder/utBuilder.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utBuilder/dine_left.ani",
+    "animationSHA256": "7d9ebb7ba807ed6bf3bbc8ddb95789eb1a9a182265dbb5b8f943381e650d9443",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utButcher/dine/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utButcher/utButcher.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utButcher/dine.ani",
+    "animationSHA256": "9be185aef59dc6313ff009502d7ad84f922442d7e625e1a9f552aab045950a19",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utButcher/dine_left/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utButcher/utButcher.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utButcher/dine_left.ani",
+    "animationSHA256": "8fdfc28db0421660230561e8873be33fb7105c806a36534d1b3c12c9ab521993",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utCarpenter/dine/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utCarpenter/utCarpenter.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utCarpenter/dine.ani",
+    "animationSHA256": "f6d1ec80ab71eef696e156ce492bbaefb9658a87ed27030b17db27b102ade8f7",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utCarpenter/dine_left/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utCarpenter/utCarpenter.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utCarpenter/dine_left.ani",
+    "animationSHA256": "40b9c030ff16db8430d0063b415f2c6e4b645e282b0f3453a423aa959d596f88",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFarmer/dine/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utFarmer/utFarmer.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utFarmer/dine.ani",
+    "animationSHA256": "6d37b25ee06c4206ee2f8335b24e554305d72d57d8eaf234832cdf8c460b763e",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFarmer/dine_left/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utFarmer/utFarmer.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utFarmer/dine_left.ani",
+    "animationSHA256": "08d41e5509df7048601ed658bbd0493e7b7bf5ae382e235917df05a05f53622e",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFisher/dine/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utFisher/utFisher.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utFisher/dine.ani",
+    "animationSHA256": "daa9ef050fb8dc10682d94648fb7b2ccaf342bdfeb11b3eaac95f2119cde08e9",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFisher/dine_left/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utFisher/utFisher.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utFisher/dine_left.ani",
+    "animationSHA256": "0cbf0191df8ee0022f6413277c1ae14241d0f3e5161bb1d61e525e2b467ef3c5",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utForester/dine/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utForester/seated/utForester.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utForester/dine.ani",
+    "animationSHA256": "57789dc455d996664787cd011d065ed9891dfac253e4926ecf245605ff18e23f",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMetallurgist/dine/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utMetallurgist/utMetallurgist.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMetallurgist/dine.ani",
+    "animationSHA256": "6d8d78687cb937440083e0d0976608e46e45a773999e82cd2c8fcac6fea93f3f",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMetallurgist/dine_left/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utMetallurgist/utMetallurgist.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMetallurgist/dine_left.ani",
+    "animationSHA256": "d72a88b42d059f8902c11b01c610e0cd3644b1fddcf0e60b172c956df71ef3b1",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiller/dine/seat.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utMiller/utMiller.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMiller/dine.ani",
+    "animationSHA256": "61bc8ae0d650cafcf77b865e0b0bd74a45b9a31a0b0b1497fb9a03af021604e4",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiller/dine_left/seat.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utMiller/utMiller.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMiller/dine_left.ani",
+    "animationSHA256": "b58c6c1a4e45117e555611f55a6a4f5c3d5d13f8fb6d740c448aa1657dbc6329",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiner/dine/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utMiner/utMiner.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMiner/dine.ani",
+    "animationSHA256": "0f5589a70c2939635a199f1afdf4e943e059795f53b04735a7ef71d5a6996dde",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiner/dine_left/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utMiner/utMiner.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMiner/dine_left.ani",
+    "animationSHA256": "af5e5c07364c4e84c0c3a7794a8e1c928da9bb5b354c642c778ad5ce28858c29",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMoneyChanger/dine/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utMoneyChanger/utMoneyChanger.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMoneyChanger/dine.ani",
+    "animationSHA256": "631c30abcebe34545b138adc3af242dbbf1da899c44b02caad447eb224c36c9d",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMoneyChanger/dine_left/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utMoneyChanger/utMoneyChanger.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMoneyChanger/dine_left.ani",
+    "animationSHA256": "27236e4bd3e7986ad078a24aee01ab6a4c2c0e06c5e418472d4180271e42415f",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utRecruit/dine/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utRecruit/utRecruit.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utRecruit/dine.ani",
+    "animationSHA256": "c48013407d7e1e7cdfd11425e86f93a326e9119f40e8c9976667733087b98a4c",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utRecruit/dine_left/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utRecruit/utRecruit.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utRecruit/dine_left.ani",
+    "animationSHA256": "817a6ec46145d552bc87f603157783b2fe0ae348f7b0edebaf5e0a9884d6b86d",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSaltWorker/dine/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utSaltWorker/utSaltWorker.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSaltWorker/dine.ani",
+    "animationSHA256": "a16bde07585541adfd27a78b454cb799a87573273691396953c3d451d7d2e231",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSaltWorker/dine_left/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utSaltWorker/utSaltWorker.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSaltWorker/dine_left.ani",
+    "animationSHA256": "a21e13cc38a127f89b6df3c1b8c1f002634cb6a36db3e4fbaabe41a5c36263d3",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSerf/dine/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utSerf/utSerf.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSerf/dine.ani",
+    "animationSHA256": "3dfb23b53e680a759602528b68c8dae994cc51f20702f0801d5575f54100f5d8",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSerf/dine_left/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utSerf/utSerf.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSerf/dine_left.ani",
+    "animationSHA256": "4aa1803ec26953da8adf57615f64d68cd2e233bf3f20e0b263f6fc612e116265",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSmith/dine/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utSmith/utSmith.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSmith/dine.ani",
+    "animationSHA256": "b2cceaef28b359db5d385ed41ac78a7a711e6549144ab53a1ae8d2a79e0fe7ea",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSmith/dine_left/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utSmith/utSmith.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSmith/dine_left.ani",
+    "animationSHA256": "26efda79d865b0255c83365bf78928a9945a000dd952389945b4aa8a0b33e979",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonecutter/dine/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utStonecutter/utStonecutter.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utStonecutter/dine.ani",
+    "animationSHA256": "2d267854491001c27c6abfa782ced5e177b2e06be1df94a8f763dd77d23c77d1",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonecutter/dine_left/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utStonecutter/utStonecutter.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utStonecutter/dine_left.ani",
+    "animationSHA256": "785685fce11e3662ae5d1f2030a5def9cc46c57720c3d279009c35b4a015e46b",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonemason/dine_left/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utStonemason/utStonemason.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utStonemason/dine_left.ani",
+    "animationSHA256": "5bd2a51668200f1aa3b59cd723899bde0d119a90b9a8bac12d5a3c51adfd501d",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTanner/dine/seat.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utTanner/utTanner.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utTanner/dine.ani",
+    "animationSHA256": "55fcdd467bef23bfff6ec75ec32d29aad97d768fd64941750ac0c10f2c01831e",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTownOfficer/dine/seat.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utTownOfficer/utTownOfficer.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utTownOfficer/dine.ani",
+    "animationSHA256": "092111d0801ad25484c380df338ed5c46ad4cc1a575381409af5b402a5223289",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTownOfficer/dine_left/seat.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utTownOfficer/utTownOfficer.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utTownOfficer/dine_left.ani",
+    "animationSHA256": "1d60959056db46017bd095cfe742797688eb9984dadede18fcc964bffd84e1c5",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utVintner/dine/seat.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utVintner/utVintner.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utVintner/dine.ani",
+    "animationSHA256": "b00ebe69f94cd3fdc65d3e780104aeef91edf51da0cbfeb700d538a1d5753008",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utVintner/dine_left/seat.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utVintner/utVintner.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utVintner/dine_left.ani",
+    "animationSHA256": "985a8ae136c36cb0ea93d35b9d1d71d89b1615ac08eb4effc32339457b75a2ce",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWoodcutter/dine/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utWoodcutter/utWoodcutter.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utWoodcutter/dine.ani",
+    "animationSHA256": "c30344301eb08301b2734ce5af18db70024f20c160ec1b58f8558395e583344d",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWoodcutter/dine_left/seat.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utWoodcutter/utWoodcutter.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utWoodcutter/dine_left.ani",
+    "animationSHA256": "c8279a90a9760d632db99074207a7e57525066c9f7e9403ea46f7b1be07c673c",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWorksClerk/dine/seat.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utWorksClerk/utWorksClerk.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utWorksClerk/dine.ani",
+    "animationSHA256": "ac05007d6751b39d5f95c04265c7b3212d61de05c5599e6afd6126220b360270",
+    "duration": 1.2000000476837,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utAnimalBreeder/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utAnimalBreeder/utAnimalBreeder.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utAnimalBreeder/dine.ani",
+    "animationSHA256": "c5b13152e8e06ede374750273ae9615384c274825d160c921a36b2daf4c71943",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utAnimalBreeder/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utAnimalBreeder/utAnimalBreeder.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utAnimalBreeder/dine_left.ani",
+    "animationSHA256": "647f734b710d5905e6bcc3abfacadb596490bda8307a3a0de568a78346424b59",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utBaker/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utBaker/utBaker.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utBaker/dine.ani",
+    "animationSHA256": "010c4aeffbd6a80f50a4b69ca2cbe8a2ab29640e241cf24b287b68d091d9417a",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utBaker/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utBaker/utBaker.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utBaker/dine_left.ani",
+    "animationSHA256": "4a62940d17927b187ff1938f9a20a5546b43ae993c62598778cfc7d75c3faf11",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrewer/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utBrewer/utBrewer.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utBrewer/dine.ani",
+    "animationSHA256": "87e3d6e53d8d389e647e42450e43b045d731655ff424ad590a3a3ac63b124643",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrewer/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utBrewer/utBrewer.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utBrewer/dine_left.ani",
+    "animationSHA256": "e1c53f4c85d3e52a93377cfc0aace174ebfda0b77dd045a756de29af905b70f1",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrineDrawer/dine/cycle.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utBrineDrawer/utBrineDrawer.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utBrineDrawer/dine.ani",
+    "animationSHA256": "2bd3cbde91f07a0bbee92a115fddc464385b36331695028039fb6ad062dd4056",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrineDrawer/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utBrineDrawer/utBrineDrawer.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utBrineDrawer/dine_left.ani",
+    "animationSHA256": "f7a4d7520ee8f95b0995023ef7f6e33738be299535502528786dbb5a0897d4af",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utBuilder/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utBuilder/utBuilder.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utBuilder/dine.ani",
+    "animationSHA256": "1c5e826370fcff8deb449d0183739c7beb3cd44368d9bcf6b63ab6cfe23a09a0",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utBuilder/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utBuilder/utBuilder.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utBuilder/dine_left.ani",
+    "animationSHA256": "36cffd4d69ea01d1b0046147167e39d1beb4e7686cb62f60c381087ab9f06ce9",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utButcher/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utButcher/utButcher.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utButcher/dine.ani",
+    "animationSHA256": "59eada0ca5acbc23813c67ce7d0b8e8e676fede9cf7800e1db8586eb4158ca6b",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utButcher/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utButcher/utButcher.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utButcher/dine_left.ani",
+    "animationSHA256": "020ab70335e8c83adef57e527d4fe5c856f76c456ed55b9f93594a6badf39578",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utCarpenter/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utCarpenter/utCarpenter.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utCarpenter/dine.ani",
+    "animationSHA256": "331622ec0573614ce6367308b8ef6a26d9fed1e8cec8444a1f1535c732d4656e",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utCarpenter/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utCarpenter/utCarpenter.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utCarpenter/dine_left.ani",
+    "animationSHA256": "b98537938e16f00e6316229b5ba90d8c116cfeccad880c757cdbcfd218dfc26f",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utFarmer/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utFarmer/utFarmer.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utFarmer/dine.ani",
+    "animationSHA256": "148dedba102c33204463ac6ee76e1606a899f7e82d7a35c01ab3abdea42153db",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utFarmer/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utFarmer/utFarmer.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utFarmer/dine_left.ani",
+    "animationSHA256": "1366896e34b6f2902ba6b97b1b8d84374ccad8562f8a101430d39073e939cf66",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utFisher/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utFisher/utFisher.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utFisher/dine.ani",
+    "animationSHA256": "1b42a088b99ed0bde718783069ead68a172054a82b01ba795d08d80bc54a16f1",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utFisher/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utFisher/utFisher.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utFisher/dine_left.ani",
+    "animationSHA256": "282d2fbdc3ab35a1bb60da7725c6ec5387c89eb8f4045d0bd8eca48bfe97b25b",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utForester/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utForester/seated/utForester.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utForester/dine.ani",
+    "animationSHA256": "f6b9ceda3228239a7930857ec214231170d80fb23580f88b0c97f0c276124a19",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utForester/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utForester/seated/utForester.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utForester/dine_left.ani",
+    "animationSHA256": "57c6ec4285b566b34beae13af6abc88c7f903fb65f918a9d85236ef7487df576",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utMetallurgist/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utMetallurgist/utMetallurgist.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utMetallurgist/dine.ani",
+    "animationSHA256": "0fa7a9f38a0defbe75e63ee58f77cb1e41802e5ed92e2109672d633a2cdafed6",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utMetallurgist/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utMetallurgist/utMetallurgist.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utMetallurgist/dine_left.ani",
+    "animationSHA256": "9ff9d08c282796221e3b21a6c96fe02cc0843b621b2b902b6ee99b03242cb4b2",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiller/dine/cycle.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utMiller/utMiller.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utMiller/dine.ani",
+    "animationSHA256": "af74edf947dc5e684838ca0c50a2a07ec226271fad1f25e52abe4e5015baec71",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiller/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utMiller/utMiller.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utMiller/dine_left.ani",
+    "animationSHA256": "247cbe86583f62b26d25ef92c402ee03d2254dff867143d7ebe5c53115adc4d8",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiner/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utMiner/utMiner.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utMiner/dine.ani",
+    "animationSHA256": "2d077f2a97ce795d7b53f6799f3a7a5b6d3ff56d0f99232cf883246116bf029c",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiner/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utMiner/utMiner.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utMiner/dine_left.ani",
+    "animationSHA256": "c6e4cc3724566c6cbc03cd7dcbb83156c12b84ff784f9b406897f83da4fd2d61",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utMoneyChanger/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utMoneyChanger/utMoneyChanger.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utMoneyChanger/dine.ani",
+    "animationSHA256": "5e37cf6544e82dcce15027ea71ee087e9d4260496ba31d2826ea476b88dc0481",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utMoneyChanger/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utMoneyChanger/utMoneyChanger.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utMoneyChanger/dine_left.ani",
+    "animationSHA256": "53381c4a4a1c389bdaf919eedf536c7b7b8a0a20bc6e2e7627004ed9b99fadbf",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utRecruit/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utRecruit/utRecruit.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utRecruit/dine.ani",
+    "animationSHA256": "ed5de762a180edb1ba48a99106954c2235a9562611836a70a4e5515fbd1960f8",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utRecruit/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utRecruit/utRecruit.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utRecruit/dine_left.ani",
+    "animationSHA256": "e05f7263d89c22e29cfeac148b42d6f99db2033e2af0fd9c3818908c10b6c232",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utSaltWorker/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utSaltWorker/utSaltWorker.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utSaltWorker/dine.ani",
+    "animationSHA256": "ae22a85c4e397a5ee058379e61568dea9a117748808da897c70bee6d17b2bfed",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utSaltWorker/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utSaltWorker/utSaltWorker.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utSaltWorker/dine_left.ani",
+    "animationSHA256": "211194429c20901e848ef923086fc446d2145155513bc72008b437fa15d0cc60",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utSerf/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utSerf/utSerf.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utSerf/dine_left.ani",
+    "animationSHA256": "3899e29c077a8733f89050b59dcf8c66ef459fdcbd22ed3ac4c06c477c558e1b",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utSmith/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utSmith/utSmith.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utSmith/dine.ani",
+    "animationSHA256": "39eef07be81957e96cc7304fed7a557925b07b7d5ba660130bb90b00c4b80720",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utSmith/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utSmith/utSmith.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utSmith/dine_left.ani",
+    "animationSHA256": "121e210e1c19314c9c760d6e08c1222944ade3d83e85752499fe77a1fc2111c6",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonecutter/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utStonecutter/utStonecutter.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utStonecutter/dine.ani",
+    "animationSHA256": "cfbad6c809e8ffb76b71f9f369954dd26763def6a4fff373e8f2a1c196c11464",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonecutter/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utStonecutter/utStonecutter.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utStonecutter/dine_left.ani",
+    "animationSHA256": "db9af7db53ee2c2436eb291c9de4dd4d6472741bd2d75d58bf3b0666af779e12",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonemason/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utStonemason/utStonemason.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utStonemason/dine.ani",
+    "animationSHA256": "7777234141866ca31e3088b78018b0852dd7314ee12d8effef2417675f90e40e",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonemason/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utStonemason/utStonemason.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utStonemason/dine_left.ani",
+    "animationSHA256": "9007ed6c9d29cbd59976f4d2b8dda583865d703415ba8fe1498e98abb3c7747e",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utTanner/dine/cycle.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utTanner/utTanner.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utTanner/dine.ani",
+    "animationSHA256": "b4100bb49f1f5b913efe01f432ce30f3ebbc757baa6f71ad6245daf4b5953d34",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utTanner/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utTanner/utTanner.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utTanner/dine_left.ani",
+    "animationSHA256": "395bb113aa8a04803f00ac7515791799dffafda1903f3aee33f86d7fc3a8db93",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utTownOfficer/dine/cycle.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utTownOfficer/utTownOfficer.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utTownOfficer/dine.ani",
+    "animationSHA256": "5681e8dac9c197a47d82172f68ce3e130fbd99de24b00d07e42e1d55cbfd80da",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utTownOfficer/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utTownOfficer/utTownOfficer.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utTownOfficer/dine_left.ani",
+    "animationSHA256": "00906666b9c236cbdf9701ec2d3b075c452abe80feb5797cf480211852617959",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utVintner/dine/cycle.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utVintner/utVintner.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utVintner/dine.ani",
+    "animationSHA256": "ed4752d2158e87ddfe14cff7a3a1c0ef13796b3baffa4eebf1404c0e4b6b1ec8",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utVintner/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utVintner/utVintner.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utVintner/dine_left.ani",
+    "animationSHA256": "3a274390ea8b89fdf491e266e085473cf49a78e51cce8644291758a46f31cab9",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utWoodcutter/dine/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utWoodcutter/utWoodcutter.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utWoodcutter/dine.ani",
+    "animationSHA256": "d4d078318e974037b8539848ed1674c1a63eb227e8764fba47ca2a743f18fdb8",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utWoodcutter/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utWoodcutter/utWoodcutter.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utWoodcutter/dine_left.ani",
+    "animationSHA256": "79931ab922e80afb5789288c72e83a1063963688dc22d24152415583c7c51d8d",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utWorksClerk/dine/cycle.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utWorksClerk/utWorksClerk.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utWorksClerk/dine.ani",
+    "animationSHA256": "59bb404168b5b47a8df824e66fdaa96c59d97fe1cb2717a2a484da40626e5a8a",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/dining-repair-v1/spoon/utWorksClerk/dine_left/cycle.blend": {
+    "model": "LegacySource/assets/occupation-characters-v1/utWorksClerk/utWorksClerk.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utWorksClerk/dine_left.ani",
+    "animationSHA256": "5aebfc83c84061abbc7c8a3f31e260225183239708ea1a9fba8c94a38b0cb235",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  },
+  "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/utSerf-dine-final.blend": {
+    "model": "LegacySource/assets/tripo-cast-v1/utSerf/utSerf.mdl",
+    "animation": "LegacySource/assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine.ani",
+    "animationSHA256": "06a77a3ff63d778d8cb1dd370809a757a2c40c4b1ccc3e782668c390d615ac2c",
+    "duration": 6,
+    "sourceBasis": "original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction"
+  }
+}

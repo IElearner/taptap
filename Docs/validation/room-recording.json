@@ -1,0 +1,58 @@
+{
+  "schema": "original-room-recording-1",
+  "baseline": "v1.2.29/20261206.02",
+  "status": "code_integrated_pending_unity",
+  "source": [
+    "Buildings.Update upvalues loadDetail/unloadDetail/groupWares/stock",
+    "Buildings.Create original low animals fragment",
+    "Buildings.Update original tools/nursery/dining/vine/animals/stock fragments",
+    "DiningPortions.Apply/Stage",
+    "ServiceStock.Update/DiningSeat/SyncDiningUtensils",
+    "PenAnimals.Update",
+    "SkinnedActors.DiningUtensil/ReleaseDining"
+  ],
+  "api": {
+    "Configure": "Room.Configure(sharedSDK)",
+    "Bind": "Room.Bind(state.buildings), automatically called by BeforeActors and resets on a new source state",
+    "BeforeActors": "After main production Prepare, before pose/animate; optional current visualSelection map",
+    "AttachPose": "Room.AttachPose(state,id,pose), installs original dining seat/item before attachments",
+    "AfterActors": "Room.AfterActors(state,animationActors), original utensil ownership sync",
+    "Frame": "{rooms:{id:{building,nodeKey,graph,space:world,visible,nearLoaded}},heldSourceNodes:{sdkKey:{unitId,key}}}"
+  },
+  "verified_cli": {
+    "command": "../Toolchain/bin/lua Tools/check_room_recording.lua",
+    "actual_checkpoint": "adopted peace 300",
+    "rooms": 118,
+    "rest_fixtures": 37,
+    "dining_seats": 84,
+    "pen_animals": 10,
+    "model_draws_after_architecture_and_workpiece_exclusion": 1235,
+    "actual_utensil_holds_and_returns": 9,
+    "source_fragments_exact": true,
+    "authority_actors_cargo_unchanged": true,
+    "far_near_reload": true,
+    "shared_sdk_node_reuse": true,
+    "served_food_model_stages": true,
+    "actual_simulation_meal_progression_ticks": 24,
+    "served_portion_or_plate_changes_after_real_steps": true
+  },
+  "unity_test": "MerchantKnights.Tests.RoomRecordingTests.OriginalInnGraphRendersAndSharedUtensilHasOneVisibleOwner",
+  "resources": [
+    "LegacyRooms.lua",
+    "LegacyProductionObjects.lua",
+    "LegacyProductionObjectsData",
+    "ProductionObjects/catalog"
+  ],
+  "notes": [
+    "Architecture root, originalPiece and phaseNodes are excluded; original separate fixtures, tools, served meals, stock and pen animals remain.",
+    "SDK.Geometry is one shared destructive delta read per frame; broadcast identical bytes to room/production consumers.",
+    "Room renderer masks parked SourceNodeKey copies while the actual attachment owns them.",
+    "Actual preferred-rig/distant ready barriers remain the shared renderer responsibility."
+  ],
+  "not_verified": [
+    "Unity renderer/Editor test and actual hand/tool/rest/dining/pen contact footage",
+    "Actual horse breeding/stable world: adopted 300 checkpoint includes pigs but no stable; source horse branch/assets are present without a live-world claim",
+    "Global atmosphere candle light budget/emissive update is not connected by room recorder; SDK exports source candle lights/materials for the shared lighting stage",
+    "Compatible distant actor utensil ownership and readiness transition require shared LOD renderer integration"
+  ]
+}

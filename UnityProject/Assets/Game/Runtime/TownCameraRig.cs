@@ -12,6 +12,24 @@ namespace MerchantKnights.Runtime
         public Camera Camera;
         public Vector3 Focus;
         public float Span=30,Yaw=30,Pitch=32,SideInset;
+        public TownSceneSurface SceneSurface;
+        private bool NativePixels=>SceneSurface&&SceneSurface.Active;
+        private int DisplayWidth=>NativePixels?Screen.width:Camera.pixelWidth;
+        private int DisplayHeight=>NativePixels?Screen.height:Camera.pixelHeight;
+        public Ray PointerRay(Vector2 pixel)=>NativePixels?Camera.ViewportPointToRay(new Vector3(pixel.x/Mathf.Max(1,Screen.width),pixel.y/Mathf.Max(1,Screen.height),0)):Camera.ScreenPointToRay(pixel);
+        public Vector3 DisplayPoint(Vector3 world)
+        {
+            if(!NativePixels)return Camera.WorldToScreenPoint(world);
+            var point=Camera.WorldToViewportPoint(world);return new Vector3(point.x*Screen.width,point.y*Screen.height,point.z);
+        }
+        private double movingUntil;
+        public bool Moving=>Time.realtimeSinceStartupAsDouble<movingUntil;
+        private void MarkMoving()=>movingUntil=Time.realtimeSinceStartupAsDouble+.18;
+        public void ApplySourceCamera(LuaTable selection)
+        {
+            var source=selection.Table("cameraFrame");Camera.transform.position=TownValues.Vector(selection.Table("cameraEye"));Camera.transform.rotation=Quaternion.LookRotation(-TownValues.Vector(source.Table("back")));
+            Camera.nearClipPlane=TownValues.Number(selection.Get("nearClip"));Camera.farClipPlane=TownValues.Number(selection.Get("farClip"));
+        }
         private static readonly float[] Stops={0,30,90,150,180,210,270,330};
         public void Apply()
         {
@@ -19,7 +37,7 @@ namespace MerchantKnights.Runtime
             float yaw=Yaw*Mathf.Deg2Rad,pitch=Pitch*Mathf.Deg2Rad;
             Vector3 right=new Vector3(-Mathf.Cos(yaw),0,Mathf.Sin(yaw));
             Vector3 back=new Vector3(Mathf.Cos(pitch)*Mathf.Sin(yaw),Mathf.Sin(pitch),Mathf.Cos(pitch)*Mathf.Cos(yaw));
-            Vector3 target=Focus+right*(SideInset*.5f*Span/Mathf.Max(1,Camera.pixelHeight));
+            Vector3 target=Focus+right*(SideInset*.5f*Span/Mathf.Max(1,DisplayHeight));
             float radius=Mathf.Sqrt(2)*Mathf.Max(25,Span*1.4f);
             Camera.transform.position=target+back*radius;Camera.transform.rotation=Quaternion.LookRotation(-back);
             Camera.orthographic=true;Camera.orthographicSize=Span*.5f;Camera.nearClipPlane=.1f;Camera.farClipPlane=radius+Span*.8f+30;
@@ -30,7 +48,7 @@ namespace MerchantKnights.Runtime
             var right=new Vector3(-Mathf.Cos(yaw),0,Mathf.Sin(yaw));var up=new Vector3(-Mathf.Sin(pitch)*Mathf.Sin(yaw),Mathf.Cos(pitch),-Mathf.Sin(pitch)*Mathf.Cos(yaw));
             float x0=float.PositiveInfinity,x1=float.NegativeInfinity,y0=float.PositiveInfinity,y1=float.NegativeInfinity;
             for(int i=0;i<8;i++){var delta=new Vector3((i&1)==0?min.x:max.x,(i&2)==0?min.y:max.y,(i&4)==0?min.z:max.z)-center;float x=Vector3.Dot(delta,right),y=Vector3.Dot(delta,up);x0=Mathf.Min(x0,x);x1=Mathf.Max(x1,x);y0=Mathf.Min(y0,y);y1=Mathf.Max(y1,y);}
-            float aspect=(Camera.pixelWidth-SideInset)/Mathf.Max(1,Camera.pixelHeight);return Mathf.Max(6,y1-y0+2.2f,(x1-x0+2.2f)/Mathf.Max(.4f,aspect));
+            float aspect=(DisplayWidth-SideInset)/Mathf.Max(1,DisplayHeight);return Mathf.Max(6,y1-y0+2.2f,(x1-x0+2.2f)/Mathf.Max(.4f,aspect));
         }
         public void FocusBuilding(LuaTable row)
         {
@@ -53,15 +71,16 @@ namespace MerchantKnights.Runtime
         }
         public void Step(int delta)
         {
+            MarkMoving();
             int index=0;float gap=float.PositiveInfinity;
             for(int i=0;i<Stops.Length;i++){float d=Mathf.Abs(Mathf.DeltaAngle(Yaw,Stops[i]));if(d<gap){index=i;gap=d;}}
             Yaw=Stops[((index+delta)%Stops.Length+Stops.Length)%Stops.Length];Apply();
         }
-        public void Rotate(Vector2 delta,float dpr){Yaw-=delta.x/Mathf.Max(.5f,dpr)*.35f;Pitch-=delta.y/Mathf.Max(.5f,dpr)*.20f;Apply();}
-        public void Zoom(float multiplier){Span=Mathf.Clamp(Span*multiplier,6,250);Apply();}
+        public void Rotate(Vector2 delta,float dpr){MarkMoving();Yaw-=delta.x/Mathf.Max(.5f,dpr)*.35f;Pitch-=delta.y/Mathf.Max(.5f,dpr)*.20f;Apply();}
+        public void Zoom(float multiplier){MarkMoving();Span=Mathf.Clamp(Span*multiplier,6,250);Apply();}
         public Vector3? GroundPoint(Vector2 pixel,Func<double,double,double> ground)
         {
-            var ray=Camera.ScreenPointToRay(pixel);if(Mathf.Abs(ray.direction.y)<1e-6)return null;
+            var ray=PointerRay(pixel);if(Mathf.Abs(ray.direction.y)<1e-6)return null;
             var at=ray.origin+ray.direction*((Focus.y-ray.origin.y)/ray.direction.y);
             for(int i=0;i<8;i++)
             {
@@ -73,6 +92,7 @@ namespace MerchantKnights.Runtime
         public void Pan(Vector2 from,Vector2 to,Func<double,double,double> ground)
         {
             var a=GroundPoint(from,ground);var b=GroundPoint(to,ground);if(!a.HasValue||!b.HasValue)return;
+            MarkMoving();
             Focus+=new Vector3(a.Value.x-b.Value.x,0,a.Value.z-b.Value.z);Apply();
         }
         public LuaTable Snapshot()=>new LuaTable{{"focusX",(double)Focus.x},{"focusY",(double)Focus.y},{"focusZ",(double)Focus.z},{"span",(double)Span},{"yaw",(double)Yaw},{"pitch",(double)Pitch}};

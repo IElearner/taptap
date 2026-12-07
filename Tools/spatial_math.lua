@@ -1,8 +1,21 @@
 -- SPDX-License-Identifier: AGPL-3.0-only
 -- Float32 vector/quaternion command-host math, with Urho's Z-X-Y Euler order.
 local function f(v)return(string.unpack('<f',string.pack('<f',v or 0)))end
-local V={};V.__index=V
-local function v(x,y,z)return setmetatable({x=f(x),y=f(y),z=f(z)},V)end
+local V={};local v
+V.__index=function(self,key)
+ if key=='length'then return self:Length()end
+ if key=='normalized'then
+  local lengthSquared=self:DotProduct(self)
+  if math.abs(f(lengthSquared-1))<.000001 or lengthSquared<=0 then return v(self.x,self.y,self.z)end
+  local inverse=f(1/f(math.sqrt(lengthSquared)))
+  return v(self.x*inverse,self.y*inverse,self.z*inverse)
+ end
+ return V[key]
+end
+v=function(x,y,z)return setmetatable({x=f(x),y=f(y),z=f(z)},V)end
+function V:DotProduct(other)return f(f(f(self.x*other.x)+f(self.y*other.y))+f(self.z*other.z))end
+function V:CrossProduct(other)return v(f(self.y*other.z)-f(self.z*other.y),f(self.z*other.x)-f(self.x*other.z),f(self.x*other.y)-f(self.y*other.x))end
+function V:Length()return f(math.sqrt(self:DotProduct(self)))end
 function V:Normalized()
  local n=f(f(f(self.x*self.x)+f(self.y*self.y))+f(self.z*self.z));if n<=0 then return v(0,0,0)end
  local inverse=f(1/math.sqrt(n));return v(self.x*inverse,self.y*inverse,self.z*inverse)
@@ -41,6 +54,17 @@ Quaternion=function(x,y,z,w)
  if w~=nil then return q(y,z,w,x)end
  if x==nil then return q(0,0,0,1)end
  local half=f(math.pi/360)
+ -- Urho3D Quaternion::FromRotationTo (Math/Quaternion.cpp), float32 operations.
+ if type(x)=='table'and type(y)=='table'then
+  local start,finish=x.normalized,y.normalized;local dot=start:DotProduct(finish)
+  if dot>f(-1+.000001)then
+   local cross=start:CrossProduct(finish);local size=f(math.sqrt(f(f(1+dot)*2)));local inverse=f(1/size)
+   return q(cross.x*inverse,cross.y*inverse,cross.z*inverse,f(.5*size))
+  end
+  local axis=Vector3.RIGHT:CrossProduct(start)
+  if axis.length<.000001 then axis=Vector3.UP:CrossProduct(start)end
+  return Quaternion(180,axis)
+ end
  if type(y)=='table'then
   local axis=y:Normalized();local angle=f(f(x)*half);local s=f(math.sin(angle));return q(axis.x*s,axis.y*s,axis.z*s,f(math.cos(angle)))
  end

@@ -1,0 +1,369 @@
+{
+  "actorHouseType": "htStore",
+  "actorId": 5,
+  "actorPointPreserved": true,
+  "actualAfterNativeSaveReadActor": {
+    "atStep": false,
+    "direction": "N",
+    "distance": 4.0,
+    "equipmentVersion": 2,
+    "finished": false,
+    "floorY": 0.09,
+    "frontLayoutVersion": 1,
+    "house": 1,
+    "key": "pickup:150:",
+    "mode": "walk",
+    "point": [
+      -0.9965,
+      0.09,
+      3.92
+    ],
+    "queue": [
+      {
+        "at": [
+          0.48,
+          0.09,
+          -1.183335
+        ],
+        "data": {
+          "slot": {
+            "carryClip": "carry_coinStack-770b8",
+            "clip": "rack_d3ae24c6f6",
+            "displayIndex": 3,
+            "feet": [
+              0.48,
+              0.09,
+              -1.183335
+            ],
+            "handL": [
+              0.49653,
+              1.03,
+              -1.590335
+            ],
+            "handR": [
+              0.46347,
+              1.03,
+              -1.590335
+            ],
+            "origin": [
+              0.483,
+              1.03,
+              -1.5985
+            ],
+            "prop": "coinStack",
+            "rotation": [
+              0,
+              180,
+              0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "serviceBay": true,
+            "serviceKind": "htStore",
+            "surface": 1.03,
+            "ware": "wtCopper",
+            "yawDeg": 180
+          },
+          "ware": "wtCopper"
+        },
+        "duration": 6,
+        "mode": "take"
+      }
+    ],
+    "shelfAccess": {
+      "enterTick": 103,
+      "feet": [
+        0.48,
+        0.09,
+        -1.183335
+      ],
+      "held": true,
+      "tick": 103,
+      "unit": 5
+    },
+    "step": 1,
+    "timer": 0,
+    "toolsHeld": {},
+    "updated": 113,
+    "walkYaw": 180.0,
+    "warehouseDoorVersion": 1,
+    "x": -14.235714285714,
+    "y": 56.0
+  },
+  "actualBeforeActor": {
+    "atStep": false,
+    "direction": "N",
+    "distance": 4.0,
+    "equipmentVersion": 2,
+    "finished": false,
+    "floorY": 0.09,
+    "frontLayoutVersion": 1,
+    "house": 1,
+    "index": 2,
+    "key": "pickup:150:",
+    "mode": "walk",
+    "path": [
+      [
+        -0.9965,
+        0.09,
+        4.2
+      ],
+      [
+        -0.9965,
+        0.09,
+        -1.183335
+      ],
+      [
+        0.48,
+        0.09,
+        -1.183335
+      ]
+    ],
+    "point": [
+      -0.9965,
+      0.09,
+      3.92
+    ],
+    "queue": [
+      {
+        "at": [
+          0.48,
+          0.09,
+          -1.183335
+        ],
+        "data": {
+          "slot": {
+            "carryClip": "carry_coinStack-770b8",
+            "clip": "rack_d3ae24c6f6",
+            "displayIndex": 3,
+            "feet": [
+              0.48,
+              0.09,
+              -1.183335
+            ],
+            "handL": [
+              0.49653,
+              1.03,
+              -1.590335
+            ],
+            "handR": [
+              0.46347,
+              1.03,
+              -1.590335
+            ],
+            "origin": [
+              0.483,
+              1.03,
+              -1.5985
+            ],
+            "prop": "coinStack",
+            "rotation": [
+              0,
+              180,
+              0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "serviceBay": true,
+            "serviceKind": "htStore",
+            "surface": 1.03,
+            "ware": "wtCopper",
+            "yawDeg": 180
+          },
+          "ware": "wtCopper"
+        },
+        "duration": 6,
+        "mode": "take"
+      }
+    ],
+    "shelfAccess": {
+      "enterTick": 103,
+      "feet": [
+        0.48,
+        0.09,
+        -1.183335
+      ],
+      "held": true,
+      "tick": 103,
+      "unit": 5
+    },
+    "step": 1,
+    "timer": 0,
+    "toolsHeld": {},
+    "traversal": {
+      "elapsed": 1.0,
+      "parts": [
+        {
+          "from": [
+            -0.9965,
+            0.09,
+            4.2
+          ],
+          "to": [
+            -0.9965,
+            0.09,
+            3.92
+          ],
+          "untilTime": 1.0
+        }
+      ],
+      "space": "local",
+      "tick": 113
+    },
+    "updated": 113,
+    "walkYaw": 180.0,
+    "x": -14.235714285714,
+    "y": 56.0
+  },
+  "actualCurrentDoor": [
+    -0.9965,
+    0.09,
+    4.2
+  ],
+  "difficulty": "normal",
+  "formalChallengeInputUsed": false,
+  "freshActorHasWarehouseDoorVersion": false,
+  "fromNativeNewTick0": true,
+  "generations": [
+    {
+      "actorSavedByteExact": true,
+      "bytes": 480284,
+      "generation": 1,
+      "slot": "original-sim-3d-normal-v1-1.json"
+    },
+    {
+      "actorSavedByteExact": true,
+      "bytes": 480284,
+      "generation": 2,
+      "slot": "original-sim-3d-normal-v1-2.json"
+    }
+  ],
+  "isolatedAfterRestoreSlotsActor": {
+    "atStep": false,
+    "direction": "N",
+    "distance": 4.0,
+    "equipmentVersion": 2,
+    "finished": false,
+    "floorY": 0.09,
+    "frontLayoutVersion": 1,
+    "house": 1,
+    "key": "pickup:150:",
+    "mode": "walk",
+    "point": [
+      -0.9965,
+      0.09,
+      3.92
+    ],
+    "queue": [
+      {
+        "at": [
+          0.48,
+          0.09,
+          -1.183335
+        ],
+        "data": {
+          "slot": {
+            "carryClip": "carry_coinStack-770b8",
+            "clip": "rack_d3ae24c6f6",
+            "displayIndex": 3,
+            "feet": [
+              0.48,
+              0.09,
+              -1.183335
+            ],
+            "handL": [
+              0.49653,
+              1.03,
+              -1.590335
+            ],
+            "handR": [
+              0.46347,
+              1.03,
+              -1.590335
+            ],
+            "origin": [
+              0.483,
+              1.03,
+              -1.5985
+            ],
+            "prop": "coinStack",
+            "rotation": [
+              0,
+              180,
+              0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "serviceBay": true,
+            "serviceKind": "htStore",
+            "surface": 1.03,
+            "ware": "wtCopper",
+            "yawDeg": 180
+          },
+          "ware": "wtCopper"
+        },
+        "duration": 6,
+        "mode": "take"
+      }
+    ],
+    "shelfAccess": {
+      "enterTick": 103,
+      "feet": [
+        0.48,
+        0.09,
+        -1.183335
+      ],
+      "held": true,
+      "tick": 103,
+      "unit": 5
+    },
+    "step": 1,
+    "timer": 0,
+    "toolsHeld": {},
+    "updated": 113,
+    "walkYaw": 180.0,
+    "warehouseDoorVersion": 1,
+    "x": -14.235714285714,
+    "y": 56.0
+  },
+  "isolatedRestoreSlotsClearedPath": true,
+  "isolatedRestoreSlotsMatchesReadActor": true,
+  "legacyThreshold": [
+    -5.6,
+    0.09,
+    4.2
+  ],
+  "legacyThresholdPointsInActualActor": 0,
+  "mode": "peace",
+  "nativeCheckErrors": {},
+  "nativeCheckPassed": true,
+  "onlyPlayerOrder": {
+    "buildingId": 2,
+    "kind": "queueUnit",
+    "unitType": "utSerf"
+  },
+  "originalBugReproduced": true,
+  "originalCodecMaxPayloadBytes": 67108864,
+  "readStampedWarehouseDoorVersion": 1,
+  "sameVersionSaveReadClearedIndex": true,
+  "sameVersionSaveReadClearedPath": true,
+  "sameVersionSaveReadClearedTraversal": true,
+  "schema": "warehouse-door-restore-minimal-repro-1",
+  "seed": 17,
+  "sourceChanged": false,
+  "tick": 113,
+  "frozenSourceHashes": {
+    "../LegacyPrivate/LegacyPublish/scripts/scheme1/NativeInterior.lua": "818c9b308ae8809017759ad8669ab12435d0d0a3d67ea233d9680dba8ca3e64a",
+    "../LegacyPrivate/LegacyPublish/scripts/scheme1/NativeSession.lua": "ebd1b3ac93229ab7908c194df81cb55f0d67d24cfd86db9e45267e21ddc062a0",
+    "../LegacyPrivate/LegacyPublish/scripts/scheme1/NativeSave.lua": "73448beebc83c567eaa56e203577021cdb42ef5360db88858cac65fb56e9210d"
+  }
+}

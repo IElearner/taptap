@@ -21,7 +21,9 @@ namespace MerchantKnights.Core
     {
         public const string Schema = "kam-lua-exact-2";
         public const string LegacySchema = "kam-lua-exact-1";
-        public const int MaxPayloadBytes = 64 * 1024 * 1024;
+        // Current formal 300-person worlds exceed the original 64 MiB gate.
+        // Keep the exact schema/data and a bounded payload, without dropping history.
+        public const int MaxPayloadBytes = 256 * 1024 * 1024;
         private static readonly CultureInfo Invariant = CultureInfo.InvariantCulture;
 
         public static SaveEnvelope Decode(string payload)

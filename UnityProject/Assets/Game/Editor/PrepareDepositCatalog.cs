@@ -41,7 +41,7 @@ namespace MerchantKnights.Editor
                     // Original ConstructionView.atlasMaterial replaces the source
                     // PBR technique with DiffNormal, preserving the same maps.
                     if(legacy=="scheme1-v3/shared/Materials/TimberAndStone.xml")
-                    {material.shader=Shader.Find("MerchantKnights/LegacyLit");material.SetFloat("_UseNormal",1);EditorUtility.SetDirty(material);}
+                    {var shader=Shader.Find("MerchantKnights/LegacyConstructionNormal");if(!shader)throw new InvalidOperationException("Original construction DiffNormal shader missing.");material.shader=shader;material.SetFloat("_UseNormal",1);EditorUtility.SetDirty(material);}
                     materials.Add(new TownResource{LegacyPath=legacy,Resource=Resource(AssetDatabase.GetAssetPath(material))});
                 }
             }

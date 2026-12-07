@@ -21,6 +21,7 @@ namespace MerchantKnights.Editor
             var session=new GameObject("TownSession").AddComponent<TownSession>();session.CameraRig=rig;session.EnableOriginalInterface=true;
             var input=session.gameObject.AddComponent<TownInput>();input.Session=session;input.Rig=rig;
             session.gameObject.AddComponent<TownPlayerCheck>();
+            session.gameObject.AddComponent<TownVisualPlayerCheck>();
             Directory.CreateDirectory(Path.GetDirectoryName(scene));EditorSceneManager.SaveScene(created,scene);
             const string boot="Assets/Game/Scenes/Boot.unity";
             var entry=EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);

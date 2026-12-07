@@ -7,15 +7,69 @@ return function(Town,settings)
  local Sight=require('sim.Exploration');local D=require('data.Definitions');local Geometry=require('scheme1.NativeGeometry')
  local log=assert(io.open(settings.caseDir..'/strategy-changes.jsonl','wb'))
  local function record(value)E.line(log,value);log:flush()end
- record({version=4,reason='v1 bank plot trap; v2 wet groundwork; v3 same-batch field/road collision and distant farm commute. Reserve road/house space before crops, keep workplaces within a real short inn path, repair disconnected roads and cancel dangerous home-return workplaces through public demolition.',onlyPublicCommands=true})
- local base=Town.Orders;local badSites={}
+ record({version=6,reason='v5 first death followed an empty real inn visit and a road commute detour. v6 raises legal food stock orders in the original northern inns, removes their unsafe doorway road when actual hunger commutes detour, and uses actual commute rather than terrain distance for distant workplace returns. Exact current prefix is replayed from Native.New0; no checkpoint is loaded as input.',onlyPublicCommands=true})
+ local base=Town.Orders;local badSites={};local paused={}
  local Game=require('sim.Game')
+ local function innsByDistance(w,from,exclude)
+  local list={}
+  for _,b in pairs(w.buildings)do if b.type=='htInn'and b.state=='complete'and b.enabled~=false and b.id~=exclude then
+   local food=false;for _,ware in ipairs(D.chinese.foodWares)do if(b.inventory[ware]or 0)>(b.reservedOut[ware]or 0)then food=true end end
+   local seat=false;for n=1,6 do local who=b.eaters and b.eaters[n]and w.units[b.eaters[n]];if not who or not who.alive then seat=true end end
+   local entry=Nav.Entrance(w,b)
+   if food and seat and Nav.FindShared(w,from,entry,false)then list[#list+1]={b=b,entry=entry,d=Nav.LengthDiag(from,entry)}end
+  end end
+  table.sort(list,function(a,b)return a.d==b.d and a.b.id<b.b.id or a.d<b.d end)
+  return list
+ end
+ local function commuteLength(w,from,to)
+  local path=Nav.FindCommute(w,from,to);return path and #path or 10000
+ end
+ local function mealSafety(w)
+  local out={};local changed={}
+  for id,untilTick in pairs(paused)do if w.tick>=untilTick then
+   local b=w.buildings[id];if b and b.state~='destroyed'then out[#out+1]={kind='setEnabled',buildingId=id,enabled=true};record({tick=w.tick,change='resume receiving/production after real cargo safety pause',buildingId=id})end
+   paused[id]=nil
+  end end
+  for _,u in pairs(w.units)do if u.alive and(u.team or'player')=='player'and u.condition<1000 then
+   local t=u.deliveryId and w.deliveries[u.deliveryId];local dest=t and t.destId and w.buildings[t.destId]
+   if t and dest and dest.state~='destroyed'and dest.enabled~=false and not changed[dest.id]then
+    local fromHouse=u.inBuildingId and w.buildings[u.inBuildingId];local from=fromHouse and Nav.Entrance(w,fromHouse)or u
+    local dst=Nav.Entrance(w,dest);local travel=commuteLength(w,from,dst)
+    local source=t.sourceId and w.buildings[t.sourceId]
+    if source and(t.phase=='source'or t.phase=='enterSource'or t.phase=='pickup'or t.phase=='exitSource')then
+     local src=Nav.Entrance(w,source);travel=commuteLength(w,from,src)+commuteLength(w,src,dst)
+    end
+    local meal=innsByDistance(w,dst)[1];local foodTrip=meal and commuteLength(w,dst,meal.entry)or 10000
+    local speed=Nav.EffectiveSpeed(u.type,false,w)
+    local estimated=(travel+foodTrip)/speed+700
+    if estimated>u.condition*D.constants.UNIT_CONDITION_PACE then
+     out[#out+1]={kind='setEnabled',buildingId=dest.id,enabled=false};paused[dest.id]=w.tick+3500;changed[dest.id]=true
+     record({tick=w.tick,change='pause unsafe long delivery demand using normal building switch; native retarget/return and meal remain authoritative',buildingId=dest.id,unitId=u.id,condition=u.condition,deliveryId=t.id,estimatedTravelAndMealTicks=estimated})
+    end
+   end
+   local hunger=u.hungerTask
+   if hunger and hunger.phase=='travel'then
+    local inn=w.buildings[hunger.innId]
+    if inn and not changed[inn.id]then
+     local entry=Nav.Entrance(w,inn);local road=w.roads[entry.x..','..entry.y]
+     local terrain=Nav.FindShared(w,u,entry,false);local commute=Nav.FindCommute(w,u,entry)
+     if road and road.state=='complete'and terrain and commute and #commute>#terrain+18 and (#commute/Nav.EffectiveSpeed(u.type,false,w)+300)>u.condition*D.constants.UNIT_CONDITION_PACE then
+      out[#out+1]={kind='demolishRoad',x=entry.x,y=entry.y};changed[inn.id]=true
+      record({tick=w.tick,change='public doorway road removal lets original WalkCommute choose its terrain fallback; food/task/actor state unchanged',buildingId=inn.id,unitId=u.id,condition=u.condition,commute=#commute,terrain=#terrain})
+     end
+    end
+   end
+  end end
+  return out
+ end
  local function siteKey(c)return c.houseType..':'..c.x..','..c.y end
  local function safeBuilding(w,c)
   if badSites[siteKey(c)]then return false end
   if require('data.DepositSites')[c.houseType]then return true end
   local cells=Geometry.Cells(w,{type=c.houseType,x=c.x,y=c.y})
   local occupied={}
+  local entry=Nav.Entrance(w,{type=c.houseType,x=c.x,y=c.y})
+  for dy=-1,1 do for dx=-1,1 do cells[#cells+1]={x=entry.x+dx,y=entry.y+dy}end end
   for _,p in ipairs(cells)do
    if not Nav.Passable(w,p.x,p.y,false)or w.terrain[p.x..','..p.y]=='sand'or w.terrain[p.x..','..p.y]=='water'then return false end
    occupied[p.x..','..p.y]=true
@@ -26,7 +80,7 @@ return function(Town,settings)
    for _,inn in pairs(w.buildings)do if inn.type=='htInn'and inn.state=='complete'and inn.enabled~=false then
     local food=false;for _,ware in ipairs(D.chinese.foodWares)do if(inn.inventory[ware]or 0)>(inn.reservedOut[ware]or 0)then food=true end end
     if food and Nav.LengthDiag(entry,Nav.Entrance(w,inn))<=24 then
-     local path=Nav.FindShared(w,entry,Nav.Entrance(w,inn),false)
+     local path=Nav.FindCommute(w,entry,Nav.Entrance(w,inn))
      if path and #path<=40 then reachable=true;break end
     end
    end end
@@ -107,9 +161,9 @@ return function(Town,settings)
   end
   local cancel={}
   for _,u in pairs(w.units)do local t=u.task;local b=t and t.buildingId and w.buildings[t.buildingId]
-   if u.alive and b and b.state=='complete'and t.kind=='economyReturn'and u.condition<500 and not cancel[b.id]then
-    local home=Nav.Entrance(w,b);local route=Nav.FindShared(w,u,home,false)
-    if route and #route>35 then
+   if u.alive and b and b.state=='complete'and t.kind=='economyReturn'and u.condition<650 and not cancel[b.id]then
+    local home=Nav.Entrance(w,b);local route=Nav.FindCommute(w,u,home)
+    if route and #route>28 then
      cancel[b.id]=true;badSites[b.type..':'..b.x..','..b.y]=true
      out[#out+1]={kind='demolish',buildingId=b.id};record({tick=w.tick,change='publicly demolish distant workplace before home-return starvation; preserve all native cargo/cost consequences',buildingId=b.id,unitId=u.id,condition=u.condition,remainingPath=#route})
     end
@@ -161,6 +215,16 @@ return function(Town,settings)
   for _,c in ipairs(out)do
    local holdSerf=c.kind=='queueUnit'and c.unitType=='utSerf'and serfs>=math.max(10,math.floor(population*.44))
    if not holdSerf and(c.kind~='planField'or not roadKeys[c.x..','..c.y])then final[#final+1]=c end
+  end
+  for _,c in ipairs(mealSafety(w))do final[#final+1]=c end
+  if not locked then
+   for _,id in ipairs({3,236})do local b=w.buildings[id]
+    if b and b.state=='complete'then
+     for _,f in ipairs({{'wtBread',16},{'wtCuredMeat',12},{'wtWine',8}})do
+      if not b.stockTargets or b.stockTargets[f[1]]~=f[2]then final[#final+1]={kind='setStockTarget',buildingId=id,ware=f[1],count=f[2]}end
+     end
+    end
+   end
   end
   return final
  end

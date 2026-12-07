@@ -1,0 +1,521 @@
+{
+  "schema": "delivery-distant-static-geometry-1",
+  "models": 14398,
+  "allSelectedModelsStatic": true,
+  "allSelectedModelsStaticWithSingleMeshLod": false,
+  "modelsWithAdditionalMeshLods": 83,
+  "exceptions": [
+    {
+      "file": "tripo-props-models-v1/woodenShield/c934767aeb55-lod1/woodenShield/woodenShield.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/woodenShield/c934767aeb55-lod1/woodenShield/woodenShield.mdl",
+      "geometry": 1,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/woodChisel/a98ccba577a7-lod1/woodChisel/woodChisel.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/wineBarrel/b73a61624ea2-lod1/wineBarrel/wineBarrel.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/wineBarrel/4d636f47c787-lod1/wine/wine.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/whetstone/133cb783c267-lod1/whetstone/whetstone.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/weight/511659a41611-lod1/weight/weight.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/wateringCan/9521611115be-lod1/wateringCan/wateringCan.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/tradeAxe/de0e1b26bd3d-lod1/tradeAxe/tradeAxe.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/tongs/c75f19b3c859-lod1/tongs/tongs.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/tablet/ae9dfcc50747-lod1/tablet/tablet.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/sword/4f44cd413b6c-lod1/sword/sword.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/stone/77b4f3a5a973-lod1/stoneBlock/stoneBlock.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/stone/3a14c3404f85-lod1/stone/stone.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/skin/943655e5d63c-lod1/skin/skin.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/skin/769dccf892ff-lod1/hide/hide.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/sickle/23d269b53381-lod1/sickle/sickle.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/shuttle/fb7368959d52-lod1/shuttle/shuttle.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/shovel/a0fc34306ef2-lod1/shovel/shovel.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/shield/422f9bf686f0-lod1/shield/shield.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/shield/422f9bf686f0-lod1/shield/shield.mdl",
+      "geometry": 1,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/shears/e07af2ae35b7-lod1/shears/shears.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/sausage/ef27cc6fa3e9-lod1/sausage/sausage.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/saltLadle/3a5d9c89384c-lod1/saltLadle/saltLadle.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/saltFish/25ff382ff9ea-lod1/saltFish/saltFish.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/salt/62e6171dec34-lod1/salt/salt.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/sack/2db8e95c372e-lod1/sack/sack.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/sack/06613f0566b9-lod1/grain/grain.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/rawStone/c683064bf9bf-lod1/rawStone/rawStone.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/quill/395c353789f8-lod1/quill/quill.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/practiceSpear/9fe92b21bcdf-lod1/practiceSpear/practiceSpear.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/plane/aadef4ef5861-lod1/plane/plane.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/pike/5c8288047cdb-lod1/pike/pike.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/pick/bc755c652d05-lod1/pick/pick.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/needle/989b37db0fad-lod1/needle/needle.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/meat/08964bf76201-lod1/rawMeat/rawMeat.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/meat/07784a5f795b-lod1/meat/meat.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/mallet/792ac87a59cc-lod1/mallet/mallet.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/ledger/9ed4171f8788-lod1/stockBook/stockBook.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/ledger/3e76da978f2c-lod1/ledger/ledger.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/ledger/028fa96b0719-lod1/book/book.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/leatherArmor/cf7aabf4f584-lod1/leatherArmor/leatherArmor.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/leather/92a36adf9a0c-lod1/leather/leather.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/lance/f04dd6a9fb0e-lod1/lance/lance.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/lance/e4e65f6bc605-lod1/spear/spear.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/ladle/4852d9a78150-lod1/ladle/ladle.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/keyring/5d6542336afd-lod1/keyring/keyring.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/ironOre/4e251e7f3474-lod1/ironOre/ironOre.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/ingot/bbaeef02c5ea-lod1/ingot/ingot.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/ingot/420896280ac2-lod1/iron/iron.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/horn/d6b418f7128f-lod1/horn/horn.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/hoe/caf8e3ad4a2e-lod1/hoe/hoe.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/hammer/112e546933ad-lod1/hammer/hammer.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/grapes/523c16d02f6f-lod1/vineCluster/vineCluster.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/grapes/51d3a85b2b86-lod1/grapes/grapes.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/grainScoop/7cae6e0b8ed8-lod1/grainScoop/grainScoop.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/goldOre/25a41b1743ef-lod1/goldOre/goldOre.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/gold/79efbf51b520-lod1/gold/gold.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/flour/698dfa063c8e-lod1/flour/flour.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/fishingrod/8ed199d1b184-lod1/fishingrod/fishingrod.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/fish/97ff659ba879-lod1/fish/fish.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/feedScoop/a838cebcb4d2-lod1/feedScoop/feedScoop.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/drawknife/60dae2f7adad-lod1/drawknife/drawknife.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/doughScraper/c6bbfcade703-lod1/doughScraper/doughScraper.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/curedMeat/14eb2a43448a-lod1/curedMeat/curedMeat.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/crossbow/7ca95b9daff7-lod1/crossbow/crossbow.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/crank/e96e5f6e7ac7-lod1/crank/crank.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/copper/b7287c6012c8-lod1/copper/copper.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/coal/a224e28bb32e-lod1/coal/coal.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/cleaver/959c3116cae1-lod1/cleaver/cleaver.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/chisel/184560d8e8f3-lod1/chisel/chisel.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/castingLadle/ce8f0ebdb939-lod1/castingLadle/castingLadle.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/carpentersAxe/d91e17660da5-lod1/carpentersAxe/carpentersAxe.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/brush/c94ee67a6b42-lod1/brush/brush.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/brine/5a9fbf43ed72-lod1/brine/brine.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/bread/bc3e4e893727-lod1/bread/bread.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/bow/a9712e18a2de-lod1/bow/bow.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/bellowsLever/d7601c6735df-lod1/bellowsLever/bellowsLever.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/beerBarrel/78260b31bc4b-lod1/beerBarrel/beerBarrel.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/basket/f9df6a0658e7-lod1/emptyBasket/emptyBasket.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/basket/d6215cf6c695-lod1/basket/basket.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/axe/868c8d56f774-lod1/axe/axe.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "tripo-props-models-v1/armor/f88d43c1c26b-lod1/armor/armor.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "production-motion-v3/candidates/mining-natural-v2/htSaltWell/crank.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    },
+    {
+      "file": "production-motion-v3/candidates/mining-natural-v2/htIronSmithy/bellowsLever.mdl",
+      "geometry": 0,
+      "type": "multiple-mesh-lods",
+      "count": 2
+    }
+  ],
+  "geometryLodDistanceSelectionVerified": false,
+  "unityVerified": false
+}

@@ -1,0 +1,22 @@
+{
+  "passed": false,
+  "total": 66,
+  "passedTests": 65,
+  "failedTests": 1,
+  "durationSeconds": 861.7437236,
+  "scope": "Latest complete Editor suite before source night/money integration; not visual acceptance",
+  "resultFile": "../../Reports/complete-animation-full-tests.xml",
+  "failures": [
+    {
+      "name": "MerchantKnights.Tests.ActorReadinessRecordingTests.NearPoseWaitsForActualUnityModelAnimationAndMaterialAsyncCompletion",
+      "message": "Unhandled log message: '[Error] EditMode test can only yield null, but not <ResourceRequest>'. Use UnityEngine.TestTools.LogAssert.Expect"
+    }
+  ],
+  "targetedRetest": {
+    "file": "../../Reports/actor-readiness-actual-tests.xml",
+    "passed": true,
+    "durationSeconds": 21.2546153,
+    "change": "Test drives actual production ResourceRequest via isDone; no fake readiness or production code changes."
+  },
+  "all66TestsPassedAcrossFullRunAndTargetedRetest": true
+}

@@ -1,0 +1,9 @@
+{
+  "accepted": false,
+  "reason": "Capture rig inherited Overview span during InitializeSynchronously; all 62 source case sequences and 496 rendered frames exist, but subjects are too small for animation QA. Collector now sets span/pitch/yaw for every frame.",
+  "sourceCases": 62,
+  "sourceRoles": 16,
+  "frames": 496,
+  "failedEvidence": "../../../Captures/Professions",
+  "retry": "../../../Captures/ProfessionsClose"
+}

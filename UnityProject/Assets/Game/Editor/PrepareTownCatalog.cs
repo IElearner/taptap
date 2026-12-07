@@ -24,6 +24,9 @@ namespace MerchantKnights.Editor
             string manifest=AssetDigest.Sha(File.ReadAllBytes(file));
             if(preparedManifest==manifest&&AssetDatabase.LoadAssetAtPath<TownAssetCatalog>(ResourcesRoot+"/catalog.asset"))return;
             PrepareDepositCatalog.Run();
+            PrepareProductionObjectCatalog.Run();
+            PrepareMountedCatalog.Run();PrepareDistantActorCatalog.Run();
+            PrepareSourceEffectsCatalog.Run();
             var data=JObject.Parse(File.ReadAllText(file));
             Directory.CreateDirectory(ResourcesRoot);
             var converter=new UrhoXmlAssets(UrhoXmlAssets.TownRoot,ResourcesRoot+"/Converted");
@@ -92,7 +95,10 @@ namespace MerchantKnights.Editor
             var terrain=new List<TownResource>();
             foreach(string legacy in new[]{"scheme1-v3/shared/Materials/TimberAndStone.xml","scheme1/environment/ContactShadow.xml","scheme1/environment/alluvium-v1/Soil.xml","scheme1/environment/cliff-v1/Bedrock.xml","river-meadow-v2/MeadowTurf.xml","river-meadow-v2/RiverWater.xml","river-meadow-v2/WetBankSurface.xml","scheme1/environment/kam-road/StoneSurface.xml"})
                 terrain.Add(new TownResource{LegacyPath=legacy,Resource=ResourcePath(AssetDatabase.GetAssetPath(converter.Material(legacy)))});
-            var constructionAtlas=converter.Material("scheme1-v3/shared/Materials/TimberAndStone.xml");constructionAtlas.shader=Shader.Find("MerchantKnights/LegacyLit");constructionAtlas.SetFloat("_UseNormal",1);EditorUtility.SetDirty(constructionAtlas);
+            var originalAtlas=converter.Material("scheme1-v3/shared/Materials/TimberAndStone.xml");string constructionPath=ResourcesRoot+"/ConstructionAtlas.mat";var constructionAtlas=AssetDatabase.LoadAssetAtPath<Material>(constructionPath);
+            if(!constructionAtlas){constructionAtlas=new Material(originalAtlas);AssetDatabase.CreateAsset(constructionAtlas,constructionPath);}else constructionAtlas.CopyPropertiesFromMaterial(originalAtlas);
+            constructionAtlas.shader=Shader.Find("MerchantKnights/LegacyConstructionNormal");constructionAtlas.SetFloat("_UseNormal",1);EditorUtility.SetDirty(constructionAtlas);
+            terrain.Single(x=>x.LegacyPath=="scheme1-v3/shared/Materials/TimberAndStone.xml").Resource=ResourcePath(constructionPath);
             string fogPath=ResourcesRoot+"/Fog.mat";var fog=AssetDatabase.LoadAssetAtPath<Material>(fogPath);
             if(!fog){fog=new Material(Shader.Find("MerchantKnights/LegacyUnlit"));AssetDatabase.CreateAsset(fog,fogPath);}
             terrain.Add(new TownResource{LegacyPath="",Resource=ResourcePath(fogPath)});
@@ -103,6 +109,7 @@ namespace MerchantKnights.Editor
                 terrain.Add(new TownResource{LegacyPath=entry[0],Resource=ResourcePath(path)});
             }
             catalog.Materials=terrain.ToArray();
+            catalog.ReadinessMaterials=converter.MaterialCache.Select(x=>new TownResource{LegacyPath=x.Key,Resource=ResourcePath(AssetDatabase.GetAssetPath(x.Value))}).ToArray();
             EditorUtility.SetDirty(catalog);AssetDatabase.SaveAssets();AssetDatabase.Refresh();
             preparedManifest=manifest;
             Debug.Log("TOWN_CATALOG_PASS buildings="+buildings.Count+" actors="+actors.Count+" animations="+animations.Count+" props="+props.Count);

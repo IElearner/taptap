@@ -15,6 +15,12 @@ local catalog={version=library.version,cellSize=library.cellSize,
  buildings=library.buildings,navigation=library.navigation,props=library.props,equipment=library.equipment,
  stations=stations,actors={mobile={},byBuilding={}},production={},roofs=require('data.BuildingRoofsV1'),
  exteriors=require('data.BuildingExteriorsV3'),deposits=require('data.DepositsV1'),construction=require('data.ConstructionV2')}
+-- Environment.Create's exact override order for the shared far instance nodes.
+local _,cropFar=require('scheme1.CropGrowth').Definitions()
+catalog.environmentLOD={}
+for kind,d in pairs(cropFar)do catalog.environmentLOD[kind]=d end
+for kind,d in pairs(require('data.Scheme1TerrainLOD'))do catalog.environmentLOD[kind]=d end
+if library.version>=4 then for kind,d in pairs(library.equipment.environmentLOD or{})do catalog.environmentLOD[kind]=d end end
 for role in pairs(roles)do catalog.actors.mobile[role]=assert(actors.Definition(role))end
 for kind,profile in pairs(stations.buildings)do
  if profile.role then catalog.actors.byBuilding[kind]=assert(actors.Definition(profile.role,kind),kind)end

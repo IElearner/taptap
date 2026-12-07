@@ -8,23 +8,26 @@ local A=require('scheme1.Assets')
 local Catalog=require('reborn.Catalog')
 local Library=require('scheme1.Library')
 local Machine=require('scheme1.ProductionMachineMotion')
-local P={};local serial=0;local transforms;local machines={}
+local P={};local serial=0;local transforms;local machines={};local buildingMotion;local distantMachines
 function P.Configure(data)transforms=data.nodeTransforms end
+function P.BuildingMotion(callback)buildingMotion=callback end
+function P.DistantMachines(poses)distantMachines=poses end
 local function vector(value)return Vector3(value[1],value[2],value[3])end
 local function machineView(view)
- local spec=view.definition.machineMotion;if not spec then return end
+ local spec=view.definition.machineMotion
  local prefab=view.definition.prefab
  if view.motionPrefab==prefab then return end
  local source=assert(transforms and transforms[prefab],'Missing original prefab transforms '..prefab)
- view.motion={};view.motionPrefab=prefab;view.machineOverrides=nil;view.machineBucket=nil
+ if view.root and view.root.Remove then view.root:Remove()end
+ view.motion={};view.motionPrefab=prefab;view.machineOverrides=nil;view.machineBucket=nil;view.root={enabled=true};view.doors=nil
  for _,name in ipairs(view.definition.dynamicNodes or{})do
   local row=source[name]
   if row then
    local q=row.rotationXYZW;local item={position=vector(row.position),rotation=Quaternion(q[4],q[1],q[2],q[3]),scale=vector(row.scale)}
-   item.node={parent=true,position=item.position,rotation=item.rotation,scale=item.scale};view.motion[name]=item
+   item.node={parent=true,enabled=true,position=item.position,rotation=item.rotation,scale=item.scale,SetEnabled=function(self,value)self.enabled=value;self.explicitEnabled=value end};view.motion[name]=item
   end
  end
- for _,name in ipairs(spec.nodes)do assert(view.motion[name],'Missing original machine node '..name)end
+ for _,name in ipairs(spec and spec.nodes or{})do assert(view.motion[name],'Missing original machine node '..name)end
 end
 local function node(view,part)
  local old=view.recordedParts[part];if old then return old end
@@ -40,11 +43,12 @@ function P.Prepare(state)
  machines={}
  for id,b in pairs(state.world.buildings)do
   local view=state.buildings[id];view.definition=W.Definition(b);view.building=b
-  if view.recipeIndex~=(b.recipeIndex or 1)then view.originalPiece=nil;view.recordedParts={};view.phaseNodes={};view.recipeIndex=b.recipeIndex or 1 end
+  if view.recipeIndex~=(b.recipeIndex or 1)then view.originalPiece=nil;view.recordedParts={};view.phaseNodes=nil;view.recipeIndex=b.recipeIndex or 1 end
   machineView(view);view.nearLoaded=true;view.renderVisible=true;view.renderDistant=false
   view.recordedParts=view.recordedParts or{};view.workpiece=nil;view.workpieceProp=nil
   for _,item in pairs(view.recordedParts)do item.enabled=false end
   local m=view.definition;local plan=m.castRecipe and m.castRecipe.phaseStates
+  if plan and not view.phaseNodes then view.phaseNodes={}end
   if not view.originalPiece and not b.boundDepositId then
    local spec=m.workpiece or m.workpieceSlot
    if spec then
@@ -70,6 +74,7 @@ function P.Prepare(state)
     flow.active=flow.present and flow.actor and flow.actor.mode=='work'and b.enabled~=false
     flow.rest=flow.present and flow.actor and flow.actor.mode=='rest'
    end
+   if buildingMotion then buildingMotion(view,state.world,flow,state.time)end
    if plan then for _,part in ipairs(Phases.Parts(b,flow,plan,state.world)or{})do
     if not(b.type=='htSwine'and(part.prop=='pigFeed'or part.prop=='troughFeed'))and Phases.Visible(part,flow.actor,b.boundDepositId)then
      local item=node(view,part);if item then item.enabled=true
@@ -100,6 +105,7 @@ function P.Actor(actor,pose)
 end
 function P.Frame(state)
  local result={}
+ for _,actor in pairs(distantMachines or{})do local view=actor.pose and actor.pose.buildingView;if view and(not machines[view]or machines[view].pose.mode~='work')then machines[view]=actor end end
  for id,view in pairs(state.buildings)do
   if view.definition.machineMotion then
    local actor=machines[view];local p=actor and actor.pose;local previous=p and p.inView
@@ -119,7 +125,7 @@ end
 function P.Nodes(view)
  local result={}
  for name,item in pairs(view.motion or{})do local node=item.node;local p,q,s=node.position,node.rotation,node.scale
-  result[name]={position={p.x,p.y,p.z},rotation={q.x,q.y,q.z,q.w},scale={s.x,s.y,s.z}}
+  result[name]={enabled=node.explicitEnabled,position={p.x,p.y,p.z},rotation={q.x,q.y,q.z,q.w},scale={s.x,s.y,s.z}}
  end
  return result
 end

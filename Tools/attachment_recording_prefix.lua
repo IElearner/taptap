@@ -8,6 +8,7 @@ local function upvalue(fn,key)
  error('Frozen attachment contract changed: '..key)
 end
 local fieldAction=upvalue(M.Update,'fieldAction')
+local held=upvalue(M.Update,'held')
 local fraction=upvalue(M.CargoRotation,'carriedFraction')
 local function xyz(p)return{p.x,p.y,p.z}end
 local function xyzw(p)return p and{p.x,p.y,p.z,p.w}or nil end
@@ -18,7 +19,7 @@ local function add(a,key,name,bone,grip,scale,item,localRotation,authored)
  local correction=a.definition.sockets[bone].nativeCorrectionXYZW or{0,0,0,1}
  if type(scale)~='table'then scale={scale or 1,scale or 1,scale or 1}end
  a.recordedAttachments[key]={key=key,prop=name,socket=bone,correction=correction,grip=grip or{0,0,0},scale=scale,
-  localRotation=xyzw(localRotation),authored=authored==true,rootBlend=key=='cargo'and not authored and a.pose.carry=='wtTrunk'and fraction(a.pose)or 0}
+  localRotation=xyzw(localRotation),authored=authored==true,SourceNodeKey=item and item.tool and item.tool.key,rootBlend=key=='cargo'and not authored and a.pose.carry=='wtTrunk'and fraction(a.pose)or 0}
 end
 local function prop(a,key,name)
  local record={key=key,prop=name,world=true};a.recordedAttachments[key]=record
@@ -31,3 +32,5 @@ local function prop(a,key,name)
 end
 return function(a,s,d,clip,sockets)
  a.pose=s;a.recordedAttachments={}
+ if s.visible==false then M.ReleaseDining(a);return a.recordedAttachments end
+ if a.diningSetting and(s.mode~='dine'or s.diningItem~=a.diningSetting)then M.ReleaseDining(a)end

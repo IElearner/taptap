@@ -44,7 +44,7 @@ return function(host)
  function host.StartTown(value,w,h,dpr)
   host.Size(w,h,dpr);state=value;state.scene=assert(__mk_graphics,'Geometry recording must be enabled before the interface').InteractionScene();state.options=state.options or{};state.options.releaseGame=true
   state.options.peace300Review=state.native.bundledReview==true
-  state.lastAutoSave=state.world.tick;state.lastInterfaceTick=state.world.tick;state.options.quality=require('game.Profile').Get().settings.quality
+  state.lastAutoSave=state.world.tick;state.lastInterfaceTick=state.world.tick;state.options.quality=state.options.quality or require('game.Profile').Get().settings.quality
   state.gameSpeed=state.native.authority.speed==4 and 2 or 1;state.inputClock=0;state.selectedTroops={}
   state.focusX,state.focusY,state.focusZ,state.yaw,state.pitch,state.span=0,0,0,30,32,30
   ui=Interface.Create(state,action);state.hud=ui
@@ -107,6 +107,101 @@ return function(host)
   Interface.Refresh(ui)
  end
  -- Capture the adopted minimap Render itself; terrain colors, fog and camera rectangle stay original.
+ -- Source VisualQuality decisions, kept in the same presentation state as the HUD.
+ -- This emits desired visibility/detail selection only. Engine resource readiness,
+ -- one-preferred-rig-per-frame creation and compatible distant replacements remain
+ -- separate renderer responsibilities exactly as in Scene.updateView.
+ local sourceObstructions,sourcePose
+ local function sceneSelectionFunctions()
+  if sourceObstructions then return end
+  local Scene=require('scheme1.Scene')
+  local function upvalue(fn,wanted)
+   for i=1,100 do local name,value=debug.getupvalue(fn,i);if name==wanted then return value end end
+   error('Frozen Scene selection contract changed: '..wanted)
+  end
+  sourceObstructions=upvalue(upvalue(Scene.Update,'updateView'),'inspectionObstructions')
+  sourcePose=upvalue(Scene.Update,'pose')
+ end
+ function host.TownVisualSelection(camera,poses)
+  local state=(__mk_presentation and __mk_presentation.State())or state
+  assert(state,'Presentation must be attached before selecting visuals')
+  local ui=state.hud or{side=280} -- Scene.cameraUpdate's actual pre-HUD fallback.
+  state.options=state.options or{};state.options.quality=state.options.quality or require('game.Profile').Get().settings.quality
+  for key,value in pairs(camera or{})do state[key]=value end
+  local W=require('scheme1.World');local Orbit=require('scheme1.Orbit');local Q=require('scheme1.VisualQuality')
+  local width,height,dpr=graphics:GetWidth(),graphics:GetHeight(),math.max(.5,graphics:GetDPR())
+  state.cameraMoving=state.cameraMoving==true
+  state.options.renderLongEdge=state.options.renderLongEdge or Q.Profile(state).renderLongEdge
+  local targetWidth,targetHeight=require('scheme1.SceneSurface').Size(width,height,state.options.renderLongEdge)
+  if state.options.nativeResolution then state.sceneSurface=nil;targetWidth,targetHeight=width,height
+  else state.sceneSurface=state.sceneSurface or{};state.sceneSurface.detailHeight=targetHeight end
+  state.cameraFrame=Orbit.Frame({state.focusX,state.focusY or .7,state.focusZ},state.yaw,state.pitch,state.span,ui.side,height/dpr)
+  sceneSelectionFunctions()
+  local seen={}
+  for id,b in pairs(state.world.buildings)do if b.state~='destroyed'then
+   local view=state.buildings[id]or{};state.buildings[id]=view;seen[id]=true
+   if view.visualRecipeIndex~=(b.recipeIndex or 1)then view.cameraCenter=nil;view.cameraRadius=nil;view.visualRecipeIndex=b.recipeIndex or 1 end
+   view.building=b;view.definition=W.Definition(b)
+   local x,z=W.Center(b);view.container=view.container or{};view.container.position=Vector3(x,W.BaseY(state.world,b),z)
+  end end
+  for id in pairs(state.buildings)do if not seen[id]then state.buildings[id]=nil end end
+  state.environment=state.environment or{}
+  local candidateDistant=Q.EnvironmentDistant(state,state.environment.distant)
+  if not state.cameraMoving or state.environment.distant==nil then state.environment.distant=candidateDistant end
+  local near=Q.NearBuildings(state)
+  local overview=require('scheme1.ProductionOverview').Select(state,near)
+  local obstructions=sourceObstructions(state)
+  local buildingRows,constructionDistant={},{ }
+  for id,view in pairs(state.buildings)do
+   local cutaway=state.cutaway and id==state.selectedId and view.building.state=='complete'
+   if not view.cameraCenter then
+    local bounds=view.definition.bounds;local a,b=bounds.min,bounds.max
+    view.cameraCenter={(a[1]+b[1])*.5,(a[2]+b[2])*.5,(a[3]+b[3])*.5}
+    view.cameraRadius=math.sqrt((b[1]-a[1])^2+(b[2]-a[2])^2+(b[3]-a[3])^2)*.5
+   end
+   local p=view.container.position;local center=view.cameraCenter
+   view.hiddenByInspection=obstructions[id]or false
+   local offscreen=view.hiddenByInspection or not Orbit.InView({p.x+center[1],p.y+center[2],p.z+center[3]},state.cameraFrame,state.span,width/height,view.cameraRadius)
+   local closeExterior=near[id]
+   local exteriorOnly=state.native and id~=state.selectedId and not closeExterior or state.cutaway and state.selectedId~=nil and id~=state.selectedId
+   local far=(candidateDistant and not closeExterior or offscreen or exteriorOnly)and not cutaway
+   buildingRows[id]={visible=not offscreen,far=not not far,wantsDetail=not offscreen and not far,cutaway=not not cutaway,
+    hiddenByInspection=view.hiddenByInspection,near=not not closeExterior,overview=overview[id]==true,overviewMacroOnly=view.overviewMacroOnly==true}
+   if view.building.state~='complete'then constructionDistant[id]=not not far end
+  end
+  local given=poses or state.poses
+  local candidates,detailActors,actorInView={},{},{}
+  local previousDetail=state.lastDetailActors or{}
+  local quality=Q.Profile(state);local projectedHeight=Q.ActorPixels(state)
+  for id,u in pairs(state.world.units)do
+   local p=given and given[id]or sourcePose(state,u)
+   local room=u.inBuildingId and state.buildings[u.inBuildingId]
+   local inView=p.visible and not(room and room.hiddenByInspection)and Orbit.InView(p.position,state.cameraFrame,state.span,width/height,3.5)
+   actorInView[id]=not not inView
+   local threshold=previousDetail[id]and quality.actorExit or quality.actorEnter
+   if inView and projectedHeight>=threshold then
+    local priority=id==state.followUnit and -2 or u.inBuildingId==state.selectedId and state.selectedId~=nil and -1 or 0
+    candidates[#candidates+1]={id=id,priority=priority,distance=(p.position[1]-state.focusX)^2+(p.position[3]-state.focusZ)^2}
+   end
+  end
+  table.sort(candidates,function(a,b)
+   if a.priority~=b.priority then return a.priority<b.priority end
+   if a.distance~=b.distance then return a.distance<b.distance end
+   return a.id<b.id
+  end)
+  for i=1,math.min(quality.actorLimit,#candidates)do detailActors[candidates[i].id]=true end
+  state.lastDetailActors=detailActors
+  local frame=state.cameraFrame;local eye=frame.eye
+  if state.sectionFloor then eye={};for axis=1,3 do eye[axis]=frame.target[axis]+frame.back[axis]*.84 end end
+  state.visualSelection={quality=state.options.quality,renderLongEdge=state.options.renderLongEdge,renderWidth=targetWidth,renderHeight=targetHeight,
+   detailHeight=Q.RenderHeight(state),actorPixels=projectedHeight,grassFade=Q.GrassFade(state),
+   environmentDistant=state.environment.distant,buildingEnvironmentDistant=candidateDistant,nearBuildings=near,productionOverview=overview,
+   buildings=buildingRows,constructionDistant=constructionDistant,actorInView=actorInView,detailActors=detailActors,actorCandidates=candidates,
+   cameraMoving=state.cameraMoving,selectedId=state.selectedId,cutaway=state.cutaway==true,sectionFloor=state.sectionFloor,
+   cameraFrame=frame,cameraEye=eye,cameraSideInset=ui.side*dpr,nearClip=.1,farClip=frame.radius+state.span*.8+10}
+  return state.visualSelection
+ end
+ function host.TownVisualState()local current=(__mk_presentation and __mk_presentation.State())or state;return current and current.visualSelection end
  function host.TownThoughts(poses,points,camera)
   for key,value in pairs(camera or{})do state[key]=value end
   local Orbit=require('scheme1.Orbit')

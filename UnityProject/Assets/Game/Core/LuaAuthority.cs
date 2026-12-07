@@ -47,12 +47,12 @@ namespace MerchantKnights.Core
             vm.Execute("__mk_presentation=(function()\n" + verifiedAdapter + "\nend)();if __mk_session then __mk_presentation.Attach(__mk_session) end;return ''");
             presentationEnabled = true;
         }
-        public string PresentationFrame(double interpolationFraction, bool paused = false)
+        public string PresentationFrame(double interpolationFraction, bool paused = false,double engineDelta=0,long frameToken=0)
         {
             if (!presentationEnabled) throw new InvalidOperationException("Presentation is not enabled.");
             if (double.IsNaN(interpolationFraction) || interpolationFraction < 0 || interpolationFraction > 1)
                 throw new ArgumentOutOfRangeException(nameof(interpolationFraction));
-            return vm.Execute("return __mk_presentation.Frame(" + interpolationFraction.ToString("R", CultureInfo.InvariantCulture) + "," + (paused ? "true" : "false") + ")");
+            return vm.Execute("return __mk_presentation.Frame(" + interpolationFraction.ToString("R", CultureInfo.InvariantCulture) + "," + (paused ? "true" : "false") + ","+engineDelta.ToString("R",CultureInfo.InvariantCulture)+","+frameToken.ToString(CultureInfo.InvariantCulture)+")");
         }
         public void ConfigurePresentation(string skeletonMetadata)
         {
@@ -75,7 +75,7 @@ namespace MerchantKnights.Core
                 +"local native=require('scheme1.NativeSession');local candidate=native.Attach(w,d.actors,d.cargo);local ok,errors=native.Check(candidate);"
                 +"if not ok then native.Close(candidate);error(table.concat(errors,'; '))end;"
                 +"if __mk_session then native.Close(__mk_session)end;__mk_session=candidate;__mk_world=candidate.authority;return ''");
-            if(presentationEnabled)vm.Execute("__mk_presentation.Attach(__mk_session);return ''");
+            if(presentationEnabled)vm.Execute("local options=__mk_presentation.State().options;__mk_presentation.Attach(__mk_session);options.peace300Review=nil;__mk_presentation.State().options=options;return ''");
         }
         public void OpenPeace300Review(string verifiedSnapshot)
         {
@@ -108,20 +108,20 @@ namespace MerchantKnights.Core
             if(!presentationEnabled)throw new InvalidOperationException("Presentation is not enabled.");
             vm.Execute("__mk_spatial=(function()\n"+spatialMath+"\nend)();__mk_presentation.Attachments((function()\n"+attachmentRecorder+"\nend)());return ''");
         }
-        public void EnableProduction(string productionAdapter)
+        public void EnableProduction(string productionAdapter,string buildingMotion)
         {
             if(!presentationEnabled)throw new InvalidOperationException("Presentation is not enabled.");
-            vm.Execute("__mk_presentation.Production((function()\n"+productionAdapter+"\nend)());return ''");
+            vm.Execute("local motion=(function()\n"+buildingMotion+"\nend)();local p=(function()\n"+productionAdapter+"\nend)();p.BuildingMotion(motion);__mk_presentation.Production(p);return ''");
         }
         public void InspectPresentation(long id,bool cutaway)
             =>vm.Execute("local s=__mk_presentation.State();s.selectedId="+id.ToString(CultureInfo.InvariantCulture)+";s.cutaway="+(cutaway?"true":"false")+";return ''");
         public string EnvironmentInstances()
         {
             if(!geometryEnabled)throw new InvalidOperationException("Environment recording is not enabled.");
-            return vm.Execute("return __mk_graphics.Instances(__mk_session.view)");
+            return vm.Execute("local s=__mk_presentation and __mk_presentation.State();return __mk_graphics.Instances(__mk_session.view,s and s.visualSelection)");
         }
         public string ConstructionFrame(double time)
-            =>vm.Execute("return __mk_graphics.ConstructionFrame(__mk_session.view,"+time.ToString("R",CultureInfo.InvariantCulture)+",false)");
+            =>vm.Execute("local s=__mk_presentation and __mk_presentation.State();return __mk_graphics.ConstructionFrame(__mk_session.view,"+time.ToString("R",CultureInfo.InvariantCulture)+",s and s.visualSelection and s.visualSelection.constructionDistant or false)");
         public byte[] ConstructionGeometry()=>vm.ExecuteBytes("return __mk_graphics.ConstructionGeometry()");
         public void EnableDeposits(string adapter,string metadata)
             =>vm.Execute("__mk_deposits=(function()\n"+adapter+"\nend)();__mk_deposits.Configure(cjson.decode("+Quote(metadata)+"));return ''");
@@ -129,6 +129,22 @@ namespace MerchantKnights.Core
             =>vm.Execute("return __mk_deposits.Frame(__mk_session.view,{cutawayId="+(cutawayId?.ToString(CultureInfo.InvariantCulture)??"nil")+"})");
         public byte[] DepositGeometry()=>vm.ExecuteBytes("return __mk_deposits.Geometry()");
         public void ResetAuxiliaryViews()=>vm.Execute("__mk_graphics.ResetConstruction();__mk_deposits.Reset();return ''");
+        public void EnableProductionObjects(string adapter,string metadata,string roomAdapter)
+            =>vm.Execute("__mk_objects=(function()\n"+adapter+"\nend)();__mk_objects.Configure(cjson.decode("+Quote(metadata)+"));__mk_rooms=(function()\n"+roomAdapter+"\nend)();__mk_rooms.Configure(__mk_objects);__mk_presentation.ProductionObjects(__mk_objects);__mk_presentation.Rooms(__mk_rooms);return ''");
+        public byte[] ObjectGeometry()=>vm.ExecuteBytes("return __mk_objects.Geometry()");
+        public void ResetObjectGeometry()=>vm.Execute("__mk_objects.ResetGeometry();return ''");
+        public void EnableActorRenderers(string mounted,string distant,string distantData,string readiness,string readinessData,string lines)
+            =>vm.Execute("__mk_mounted=(function()\n"+mounted+"\nend)();__mk_mounted.Configure(__mk_objects);__mk_far=(function()\n"+distant+"\nend)();__mk_far.Configure(__mk_objects,cjson.decode("+Quote(distantData)+"),{readyResources={}});__mk_near=(function()\n"+readiness+"\nend)();__mk_near.Configure(__mk_objects,cjson.decode("+Quote(readinessData)+"),{stream=__mk_far});__mk_lines=(function()\n"+lines+"\nend)();__mk_lines.Configure(__mk_objects);__mk_presentation.Mounted(__mk_mounted);__mk_presentation.DistantActors(__mk_far);__mk_presentation.Readiness(__mk_near);return ''");
+        public void PresentationCamera(LuaTable camera)=>vm.Execute("__mk_presentation.Camera(require('platform.Codec').Decode("+Quote(ExactSaveCodec.Encode(camera))+"));return ''");
+        public void ActorResourcesReady(LuaTable keys)=>vm.Execute("__mk_near.ResourcesReady(require('platform.Codec').Decode("+Quote(ExactSaveCodec.Encode(keys))+"));return ''");
+        public string FinalizeActorLines(LuaTable finalFrames)=>vm.Execute("return require('platform.Codec').Encode(__mk_lines.Frame(__mk_presentation.AnimationActors(),require('platform.Codec').Decode("+Quote(ExactSaveCodec.Encode(finalFrames))+"),__mk_graphics.WaterY(__mk_session.view)),1)");
+        public void EnableSourceEffects(string adapter,string data)=>vm.Execute("__mk_effects=(function()\n"+adapter+"\nend)();__mk_effects.Configure(__mk_objects,cjson.decode("+Quote(data)+"));return ''");
+        public string FinalizeActorPresentation(LuaTable lines,LuaTable effects)
+        {
+            var input=new LuaTable{{"lines",lines},{"effects",effects}};
+            return vm.Execute("local input=require('platform.Codec').Decode("+Quote(ExactSaveCodec.Encode(input))+");local actors=__mk_presentation.AnimationActors();local state=__mk_presentation.State();local water=__mk_graphics.WaterY(state.world);local lines=__mk_lines.Frame(actors,input.lines,water);local effects=__mk_effects.AfterBones(state,actors,input.effects,water);return require('platform.Codec').Encode({lines=lines,effects=effects},1)");
+        }
+        public void EnablePoseTransitions(string adapter)=>vm.Execute("local transitions=(function()\n"+adapter+"\nend)();transitions.Configure(__mk_objects);__mk_presentation.Transitions(transitions);return ''");
         public byte[] TerrainGeometry()
         {
             if(!geometryEnabled)throw new InvalidOperationException("Geometry recording is not enabled.");

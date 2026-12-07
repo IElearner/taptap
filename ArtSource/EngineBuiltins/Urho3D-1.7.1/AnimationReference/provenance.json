@@ -1,0 +1,33 @@
+{
+  "repository": "urho3d/Urho3D",
+  "ref": "1.7.1",
+  "license": "MIT (included verbatim in each original file)",
+  "files": [
+    {
+      "path": "Source/Urho3D/Graphics/AnimationController.cpp",
+      "gitBlobSha": "1b74396998bc75812fa8d27f8c8e64bb389553d6",
+      "url": "https://github.com/urho3d/urho3d/blob/1.7.1/Source/Urho3D/Graphics/AnimationController.cpp"
+    },
+    {
+      "path": "Source/Urho3D/Graphics/AnimationController.h",
+      "gitBlobSha": "fe970a58be0c3a0b525a4700bcbe14b4dd8b9fe2",
+      "url": "https://github.com/urho3d/urho3d/blob/1.7.1/Source/Urho3D/Graphics/AnimationController.h"
+    },
+    {
+      "path": "Source/Urho3D/Graphics/AnimationState.cpp",
+      "gitBlobSha": "f1b36af7c2bab32110c152b510cec0f02613e965",
+      "url": "https://github.com/urho3d/urho3d/blob/1.7.1/Source/Urho3D/Graphics/AnimationState.cpp"
+    },
+    {
+      "path": "Source/Urho3D/Graphics/AnimatedModel.cpp",
+      "gitBlobSha": "bdd4a08f147f02bc86ac8743eb3d1385973ec12a",
+      "url": "https://github.com/urho3d/urho3d/blob/1.7.1/Source/Urho3D/Graphics/AnimatedModel.cpp"
+    },
+    {
+      "path": "Source/Urho3D/Container/Sort.h",
+      "gitBlobSha": "125ba561083a760a93cbb6379665576f2e1e14b4",
+      "url": "https://github.com/urho3d/urho3d/blob/1.7.1/Source/Urho3D/Container/Sort.h"
+    }
+  ],
+  "storage": "UTF-8 source; original CRLF normalized to LF only. Git blob hash verifies after restoring CRLF."
+}

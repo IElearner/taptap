@@ -29,6 +29,9 @@ while pending:
   for e in root.iter():
    if e.tag=='texture' and e.get('name'):pending.append(e.get('name'))
    if e.tag=='attribute' and e.get('name')in('Model','Material'):pending.extend(x for x in e.get('value','').split(';')[1:]if x)
+ elif path.suffix.lower() in ('.png','.jpg','.jpeg','.tga'):
+  config=path.with_suffix('.xml')
+  if config.is_file():pending.append(config.relative_to(source).as_posix())
 output=ROOT/'.local-fixtures';output.mkdir(exist_ok=True)
 (output/'deposit-recording-data.json').write_text(json.dumps(parsed,separators=(',',':'))+'\n')
 (output/'deposit-assets.json').write_text(json.dumps(dict(schema='merchant-knights-deposit-assets-1',files=records),indent=2)+'\n')

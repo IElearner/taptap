@@ -22,6 +22,7 @@ namespace MerchantKnights.Editor
         private readonly string input, output;
         public IReadOnlyDictionary<string,string> ModelOverrides;
         private readonly Dictionary<string, Material> materials = new Dictionary<string, Material>();
+        public IReadOnlyDictionary<string,Material> MaterialCache=>materials;
         public UrhoXmlAssets(string inputRoot, string outputRoot) { input = inputRoot.TrimEnd('/'); output = outputRoot.TrimEnd('/'); }
         public static XElement Read(string file)
         {

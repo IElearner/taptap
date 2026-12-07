@@ -17,7 +17,7 @@ namespace MerchantKnights.Tests
             try
             {
                 game.InitializeSynchronously();var actor=root.transform.Find("Unit-635");Assert.That(actor,Is.Not.Null);
-                var foot=actor.GetComponent<UrhoImportedModel>().Bones.Single(x=>x.name=="mixamorig:LeftFoot");var initial=foot.localRotation;var initialPosition=actor.position;float largest=0;
+                var foot=actor.GetComponentInChildren<UrhoImportedModel>().Bones.Single(x=>x.name=="mixamorig:LeftFoot");var initial=foot.localRotation;var initialPosition=actor.position;float largest=0;
                 for(int i=0;i<30;i++){game.Advance(1d/30);largest=Mathf.Max(largest,Quaternion.Angle(initial,foot.localRotation));}
                 Assert.That(Vector3.Distance(initialPosition,actor.position),Is.GreaterThan(.5f));
                 Assert.That(largest,Is.GreaterThan(5f),"A translated carrier must sample the original moving foot tracks, not slide in a fixed pose.");

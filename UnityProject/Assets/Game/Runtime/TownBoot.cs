@@ -14,7 +14,7 @@ namespace MerchantKnights.Runtime
         public string Failure{get;private set;}
         private void Start()
         {
-            if(System.Linq.Enumerable.Any(Environment.GetCommandLineArgs(),x=>x.StartsWith("--town-check=",StringComparison.Ordinal))){UnityEngine.SceneManagement.SceneManager.LoadScene("Town");return;}
+            if(System.Linq.Enumerable.Any(Environment.GetCommandLineArgs(),x=>x.StartsWith("--town-check=",StringComparison.Ordinal)||x.StartsWith("--town-visual-check=",StringComparison.Ordinal))){UnityEngine.SceneManagement.SceneManager.LoadScene("Town");return;}
             menu=new GameObject("OriginalFrontend").AddComponent<OriginalFrontendView>();menu.transform.SetParent(transform,false);menu.ActionRequested+=Action;
         }
         private void Action(LuaTable action)

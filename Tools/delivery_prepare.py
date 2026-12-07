@@ -15,13 +15,18 @@ import sys
 from datetime import datetime, timezone
 
 from delivery_audit import ROOT, audit, sha, verify_hashes
+from delivery_inputs import commands,RESOURCE_NAMES
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--prepare', action='store_true')
+    parser.add_argument('--isolated',action='store_true',help='Copy current public working files to an isolated Game/, then prepare there; no Unity/Blender or Git metadata copy.')
     parser.add_argument('--output', type=Path, default=ROOT/'Docs/validation/delivery-preparation.json')
     args = parser.parse_args()
+    if args.isolated:
+        from delivery_snapshot import run_isolated
+        return run_isolated(args.output,args.prepare)
     report = dict(schema='merchant-knights-delivery-preparation-1', createdAt=datetime.now(timezone.utc).isoformat(),
                   prepared=False, unityLaunched=False, blenderLaunched=False, remoteWritten=False, steps=[])
     args.output.parent.mkdir(parents=True, exist_ok=True)
@@ -74,29 +79,15 @@ def main():
     env = os.environ.copy()
     env['PATH'] = str(ROOT.parent/'Toolchain/bin') + os.pathsep + env.get('PATH','')
     python = sys.executable
-    steps = [
-        [python, 'Tools/prepare_baseline.py'],
-        [python, 'Tools/prepare_native_authority.py'],
-        [python, 'Tools/prepare_asset_probes.py'],
-        [python, 'Tools/prepare_calibration.py'],
-        [python, 'Tools/prepare_visual_calibration.py'],
-        [str(lua), 'Tools/export_legacy_catalog.lua', str(legacy), str(adapter), '.local-fixtures/runtime-catalog.json'],
-        [python, 'Tools/audit_runtime_catalog.py'],
-        [python, 'Tools/prepare_town_assets.py'],
-        [python, 'Tools/prepare_ui_assets.py'],
-        [python, 'Tools/prepare_review_save.py'],
-        [python, 'Tools/convert_road_shader.py'],
-        [str(lua), 'Tools/prepare_geometry_oracle.lua'],
-        [str(lua), 'Tools/prepare_restore_oracle.lua'],
-        [str(lua), 'Tools/prepare_walk_probes.lua'],
-    ]
+    steps=commands(python,lua,legacy,adapter)
+    steps.append([python,'Tools/delivery_verify_prepared.py'])
     for index, command in enumerate(steps, 1):
         script = command[1]
         log = Path('.local-evidence/delivery') / f'{index:02d}-{Path(script).stem}.log'
         print(f'[{index}/{len(steps)}] {script}', flush=True)
         with (ROOT/log).open('w') as stream:
             status = subprocess.run(command, cwd=ROOT, env=env, stdout=stream, stderr=subprocess.STDOUT).returncode
-        report['steps'].append(dict(script=script, scriptSHA256=sha(ROOT/script), returncode=status, log=log.as_posix()))
+        report['steps'].append(dict(script=script,scriptSHA256=sha(ROOT/script),arguments=command[2:],returncode=status,log=log.as_posix()))
         save()
         if status:
             report['failure'] = 'Generator failed: ' + script + '; inspect local log. No fallback or skipped feature.'
@@ -104,7 +95,8 @@ def main():
             print(report['failure'])
             return status
     resources = ROOT/'UnityProject/Assets/Game/Resources'
-    report['generatedResourceHashes'] = {p.name:sha(p) for p in sorted(resources.glob('Legacy*.txt'))}
+    report['generatedResourceHashes']={name:sha(resources/name) for name in RESOURCE_NAMES}
+    report['inputContract']=json.loads((ROOT/'Docs/validation/delivery-ready-inputs.json').read_text())
     report['prepared'] = True
     report['acceptance'] = 'Source preparation only. Unity import, complete Editor tests, Mac/WebGL build/runtime, game parity, art maintenance coverage and publication review remain separate gates.'
     save()
