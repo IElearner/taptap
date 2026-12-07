@@ -1,0 +1,13 @@
+{
+  "schema": "mac-native-plugin-import-failure-1",
+  "buildReportedSuccess": true,
+  "playerPassed": false,
+  "originalAuthorityCodeChanged": false,
+  "failure": "Standalone OSXUniversal plugin metadata CPU ARM64 excluded the actual arm64 dylib from Player; Editor loader had passed. Current full build has no Contents/Plugins.",
+  "priorWorkingConfiguration": "b9116e5 had Standalone CPU AnyCPU; restored only this importer value, Editor remains ARM64.",
+  "diagnostic": "Native file itself is actual arm64 and actual Editor80/80+aux tests passed. No gameplay or asset data correction.",
+  "next": "Repackage already complete latest data with MacScripts, explicitly inspect native plugin and run Player. If packaging omits it, full build again; final cold build validates from Git.",
+  "rootCause": "NativePluginSettings.OnPreprocessAsset reapplied unsupported Standalone OSXUniversal CPU=ARM64 on every native reimport, overwriting the previous working AnyCPU metadata. Fixed the postprocessor and build preflight as well as metadata.",
+  "scriptsOnlyAttempt": "Confirmed scripts-only packaging does not add an omitted native plugin; cannot count that as fixed package.",
+  "diagnosticPlayer": "Separate MacNativeBinaryDiagnostic.app clones complete latest data and explicitly copies the exact current arm64 dylib solely for runtime profiling. Final deliverable still requires proper full build with fixed importer and build-time SHA gate."
+}

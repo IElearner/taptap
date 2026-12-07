@@ -11,6 +11,26 @@ namespace MerchantKnights.Editor
 {
     public static class BuildTownPlayer
     {
+        private static void EnsureNativePluginImport()
+        {
+            const string path="Assets/Game/Plugins/macOS/libmk_lua54.dylib";
+            var plugin=AssetImporter.GetAtPath(path)as PluginImporter;
+            if(!plugin)throw new InvalidOperationException("Prepare the Mac native Lua bridge before building.");
+            if(!plugin.GetCompatibleWithPlatform(BuildTarget.StandaloneOSX)||plugin.GetPlatformData(BuildTarget.StandaloneOSX,"CPU")!="AnyCPU")
+            {
+                plugin.SetCompatibleWithPlatform(BuildTarget.StandaloneOSX,true);
+                plugin.SetPlatformData(BuildTarget.StandaloneOSX,"CPU","AnyCPU");plugin.SaveAndReimport();
+            }
+        }
+        private static void VerifyNativePlugin(string app)
+        {
+            string source=Path.Combine(Application.dataPath,"Game/Plugins/macOS/libmk_lua54.dylib");
+            string bundled=Path.Combine(app,"Contents/Plugins/libmk_lua54.dylib");
+            if(!File.Exists(bundled))throw new InvalidOperationException("Mac Player omitted the required Lua native plugin: "+bundled);
+            using(var sha=System.Security.Cryptography.SHA256.Create())
+                if(!System.Linq.Enumerable.SequenceEqual(sha.ComputeHash(File.ReadAllBytes(source)),sha.ComputeHash(File.ReadAllBytes(bundled))))
+                    throw new InvalidOperationException("Mac Player contains a different Lua native plugin.");
+        }
         private static void CopyLegal(string app)
         {
             string root=Path.GetFullPath(Path.Combine(Application.dataPath,"../.."));string target=Path.Combine(app,"Contents/Resources/Legal");Directory.CreateDirectory(target);
@@ -18,6 +38,7 @@ namespace MerchantKnights.Editor
         }
         public static void MacScripts()
         {
+            EnsureNativePluginImport();
             string path=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../Builds/MacTownIntegration.app"));
             if(!Directory.Exists(path))throw new InvalidOperationException("Build the complete Mac data first.");
             int architecture=PlayerSettings.GetArchitecture(BuildTargetGroup.Standalone);
@@ -26,12 +47,13 @@ namespace MerchantKnights.Editor
                 PlayerSettings.SetArchitecture(BuildTargetGroup.Standalone,1);
                 var result=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=new[]{"Assets/Game/Scenes/Boot.unity","Assets/Game/Scenes/Town.unity"},locationPathName=path,target=BuildTarget.StandaloneOSX,options=BuildOptions.Development|BuildOptions.CompressWithLz4HC|BuildOptions.BuildScriptsOnly});
                 if(result.summary.result!=BuildResult.Succeeded)throw new InvalidOperationException("Mac script update failed: "+result.summary.result);
-                CopyLegal(path);Debug.Log("TOWN_MAC_SCRIPTS_BUILD_PASS "+path);
+                VerifyNativePlugin(path);CopyLegal(path);Debug.Log("TOWN_MAC_SCRIPTS_BUILD_PASS "+path);
             }
             finally{PlayerSettings.SetArchitecture(BuildTargetGroup.Standalone,architecture);}
         }
         public static void Mac()
         {
+            EnsureNativePluginImport();
             PlayerSettings.colorSpace=ColorSpace.Linear;
             PrepareTownCatalog.Run();PrepareOriginalUi.Run();
             const string scene="Assets/Game/Scenes/Town.unity";
@@ -55,7 +77,7 @@ namespace MerchantKnights.Editor
                 PlayerSettings.SetArchitecture(BuildTargetGroup.Standalone,1);
                 var result=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=new[]{boot,scene},locationPathName=path,target=BuildTarget.StandaloneOSX,options=BuildOptions.Development|BuildOptions.CompressWithLz4HC});
                 if(result.summary.result!=BuildResult.Succeeded)throw new InvalidOperationException("Town integration build failed: "+result.summary.result);
-                CopyLegal(path);Debug.Log("TOWN_MAC_BUILD_PASS "+path);
+                VerifyNativePlugin(path);CopyLegal(path);Debug.Log("TOWN_MAC_BUILD_PASS "+path);
             }
             finally{PlayerSettings.SetArchitecture(BuildTargetGroup.Standalone,architecture);}
         }

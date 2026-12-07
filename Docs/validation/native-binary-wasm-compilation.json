@@ -1,0 +1,15 @@
+{
+  "schema": "native-binary-wasm-compilation-1",
+  "passed": true,
+  "scope": "Actual wasm32 object compilation of the deployed C ABI and original native MKP1 encoder against installed Unity Emscripten sysroot. No full IL2CPP link/browser runtime assertion.",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "target": "wasm32-unknown-emscripten",
+  "sha256": {
+    "UnityProject/Assets/Game/Plugins/WebGL/mk_lua54.c": "9ca74204eddd70c730c3340691b549bd40afba53cbb48926c024f16c076671fe",
+    "UnityProject/Assets/Game/Plugins/WebGL/mk_presentation_binary.h": "fc0b7a789034fd55357c323dd3fcbf7c364cd90a84726e6893097d6d222995dd",
+    ".local-evidence/wasm-native-encoder/mk_lua54.o": "b8ab009c5648efef19396bd5c5f84198ce3beb9dd194ab38d6b859f79c516810"
+  },
+  "fullWebglBuildVerified": false,
+  "browserRuntimeVerified": false,
+  "bundledIntelClangAttempt": "Installed Unity x86_64 clang remained blocked0CPU for72s; terminated. System arm64 clang produced actual wasm object successfully."
+}

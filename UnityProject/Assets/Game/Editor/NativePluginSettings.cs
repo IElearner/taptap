@@ -21,7 +21,9 @@ namespace MerchantKnights.Editor
                 plugin.SetEditorData("OS", "OSX");
                 plugin.SetEditorData("CPU", "ARM64");
                 plugin.SetCompatibleWithPlatform(BuildTarget.StandaloneOSX, true);
-                plugin.SetPlatformData(BuildTarget.StandaloneOSX, "CPU", "ARM64");
+                // Unity 2022 OSXUniversal importer expects AnyCPU; the Player architecture
+                // is selected by PlayerSettings and the dylib itself is verified arm64.
+                plugin.SetPlatformData(BuildTarget.StandaloneOSX, "CPU", "AnyCPU");
             }
         }
     }
