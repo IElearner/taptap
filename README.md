@@ -21,6 +21,9 @@
 
 ```sh
 python3 Tools/prepare_baseline.py
+python3 Tools/prepare_native_authority.py
+python3 Tools/prepare_asset_probes.py
+python3 Tools/prepare_calibration.py
 "$UNITY_EDITOR" -batchmode -nographics -projectPath "$PWD/UnityProject" \
   -runTests -testPlatform EditMode -testResults "$PWD/.local-evidence/core-tests.xml" \
   -logFile "$PWD/.local-evidence/core-tests.log"
@@ -36,3 +39,7 @@ python3 Tools/prepare_baseline.py --verify-csharp
 原项目为 AGPL-3.0-only；迁移保持此许可，不因重写 C# 变更原许可。
 旧第三方记录在 `Docs/LEGACY_THIRD_PARTY_NOTICES.md`，素材来源与采用范围仍须逐项记录。
 原始制作源和运行基线位于仓库外，只读保留，不批量重制。
+
+原权威规则阶段性采用原生 Lua 5.4.8 后端。已在 Unity Editor、实际 Mac 程序与实际浏览器中的 WebGL/IL2CPP 构建验证原 sim.Game 的 100 tick 状态；更完整 NativeSession 的世界/角色/货物及更多场景仍在推进验证。解释器为 MIT，原游戏规则继续遵循 AGPL。原生库和规则资源由上述准备脚本从固定来源生成，生成物不提交。
+
+用户最新发布约定：整体迁移与必要验收全部完成后才一次性推送远端，标记迁移初代版本；阶段工作只做本地提交。

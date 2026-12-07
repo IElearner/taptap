@@ -20,12 +20,17 @@
     "M1-simulation-parity": {
       "status": "in-progress",
       "evidence": [
-        "validation/core-parity.json"
+        "validation/core-parity.json",
+        "validation/native-editor-authority.json",
+        "validation/native-webgl-compatibility.json",
+        "validation/native-session-webgl.json"
       ]
     },
     "M2-art-import": {
-      "status": "not-started",
-      "evidence": []
+      "status": "in-progress",
+      "evidence": [
+        "validation/import-calibration.json"
+      ]
     },
     "M3-professions-navigation": {
       "status": "not-started",
@@ -52,12 +57,7 @@
       "evidence": []
     }
   },
-  "blockers": [
-    {
-      "scope": "remote-git-sync",
-      "detail": "Local Git credentials unavailable; connector-based write capability will be checked after local validation."
-    }
-  ],
+  "blockers": [],
   "differences": [],
   "zeroDeathHonorGrantedByFixture": false,
   "platforms": {
@@ -69,5 +69,12 @@
   },
   "migrationOnly": true,
   "newArtOrAnimationAuthorized": false,
-  "interactionChangesAuthorized": false
+  "interactionChangesAuthorized": false,
+  "publicationPolicy": {
+    "localStageCommits": true,
+    "remotePush": "only-once-after-complete-migration-and-required-acceptance",
+    "release": "first migrated Unity version; do not tag or publish partial stages",
+    "userInstructionDate": "2026-12-07"
+  },
+  "ruleBackendDecision": "Preserve original Lua 5.4.8 NativeSession behind a narrow C# API; seed17 100-tick world/actors/cargo parity demonstrated in Editor, Mac player and actual WebGL/IL2CPP browser. Wider regression and presentation migration remain."
 }

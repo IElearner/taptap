@@ -1,0 +1,5 @@
+{
+  "name": "MerchantKnights.Runtime",
+  "rootNamespace": "MerchantKnights.Runtime",
+  "references": ["MerchantKnights.Core"]
+}

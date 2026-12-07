@@ -5,3 +5,5 @@
 活动副本 scripts/art/ 将 assets/art/ 引用改为资源根 art/；Renderer 接入 reborn.RenderLayout 并允许测试总览缩放。新项目独立规则位于 scripts/reborn/，不调用旧 sim.Game 或旧入口。必要的 sim/ 查询库保留来源，但不作为本项目仿真控制器运行。
 
 UrhoX 引擎及 urhox-libs 由 TapTap Maker SDK 提供，不打入本项目源码包。
+
+Unity migration dependency: Lua 5.4.8, Copyright 1994–2025 Lua.org, PUC-Rio, MIT license. Unmodified interpreter sources and full permission text are retained in Assets/Game/Plugins/WebGL/Lua54/lua.h. Only the project-owned narrow C ABI wrapper is AGPL-3.0-only. Source archive and per-file hashes: Docs/lua54-source.json.

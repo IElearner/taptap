@@ -1,0 +1,15 @@
+{
+  "time": "2026-12-07T12:02:04.526720+08:00",
+  "backend": "frozen scheme1.NativeSession including geometry, arrival callbacks, world/actors/cargo",
+  "editorTest": "pass at tick0 and tick100 against independent Lua NativeSession",
+  "WebGLIL2CPPBuild": "pass",
+  "actualChromeBrowser": "pass, observed DOM result and screenshot",
+  "seed": 17,
+  "ticks": 100,
+  "exactStateSHA256": "ffa3ad6c7d8f79a3227d8b38fe977ca3e1a1c6fdb352d76630ac753686f17577",
+  "gameplayModesAnd300People": "not yet verified",
+  "sourceMetadataFiles": 84,
+  "sourceData": "original JSON metadata read-only; save/scenario payloads excluded from bootstrap",
+  "macPlayerRuntime": "pass",
+  "macPlayerLog": "../../Reports/mac-native-session-player.log"
+}

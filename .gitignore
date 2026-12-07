@@ -39,3 +39,9 @@ Captures/
 # Do NOT ignore Assets/*.meta, Packages/packages-lock.json, ProjectSettings or reviewed ArtSource.
 .local-fixtures/
 .local-evidence/
+UnityProject/Assets/Game/Plugins/macOS/*.dylib
+UnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt
+UnityProject/Assets/Game/Resources/AuthorityProbeExpected.json
+UnityProject/Assets/Game/Resources/LegacyAuthorityDataHashes.json
+
+UnityProject/Assets/Game/Calibration/

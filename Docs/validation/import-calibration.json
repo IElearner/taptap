@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-07T12:02:04.525953+08:00",
+  "editor": "2022.3.62f1c1",
+  "passed": 16,
+  "failed": 0,
+  "xmlSHA256": "0011d1ee6616312789c168d6fa300cd7137d2fcf6c576341e6ff7f1cb414cce5",
+  "models": "original mill Structure; original skinned baker; original baked fold_dough pose",
+  "modelFields": "all vertex bytes, indices, LOD draw ranges, skeleton hierarchy and bind transforms",
+  "animation": "all original track/key float bits retained through ScriptableObject import; original bone names bind successfully",
+  "unityMesh": "positions and index order retained; bind-pose skin error <0.002 model units",
+  "visualParity": "not verified yet; materials, hierarchy, indoor motion and multiple perspectives remain",
+  "fullMigrationVerified": false
+}

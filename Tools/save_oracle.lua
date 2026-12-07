@@ -38,6 +38,20 @@ local opening=Game.New({mode='peace',difficulty='normal',seed=17})
 assert(Game.Check(opening));add('formal-peace-seed17-tick0',Game.Snapshot(opening))
 for _=1,100 do assert(Game.Step(opening))end
 assert(Game.Check(opening));add('formal-peace-seed17-tick100',Game.Snapshot(opening))
+cache={
+ Exists=function(_,name)local f=io.open(legacy..'/assets/'..name,'rb');if f then f:close();return true end;return false end,
+ GetFile=function(_,name)
+  local f=io.open(legacy..'/assets/'..name,'rb');if not f then return nil end
+  return{ReadString=function()return f:read('*a')end,Close=function()f:close()end}
+ end
+}
+local Native=require('scheme1.NativeSession')
+local session=Native.New({mode='peace',difficulty='normal',seed=17})
+local function nativeSnapshot(s)return{world=Game.Snapshot(s.authority),actors=Codec.Clone(s.actors),cargo=Codec.Clone(s.cargo)}end
+assert(Native.Check(session));add('formal-native-peace-seed17-tick0',nativeSnapshot(session))
+for _=1,100 do assert(Native.Step(session))end
+assert(Native.Check(session));add('formal-native-peace-seed17-tick100',nativeSnapshot(session))
+Native.Close(session)
 local raw=read(legacy..'/assets/saves/peace-population-300.json')
 local town=Codec.Decode(raw)
 -- The source's old exact-1 encoding of this town exceeds its own 64 MiB decoder cap.

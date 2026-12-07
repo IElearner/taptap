@@ -1,0 +1,9 @@
+{
+  "editor": "2022.3.62f1c1",
+  "luaVersion": "5.4.8",
+  "passedUnityEditModeTests": 10,
+  "failed": 0,
+  "ruleBackend": "original frozen Lua executed by native library inside Unity; provisional until WebGL/IL2CPP proof",
+  "comparison": "seed17 peace complete authority state exact at tick0 and tick100 against independent Lua executable",
+  "fullMigrationVerified": false
+}
