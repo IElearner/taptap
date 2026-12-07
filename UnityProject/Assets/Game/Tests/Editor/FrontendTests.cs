@@ -22,10 +22,11 @@ namespace MerchantKnights.Tests
             foreach(LuaTable child in node.Table("children").Values){var found=Find(child,id);if(found!=null)return found;}return null;
         }
         private static LuaTable Click(LuaFrontend host,LuaTable state,string id)=>host.Event(Find(state.Table("root"),id).Integer("uid"),"onClick");
-        [Test]public void OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore()
+        [TestCase(false)][TestCase(true)]public void OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore(bool binary)
         {
             var storage=new GenerationSaveStore(new Files());
             using var host=new LuaFrontend(Resources.Load<TextAsset>("LegacyAuthority.lua").text,Resources.Load<TextAsset>("LegacyFrontend.lua").text,storage);
+            if(binary)host.EnablePresentationBinary(Resources.Load<TextAsset>("LegacyPresentationBinary.lua").text);
             var state=host.Start(1280,960);Assert.That(Find(state.Table("root"),"menu-continue").Table("props").Get("disabled"),Is.True);
             state=Click(host,state,"menu-new");Assert.That(Find(state.Table("root"),"difficulty-master"),Is.Not.Null);Assert.That(Find(state.Table("root"),"difficulty-elite"),Is.Null);
             state=Click(host,state,"mode-peace");Assert.That(Find(state.Table("root"),"difficulty-normal"),Is.Null);

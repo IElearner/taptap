@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="8" result="Passed" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-07 23:06:39Z" end-time="2026-12-07 23:08:07Z" duration="87.6929733">
+  <test-suite type="TestSuite" id="1130" name="MerchantKnightsReborn" fullname="MerchantKnightsReborn" runstate="Runnable" testcasecount="85" result="Passed" start-time="2026-12-07 23:06:39Z" end-time="2026-12-07 23:08:07Z" duration="87.692973" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1256" name="MerchantKnights.Core.Tests.dll" fullname="/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/UnityProject/Library/ScriptAssemblies/MerchantKnights.Core.Tests.dll" runstate="Runnable" testcasecount="85" result="Passed" start-time="2026-12-07 23:06:39Z" end-time="2026-12-07 23:08:07Z" duration="87.686360" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="67517" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1257" name="MerchantKnights" fullname="MerchantKnights" runstate="Runnable" testcasecount="85" result="Passed" start-time="2026-12-07 23:06:39Z" end-time="2026-12-07 23:08:07Z" duration="87.684675" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1258" name="Tests" fullname="MerchantKnights.Tests" runstate="Runnable" testcasecount="85" result="Passed" start-time="2026-12-07 23:06:39Z" end-time="2026-12-07 23:08:07Z" duration="87.680735" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1164" name="FrontendTests" fullname="MerchantKnights.Tests.FrontendTests" classname="MerchantKnights.Tests.FrontendTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-07 23:06:39Z" end-time="2026-12-07 23:06:41Z" duration="1.211247" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <output><![CDATA[ORIGINAL_UI_PREPARED assets=123
+]]></output>
+            <test-case id="1169" name="OriginalDprScalingAndSafeAreaKeepPhysicalInsets" fullname="MerchantKnights.Tests.FrontendTests.OriginalDprScalingAndSafeAreaKeepPhysicalInsets" methodname="OriginalDprScalingAndSafeAreaKeepPhysicalInsets" classname="MerchantKnights.Tests.FrontendTests" runstate="Runnable" seed="1765154860" result="Passed" start-time="2026-12-07 23:06:40Z" end-time="2026-12-07 23:06:40Z" duration="0.285108" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1167" name="OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore" fullname="MerchantKnights.Tests.FrontendTests.OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore" classname="MerchantKnights.Tests.FrontendTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 23:06:40Z" end-time="2026-12-07 23:06:40Z" duration="0.298093" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1165" name="OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore(False)" fullname="MerchantKnights.Tests.FrontendTests.OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore(False)" methodname="OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore" classname="MerchantKnights.Tests.FrontendTests" runstate="Runnable" seed="877011266" result="Passed" start-time="2026-12-07 23:06:40Z" end-time="2026-12-07 23:06:40Z" duration="0.157256" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1166" name="OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore(True)" fullname="MerchantKnights.Tests.FrontendTests.OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore(True)" methodname="OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore" classname="MerchantKnights.Tests.FrontendTests" runstate="Runnable" seed="1461054968" result="Passed" start-time="2026-12-07 23:06:40Z" end-time="2026-12-07 23:06:40Z" duration="0.138739" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1168" name="WidgetRendererKeepsChineseFontOriginalSlicedImagesAndTextInputAcrossUpdates" fullname="MerchantKnights.Tests.FrontendTests.WidgetRendererKeepsChineseFontOriginalSlicedImagesAndTextInputAcrossUpdates" methodname="WidgetRendererKeepsChineseFontOriginalSlicedImagesAndTextInputAcrossUpdates" classname="MerchantKnights.Tests.FrontendTests" runstate="Runnable" seed="2044223171" result="Passed" start-time="2026-12-07 23:06:40Z" end-time="2026-12-07 23:06:41Z" duration="0.149577" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1179" name="InterfaceTests" fullname="MerchantKnights.Tests.InterfaceTests" classname="MerchantKnights.Tests.InterfaceTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-07 23:06:41Z" end-time="2026-12-07 23:08:07Z" duration="86.464912" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1185" name="FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex" fullname="MerchantKnights.Tests.InterfaceTests.FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex" classname="MerchantKnights.Tests.InterfaceTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 23:06:41Z" end-time="2026-12-07 23:07:24Z" duration="43.343327" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1183" name="FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex(False)" fullname="MerchantKnights.Tests.InterfaceTests.FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex(False)" methodname="FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex" classname="MerchantKnights.Tests.InterfaceTests" runstate="Runnable" seed="1984047047" result="Passed" start-time="2026-12-07 23:06:41Z" end-time="2026-12-07 23:07:02Z" duration="21.775066" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1184" name="FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex(True)" fullname="MerchantKnights.Tests.InterfaceTests.FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex(True)" methodname="FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex" classname="MerchantKnights.Tests.InterfaceTests" runstate="Runnable" seed="1682336256" result="Passed" start-time="2026-12-07 23:07:02Z" end-time="2026-12-07 23:07:24Z" duration="21.564073" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1182" name="OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo" fullname="MerchantKnights.Tests.InterfaceTests.OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo" classname="MerchantKnights.Tests.InterfaceTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 23:07:24Z" end-time="2026-12-07 23:08:07Z" duration="43.120591" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1180" name="OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo(False)" fullname="MerchantKnights.Tests.InterfaceTests.OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo(False)" methodname="OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo" classname="MerchantKnights.Tests.InterfaceTests" runstate="Runnable" seed="1698404829" result="Passed" start-time="2026-12-07 23:07:24Z" end-time="2026-12-07 23:07:45Z" duration="21.453562" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1181" name="OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo(True)" fullname="MerchantKnights.Tests.InterfaceTests.OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo(True)" methodname="OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo" classname="MerchantKnights.Tests.InterfaceTests" runstate="Runnable" seed="1320890108" result="Passed" start-time="2026-12-07 23:07:45Z" end-time="2026-12-07 23:08:07Z" duration="21.666001" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

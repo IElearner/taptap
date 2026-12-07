@@ -47,6 +47,7 @@ namespace MerchantKnights.Runtime
         private TownActorResources actorResources;
         private long? inspectedBuilding;
         public LuaAuthority Authority{get;private set;}
+        private readonly PresentationBinaryStringPool frameStrings=new PresentationBinaryStringPool();
         private TownAssetCatalog catalog;private readonly TownAssetStore store=new TownAssetStore();private readonly SimulationClock clock=new SimulationClock();
         private readonly Dictionary<long,GameObject> buildings=new Dictionary<long,GameObject>();
         private readonly Dictionary<long,TownRigView> actors=new Dictionary<long,TownRigView>();
@@ -72,13 +73,14 @@ namespace MerchantKnights.Runtime
         }
         private void CreateAuthority()
         {
+            frameStrings.Clear();
             GraphicsSettings.lightsUseLinearIntensity=true;
             if(CameraRig)CameraRig.Camera.allowHDR=true;
             originalEnvironmentCube=Resources.Load<Cubemap>("VisualEnvironment/DaySpecularHDR");if(!originalEnvironmentCube)throw new InvalidOperationException("Prepare the original environment cubemap.");
             catalog=Resources.Load<TownAssetCatalog>("Town/catalog");if(!catalog)throw new InvalidOperationException("Build the adopted town catalog first.");
             Authority=new LuaAuthority(Resources.Load<TextAsset>("LegacyAuthority.lua").text,true);
             if(EnableOriginalInterface)Widgets=Authority.CreateInterface(Resources.Load<TextAsset>("LegacyFrontend.lua").text,Resources.Load<TextAsset>("LegacyInterface.lua").text,Saves);
-            Authority.EnablePresentation(Resources.Load<TextAsset>("LegacyPresentation.lua").text);Authority.EnablePresentationBinary(Resources.Load<TextAsset>("LegacyPresentationBinary.lua").text);Authority.ConfigurePresentation(catalog.SkeletonMetadata);
+            Authority.EnablePresentation(Resources.Load<TextAsset>("LegacyPresentation.lua").text);Authority.EnablePresentationBinary(Resources.Load<TextAsset>("LegacyPresentationBinary.lua").text);Widgets?.EnablePresentationBinary();Authority.ConfigurePresentation(catalog.SkeletonMetadata);
             Authority.NewGame(Mode,Difficulty,Seed);
             if(BundledReview)Authority.OpenPeace300Review(Resources.Load<TextAsset>("Reviews/peace300").text);
             Authority.SetDisplaySpeed(1);Authority.EnableGeometryRecording(Resources.Load<TextAsset>("LegacyGraphics.lua").text);
@@ -202,7 +204,7 @@ namespace MerchantKnights.Runtime
             if(CameraRig){var camera=CameraRig.Snapshot();camera["cameraMoving"]=CameraRig.Moving;camera["displayWidth"]=(double)CameraRig.DisplayWidth;camera["displayHeight"]=(double)CameraRig.DisplayHeight;camera["pixelRatio"]=(double)TownDisplayMetrics.PixelRatio(InterfaceView?InterfaceView.PixelRatio:1);camera["viewClock"]=Time.realtimeSinceStartupAsDouble;Authority.PresentationCamera(camera);}
             double delta=presentationEngineDelta;presentationEngineDelta=0;long timer=TimerStart();
             byte[] payload=Authority.PresentationFrameBinary(clock.Accumulator/SimulationClock.WallStepSeconds,clock.Paused,delta,++presentationFrameToken);Timed(ref timer,"lua-frame-and-binary-encode");
-            var result=PresentationBinaryCodec.DecodeTable(payload);Timed(ref timer,"managed-frame-binary-decode");return result;
+            var result=PresentationBinaryCodec.DecodeTable(payload,stringPool:frameStrings);Timed(ref timer,"managed-frame-binary-decode");return result;
         }
         private IEnumerable<string> RequiredModels(LuaTable value)
         {
@@ -376,7 +378,7 @@ namespace MerchantKnights.Runtime
             var data=(LuaTable)ExactSaveCodec.Decode(payload).Data;
             if(!(data.Get("version")is long version)||version!=1)throw new FormatException("Incompatible save version.");
             // Original RestoreSnapshot validates the candidate before swapping the live authority.
-            Authority.RestoreSnapshot(payload);
+            Authority.RestoreSnapshot(payload);frameStrings.Clear();
             initialTerrainGeometry=Authority.TerrainGeometry();
             Ready=false;BundledReview=false;clock.SetPaused(false);clock.RestoreLegacySpeed(data.Table("world").Integer("speed"));Authority.SetDisplaySpeed(clock.DisplaySpeed);
             CreateObjectViews();

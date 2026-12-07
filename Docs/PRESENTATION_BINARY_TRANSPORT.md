@@ -6,7 +6,7 @@
 
 `Tools/delivery_presentation_binary.lua` 返回模块；`Encode(frame, limits?)` 返回 Lua binary string。模块名/安装 globals 由 root 的非冻结 glue 决定，不能通过 UTF8 string API 回传二进制。现 `NativeLuaState.ExecuteBytes` 已按原 ABI 的显式长度复制，NUL/非文本字节实际通过测试，无需修改 C plugin。
 
-C# 正稿 `Tools/delivery_presentation_binary.cs`，暂存 `.local-evidence/presentation-binary-staging/Core/PresentationBinaryCodec.cs`，放入原 Core assembly 后可直接调用：
+C# 当前正式实现为 `UnityProject/Assets/Game/Core/PresentationBinaryCodec.cs`、`LuaTable.cs` 和 `PresentationBinaryStringPool.cs`；对应可审查 Tool 稿为 `delivery_presentation_binary_fast.cs`、`delivery_presentation_binary_table.cs`、`delivery_presentation_binary_pool.cs`。`Tools/delivery_presentation_binary.cs` 与早期 staging 仅保留为原性能 baseline/oracle，不是恢复或覆盖正式 Core 的入口。优化、可选会话池与复跑说明见 `Docs/PRESENTATION_BINARY_DECODER.md`。正式 Core 可直接调用：
 
 ```csharp
 LuaTable frame = PresentationBinaryCodec.DecodeTable(vm.ExecuteBytes(luaCall));
@@ -14,7 +14,7 @@ LuaTable frame = PresentationBinaryCodec.DecodeTable(vm.ExecuteBytes(luaCall));
 
 `Decode(byte[], PresentationBinaryLimits?)` 支持标量；`DecodeTable` 要求根表。另有同格式 `Encode(object, limits?)`，用于差分/往返验证。实际 decoder 仅依赖 Core 的 `LuaTable` 和基础系统库，不使用 Newtonsoft/JToken，也不依赖 Unity。
 
-root 可在自己的 `P.Frame` 加可选 binary return：`binary and __mk_presentation_binary.Encode(frame) or Codec.Encode(frame,1)`，保持既有 JSON 调用不变；LuaAuthority 新 bytes 方法与 TownSession 使用 `DecodeTable`。此处不修改共享 P/Core/Runtime 文件、不写 Assets，后续其它 env/aux 仍独立讨论。
+当前 `P.Frame`、内部 environment/aux 与 UI 已由 root 接入可选 binary return，公开 JSON 调用与保存通路继续保留；env/aux 细节见 `Docs/PRESENTATION_PROJECTION_BINARY.md`。旧 baseline 检查脚本只在隔离目录编译自己的 oracle，不覆盖共享 Core/Runtime/Assets。
 
 ## 精确格式
 

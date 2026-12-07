@@ -19,19 +19,20 @@ namespace MerchantKnights.Core
  public static class PresentationBinaryCodec
  {
   private static readonly UTF8Encoding Utf8=new UTF8Encoding(false,true);
-  public static object Decode(byte[] bytes,PresentationBinaryLimits limits=null)
+  private static readonly object False=false,True=true;
+  public static object Decode(byte[] bytes,PresentationBinaryLimits limits=null,PresentationBinaryStringPool stringPool=null)
   {
-   var reader=new Reader(bytes,limits??PresentationBinaryLimits.Default);return reader.Decode();
+   var reader=new Reader(bytes,limits??PresentationBinaryLimits.Default,stringPool);return reader.Decode();
   }
-  public static LuaTable DecodeTable(byte[] bytes,PresentationBinaryLimits limits=null)=>Decode(bytes,limits)as LuaTable??throw new FormatException("Presentation root is not a table");
+  public static LuaTable DecodeTable(byte[] bytes,PresentationBinaryLimits limits=null,PresentationBinaryStringPool stringPool=null)=>Decode(bytes,limits,stringPool)as LuaTable??throw new FormatException("Presentation root is not a table");
   private sealed class Reader
   {
-   readonly byte[] data;readonly PresentationBinaryLimits limits;int at,nodes;
-   public Reader(byte[] bytes,PresentationBinaryLimits bounds){data=bytes;limits=bounds;}
+   readonly byte[] data;readonly PresentationBinaryLimits limits;readonly PresentationBinaryStringPool strings;int at,nodes,pending;
+   public Reader(byte[] bytes,PresentationBinaryLimits bounds,PresentationBinaryStringPool pool){data=bytes;limits=bounds;strings=pool;}
    void Need(int n){if(n<0||data==null||n>data.Length-at)throw new FormatException("Truncated presentation binary payload");}
    byte U8(){Need(1);return data[at++];}
    uint U32(){Need(4);uint n=(uint)data[at]|(uint)data[at+1]<<8|(uint)data[at+2]<<16|(uint)data[at+3]<<24;at+=4;return n;}
-   ulong U64(){Need(8);ulong n=0;for(int i=0;i<8;i++)n|=(ulong)data[at+i]<<(i*8);at+=8;return n;}
+   ulong U64(){Need(8);ulong n;if(BitConverter.IsLittleEndian)n=unchecked((ulong)BitConverter.ToInt64(data,at));else{n=0;for(int i=0;i<8;i++)n|=(ulong)data[at+i]<<(i*8);}at+=8;return n;}
    public object Decode()
    {
     if(data==null||data.Length<9||data.Length>limits.MaxBytes)throw new FormatException("Invalid presentation binary size");
@@ -44,21 +45,25 @@ namespace MerchantKnights.Core
     if(depth>=limits.MaxDepth||++nodes>limits.MaxNodes)throw new FormatException("Presentation binary complexity limit");
     byte tag=U8();switch(tag)
     {
-     case 0:return null;case 1:return false;case 2:return true;case 3:return unchecked((long)U64());
+     case 0:return null;case 1:return False;case 2:return True;case 3:return unchecked((long)U64());
      case 4:double value=BitConverter.Int64BitsToDouble(unchecked((long)U64()));if(double.IsNaN(value)||double.IsInfinity(value))throw new FormatException("Nonfinite presentation number");return value;
      case 5:
       uint size=U32();if(size>limits.MaxStringBytes||size>(uint)(data.Length-at))throw new FormatException("Invalid presentation string size");
-      try{string text=Utf8.GetString(data,at,(int)size);at+=(int)size;return text;}catch(DecoderFallbackException e){throw new FormatException("Invalid presentation UTF-8",e);}
+      try{string text=strings==null?Utf8.GetString(data,at,(int)size):strings.Read(data,at,(int)size,Utf8);at+=(int)size;return text;}catch(DecoderFallbackException e){throw new FormatException("Invalid presentation UTF-8",e);}
      case 6:
-      uint count=U32();if(count>limits.MaxPairs||count>(uint)((data.Length-at)/2)||count>(uint)((limits.MaxNodes-nodes)/2))throw new FormatException("Invalid presentation table size");
-      var table=new LuaTable();HashSet<object> nilKeys=null;
+      uint count=U32();if(count>limits.MaxPairs||count>(uint)((data.Length-at)/6)||count>(uint)((limits.MaxNodes-nodes-pending)/2))throw new FormatException("Invalid presentation table size");
+      // Reserve the pending key/value nodes of all ancestors before capacity
+      // allocation, so nested malformed count headers cannot multiply memory.
+      pending+=checked((int)count*2);var table=new LuaTable((int)count);HashSet<object> nilKeys=null;
       for(uint i=0;i<count;i++)
       {
        // Encoder emits only canonical Int64/string keys; integral double keys
        // are valid Lua inputs but are normalized by Lua before serialization.
        Need(1);if(data[at]!=3&&data[at]!=5)throw new FormatException("Invalid presentation table key tag");
-       object key=Read(depth+1);if(table.ContainsKey(key)||(nilKeys!=null&&nilKeys.Contains(key)))throw new FormatException("Duplicate presentation table key");
-       object item=Read(depth+1);if(item!=null)table.Add(key,item);else{if(nilKeys==null)nilKeys=new HashSet<object>();nilKeys.Add(key);}
+       pending--;object key=Read(depth+1);if(nilKeys!=null&&nilKeys.Contains(key))throw new FormatException("Duplicate presentation table key");
+       pending--;object item=Read(depth+1);
+       if(item!=null){try{table.Add(key,item);}catch(ArgumentException e){throw new FormatException("Duplicate presentation table key",e);}}
+       else{if(table.ContainsKey(key))throw new FormatException("Duplicate presentation table key");if(nilKeys==null)nilKeys=new HashSet<object>();if(!nilKeys.Add(key))throw new FormatException("Duplicate presentation table key");}
       }
       return table;
      default:throw new FormatException("Unknown presentation binary tag");

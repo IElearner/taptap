@@ -28,6 +28,8 @@ namespace MerchantKnights.Runtime
             Interaction=GetComponent<TownInteraction>()??gameObject.AddComponent<TownInteraction>();Interaction.Session=Session;Interaction.Interface=this;Interaction.Initialize();
             Apply(Session.Widgets.StartTown(width,height,PixelRatio));Refresh();lastTick=Session.Tick;
         }
+        private long TimerStart()=>Session.PerformanceSample==null?0:System.Diagnostics.Stopwatch.GetTimestamp();
+        private void Timed(ref long start,string name){if(Session.PerformanceSample==null)return;long now=System.Diagnostics.Stopwatch.GetTimestamp();Session.PerformanceSample(name,(now-start)*1000d/System.Diagnostics.Stopwatch.Frequency);start=now;}
         private void Dispatch(long uid,string kind,object value){try{Apply(Session.Widgets.Event(uid,kind,value));Refresh();}catch(Exception error){Fail(error);}}
         private void Apply(LuaTable value)
         {
@@ -60,19 +62,19 @@ namespace MerchantKnights.Runtime
         {
             var values=Session.CameraRig?Session.CameraRig.Snapshot():new LuaTable();values["inputClock"]=Time.realtimeSinceStartupAsDouble;return values;
         }
-        public void Refresh()=>Apply(Session.Widgets.RefreshTown(CameraState()));
+        public void Refresh(){long timer=TimerStart();var value=Session.Widgets.RefreshTown(CameraState());Timed(ref timer,"ui-refresh-bridge");Apply(value);Timed(ref timer,"ui-refresh-apply");}
         public bool Blocks(Vector2 physical)=>tree.TextInputFocused||Session.Widgets.TownBlocks(physical.x,Screen.height-physical.y);
         public void UpdateThoughts()
         {
             if(!Session.Ready||!Session.CameraRig||Failure!=null)return;
-            var poses=new LuaTable();var points=new LuaTable();var camera=Session.CameraRig.Camera;
+            long timer=TimerStart();var poses=new LuaTable();var points=new LuaTable();var camera=Session.CameraRig.Camera;
             foreach(var entry in Session.PoseFrame.Table("units"))
             {
                 var row=(LuaTable)entry.Value;var at=row.Table("position");var head=new Vector3(TownValues.Number(at[1L]),TownValues.Number(Convert.ToDouble(at[2L],System.Globalization.CultureInfo.InvariantCulture)+1.85),TownValues.Number(at[3L]));var screen=camera.WorldToViewportPoint(head);
                 poses[entry.Key]=new LuaTable{{"position",row.Table("position")},{"mode",row.Get("mode")},{"visible",row.Get("visible")??true}};
                 points[entry.Key]=new LuaTable{{"x",(double)screen.x},{"y",(double)(1-screen.y)}};
             }
-            Apply(Session.Widgets.TownThoughts(poses,points,CameraState()));
+            Timed(ref timer,"ui-thoughts-input");var value=Session.Widgets.TownThoughts(poses,points,CameraState());Timed(ref timer,"ui-thoughts-bridge");Apply(value);Timed(ref timer,"ui-thoughts-apply");
         }
         public void LoadedCamera(LuaTable saved=null){Refresh();Apply(Session.Widgets.TownLoadedCamera(saved));}
         public void LoadFailure(string message,bool initial=false)=>Apply(Session.Widgets.TownLoadFailure(message,initial));

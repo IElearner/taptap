@@ -100,9 +100,15 @@ local function describe(node)
  local children={};for i,child in ipairs(node.children)do children[i]=describe(child)end
  return{uid=node.uid,kind=node.kind,props=clean(node.props),children=children,events={onClick=type(node.props.onClick)=='function',onChange=type(node.props.onChange)=='function'},scrollRevision=node.scrollRevision or 0}
 end
-function A.Snapshot()
+local binaryEncoder
+function A.Binary(encoder)assert(type(encoder)=='function');binaryEncoder=encoder end
+function A.Snapshot(binary)
  local result={writeRequest=writeRequest,root=root and describe(root),actions=actions,writes=writes,scale=A.scale and A.scale()or 1,measurements=requests,extra=A.Extra and A.Extra()or{}}
- if not writeRequest then actions={};writes={}end;return require('platform.Codec').Encode(result,1)
+ if not writeRequest then actions={};writes={}end
+ -- Native storage requests may legitimately exceed presentation wire limits.
+ -- Keep their original Codec transport and generation/resume behavior intact.
+ if binary and not writeRequest then assert(binaryEncoder,'UI binary encoder not configured');return binaryEncoder(result)end
+ return require('platform.Codec').Encode(result,1)
 end
 function A.Size(w,h,pixelRatio)width,height,dpr=w,h,pixelRatio;graphics.width=w;graphics.height=h end
 function A.Start(w,h,pixelRatio)

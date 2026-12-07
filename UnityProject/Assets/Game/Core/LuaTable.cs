@@ -8,6 +8,8 @@ namespace MerchantKnights.Core
     // Lua tables have stable numeric/string keys; an empty table is not a JSON object or array.
     public sealed class LuaTable : Dictionary<object, object>
     {
+        public LuaTable() { }
+        public LuaTable(int capacity) : base(capacity) { }
         public object Get(string key) => TryGetValue(key, out var value) ? value : null;
         public LuaTable Table(string key) => Get(key) as LuaTable
             ?? throw new FormatException("Missing table: " + key);

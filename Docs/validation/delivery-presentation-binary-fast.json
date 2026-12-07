@@ -1,0 +1,175 @@
+{
+  "schema": "presentation-binary-fast-cpu-proof-1",
+  "passed": true,
+  "allCorpusCases": 19,
+  "boundsTests": 6,
+  "baselineSHA256": "eba6cc496ddd4364704cf3539563bcf1ba7fd7af08c73fe7b54c4a9cf4eded66",
+  "sourceSHA256": {
+    "delivery_presentation_binary_fast.cs": "34f08c253e0f0bfa392e6c4969c67e7e1a485f8d59b54232baa9e02989946638",
+    "delivery_presentation_binary_table.cs": "396a5ce1784c6beec8fb1e3c97c0363a09e1896c9c6843622cca8fee99160350",
+    "delivery_presentation_binary_pool.cs": "b06715c1e61b437765803e32393bd55b4352da40c1b06402ea5d9c6c0594ac67",
+    "delivery_presentation_binary_fast_tests.cs": "31033e901bc80d7af0b2893ece55e04882fe88a4d15e1ef150cdd2078f095457"
+  },
+  "measurements": [
+    {
+      "name": "environment-review300-false",
+      "bytes": 129730,
+      "allFieldsAndBitsIdentical": true,
+      "baseline": {
+        "mean": 0.9547699999999999,
+        "median": 0.7214,
+        "p95": 1.8548,
+        "allocatedBytesPerDecode": 932688.0,
+        "gen0": 17,
+        "gen1": 3
+      },
+      "capacityDecoder": {
+        "mean": 0.7410325,
+        "median": 0.5269,
+        "p95": 1.8175,
+        "allocatedBytesPerDecode": 795232.0,
+        "gen0": 14,
+        "gen1": 3,
+        "poolEntries": 0,
+        "poolUtf8Bytes": 0,
+        "poolHits": 0,
+        "poolMisses": 0
+      },
+      "sessionPool": {
+        "mean": 0.7611874999999999,
+        "median": 0.5645,
+        "p95": 1.872,
+        "allocatedBytesPerDecode": 655064.0,
+        "gen0": 12,
+        "gen1": 3,
+        "poolEntries": 29,
+        "poolUtf8Bytes": 532,
+        "poolHits": 273211,
+        "poolMisses": 29
+      },
+      "medianSpeedup": 1.2779450841452613,
+      "allocationReduction": 0.2976600964095174
+    },
+    {
+      "name": "environment-review300-true",
+      "bytes": 132278,
+      "allFieldsAndBitsIdentical": true,
+      "baseline": {
+        "mean": 0.9142187500000004,
+        "median": 0.7196,
+        "p95": 1.8545,
+        "allocatedBytesPerDecode": 937952.0,
+        "gen0": 17,
+        "gen1": 3
+      },
+      "capacityDecoder": {
+        "mean": 0.7823575,
+        "median": 0.5355,
+        "p95": 1.837,
+        "allocatedBytesPerDecode": 800496.0,
+        "gen0": 14,
+        "gen1": 3,
+        "poolEntries": 0,
+        "poolUtf8Bytes": 0,
+        "poolHits": 0,
+        "poolMisses": 0
+      },
+      "sessionPool": {
+        "mean": 0.7332962500000002,
+        "median": 0.5777,
+        "p95": 1.8323,
+        "allocatedBytesPerDecode": 655064.0,
+        "gen0": 12,
+        "gen1": 3,
+        "poolEntries": 29,
+        "poolUtf8Bytes": 598,
+        "poolHits": 273211,
+        "poolMisses": 29
+      },
+      "medianSpeedup": 1.2456292193179852,
+      "allocationReduction": 0.301601787724745
+    },
+    {
+      "name": "finalized-aux",
+      "bytes": 107208,
+      "allFieldsAndBitsIdentical": true,
+      "baseline": {
+        "mean": 0.7052424999999998,
+        "median": 0.6477,
+        "p95": 1.2208,
+        "allocatedBytesPerDecode": 907888.0,
+        "gen0": 16,
+        "gen1": 1
+      },
+      "capacityDecoder": {
+        "mean": 0.557915,
+        "median": 0.5025,
+        "p95": 1.0499,
+        "allocatedBytesPerDecode": 749768.0,
+        "gen0": 13,
+        "gen1": 1,
+        "poolEntries": 0,
+        "poolUtf8Bytes": 0,
+        "poolHits": 0,
+        "poolMisses": 0
+      },
+      "sessionPool": {
+        "mean": 0.5612037499999999,
+        "median": 0.5523,
+        "p95": 0.9453,
+        "allocatedBytesPerDecode": 573640.0,
+        "gen0": 11,
+        "gen1": 0,
+        "poolEntries": 465,
+        "poolUtf8Bytes": 5079,
+        "poolHits": 354351,
+        "poolMisses": 465
+      },
+      "medianSpeedup": 1.1727322107550244,
+      "allocationReduction": 0.36815994924484075
+    },
+    {
+      "name": "frame-1",
+      "bytes": 689022,
+      "allFieldsAndBitsIdentical": true,
+      "baseline": {
+        "mean": 5.31640875,
+        "median": 5.2398,
+        "p95": 6.6879,
+        "allocatedBytesPerDecode": 5052648.0,
+        "gen0": 89,
+        "gen1": 17
+      },
+      "capacityDecoder": {
+        "mean": 3.9593350000000007,
+        "median": 4.0544,
+        "p95": 5.8081,
+        "allocatedBytesPerDecode": 3511672.0,
+        "gen0": 66,
+        "gen1": 13,
+        "poolEntries": 0,
+        "poolUtf8Bytes": 0,
+        "poolHits": 0,
+        "poolMisses": 0
+      },
+      "sessionPool": {
+        "mean": 3.8607512500000007,
+        "median": 3.6857,
+        "p95": 5.8567,
+        "allocatedBytesPerDecode": 2136080.0,
+        "gen0": 39,
+        "gen1": 7,
+        "poolEntries": 529,
+        "poolUtf8Bytes": 11389,
+        "poolHits": 2328567,
+        "poolMisses": 529
+      },
+      "medianSpeedup": 1.4216566730878801,
+      "allocationReduction": 0.5772355406511596
+    }
+  ],
+  "UnityLaunched": false,
+  "GPU": false,
+  "PlayerFPSMeasured": false,
+  "scope": "Pinned standalone Mono; original ExactCodec data + original wire bytes; no fields or update-frequency changes"
+}

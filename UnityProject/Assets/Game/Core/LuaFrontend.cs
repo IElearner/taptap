@@ -10,6 +10,7 @@ namespace MerchantKnights.Core
         private readonly NativeLuaState vm;
         private readonly GenerationSaveStore storage;
         private readonly bool ownsVm;
+        private bool presentationBinary;
         private static string Quote(string value)
         {
             string separator="=";while(value.Contains("]"+separator+"]"))separator+="=";
@@ -34,13 +35,26 @@ namespace MerchantKnights.Core
                 if(value.Envelope!=null)vm.Execute("__mk_frontend.SeedStorage("+Quote(name)+",require('platform.Codec').Decode("+Quote(ExactSaveCodec.Encode(value.Envelope.Data))+"));return ''");
             }
         }
+        public void EnablePresentationBinary(string verifiedAdapter=null)
+        {
+            if(verifiedAdapter!=null)vm.Execute("__mk_ui_binary=(function()\n"+verifiedAdapter+"\nend)();__mk_frontend.Binary(__mk_ui_binary.Encode);return ''");
+            else vm.Execute("__mk_frontend.Binary(assert(__mk_presentation_binary,'Configure presentation transport first').Encode);return ''");
+            presentationBinary=true;
+        }
         private LuaTable Execute(string command)
         {
             string pending="__mk_frontend.Run(function() "+command+" end)";
             LuaTable result;
             while(true)
             {
-                result=(LuaTable)ExactSaveCodec.Decode(vm.Execute(pending+";return __mk_frontend.Snapshot()")).Data;
+                if(presentationBinary)
+                {
+                    byte[] payload=vm.ExecuteBytes(pending+";return __mk_frontend.Snapshot(true)");
+                    result=payload.Length>=4&&payload[0]==77&&payload[1]==75&&payload[2]==80&&payload[3]==49
+                        ?PresentationBinaryCodec.DecodeTable(payload)
+                        :(LuaTable)ExactSaveCodec.Decode(System.Text.Encoding.UTF8.GetString(payload)).Data;
+                }
+                else result=(LuaTable)ExactSaveCodec.Decode(vm.Execute(pending+";return __mk_frontend.Snapshot()")).Data;
                 if(!(result.Get("writeRequest")is LuaTable request))break;
                 string failure=null;
                 try{storage.Write((string)request.Get("name"),request.Get("value"));}

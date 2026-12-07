@@ -1,0 +1,23 @@
+{
+  "schema": "ui-binary-transport-integration-1",
+  "originalFrontendModulesChanged": false,
+  "transport": "Optional native MKP1 for the identical complete UI Snapshot table; default JSON API preserved.",
+  "storageBoundary": "Snapshot with writeRequest keeps original Codec JSON to preserve the original large generation-save capacity and original resume/failure sequence.",
+  "actualEditor": {
+    "menuTownUiAndStorageBothTransports": {
+      "passed": 8,
+      "failed": 0,
+      "xml": "editor-evidence/ui-binary-generation-regression.xml"
+    },
+    "sameTableUiAndFastDecoderNative300Aux": {
+      "passed": 10,
+      "failed": 0,
+      "xml": "editor-evidence/ui-fast-decoder-native-regression.xml"
+    }
+  },
+  "sameTableWire": "Actual source widget tree, ids, text, actions, measurements, settings callbacks and storage yields compare all fields/Int64/double bits, canonical wire exactly.",
+  "runtimeIntegration": "TownSession shared VM enables binary after original widgets are installed. Standalone menu keeps its original JSON path unless explicitly enabled.",
+  "frameStringPool": "Per TownSession only for the main presentation frame; cleared at authority creation and successful snapshot load. Small env/aux/UI frames use uncached fast decoder.",
+  "performanceAccepted": false,
+  "actualPlayerRetest": "Full proper Mac package with fixed native importer and SHA gate is building; earlier10.3fps diagnostic remains failed performance evidence."
+}

@@ -20,10 +20,11 @@ namespace MerchantKnights.Tests
             foreach(LuaTable child in node.Table("children").Values){var found=Find(child,id);if(found!=null)return found;}return null;
         }
         private static LuaTable Click(LuaFrontend host,LuaTable state,string id)=>host.Event(Find(state.Table("root"),id).Integer("uid"),"onClick");
-        [Test]public void OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo()
+        [TestCase(false)][TestCase(true)]public void OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo(bool binary)
         {
             using var authority=new LuaAuthority(Resources.Load<TextAsset>("LegacyAuthority.lua").text,true);var storage=new GenerationSaveStore(new Files());
             using var widgets=authority.CreateInterface(Resources.Load<TextAsset>("LegacyFrontend.lua").text,Resources.Load<TextAsset>("LegacyInterface.lua").text,storage);
+            if(binary)widgets.EnablePresentationBinary(Resources.Load<TextAsset>("LegacyPresentationBinary.lua").text);
             authority.EnablePresentation(Resources.Load<TextAsset>("LegacyPresentation.lua").text);authority.NewGame("peace","normal",17);authority.SetDisplaySpeed(1);authority.PresentationFrame(0);authority.EnableGeometryRecording(Resources.Load<TextAsset>("LegacyGraphics.lua").text);
             string before=authority.Snapshot();var state=widgets.StartTown(1280,960);Assert.That(Find(state.Table("root"),"resource-bar"),Is.Not.Null);Assert.That(authority.Snapshot(),Is.EqualTo(before));
             state=Click(widgets,state,"game-pause");Assert.That(state.Table("extra").Get("paused"),Is.True);
@@ -36,11 +37,12 @@ namespace MerchantKnights.Tests
             foreach(string key in new[]{"world","actors","cargo"})Assert.That(ExactSaveCodec.Exact(saved[key],source[key]),Is.True,key);
             Assert.That(((LuaTable)storage.Read("slots").Envelope.Data).Table("slots").Get("latest"),Is.EqualTo("quick"));authority.Check();
         }
-        [Test]public void FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex()
+        [TestCase(false)][TestCase(true)]public void FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex(bool binary)
         {
             var files=new Files();var store=new GenerationSaveStore(files);
             using var authority=new LuaAuthority(Resources.Load<TextAsset>("LegacyAuthority.lua").text,true);
             using var widgets=authority.CreateInterface(Resources.Load<TextAsset>("LegacyFrontend.lua").text,Resources.Load<TextAsset>("LegacyInterface.lua").text,store);
+            if(binary)widgets.EnablePresentationBinary(Resources.Load<TextAsset>("LegacyPresentationBinary.lua").text);
             authority.EnablePresentation(Resources.Load<TextAsset>("LegacyPresentation.lua").text);authority.NewGame("peace","normal",17);
             authority.EnableGeometryRecording(Resources.Load<TextAsset>("LegacyGraphics.lua").text);authority.PresentationFrame(0);widgets.StartTown(1280,960);
             string before=authority.Snapshot();files.DenyWrites=true;
