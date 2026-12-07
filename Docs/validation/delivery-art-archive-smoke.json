@@ -1,0 +1,9 @@
+{
+  "schema": "merchant-knights-delivery-art-archive-smoke-1",
+  "case": "existing different original target in temporary destination",
+  "passed": true,
+  "returncode": 1,
+  "targetUnchanged": true,
+  "originalArtSourceModified": false,
+  "blenderLaunched": false
+}

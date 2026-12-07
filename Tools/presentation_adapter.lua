@@ -29,12 +29,16 @@ end
 local pose=upvalue(Scene.Update,'pose')
 local snapshot=upvalue(Scene.Update,'snapshotPositions')
 local state
-local skeletons,animationActors
+local skeletons,animationActors,recordAttachments
+local production,catalogData
 local fields={'position','mode','direction','nativeYaw','visible','time','distance','walkPhase','stairDirection',
  'carry','military','buildingKind','cargoSourceKind','cargoSourceRecipe','dineProgress','workElapsed',
  'workProgress','workCount','workTotal','timer','fieldAction','nativeMode'}
 local api={}
+function api.Production(recorder)production=recorder;if catalogData then production.Configure(catalogData)end end
+function api.Attachments(recorder)recordAttachments=recorder end
 function api.Configure(data)
+ catalogData=data;if production then production.Configure(data)end
  skeletons={};for _,entry in ipairs(data.skeletons)do skeletons[entry.model]=entry.bones end
  animationActors={}
 end
@@ -80,7 +84,8 @@ local function animate(id,role,p)
  local groom=groomWindow(a,p)
  local name=segment and'rack_transfer'or carry and'rack_carry'or groom and'groom_horse_bank'or choose(a,p)
  local workName,workTime=Production.FieldPlayback(d,p)
- if not workName then workName,workTime=Production.WorkPlayback(d,p,name)end
+ a.workCompletedLoops=nil;a.workTotalLoops=nil
+ if not workName then workName,workTime,a.workCompletedLoops,a.workTotalLoops=Production.WorkPlayback(d,p,name)end
  name=workName or name
  local clip=segment and{duration=a.rackLibrary.duration}or carry and{duration=a.rackCarryDuration}or groom and{duration=a.groomLibrary.duration}or assert(d.clips[name],name)
  if name~=a.clip or p.mode~=a.mode then
@@ -119,13 +124,15 @@ local function animate(id,role,p)
   end
   supportOffset=(rest.seatHeightAboveFloor-clip.supportHeight)*supported
  end
- return {supportOffset=supportOffset,model=inn and d.seatedModel and d.seatedModel.model or d.model,clip=a.clip,layers=layers,stopped=a.stopped,stance=clip.stanceAdjustmentLocalNative}
+ if production then production.Actor(a,p)end
+ return {attachments=recordAttachments and recordAttachments(a,p,d,clip,d.sockets),supportOffset=supportOffset,model=inn and d.seatedModel and d.seatedModel.model or d.model,clip=a.clip,layers=layers,stopped=a.stopped,stance=clip.stanceAdjustmentLocalNative}
 end
 function api.Attach(session)
  state={native=session,world=session.view,accumulator=0,time=0,buildings={},options={releaseGame=true},appearances={}}
  snapshot(state)
  if skeletons then animationActors={}end
 end
+function api.State()return assert(state)end
 function api.BeforeStep()snapshot(assert(state,'Presentation is not attached'))end
 function api.Frame(alpha,paused)
  local s=assert(state,'Presentation is not attached')
@@ -138,18 +145,27 @@ function api.Frame(alpha,paused)
   s.buildings[id]=s.buildings[id]or{building=b,definition=definition};seen[id]=true
   local x,z=World.Center(b)
   frame.buildings[id]={id=id,kind=b.type,state=b.state,position={x,World.BaseY(s.world,b),z},
-   prefab=definition.prefab,progress=b.progress,team=b.team}
+   prefab=definition.prefab,recipeIndex=b.recipeIndex or 1,progress=b.progress,team=b.team}
   frame.buildings[id].bounds=definition.bounds
  end
  for id in pairs(s.buildings)do if not seen[id]then s.buildings[id]=nil end end
+ if production then production.Prepare(s)end
  for id,u in pairs(s.world.units)do
   if u.alive then
    local p=pose(s,u)
+   -- Preserve the upstream phase accumulator shared by near and distant actors.
+   local definition=Skinned.Definition(u.type,p.buildingKind)
+   local stride=p.mode=='walk'and Skinned.WalkStride(definition,p)or nil
+   require('scheme1.DistantActors').Distance(s,id,p,stride)
    local row={id=id,role=u.type,team=u.team}
    for _,key in ipairs(fields)do row[key]=p[key]end
    if skeletons then row.animation=animate(id,u.type,p)end
    frame.units[id]=row
   end
+ end
+ if production then
+  frame.workpieces=production.Frame(s)
+  for id,b in pairs(s.world.buildings)do frame.buildings[id].roofVisibility=production.Roofs(s,b);frame.buildings[id].nodes=production.Nodes(s.buildings[id])end
  end
  return Codec.Encode(frame,1)
 end

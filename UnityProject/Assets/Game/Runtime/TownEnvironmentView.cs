@@ -13,7 +13,7 @@ namespace MerchantKnights.Runtime
         public int InstanceCount=>instances.Count;
         public IEnumerable<string> RequiredModels(LuaTable frame,TownAssetCatalog catalog)
         {
-            foreach(LuaTable row in frame.Table("instances").Values)yield return catalog.Prop((string)row.Get("kind"));
+            foreach(LuaTable row in frame.Table("instances").Values)yield return catalog.EnvironmentProp((string)row.Get("kind"));
         }
         public void Apply(LuaTable frame,TownAssetCatalog catalog,TownAssetStore store)
         {
@@ -23,7 +23,7 @@ namespace MerchantKnights.Runtime
                 long id=(long)entry.Key;live.Add(id);var row=(LuaTable)entry.Value;
                 if(!instances.TryGetValue(id,out var instance))
                 {
-                    var prefab=store.Get<GameObject>(catalog.Prop((string)row.Get("kind")));if(!prefab)continue;
+                    var prefab=store.Get<GameObject>(catalog.EnvironmentProp((string)row.Get("kind")));if(!prefab)continue;
                     instance=Instantiate(prefab,transform);instance.name="OriginalEnvironment-"+row.Get("kind")+"-"+id;instances.Add(id,instance);
                     bool shadow=row.Get("castShadows")is bool cast&&cast;
                     foreach(var renderer in instance.GetComponentsInChildren<Renderer>())renderer.shadowCastingMode=shadow?ShadowCastingMode.On:ShadowCastingMode.Off;

@@ -14,7 +14,7 @@ local roles=cjson.decode(assert(io.open(root..'/assets/tripo-cast-v1/actors.json
 local catalog={version=library.version,cellSize=library.cellSize,
  buildings=library.buildings,navigation=library.navigation,props=library.props,equipment=library.equipment,
  stations=stations,actors={mobile={},byBuilding={}},production={},roofs=require('data.BuildingRoofsV1'),
- exteriors=require('data.BuildingExteriorsV3'),deposits=require('data.DepositsV1')}
+ exteriors=require('data.BuildingExteriorsV3'),deposits=require('data.DepositsV1'),construction=require('data.ConstructionV2')}
 for role in pairs(roles)do catalog.actors.mobile[role]=assert(actors.Definition(role))end
 for kind,profile in pairs(stations.buildings)do
  if profile.role then catalog.actors.byBuilding[kind]=assert(actors.Definition(profile.role,kind),kind)end
@@ -29,6 +29,17 @@ local function check(value,path)
   for key,child in pairs(value)do check(child,path..'/'..tostring(key))end
   visiting[value]=nil
  else assert(type(value)=='string'or type(value)=='number'or type(value)=='boolean'or value==nil,'non-data catalog at '..path)end
+end
+-- Resolve the same facade→interior→production selection used by live buildings.
+local World=require('scheme1.World');local Catalog=require('reborn.Catalog')
+catalog.resolvedBuildings={}
+for kind in pairs(library.buildings)do
+ local variants={};catalog.resolvedBuildings[kind]=variants
+ local recipes=(Catalog.definitions.houses[kind]or{}).recipes or{}
+ for index=1,math.max(1,#recipes)do
+  local definition=Catalog.buildings[kind]and World.Definition{type=kind,recipeIndex=index}or library.buildings[kind]
+  variants[#variants+1]={recipeIndex=index,prefab=definition.prefab,roofNodes=definition.roofNodes,bounds=definition.bounds}
+ end
 end
 check(catalog,'catalog')
 local f=assert(io.open(output,'wb'));f:write(cjson.encode(catalog));f:close()

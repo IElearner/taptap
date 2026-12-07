@@ -1,0 +1,103 @@
+{
+  "schema": "gameplay-command-audit-1",
+  "kind": "static inventory, not runtime/UI acceptance",
+  "frozenFiles": {
+    "sim/Game.lua": "617b137653dd18d5a114ec97c7803cb85ed2fb5a532e3121f6d1e78735343155",
+    "sim/Commands.lua": "33b50530e078892f58f940a429fba0d401943a8aa3c401cd5b25f05801c3ee5f",
+    "sim/Combat.lua": "65763ff5d97c60b46d875d8d9a57f8a07ac81e703068e443dbc4fb1af50ee8be",
+    "scheme1/NativeSession.lua": "ebd1b3ac93229ab7908c194df81cb55f0d67d24cfd86db9e45267e21ddc062a0",
+    "scheme1/NormalPlay.lua": "acbddcaaa2c04de14ca324d81186f1f5417944e6c872395eb43239ebe985458d",
+    "game/Frontend.lua": "0c865307d8587e15a8c8a1f88c7189e81c00b80c00602653ca25ebd3c9edeb65",
+    "game/Interface.lua": "4a4f1dab16a423dbd387554a70d371cd0b19ac8dd04c83126ef1e69c8e444a8a",
+    "game/Persistence.lua": "55cafe46da2497ecf196c26a4a92a25360ea35b94ab2e99ac7c0f0e2d3fe25ba",
+    "scheme1/NativeSave.lua": "73448beebc83c567eaa56e203577021cdb42ef5360db88858cac65fb56e9210d"
+  },
+  "entryChain": {
+    "CSharp": "LuaAuthority.Command -> NativeSession.SourceCommand -> sim.Game.Command",
+    "originalHUD": "NormalPlay.Action/Command -> NativeSession.Command aliases -> SourceCommand -> sim.Game.Command",
+    "sourceHUD": "game.Interface sourceCommand -> NormalPlay.SourceCommand -> NativeSession.SourceCommand"
+  },
+  "sourceCommands": [
+    "attack",
+    "attackBuilding",
+    "attackMove",
+    "buyResource",
+    "cancelBuildingUpgrade",
+    "cancelQueuedUnit",
+    "cancelRetraining",
+    "cancelTrade",
+    "demolish",
+    "demolishField",
+    "demolishRoad",
+    "formation",
+    "hold",
+    "mergeSquads",
+    "moveTroops",
+    "planBuilding",
+    "planField",
+    "planRoad",
+    "queueUnit",
+    "readyForWave",
+    "researchTechnology",
+    "retrainUnit",
+    "sellResource",
+    "setEnabled",
+    "setOrder",
+    "setStockTarget",
+    "splitSquad",
+    "stop",
+    "upgradeBuilding",
+    "upgradeRoad"
+  ],
+  "nativeCommandAliases": {
+    "build": "planBuilding",
+    "road": "planRoad or demolishRoad when erase",
+    "field": "planField",
+    "recruit": "queueUnit in htSchool",
+    "train": "queueUnit in htTownHall for mercenaries, otherwise htBarracks",
+    "moveTroops": "moveTroops after ArmyOrders selection/destination validation",
+    "stopTroops": "stop after ArmyOrders selection validation",
+    "stockTarget": "setStockTarget after StockTargets.Accepts",
+    "cancelRecruit": "cancelQueuedUnit (index or ticketId)",
+    "toggleBuilding": "setEnabled (toggle)",
+    "recipe": "setOrder (first output, increment by one)",
+    "buy": "buyResource",
+    "sell": "sellResource",
+    "exchange": "sellResource (original fallback ware wtGoldOre, count 1)"
+  },
+  "sourceRestrictions": [
+    "non-table input rejected",
+    "htMarket rejected (original excluded building)",
+    "planBuilding checked by NativeFlow.CanPlanVisual",
+    "planRoad/planField checked by NativeFlow.CanPlanTileSpace",
+    "sim.Game enforces enemy ownership/settlement/combat/command rules"
+  ],
+  "actualMenu": {
+    "newGameTabs": [
+      "peace",
+      "conquest"
+    ],
+    "difficultyButtons": [
+      "novice",
+      "normal",
+      "master"
+    ],
+    "peaceResolvedDifficulty": "normal",
+    "tutorialResolvedDifficulty": "novice",
+    "compatibilityOnly": [
+      "elite difficulty",
+      "invasion mode (no new-game tab)"
+    ]
+  },
+  "remainingRequiredEvidence": [
+    "Full tutorial goals and full peaceful chains in migrated backend",
+    "Legal conquest victories at visible novice/normal/master difficulties",
+    "Long-running 300 demonstration and formal opening to 300 zero-death challenge",
+    "Every player command reachable via real migrated input and UI, with matching messages/results",
+    "C# alternating generation continuation and actual UI continue/build mill regression"
+  ],
+  "originalBehaviorNotes": [
+    "SourceCommand and NativeSession.Command are distinct original APIs; broad source commands are intentionally supported through SourceCommand.",
+    "No new rules, supplies, units, victories, difficulty adjustments or rendering changes were made by these probes."
+  ]
+}

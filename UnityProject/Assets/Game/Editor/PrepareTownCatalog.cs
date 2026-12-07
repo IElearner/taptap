@@ -14,12 +14,16 @@ namespace MerchantKnights.Editor
     public static class PrepareTownCatalog
     {
         public const string ResourcesRoot="Assets/Game/Imported/Resources/Town";
+        private static string preparedManifest;
         private static string ResourcePath(string path)=>Path.ChangeExtension(path.Substring(path.IndexOf("/Resources/",StringComparison.Ordinal)+11),null).Replace('\\','/');
         private static string Digest(string value)=>AssetDigest.Sha(Encoding.UTF8.GetBytes(value)).Substring(0,24);
         public static void Run()
         {
             AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
             string file="Assets/Game/Imported/town-assets.json";
+            string manifest=AssetDigest.Sha(File.ReadAllBytes(file));
+            if(preparedManifest==manifest&&AssetDatabase.LoadAssetAtPath<TownAssetCatalog>(ResourcesRoot+"/catalog.asset"))return;
+            PrepareDepositCatalog.Run();
             var data=JObject.Parse(File.ReadAllText(file));
             Directory.CreateDirectory(ResourcesRoot);
             var converter=new UrhoXmlAssets(UrhoXmlAssets.TownRoot,ResourcesRoot+"/Converted");
@@ -45,15 +49,21 @@ namespace MerchantKnights.Editor
             var buildings=new List<TownBuildingAsset>();
             foreach(var row in data["buildings"])
             {
-                string interior=AssetDatabase.GetAssetPath(converter.Prefab((string)row["prefab"]));
-                buildings.Add(new TownBuildingAsset{Kind=(string)row["key"],Exterior=Model(row),Interior=ResourcePath(interior),RoofNodes=row["roofNodes"].Values<string>().ToArray()});
+                converter.ModelOverrides=((JObject)row["interiorReplacements"]).Properties().ToDictionary(x=>x.Name,x=>(string)x.Value);
+                string interior=AssetDatabase.GetAssetPath(converter.Prefab((string)row["prefab"]));converter.ModelOverrides=null;
+                var variants=new List<TownBuildingInterior>();
+                converter.ModelOverrides=((JObject)row["interiorReplacements"]).Properties().ToDictionary(x=>x.Name,x=>(string)x.Value);
+                foreach(var variant in row["interiors"])
+                    variants.Add(new TownBuildingInterior{RecipeIndex=(int)variant["recipeIndex"],LegacyPath=(string)variant["prefab"],Resource=ResourcePath(AssetDatabase.GetAssetPath(converter.Prefab((string)variant["prefab"]))),RoofNodes=variant["roofNodes"].Values<string>().ToArray()});
+                converter.ModelOverrides=null;
+                buildings.Add(new TownBuildingAsset{Kind=(string)row["key"],Exterior=Model(row),Interior=ResourcePath(interior),RoofNodes=row["roofNodes"].Values<string>().ToArray(),Interiors=variants.ToArray()});
             }
             var actors=new List<TownActorAsset>();
             foreach(var row in data["actors"])actors.Add(new TownActorAsset{Key=(string)row["key"],Role=(string)row["role"],SimulationRole=(string)row["simulationRole"],Model=(string)row["model"],Resource=Model(row)});
             var alternates=new List<TownActorAsset>();
             foreach(var row in data["alternateActors"])alternates.Add(new TownActorAsset{Key=(string)row["key"],Model=(string)row["model"],Resource=Model(row)});
             var props=new List<TownResource>();
-            foreach(var row in data["props"])props.Add(new TownResource{LegacyPath=(string)row["key"],Resource=Model(row)});
+            foreach(var row in data["props"])props.Add(new TownResource{LegacyPath=(string)row["key"],ModelResource=Model(row),Resource=row["prefab"]!=null?ResourcePath(AssetDatabase.GetAssetPath(converter.Prefab((string)row["prefab"]))):Model(row)});
             var animations=new List<TownResource>();
             foreach(var row in data["files"].Where(x=>((string)x["legacyPath"]).EndsWith(".ani",StringComparison.Ordinal)))
             {
@@ -72,12 +82,17 @@ namespace MerchantKnights.Editor
             var catalog=AssetDatabase.LoadAssetAtPath<TownAssetCatalog>(catalogPath);
             if(!catalog){catalog=ScriptableObject.CreateInstance<TownAssetCatalog>();AssetDatabase.CreateAsset(catalog,catalogPath);}
             catalog.Buildings=buildings.ToArray();catalog.Actors=actors.ToArray();catalog.AlternateActors=alternates.ToArray();catalog.Props=props.ToArray();catalog.Animations=animations.ToArray();
+            var construction=new List<TownConstructionAsset>();
+            foreach(var entry in ((JObject)data["construction"]).Properties())
+                construction.Add(new TownConstructionAsset{LegacyPath=entry.Name,Resource=ResourcePath(AssetDatabase.GetAssetPath(converter.Prefab(entry.Name))),RangeJson=entry.Value.ToString(Newtonsoft.Json.Formatting.None)});
+            catalog.Construction=construction.ToArray();
             // Strings keep the catalog from eagerly loading every rig, texture and clip.
-            catalog.SkeletonMetadata=new JObject{["skeletons"]=data["skeletons"].DeepClone()}.ToString(Newtonsoft.Json.Formatting.None);
+            catalog.SkeletonMetadata=new JObject{["skeletons"]=data["skeletons"].DeepClone(),["nodeTransforms"]=data["nodeTransforms"].DeepClone()}.ToString(Newtonsoft.Json.Formatting.None);
             catalog.SourceManifestSha256=AssetDigest.Sha(File.ReadAllBytes(file));
             var terrain=new List<TownResource>();
-            foreach(string legacy in new[]{"scheme1/environment/ContactShadow.xml","scheme1/environment/alluvium-v1/Soil.xml","scheme1/environment/cliff-v1/Bedrock.xml","river-meadow-v2/MeadowTurf.xml","river-meadow-v2/RiverWater.xml","river-meadow-v2/WetBankSurface.xml","scheme1/environment/kam-road/StoneSurface.xml"})
+            foreach(string legacy in new[]{"scheme1-v3/shared/Materials/TimberAndStone.xml","scheme1/environment/ContactShadow.xml","scheme1/environment/alluvium-v1/Soil.xml","scheme1/environment/cliff-v1/Bedrock.xml","river-meadow-v2/MeadowTurf.xml","river-meadow-v2/RiverWater.xml","river-meadow-v2/WetBankSurface.xml","scheme1/environment/kam-road/StoneSurface.xml"})
                 terrain.Add(new TownResource{LegacyPath=legacy,Resource=ResourcePath(AssetDatabase.GetAssetPath(converter.Material(legacy)))});
+            var constructionAtlas=converter.Material("scheme1-v3/shared/Materials/TimberAndStone.xml");constructionAtlas.shader=Shader.Find("MerchantKnights/LegacyLit");constructionAtlas.SetFloat("_UseNormal",1);EditorUtility.SetDirty(constructionAtlas);
             string fogPath=ResourcesRoot+"/Fog.mat";var fog=AssetDatabase.LoadAssetAtPath<Material>(fogPath);
             if(!fog){fog=new Material(Shader.Find("MerchantKnights/LegacyUnlit"));AssetDatabase.CreateAsset(fog,fogPath);}
             terrain.Add(new TownResource{LegacyPath="",Resource=ResourcePath(fogPath)});
@@ -89,6 +104,7 @@ namespace MerchantKnights.Editor
             }
             catalog.Materials=terrain.ToArray();
             EditorUtility.SetDirty(catalog);AssetDatabase.SaveAssets();AssetDatabase.Refresh();
+            preparedManifest=manifest;
             Debug.Log("TOWN_CATALOG_PASS buildings="+buildings.Count+" actors="+actors.Count+" animations="+animations.Count+" props="+props.Count);
         }
     }

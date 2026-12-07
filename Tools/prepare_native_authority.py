@@ -63,6 +63,14 @@ resources.mkdir(exist_ok=True)
 bundle = resources / 'LegacyAuthority.lua.txt'
 bundle.write_text(''.join(parts))
 (resources / 'LegacyPresentation.lua.txt').write_text((game / 'Tools/presentation_adapter.lua').read_text())
+# Preserve the adopted worker/cargo decision body verbatim, rather than reimplementing it.
+skinned_source = (legacy / 'scripts/scheme1/SkinnedActors.lua').read_text()
+attachment_body = skinned_source.split("    local field=s.mode=='work' and fieldAction(s)", 1)[1].split('\nend\nfunction M.Attach', 1)[0]
+attachment_source = (game / 'Tools/attachment_recording_prefix.lua').read_text() + "    local field=s.mode=='work' and fieldAction(s)" + attachment_body + "\n return a.recordedAttachments\nend\n"
+(resources / 'LegacyAttachments.lua.txt').write_text(attachment_source)
+(resources / 'LegacyProduction.lua.txt').write_text((game / 'Tools/production_adapter.lua').read_text())
+(resources / 'LegacySpatial.lua.txt').write_text((game / 'Tools/spatial_math.lua').read_text())
+(resources / 'LegacyInterface.lua.txt').write_text((game / 'Tools/interface_adapter.lua').read_text())
 (resources / 'LegacyFrontend.lua.txt').write_text((game / 'Tools/frontend_adapter.lua').read_text())
 (resources / 'LegacyGraphics.lua.txt').write_text((game / 'Tools/graphics_recording.lua').read_text())
 checkpoint = game / '.local-fixtures/formal-native-peace-seed17-tick100.exact2.json'

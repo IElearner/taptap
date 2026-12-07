@@ -1,0 +1,3254 @@
+{
+  "schema": "merchant-knights-delivery-art-archive-1",
+  "createdAt": "2026-12-07T12:12:17.297588+00:00",
+  "selectionSHA256": "ed634e0be9235508095169b950846f0e6f45b860d1081db5f78a010250341661",
+  "mode": "dry-run",
+  "selectedEditableSources": 94,
+  "files": [
+    {
+      "source": "LegacyPublish/assets/building-roofs-v1/finished/htBakery/Prefab.xml",
+      "target": "LegacySource/assets/building-roofs-v1/finished/htBakery/Prefab.xml",
+      "sha256": "5b459a97b98c6c48911337b82a9e381a1ae4b2caf4f1c26e7344aa6f63a36ec5",
+      "bytes": 11766,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/building-roofs-v1/finished/htMill/Prefab.xml",
+      "target": "LegacySource/assets/building-roofs-v1/finished/htMill/Prefab.xml",
+      "sha256": "5473daaa263b9c45a3c471254b2168b3bd99e2dc71c0363ae3abca59ee3c6a1f",
+      "bytes": 18912,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/building-roofs-v1/finished/htStables/Prefab.xml",
+      "target": "LegacySource/assets/building-roofs-v1/finished/htStables/Prefab.xml",
+      "sha256": "6440b6cd5b4b6e624e821256e70cc12f0df244b05ca18b1ef684eeb496a0d727",
+      "bytes": 13172,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/building-roofs-v1/finished/htWoodcutters/Prefab.xml",
+      "target": "LegacySource/assets/building-roofs-v1/finished/htWoodcutters/Prefab.xml",
+      "sha256": "989124330d8816ff1b492a6bc1a051c7ff8b0331f47ab9cd3f799beb1a3cadb2",
+      "bytes": 8603,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/dining-food-v2/Meshes/plateMealBread.mdl",
+      "target": "LegacySource/assets/dining-food-v2/Meshes/plateMealBread.mdl",
+      "sha256": "923c1c02bee96b12384040eeb31726958750c7508ba3273a76baaaaf2a52a79d",
+      "bytes": 332086,
+      "kind": "statically-resolved-export-dependency"
+    },
+    {
+      "source": "LegacyPublish/assets/inn-counter-v1/Meshes/ServingCounter.mdl",
+      "target": "LegacySource/assets/inn-counter-v1/Meshes/ServingCounter.mdl",
+      "sha256": "01849141728929e462501afc103021e2f935cd3ceb9e62b5720247e09bc4cb65",
+      "bytes": 721662,
+      "kind": "statically-resolved-export-dependency"
+    },
+    {
+      "source": "LegacyPublish/assets/occupation-characters-v1/actors.json",
+      "target": "LegacySource/assets/occupation-characters-v1/actors.json",
+      "sha256": "8a5142b0ed7711fb4a8fb238097618b9df48a8dd6ef73f61e876e9a7c062ecb2",
+      "bytes": 171620,
+      "kind": "statically-resolved-export-dependency"
+    },
+    {
+      "source": "LegacyPublish/assets/occupation-characters-v1/utBrineDrawer/utBrineDrawer.mdl",
+      "target": "LegacySource/assets/occupation-characters-v1/utBrineDrawer/utBrineDrawer.mdl",
+      "sha256": "335a22b1bac3f151f4a5287e9ddb6245dee2d83a2059dc31ddf51940cd69fe95",
+      "bytes": 1058095,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/occupation-characters-v1/utMiller/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/occupation-characters-v1/utMiller/relaxed-actions/idle.ani",
+      "sha256": "b12923037b24a93ec5aa58e2aee5977e524663a2545c8e853352e870a645819b",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/occupation-characters-v1/utMiller/utMiller.mdl",
+      "target": "LegacySource/assets/occupation-characters-v1/utMiller/utMiller.mdl",
+      "sha256": "d15da1c915f75c8526e725b07e8a4e5e18d22cd59aa3d0aa3010f57b2697ec11",
+      "bytes": 1057831,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/occupation-characters-v1/utTanner/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/occupation-characters-v1/utTanner/relaxed-actions/idle.ani",
+      "sha256": "bb173cb6146db64261f3ed7c068c1609cb0caaa16d91323c663a7001da36c21f",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/occupation-characters-v1/utTanner/utTanner.mdl",
+      "target": "LegacySource/assets/occupation-characters-v1/utTanner/utTanner.mdl",
+      "sha256": "1d799ce0c3b93db32a3ed31b4c46c0deaba6968658f39a63edceac35b5174a81",
+      "bytes": 1067121,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/occupation-characters-v1/utTownOfficer/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/occupation-characters-v1/utTownOfficer/relaxed-actions/idle.ani",
+      "sha256": "db4d5ab8e29e51cabc7c7ec3b28344bbcded8142f25a87895759ba14c0bd305c",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/occupation-characters-v1/utTownOfficer/utTownOfficer.mdl",
+      "target": "LegacySource/assets/occupation-characters-v1/utTownOfficer/utTownOfficer.mdl",
+      "sha256": "cf4b1b9f137cb7d132a0f3f2c3b8511797c5088cd710d65886eee01243aadcae",
+      "bytes": 1077771,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/occupation-characters-v1/utVintner/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/occupation-characters-v1/utVintner/relaxed-actions/idle.ani",
+      "sha256": "a55b1a3d6d1eec7cb2c096d5fab43b3e2b71ac1169a726ad63cd0ac38b87c1d6",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/occupation-characters-v1/utVintner/utVintner.mdl",
+      "target": "LegacySource/assets/occupation-characters-v1/utVintner/utVintner.mdl",
+      "sha256": "1f979cda076061bcbfa3291ca8267f40c5df88f615e9b3917c2d49872b772493",
+      "bytes": 1054875,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/occupation-characters-v1/utWorksClerk/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/occupation-characters-v1/utWorksClerk/relaxed-actions/idle.ani",
+      "sha256": "25ed74d0572226c5df4e262b276df50e5a8f6a3534db14b4c5eb486055f71591",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/occupation-characters-v1/utWorksClerk/utWorksClerk.mdl",
+      "target": "LegacySource/assets/occupation-characters-v1/utWorksClerk/utWorksClerk.mdl",
+      "sha256": "f0dd423da1a96db00da7ed76071b63074784c999c59173f54ac66fc35f825971",
+      "bytes": 1069923,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utBrineDrawer/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utBrineDrawer/0-diffuse.jpg",
+      "sha256": "59a121075052cf01f91d144be64328491a5c0a8cf0b3d38b74b3767bd3011627",
+      "bytes": 102537,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utBrineDrawer/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utBrineDrawer/0-normal.png",
+      "sha256": "7c88eb6f6c90820bc8f93610943cb42123ef55a3eab6fc03e8bf5fdb405df272",
+      "bytes": 71104,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utBrineDrawer/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utBrineDrawer/0-specular.png",
+      "sha256": "233ea8165c9bac20efc5e522f8610033a8f4ea7b000ae7f0056b6934e271bffb",
+      "bytes": 134605,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-diffuse.jpg",
+      "sha256": "9c593192a20f8f97c09ad8a6996dd1cd034e9932251668599297bab76008ee69",
+      "bytes": 112701,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-normal.png",
+      "sha256": "c1a8ea41757c94c44ba656e0dcc8adf5204a377d1bce9bb7822d6c1c24dfc8d8",
+      "bytes": 77581,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utMiller/0-specular.png",
+      "sha256": "4368d301ae54867dd85429308b825a1ef10a6da6ef6f65e02a4560856d4d1dbb",
+      "bytes": 122613,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utTanner/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTanner/0-diffuse.jpg",
+      "sha256": "54f547df982d6580b706b17d40bc85db5d9f4c9d5707f97aebfb6ee26f7b0420",
+      "bytes": 88311,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utTanner/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTanner/0-normal.png",
+      "sha256": "01e9e36b5100f6f629258ad475043e1b4c47858f24e2a890884bdc0077ec5737",
+      "bytes": 76514,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utTanner/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTanner/0-specular.png",
+      "sha256": "c79f867ddff132549cce1675ee97f5271dab815ebe0f95bf5fdc0fadd7fe47a1",
+      "bytes": 121082,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-diffuse.jpg",
+      "sha256": "4e28df8d90dd5566f86d2b93b12bfa1a8ba499077142231e2662fcbdbe63bf97",
+      "bytes": 91702,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-normal.png",
+      "sha256": "7607dae1d6bd09ef9d631a130c8f5e3d901d0cdf331eaab6996e2197f3d77ac4",
+      "bytes": 66536,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utTownOfficer/0-specular.png",
+      "sha256": "d7b0c084cf15964b56e123873c460aaa2be0c48ffd5a3bbf82411f9eef9f620a",
+      "bytes": 121538,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-diffuse.jpg",
+      "sha256": "8e52573ba5795a284a5ff4979bdd2a16dad4c48f62d83900bf30429813e88397",
+      "bytes": 87020,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-normal.png",
+      "sha256": "743a0a4d08c5cce5d345a5460badcd1f43c8c3ef5fbee8b5d849f736b7144155",
+      "bytes": 75352,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utVintner/0-specular.png",
+      "sha256": "3235637d6566b3856954889ded59f302d6009790309b59a34791e9a1c1662e9d",
+      "bytes": 117535,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utWorksClerk/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utWorksClerk/0-diffuse.jpg",
+      "sha256": "f0188b43dc7dad0b99ba2ab061547138f8d7dee21086b527650770edea4d58dc",
+      "bytes": 88474,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utWorksClerk/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utWorksClerk/0-normal.png",
+      "sha256": "b5e79ff7cd7a13bc3e1e903dd866bddcc136c467a65e947aebf25f9852bab1e3",
+      "bytes": 69961,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/occupation-characters-v1/utWorksClerk/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/occupation-characters-v1/utWorksClerk/0-specular.png",
+      "sha256": "cf074897d630d446bb7b1aa9e3e8ed069167b6f66ebd443fcd1b2d1dfce4180a",
+      "bytes": 119550,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-diffuse.jpg",
+      "sha256": "6531160b7a6696f97ec3cd4fa82121af69d8553f68a8f9e37b61071fddfe7a80",
+      "bytes": 83083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-normal.png",
+      "sha256": "3eef20df89aaa4f17933dc0bba9bd7fe9b27c71c2004d08a76ca917932aacb6b",
+      "bytes": 62490,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utAnimalBreeder/0-specular.png",
+      "sha256": "ced25ea5ff89323a6e7af6a10d5432d6024dbdb609c9bc289bcca9ef66021503",
+      "bytes": 129562,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utBaker/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBaker/0-diffuse.jpg",
+      "sha256": "8c3297b87e17b1b7eab22e5aa85a017618ad50bb02cec71d2845eb746a1a3263",
+      "bytes": 103337,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utBaker/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBaker/0-normal.png",
+      "sha256": "4b65ec3e6262250eeb457a1aee8765d30af68d6ee1b1921a1b9fd488ba783bb2",
+      "bytes": 73046,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utBaker/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBaker/0-specular.png",
+      "sha256": "7a2eaa6ef94bdbfdfbc3cfc8bc1d3a8c868877a05af0a625c4f592a7878839d7",
+      "bytes": 120895,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-diffuse.jpg",
+      "sha256": "d95c3332b1d18210c3df356c2532965c5901018af62b321341accdab75b0bb5c",
+      "bytes": 80277,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-normal.png",
+      "sha256": "ce3b5a8390928714d4c8201fe958dc5791b97e2437d16df03153e1b1a1752ae0",
+      "bytes": 63556,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBrewer/0-specular.png",
+      "sha256": "9fc0e4300686b816623f2404d48c6b36279a3aaa229113d99efef1d98c3f09cb",
+      "bytes": 124611,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-diffuse.jpg",
+      "sha256": "80b4b258dae6ab786c44851ff0f9f78f4613d80137bf8d05819c4c634d731d26",
+      "bytes": 79930,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-normal.png",
+      "sha256": "46b8785a7a14a4425882d1564df0bfb111fd9d8b965468cc47658ce0b481e696",
+      "bytes": 69830,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utBuilder/0-specular.png",
+      "sha256": "e6995509c7326fd25766119a6178540b08846bff52954db5b9a79238f96ce885",
+      "bytes": 116997,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-diffuse.jpg",
+      "sha256": "ceac8acc434827870ddebbf1a0312002aebc5ad86dbc375d5711569e749f9402",
+      "bytes": 67647,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-normal.png",
+      "sha256": "6a7d88abd02b5bb273f205e285b2a77481722f105a28dd00bc35e66a92437152",
+      "bytes": 63740,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utButcher/0-specular.png",
+      "sha256": "546352476330694edabd4d971dff26603f693db5a456b08b0a63435ef63a8470",
+      "bytes": 115945,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-diffuse.jpg",
+      "sha256": "f81d5e2507a27acea3b9f0f5d75806e2a165787a7ada8d5417678ad9c7df8ffd",
+      "bytes": 78329,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-normal.png",
+      "sha256": "caf8f5ef529bfeae4c638ac89715818515311f2d6d3bca5a9d5ad7de0b721b58",
+      "bytes": 69713,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-specular.png",
+      "sha256": "e8e0210ac640b64ed464f6f624b4c9d6a18faaa4033554c69bd8394ed3e6ea83",
+      "bytes": 117855,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-diffuse.jpg",
+      "sha256": "56415da576fb9377d7385ce4d76d4530282b4c51690cce3961050c8cfa4508cc",
+      "bytes": 92862,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-normal.png",
+      "sha256": "a7be75c0ebf5778cac4dcd014e6283075adb608df6489abf009236b071c65d91",
+      "bytes": 82302,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFarmer/0-specular.png",
+      "sha256": "44d193cd5f217af469d5b2bbd23d812b5c01b47eea73cc006705bd4d637ae33a",
+      "bytes": 120071,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-diffuse.jpg",
+      "sha256": "044b746120eeed55be8bf7a8641f54fd9be5e66dde1d24d8e2b04d7ad9c260fa",
+      "bytes": 73002,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-normal.png",
+      "sha256": "feebf26456717c6551bacddf0c08738e953729ae8ff7d216166028d6f123f754",
+      "bytes": 67886,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utFisher/0-specular.png",
+      "sha256": "ab553bdb63b6bcb83ac933caf4d6ddc8766754e95bca577db21d37fe9db5b412",
+      "bytes": 118176,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utForester/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utForester/0-diffuse.jpg",
+      "sha256": "aa8678f473087ec02bbc9aff21c5aabd7b021ebccf9501d5183dd8616de4fe51",
+      "bytes": 75663,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utForester/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utForester/0-normal.png",
+      "sha256": "4f24bc8ba3014ba0bf35114c4d88a5a414612fd434dab0cb66d948f8b3a3b59b",
+      "bytes": 58798,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utForester/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utForester/0-specular.png",
+      "sha256": "6bce13c4d2000568aa8a4ae5b6f9bc2ee4e680448eeabdc60ce36e0929bb5c8c",
+      "bytes": 121079,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-diffuse.jpg",
+      "sha256": "33c19a08309c428715ab8c1489c5005d12319a9eaf878afbfab21d01ad85afbe",
+      "bytes": 82084,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-normal.png",
+      "sha256": "590091177112203cb3ea88a49124d7fa28b7211cb89fc4a77f07199203a63fe1",
+      "bytes": 72313,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMetallurgist/0-specular.png",
+      "sha256": "bdeb3a880aa65ced257481e5fd15facfa63bea3d4838392ffc9525e4e4ca6249",
+      "bytes": 122789,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-diffuse.jpg",
+      "sha256": "4d2d74173fe8afe7d87fb892d85e94d5608f8e2e78ea616c026c655d6908bf10",
+      "bytes": 82595,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-normal.png",
+      "sha256": "2602db18bda7f2d14bcbb62c8867b943957dee421cb0316aae3c5bedad849b16",
+      "bytes": 74684,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMiner/0-specular.png",
+      "sha256": "6d25afedbcd270e03d689c3a40addadd760a90222c4c7a3a5eecae3fb05b6771",
+      "bytes": 111810,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-diffuse.jpg",
+      "sha256": "fab5959bef5c9078eb33be1928d9ab03f922ca1bf9452d04e6e3500d1ba8f4d2",
+      "bytes": 70220,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-normal.png",
+      "sha256": "9c6068d770508fd2d97c118a572c573ccc42bc3f2ae1bae2d46cced48cc8deb2",
+      "bytes": 55459,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utMoneyChanger/0-specular.png",
+      "sha256": "4b5779bcd5ad03f13bead9b288824b2962e1377752e54eedb77292b229721195",
+      "bytes": 100975,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-diffuse.jpg",
+      "sha256": "a7e1cbd84fc248f4bfcd240eeda65ca4ecf6988a59ea6a89d7d2ea5d7b633fc4",
+      "bytes": 76025,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-normal.png",
+      "sha256": "b2f8216257331c926aa16e3ebe8a90c18cd4624010605e8ff3039d8cc95c8abc",
+      "bytes": 71407,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utRecruit/0-specular.png",
+      "sha256": "1c04a4ade635b3e23371984965b57507199d4f968da225bad1f5ac7d87a7746c",
+      "bytes": 128145,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-diffuse.jpg",
+      "sha256": "14d57ac3816582bf3a173b34498c9fd2b32368471ad0be5b50e946d4ad7e1a65",
+      "bytes": 85697,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-normal.png",
+      "sha256": "a294999e4fd237c419dd469112a0b30a6ae1af2ca9552c8a6488135bf65f9e9f",
+      "bytes": 70364,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSaltWorker/0-specular.png",
+      "sha256": "a8febfd46a3776044efd6bfcfe1140e8912de4aa276b09173d5f4be6f5f3c63b",
+      "bytes": 124474,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.jpg",
+      "sha256": "f24b5a17f6876cdc4415919447df4b8afc790c04f6b6fc86f61f83abf1684485",
+      "bytes": 75584,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-normal.png",
+      "sha256": "7e26c16f7278f929cef090b51e8efb29378b9d924a0433d8953c2087934c8a5b",
+      "bytes": 65407,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-specular.png",
+      "sha256": "1504ada981d8b08bfe8e30df37c37bc3e98105712e3c20a2b17bd5fc6882d0ab",
+      "bytes": 114279,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-diffuse.jpg",
+      "sha256": "69071faaded9ed92595111c05b2de0b35c4d99dab945ea9b66e2cf0572dae5d3",
+      "bytes": 74203,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-normal.png",
+      "sha256": "78562a3cbc589140fe48a95e0f3714f46c8d4287c10dd2e3d2bfaff9429cd1a0",
+      "bytes": 66577,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utSmith/0-specular.png",
+      "sha256": "68e29c574cfbef62d87cfd3059b0fbeba3e9e43137495ebad92a514a9a8e368a",
+      "bytes": 108626,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-diffuse.jpg",
+      "sha256": "dc0c7f0b3e5214fe1bbd80e3ad2b9e54b1dbe45b6c0bdaf3666a5cc36d171ed9",
+      "bytes": 86560,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-normal.png",
+      "sha256": "64c0fdb6825f1e825f9ccf18d40c9589f37e885d62d98393f871b091a1265957",
+      "bytes": 68712,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-specular.png",
+      "sha256": "399a649e91f751b46dc24913583b17f31286d2f3e196ec5f4f877940dc8df56f",
+      "bytes": 112322,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utStonemason/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonemason/0-diffuse.jpg",
+      "sha256": "6b0d38e474024dcc7be5be7a5c5c7c3908a30bd7c43afcabbbb27342f9e43b26",
+      "bytes": 81083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utStonemason/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonemason/0-normal.png",
+      "sha256": "1ccbcc412ab726afc6c9874e066693009fae3987a80b59430345a0febc91ef53",
+      "bytes": 77201,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utStonemason/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonemason/0-specular.png",
+      "sha256": "0a26a32ed5dbd5bce60ed9201bf69840baba87c1893668e7c7ebeb402bb0500a",
+      "bytes": 107863,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-diffuse.jpg",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-diffuse.jpg",
+      "sha256": "2f37f880b900b29b5888f9fafcfbea79a511de82a8627dd016624e1671d26837",
+      "bytes": 76097,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-normal.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-normal.png",
+      "sha256": "38056c19c59f4ab52d4fc930127bc8ba0328458e56d2c4f70d5d3559ab874ae3",
+      "bytes": 69312,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-specular.png",
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utWoodcutter/0-specular.png",
+      "sha256": "b3b0b81a42bff455c37cb1c230127dd558e2b4088267628f291bb88d1405ac65",
+      "bytes": 118112,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+      "target": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+      "sha256": "cc2690a93dacfb25f8eedb6949ac3740dca1957ab5ce1474f1cbfb2aa5198a68",
+      "bytes": 18957738,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+      "target": "LegacySource/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+      "sha256": "93f370e8464347c18f1da64b5c6397f33c5b85f7e6cf585728afb7fdc928f51c",
+      "bytes": 20092935,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/scheme1-v4/shared/Textures/GuildSurfaces_D.png",
+      "target": "LegacySource/assets/scheme1-v4/shared/Textures/GuildSurfaces_D.png",
+      "sha256": "7dfc6b51c872b2364779faaa10b144af2bf97b74fb65ac7b2ca1f1e1b1e5331e",
+      "bytes": 17814690,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/scheme1-v4/shared/Textures/GuildSurfaces_N.png",
+      "target": "LegacySource/assets/scheme1-v4/shared/Textures/GuildSurfaces_N.png",
+      "sha256": "605e41a0dd95ca2d361d62fb7653c41f6fdece1e438b4364ff7e40dfe22eed87",
+      "bytes": 30617804,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/scheme1-v4/shared/Textures/TimberAndStone_D.png",
+      "target": "LegacySource/assets/scheme1-v4/shared/Textures/TimberAndStone_D.png",
+      "sha256": "66e630e3a4868ab70e1b30a43d74ce15181a25ef836436255b3d4f773f167d4d",
+      "bytes": 19888628,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/scheme1-v4/shared/Textures/TimberAndStone_N.png",
+      "target": "LegacySource/assets/scheme1-v4/shared/Textures/TimberAndStone_N.png",
+      "sha256": "789e052ee56c58c52080b7d2f05439e18c57ce892c04cdf2f93cf4bd37d9d8ec",
+      "bytes": 20313242,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/actors.json",
+      "target": "LegacySource/assets/tripo-cast-v1/actors.json",
+      "sha256": "8eb31ac8ac09b4dcf51891528150d4feeadc9b5429f7f0470f5d5f68e6343294",
+      "bytes": 790969,
+      "kind": "statically-resolved-export-dependency"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utAnimalBreeder/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utAnimalBreeder/dine.ani",
+      "sha256": "158352691c50cbbc13b86654d7be8754c67fafb46d4a5d345951fc81a4d0d905",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utBaker/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utBaker/dine_left.ani",
+      "sha256": "8f1e0be618543cd6d53076f852160727824fcb0d059df4148c44b50f14f2e286",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utBuilder/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utBuilder/dine.ani",
+      "sha256": "5789f1bce1fd2334e80708ac758d8975d4e6fb0aed5574810fb6eca89097df4b",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utBuilder/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utBuilder/dine_left.ani",
+      "sha256": "7d9ebb7ba807ed6bf3bbc8ddb95789eb1a9a182265dbb5b8f943381e650d9443",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utButcher/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utButcher/dine.ani",
+      "sha256": "9be185aef59dc6313ff009502d7ad84f922442d7e625e1a9f552aab045950a19",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utButcher/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utButcher/dine_left.ani",
+      "sha256": "8fdfc28db0421660230561e8873be33fb7105c806a36534d1b3c12c9ab521993",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utCarpenter/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utCarpenter/dine.ani",
+      "sha256": "f6d1ec80ab71eef696e156ce492bbaefb9658a87ed27030b17db27b102ade8f7",
+      "bytes": 261373,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utCarpenter/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utCarpenter/dine_left.ani",
+      "sha256": "40b9c030ff16db8430d0063b415f2c6e4b645e282b0f3453a423aa959d596f88",
+      "bytes": 261378,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utFarmer/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utFarmer/dine.ani",
+      "sha256": "6d37b25ee06c4206ee2f8335b24e554305d72d57d8eaf234832cdf8c460b763e",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utFarmer/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utFarmer/dine_left.ani",
+      "sha256": "08d41e5509df7048601ed658bbd0493e7b7bf5ae382e235917df05a05f53622e",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utFisher/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utFisher/dine.ani",
+      "sha256": "daa9ef050fb8dc10682d94648fb7b2ccaf342bdfeb11b3eaac95f2119cde08e9",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utFisher/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utFisher/dine_left.ani",
+      "sha256": "0cbf0191df8ee0022f6413277c1ae14241d0f3e5161bb1d61e525e2b467ef3c5",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utForester/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utForester/dine.ani",
+      "sha256": "57789dc455d996664787cd011d065ed9891dfac253e4926ecf245605ff18e23f",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMetallurgist/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMetallurgist/dine.ani",
+      "sha256": "6d8d78687cb937440083e0d0976608e46e45a773999e82cd2c8fcac6fea93f3f",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMetallurgist/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMetallurgist/dine_left.ani",
+      "sha256": "d72a88b42d059f8902c11b01c610e0cd3644b1fddcf0e60b172c956df71ef3b1",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMiller/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMiller/dine.ani",
+      "sha256": "61bc8ae0d650cafcf77b865e0b0bd74a45b9a31a0b0b1497fb9a03af021604e4",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMiller/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMiller/dine_left.ani",
+      "sha256": "b58c6c1a4e45117e555611f55a6a4f5c3d5d13f8fb6d740c448aa1657dbc6329",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMiner/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMiner/dine.ani",
+      "sha256": "0f5589a70c2939635a199f1afdf4e943e059795f53b04735a7ef71d5a6996dde",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMiner/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMiner/dine_left.ani",
+      "sha256": "af5e5c07364c4e84c0c3a7794a8e1c928da9bb5b354c642c778ad5ce28858c29",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMoneyChanger/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMoneyChanger/dine.ani",
+      "sha256": "631c30abcebe34545b138adc3af242dbbf1da899c44b02caad447eb224c36c9d",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMoneyChanger/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utMoneyChanger/dine_left.ani",
+      "sha256": "27236e4bd3e7986ad078a24aee01ab6a4c2c0e06c5e418472d4180271e42415f",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utRecruit/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utRecruit/dine.ani",
+      "sha256": "c48013407d7e1e7cdfd11425e86f93a326e9119f40e8c9976667733087b98a4c",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utRecruit/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utRecruit/dine_left.ani",
+      "sha256": "817a6ec46145d552bc87f603157783b2fe0ae348f7b0edebaf5e0a9884d6b86d",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSaltWorker/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSaltWorker/dine.ani",
+      "sha256": "a16bde07585541adfd27a78b454cb799a87573273691396953c3d451d7d2e231",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSaltWorker/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSaltWorker/dine_left.ani",
+      "sha256": "a21e13cc38a127f89b6df3c1b8c1f002634cb6a36db3e4fbaabe41a5c36263d3",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSerf/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSerf/dine.ani",
+      "sha256": "3dfb23b53e680a759602528b68c8dae994cc51f20702f0801d5575f54100f5d8",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSerf/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSerf/dine_left.ani",
+      "sha256": "4aa1803ec26953da8adf57615f64d68cd2e233bf3f20e0b263f6fc612e116265",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSmith/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSmith/dine.ani",
+      "sha256": "b2cceaef28b359db5d385ed41ac78a7a711e6549144ab53a1ae8d2a79e0fe7ea",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSmith/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utSmith/dine_left.ani",
+      "sha256": "26efda79d865b0255c83365bf78928a9945a000dd952389945b4aa8a0b33e979",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utStonecutter/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utStonecutter/dine.ani",
+      "sha256": "2d267854491001c27c6abfa782ced5e177b2e06be1df94a8f763dd77d23c77d1",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utStonecutter/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utStonecutter/dine_left.ani",
+      "sha256": "785685fce11e3662ae5d1f2030a5def9cc46c57720c3d279009c35b4a015e46b",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utStonemason/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utStonemason/dine_left.ani",
+      "sha256": "5bd2a51668200f1aa3b59cd723899bde0d119a90b9a8bac12d5a3c51adfd501d",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utTanner/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utTanner/dine.ani",
+      "sha256": "55fcdd467bef23bfff6ec75ec32d29aad97d768fd64941750ac0c10f2c01831e",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utTownOfficer/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utTownOfficer/dine.ani",
+      "sha256": "092111d0801ad25484c380df338ed5c46ad4cc1a575381409af5b402a5223289",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utTownOfficer/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utTownOfficer/dine_left.ani",
+      "sha256": "1d60959056db46017bd095cfe742797688eb9984dadede18fcc964bffd84e1c5",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utVintner/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utVintner/dine.ani",
+      "sha256": "b00ebe69f94cd3fdc65d3e780104aeef91edf51da0cbfeb700d538a1d5753008",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utVintner/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utVintner/dine_left.ani",
+      "sha256": "985a8ae136c36cb0ea93d35b9d1d71d89b1615ac08eb4effc32339457b75a2ce",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utWoodcutter/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utWoodcutter/dine.ani",
+      "sha256": "c30344301eb08301b2734ce5af18db70024f20c160ec1b58f8558395e583344d",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utWoodcutter/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utWoodcutter/dine_left.ani",
+      "sha256": "c8279a90a9760d632db99074207a7e57525066c9f7e9403ea46f7b1be07c673c",
+      "bytes": 256723,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utWorksClerk/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon-seat/utWorksClerk/dine.ani",
+      "sha256": "ac05007d6751b39d5f95c04265c7b3212d61de05c5599e6afd6126220b360270",
+      "bytes": 256718,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utAnimalBreeder/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utAnimalBreeder/dine.ani",
+      "sha256": "c5b13152e8e06ede374750273ae9615384c274825d160c921a36b2daf4c71943",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utAnimalBreeder/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utAnimalBreeder/dine_left.ani",
+      "sha256": "647f734b710d5905e6bcc3abfacadb596490bda8307a3a0de568a78346424b59",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utBaker/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utBaker/dine.ani",
+      "sha256": "010c4aeffbd6a80f50a4b69ca2cbe8a2ab29640e241cf24b287b68d091d9417a",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utBaker/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utBaker/dine_left.ani",
+      "sha256": "4a62940d17927b187ff1938f9a20a5546b43ae993c62598778cfc7d75c3faf11",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utBrewer/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utBrewer/dine.ani",
+      "sha256": "87e3d6e53d8d389e647e42450e43b045d731655ff424ad590a3a3ac63b124643",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utBrewer/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utBrewer/dine_left.ani",
+      "sha256": "e1c53f4c85d3e52a93377cfc0aace174ebfda0b77dd045a756de29af905b70f1",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utBrineDrawer/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utBrineDrawer/dine.ani",
+      "sha256": "2bd3cbde91f07a0bbee92a115fddc464385b36331695028039fb6ad062dd4056",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utBrineDrawer/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utBrineDrawer/dine_left.ani",
+      "sha256": "f7a4d7520ee8f95b0995023ef7f6e33738be299535502528786dbb5a0897d4af",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utBuilder/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utBuilder/dine.ani",
+      "sha256": "1c5e826370fcff8deb449d0183739c7beb3cd44368d9bcf6b63ab6cfe23a09a0",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utBuilder/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utBuilder/dine_left.ani",
+      "sha256": "36cffd4d69ea01d1b0046147167e39d1beb4e7686cb62f60c381087ab9f06ce9",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utButcher/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utButcher/dine.ani",
+      "sha256": "59eada0ca5acbc23813c67ce7d0b8e8e676fede9cf7800e1db8586eb4158ca6b",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utButcher/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utButcher/dine_left.ani",
+      "sha256": "020ab70335e8c83adef57e527d4fe5c856f76c456ed55b9f93594a6badf39578",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utCarpenter/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utCarpenter/dine.ani",
+      "sha256": "331622ec0573614ce6367308b8ef6a26d9fed1e8cec8444a1f1535c732d4656e",
+      "bytes": 325885,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utCarpenter/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utCarpenter/dine_left.ani",
+      "sha256": "b98537938e16f00e6316229b5ba90d8c116cfeccad880c757cdbcfd218dfc26f",
+      "bytes": 325890,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utFarmer/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utFarmer/dine.ani",
+      "sha256": "148dedba102c33204463ac6ee76e1606a899f7e82d7a35c01ab3abdea42153db",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utFarmer/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utFarmer/dine_left.ani",
+      "sha256": "1366896e34b6f2902ba6b97b1b8d84374ccad8562f8a101430d39073e939cf66",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utFisher/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utFisher/dine.ani",
+      "sha256": "1b42a088b99ed0bde718783069ead68a172054a82b01ba795d08d80bc54a16f1",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utFisher/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utFisher/dine_left.ani",
+      "sha256": "282d2fbdc3ab35a1bb60da7725c6ec5387c89eb8f4045d0bd8eca48bfe97b25b",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utForester/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utForester/dine.ani",
+      "sha256": "f6b9ceda3228239a7930857ec214231170d80fb23580f88b0c97f0c276124a19",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utForester/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utForester/dine_left.ani",
+      "sha256": "57c6ec4285b566b34beae13af6abc88c7f903fb65f918a9d85236ef7487df576",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utMetallurgist/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utMetallurgist/dine.ani",
+      "sha256": "0fa7a9f38a0defbe75e63ee58f77cb1e41802e5ed92e2109672d633a2cdafed6",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utMetallurgist/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utMetallurgist/dine_left.ani",
+      "sha256": "9ff9d08c282796221e3b21a6c96fe02cc0843b621b2b902b6ee99b03242cb4b2",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utMiller/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utMiller/dine.ani",
+      "sha256": "af74edf947dc5e684838ca0c50a2a07ec226271fad1f25e52abe4e5015baec71",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utMiller/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utMiller/dine_left.ani",
+      "sha256": "247cbe86583f62b26d25ef92c402ee03d2254dff867143d7ebe5c53115adc4d8",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utMiner/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utMiner/dine.ani",
+      "sha256": "2d077f2a97ce795d7b53f6799f3a7a5b6d3ff56d0f99232cf883246116bf029c",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utMiner/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utMiner/dine_left.ani",
+      "sha256": "c6e4cc3724566c6cbc03cd7dcbb83156c12b84ff784f9b406897f83da4fd2d61",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utMoneyChanger/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utMoneyChanger/dine.ani",
+      "sha256": "5e37cf6544e82dcce15027ea71ee087e9d4260496ba31d2826ea476b88dc0481",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utMoneyChanger/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utMoneyChanger/dine_left.ani",
+      "sha256": "53381c4a4a1c389bdaf919eedf536c7b7b8a0a20bc6e2e7627004ed9b99fadbf",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utRecruit/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utRecruit/dine.ani",
+      "sha256": "ed5de762a180edb1ba48a99106954c2235a9562611836a70a4e5515fbd1960f8",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utRecruit/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utRecruit/dine_left.ani",
+      "sha256": "e05f7263d89c22e29cfeac148b42d6f99db2033e2af0fd9c3818908c10b6c232",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utSaltWorker/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utSaltWorker/dine.ani",
+      "sha256": "ae22a85c4e397a5ee058379e61568dea9a117748808da897c70bee6d17b2bfed",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utSaltWorker/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utSaltWorker/dine_left.ani",
+      "sha256": "211194429c20901e848ef923086fc446d2145155513bc72008b437fa15d0cc60",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utSerf/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utSerf/dine_left.ani",
+      "sha256": "3899e29c077a8733f89050b59dcf8c66ef459fdcbd22ed3ac4c06c477c558e1b",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utSmith/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utSmith/dine.ani",
+      "sha256": "39eef07be81957e96cc7304fed7a557925b07b7d5ba660130bb90b00c4b80720",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utSmith/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utSmith/dine_left.ani",
+      "sha256": "121e210e1c19314c9c760d6e08c1222944ade3d83e85752499fe77a1fc2111c6",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utStonecutter/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utStonecutter/dine.ani",
+      "sha256": "cfbad6c809e8ffb76b71f9f369954dd26763def6a4fff373e8f2a1c196c11464",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utStonecutter/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utStonecutter/dine_left.ani",
+      "sha256": "db9af7db53ee2c2436eb291c9de4dd4d6472741bd2d75d58bf3b0666af779e12",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utStonemason/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utStonemason/dine.ani",
+      "sha256": "7777234141866ca31e3088b78018b0852dd7314ee12d8effef2417675f90e40e",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utStonemason/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utStonemason/dine_left.ani",
+      "sha256": "9007ed6c9d29cbd59976f4d2b8dda583865d703415ba8fe1498e98abb3c7747e",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utTanner/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utTanner/dine.ani",
+      "sha256": "b4100bb49f1f5b913efe01f432ce30f3ebbc757baa6f71ad6245daf4b5953d34",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utTanner/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utTanner/dine_left.ani",
+      "sha256": "395bb113aa8a04803f00ac7515791799dffafda1903f3aee33f86d7fc3a8db93",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utTownOfficer/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utTownOfficer/dine.ani",
+      "sha256": "5681e8dac9c197a47d82172f68ce3e130fbd99de24b00d07e42e1d55cbfd80da",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utTownOfficer/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utTownOfficer/dine_left.ani",
+      "sha256": "00906666b9c236cbdf9701ec2d3b075c452abe80feb5797cf480211852617959",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utVintner/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utVintner/dine.ani",
+      "sha256": "ed4752d2158e87ddfe14cff7a3a1c0ef13796b3baffa4eebf1404c0e4b6b1ec8",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utVintner/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utVintner/dine_left.ani",
+      "sha256": "3a274390ea8b89fdf491e266e085473cf49a78e51cce8644291758a46f31cab9",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utWoodcutter/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utWoodcutter/dine.ani",
+      "sha256": "d4d078318e974037b8539848ed1674c1a63eb227e8764fba47ca2a743f18fdb8",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utWoodcutter/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utWoodcutter/dine_left.ani",
+      "sha256": "79931ab922e80afb5789288c72e83a1063963688dc22d24152415583c7c51d8d",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utWorksClerk/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utWorksClerk/dine.ani",
+      "sha256": "59bb404168b5b47a8df824e66fdaa96c59d97fe1cb2717a2a484da40626e5a8a",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/spoon/utWorksClerk/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/spoon/utWorksClerk/dine_left.ani",
+      "sha256": "5aebfc83c84061abbc7c8a3f31e260225183239708ea1a9fba8c94a38b0cb235",
+      "bytes": 320083,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utAnimalBreeder/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utAnimalBreeder/dine_course_even.ani",
+      "sha256": "4fc3458e8861ab04dafcf1760d3a2baf664dd085dbced058835f49221c3a6ce0",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utBaker/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utBaker/dine_course_odd.ani",
+      "sha256": "fdc2042860cfc80cbd056b217b6c1400f35f67a9d3f146b9f6d6cde2057e7849",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utBuilder/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utBuilder/dine_course_even.ani",
+      "sha256": "e00088e3334d90ed932ba12d84ad1ee8014265f5de5f23f75c048a13bea04e39",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utBuilder/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utBuilder/dine_course_odd.ani",
+      "sha256": "93610f88253267cee9ee532e67e5570083615c69286c0ddf6ea264f98ae16b31",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utButcher/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utButcher/dine_course_even.ani",
+      "sha256": "d585adaea1cf657484bcc3720c90c373dc4b5005d09964b3e8c573aba74dadfc",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utButcher/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utButcher/dine_course_odd.ani",
+      "sha256": "9c6c21bb8a4a4f542c63854bd51c7fac2aa91b7a925bba6ad26a94945dbbbb14",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utCarpenter/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utCarpenter/dine_course_even.ani",
+      "sha256": "45872224e5964d6d0a1cb34c7e4fec575873e222d15eef729c001cbd81e9cd62",
+      "bytes": 204041,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utCarpenter/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utCarpenter/dine_course_odd.ani",
+      "sha256": "95bc9d660821c7fa3e23cdf68067afd97682d97b053669efb48c15fc8ada370d",
+      "bytes": 204040,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utFarmer/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utFarmer/dine_course_even.ani",
+      "sha256": "5da2b30af3a890b3c3f20e0ef9ce3010a1939a6dd3b0d5eda5ffec3d899dba2d",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utFarmer/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utFarmer/dine_course_odd.ani",
+      "sha256": "04e1e80c711fbb12c9c489257abcbbb1833dc970c9da8f79660cd4ef51eb25cf",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utFisher/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utFisher/dine_course_even.ani",
+      "sha256": "5bd806f6bd829352af015c51a96240b62e86c789597b565a327f72be14f9872e",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utFisher/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utFisher/dine_course_odd.ani",
+      "sha256": "26c1e2b1543b66a1ed3da81e12ae37d8ba9c9b84c825d922d95ad5ba1834b1ee",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utMetallurgist/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utMetallurgist/dine_course_even.ani",
+      "sha256": "942925b7e068f71679203ec89a32852faefb059bd552c5923b62b661eb2247c8",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utMetallurgist/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utMetallurgist/dine_course_odd.ani",
+      "sha256": "7b325583740c505316a53e3fd4268a2c10cb74a89de1d360a0e9e646603c2ea8",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utMiller/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utMiller/dine_course_even.ani",
+      "sha256": "a2248697e720fdb3817359532ac4311c00d2bf4d95ffd10a3000dcc5ee8c0d17",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utMiller/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utMiller/dine_course_odd.ani",
+      "sha256": "4a774c2d9610e57a739e8969b442242367f69f6d960a2d3c85b407dfc31b9e37",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utMiner/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utMiner/dine_course_even.ani",
+      "sha256": "869d430e0adaf88f1f8ad1c553e920bafa884add6d08588ace4c5cffd9820c98",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utMiner/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utMiner/dine_course_odd.ani",
+      "sha256": "0f5a9d8a6da006ceb2f6eaf25e50370374e6611b5c0726e3d68bac99c31bfd0e",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utMoneyChanger/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utMoneyChanger/dine_course_even.ani",
+      "sha256": "d313dacbff676e800d82a763c2a6d09e4714d1352981e6bc62d78750921d61eb",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utMoneyChanger/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utMoneyChanger/dine_course_odd.ani",
+      "sha256": "cd0f2ea1027f01f7ff50bbfb91d3bcc0c6745fe0d68f57e100773efdc198e5b7",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utRecruit/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utRecruit/dine_course_even.ani",
+      "sha256": "55f15f7e512ddf8fbb0c156f0f1651e2554898109d6251906b4a5c9f7d4e52c4",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utRecruit/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utRecruit/dine_course_odd.ani",
+      "sha256": "541ce5c54e49a734c776ffd2fb965ac714f3700d67b23cc1d0f4762e8d27d449",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utSaltWorker/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utSaltWorker/dine_course_even.ani",
+      "sha256": "b5f65fd87efcfc3cec29d292c402f1b3750fb73afc783967e562fb6c63c9e835",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utSaltWorker/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utSaltWorker/dine_course_odd.ani",
+      "sha256": "1bcb0928962fe45e502ebd1f8e117a516a86ce033740598b8e13c27cc0eae24d",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utSerf/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utSerf/dine_course_even.ani",
+      "sha256": "ccb94f7de5700b9ed63187252126085a9a96d22341e6c372cc30da20134f6710",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utSerf/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utSerf/dine_course_odd.ani",
+      "sha256": "0500d5981fa788ca3f19dc39270cfa1d300e85fadb12b3668272f014c2a26a04",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utSmith/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utSmith/dine_course_even.ani",
+      "sha256": "958cca848d0db6902eb640a26fd88751bbd5ddb377a71767711a1df3a830a571",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utSmith/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utSmith/dine_course_odd.ani",
+      "sha256": "fc6be1ce6784fdc7abb52703ffc8d736a7c7ab74fa583761930ee91f8d3394c4",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utStonecutter/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utStonecutter/dine_course_even.ani",
+      "sha256": "f1ac61194c41cad146bccba5ff6b6fdbab409dedc1d0d3994ba1ccefe3ecfd42",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utStonecutter/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utStonecutter/dine_course_odd.ani",
+      "sha256": "323dcd4808e98bdb659f3e3eb09c59a8718b296bfc811ee7b3c653999191222a",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utStonemason/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utStonemason/dine_course_odd.ani",
+      "sha256": "d8cbae6f2178c062c14e447e0a1ff5a51d950baae0799ac0ec57d67b6109f4f6",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utTanner/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utTanner/dine_course_even.ani",
+      "sha256": "365f39fe4d4d95b378c0ef1cbf2d63938340320832024d4f12fc09662c2a59be",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utTownOfficer/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utTownOfficer/dine_course_even.ani",
+      "sha256": "210d5e2d9fe53d2b21fc588556f69f9d1d95eee2e1f290c228863cd029249edf",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utTownOfficer/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utTownOfficer/dine_course_odd.ani",
+      "sha256": "744da6d823aa4f2285fc74d3fd356ee690c8ccac4d6e1b243b9ddbac1d0aa1e6",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utVintner/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utVintner/dine_course_even.ani",
+      "sha256": "373c7d0ccdc501e4fb2b3e5596ed704cd9a5139aabc19fc1317ba357a2926a1c",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utVintner/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utVintner/dine_course_odd.ani",
+      "sha256": "b7b629743a41e0350d343987d9d35192f168af456daa151ec8a25ed65ec6d9a7",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utWoodcutter/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utWoodcutter/dine_course_even.ani",
+      "sha256": "36b161fc058c2889b56e895669e7c56427977b58b2803030fd29b7ff7d850d98",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utWoodcutter/dine_course_odd.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utWoodcutter/dine_course_odd.ani",
+      "sha256": "ea11cacc549fb0c286b4c304616aa0095e6b33d235c250b46df2ecc1efc30a44",
+      "bytes": 200409,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/dining-repair-v1/transfers/utWorksClerk/dine_course_even.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/dining-repair-v1/transfers/utWorksClerk/dine_course_even.ani",
+      "sha256": "1771d3965d8017d72c7bb2bd5e815ede6e1b1cb69ba7618a1306b2eed5b1c9c2",
+      "bytes": 200410,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/actions.json",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/actions.json",
+      "sha256": "fb91efe567e49b346e69cb7a6adfa28760dbbcb2bb0d1b03588b22182e6960b0",
+      "bytes": 1855577,
+      "kind": "statically-resolved-export-dependency"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utAnimalBreeder/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utAnimalBreeder/dine.ani",
+      "sha256": "4a1ae2ac0f0e553032e9bf45ce7d8126b6dacc72d719e8c53360caebf2ae3d23",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utAnimalBreeder/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utAnimalBreeder/dine_left.ani",
+      "sha256": "84b4abe99f8cda79b312a5725612f588a32ced64a22ac6af8ff6d238f1a03e3e",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utBaker/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utBaker/dine.ani",
+      "sha256": "73e95b85c09891e8b4f430d0d43a1b28f1d552585a71fb8fef7e9c65b72a9b7c",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utBaker/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utBaker/dine_left.ani",
+      "sha256": "2983e45ca63b5ae4153012db0ba2c836fb24f48576f151d70b35917dff7f775f",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utBrewer/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utBrewer/dine.ani",
+      "sha256": "35a250a204458e6667d14526d1638adfbdedd28680560de39b5cac2f812c72c0",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utBrewer/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utBrewer/dine_left.ani",
+      "sha256": "b2a525979fa643216d28ab1b047e707bb90067bba14713f8e88b57aa3c903ae1",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utBrineDrawer/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utBrineDrawer/dine.ani",
+      "sha256": "5e0fa12c7a7d1d777977e16f681ec75107f24548c49f9ff660ede6f39fef0c47",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utBrineDrawer/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utBrineDrawer/dine_left.ani",
+      "sha256": "755c0c9a540a034dd9237da4782439752bcea789037190c2be88a06f9c13f58b",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utBuilder/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utBuilder/dine.ani",
+      "sha256": "20e00ac9f6bbaf638bec8c488b4bddea951613ec510691ec7db51c8b9e48f873",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utBuilder/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utBuilder/dine_left.ani",
+      "sha256": "6ecad61cda5b7254f4930b9b83c21d180472c82b49f20b492760b497c515ede5",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utButcher/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utButcher/dine.ani",
+      "sha256": "95b0713dce75deb8307807914d98dbe7dec8f59a74061ef7862179d691373f78",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utButcher/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utButcher/dine_left.ani",
+      "sha256": "a0d1eaddfafd6eaa4d07d6b6dea8c43bd4d5bb75c9d1210642f19b04002a4585",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utCarpenter/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utCarpenter/dine.ani",
+      "sha256": "d1d68f13d391d3e16d235d627b5b8e8dda68c9a2532c491f09ba45abdb615448",
+      "bytes": 313425,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utCarpenter/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utCarpenter/dine_left.ani",
+      "sha256": "78298bdad49db5f4f4be028839bb4a18467b5e4f0635b8739ba2243addd078dc",
+      "bytes": 313430,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utFarmer/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utFarmer/dine.ani",
+      "sha256": "5dea422f9abc441f9e4309ed1f0af815e023cfe488959ccfa87c00253911ca7d",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utFarmer/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utFarmer/dine_left.ani",
+      "sha256": "7835fba4810e0e40153396461da6b5ed410d9048cf461076cc419e01b3c76fbb",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utFisher/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utFisher/dine.ani",
+      "sha256": "51622e3a3100aa79a013dba5efd38a0888fcd150649147d9c154f92680f40842",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utFisher/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utFisher/dine_left.ani",
+      "sha256": "09f5ba6abe01e466d5032e14b2b80464149343b51f6a78dbf9217c2803c84310",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utForester/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utForester/dine.ani",
+      "sha256": "bce81e79f3f6a77cd8edf1976e6c1d826600dae7d348de2620b70f0b6625347c",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utForester/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utForester/dine_left.ani",
+      "sha256": "f74b201e38fc0e774f8ff0c6b41ca86bb271974a03f48f6c01c21bd06ea4a6ad",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utMetallurgist/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utMetallurgist/dine.ani",
+      "sha256": "b3e00f9b3627754c509f77e64053c0584a64b01e593c02a244428202c7083728",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utMetallurgist/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utMetallurgist/dine_left.ani",
+      "sha256": "8999eaf3bf612e3af30653ddd9c8e9f2fbb543ae8a30816686a93b7bc0b1fb18",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utMiller/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utMiller/dine.ani",
+      "sha256": "71c41c3789090d94ccab8bdfa82f3138d35188841291accfd7040be81915a14d",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utMiller/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utMiller/dine_left.ani",
+      "sha256": "397125a4940d658f881d7ff0d6b1e2e8a7a0bd68d243384c57887ea6744d2a22",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utMiner/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utMiner/dine.ani",
+      "sha256": "b52944b79687ccf59215ddb4f34f98f7e04569df911404b794fb95b157d98469",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utMiner/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utMiner/dine_left.ani",
+      "sha256": "f110dc9d026fe5a9207355e8448447d704262df225efc5728f7f6447917f82cc",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utMoneyChanger/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utMoneyChanger/dine.ani",
+      "sha256": "7dc98cde19dbd0d04ca6ace324c00d9e7c89e2b238bb2117527f1c4c249d16cd",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utMoneyChanger/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utMoneyChanger/dine_left.ani",
+      "sha256": "6a24dfa1641db9c627202176f2a46906d37fe46570bee42cd99b071174a46f86",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utRecruit/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utRecruit/dine.ani",
+      "sha256": "8aff2906d2e277b1446502dbb7aa9437267e94df20999d059080a72cc7ab306f",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utRecruit/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utRecruit/dine_left.ani",
+      "sha256": "3fe1f3d330ac67fdeaf3184638c1cd760837a471cebad5bd6a9ec1070ce6477c",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utSaltWorker/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utSaltWorker/dine.ani",
+      "sha256": "2afa3692c671280cc2fc1bbec83cee2cb4209a9de430836bf7d91ab8a1205739",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utSaltWorker/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utSaltWorker/dine_left.ani",
+      "sha256": "182b3f8ed06ea53c39dfb768cea2c621e7435aa71ea8398537f9daab92e9f762",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utSmith/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utSmith/dine.ani",
+      "sha256": "c3f557da7a3d7e2a81e22bc7425c35cd42451e8e14fc3b2d90667ca8781b5b69",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utSmith/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utSmith/dine_left.ani",
+      "sha256": "b95febf11e3cf25c1b38f3da37a50ed56c24e0484963ee16fb40f9ad2899b670",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utStonecutter/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utStonecutter/dine.ani",
+      "sha256": "08e166b69e798ba0de4cbb3c21a944d245df120048cd97cd14386ba5a6d3c6ee",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utStonecutter/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utStonecutter/dine_left.ani",
+      "sha256": "95f1aad88fb97e092beabe36d4d039c36544103f1010ad0cf6ce854a48d237e0",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utStonemason/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utStonemason/dine.ani",
+      "sha256": "04ac397ccd1197efd3f1ba541dc8f5b549aa6ba3d0dcd893407b1d52596efe23",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utStonemason/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utStonemason/dine_left.ani",
+      "sha256": "a445a897f5967c030af68893a7b2f208e874dcdb97e4bfe6c37e40f04fd217c0",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utTanner/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utTanner/dine.ani",
+      "sha256": "d63ce779b7c029457b5a1a56ecffd22be12860006b236bb7fcc87fd5c7c2190a",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utTanner/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utTanner/dine_left.ani",
+      "sha256": "d47dc206824511c39ddc33be15114be9fee0840a1fd7685016d14deea275cf16",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utTownOfficer/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utTownOfficer/dine.ani",
+      "sha256": "9caa1ae9dd3fdd150aab51072a619cb32c101a16e96313158a942e3d758161c7",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utTownOfficer/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utTownOfficer/dine_left.ani",
+      "sha256": "3e7019104d18e5966b3f3901227bb43d0f638f92c09832da29fbd48641b9a87c",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utVintner/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utVintner/dine.ani",
+      "sha256": "a8175c76d9d56a5054bb0b26aa27cf4fec83bf5d9d3e42555e7df6debddbcb83",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utVintner/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utVintner/dine_left.ani",
+      "sha256": "3e2d1c2fc6e37de4b1b75251738a3b8218ab9960e125e95f84306ace00efedb5",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utWoodcutter/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utWoodcutter/dine.ani",
+      "sha256": "fdb9d413f8196f1b16f1d89e9598b58854b9cb2896e70a7bc3b2a67ef4ec4859",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utWoodcutter/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utWoodcutter/dine_left.ani",
+      "sha256": "435972dd420a76d5aafc49d3427136ee0612e537487f9122a7c95417be91aae4",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utWorksClerk/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utWorksClerk/dine.ani",
+      "sha256": "29295a3c8b2a009b6d8ca7936116e79c84f430928b75a74bbf710c41cce0d64f",
+      "bytes": 306978,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utWorksClerk/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v3/utWorksClerk/dine_left.ani",
+      "sha256": "91741f7cea6fc478d3b7eda6bc96b0b5d204eeb00c2ad5a9de98569a404167f4",
+      "bytes": 306983,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v4/body-clearance/utSerf/dine_left.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/playtest-blender-v2/dining-spoon-v4/body-clearance/utSerf/dine_left.ani",
+      "sha256": "df17e3996be956aec9b82d3831fdbf05d69765400ef786bf4429abeed0bec771",
+      "bytes": 1059283,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine.ani",
+      "sha256": "06a77a3ff63d778d8cb1dd370809a757a2c40c4b1ccc3e782668c390d615ac2c",
+      "bytes": 320078,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utAnimalBreeder/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utAnimalBreeder/posture/relaxed-actions/idle.ani",
+      "sha256": "c26a0dbe206a375fcb803d40e8a57c6b1c8b3ca70091d0e3d737fa204be9b7fb",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utAnimalBreeder/utAnimalBreeder.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utAnimalBreeder/utAnimalBreeder.mdl",
+      "sha256": "00d544d2d1a97f5dfd491b1cdd557a26d79f709854b0420d119e85ef65a84ed7",
+      "bytes": 783733,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utBaker/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utBaker/posture/relaxed-actions/idle.ani",
+      "sha256": "2a88939ebc30bef2e654289d0644762727d894ada3af4b2a2285757cd473e4eb",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utBaker/utBaker.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utBaker/utBaker.mdl",
+      "sha256": "1db862bb2abf4e70138e5be478d468bfd13de004971f21405effa6c2a23f9a3d",
+      "bytes": 735573,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utBrewer/utBrewer.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utBrewer/utBrewer.mdl",
+      "sha256": "7ab57891acc990c1a8e80b3119ba203d8c04b890e78e124f9050a6d76d7c2a87",
+      "bytes": 744139,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utBuilder/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utBuilder/posture/relaxed-actions/idle.ani",
+      "sha256": "636519a7c1898d1031bd1de20731ffdba1ce4bdb73c55819d6bc8822295f0682",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utBuilder/utBuilder.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utBuilder/utBuilder.mdl",
+      "sha256": "633902f0975d6959993e553da23bf699f8efc612bf3fc05b7432b21bcae5f8d8",
+      "bytes": 734527,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utButcher/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utButcher/posture/relaxed-actions/idle.ani",
+      "sha256": "a318e93384d178212ed5dbe38e819776c6e536174e4f91049c78a7da567e37ff",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utButcher/utButcher.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utButcher/utButcher.mdl",
+      "sha256": "b44f9f7ca49d7faf0203a8fd7524307b51d8beea83a507d2008fa306124b1bb0",
+      "bytes": 728933,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utCarpenter/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utCarpenter/posture/relaxed-actions/idle.ani",
+      "sha256": "d59f275ce3e0a3dcc44395833fe171579edc3e9bc474b7a452e548b4486e0495",
+      "bytes": 122269,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utCarpenter/utCarpenter.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utCarpenter/utCarpenter.mdl",
+      "sha256": "44e1bc2ea7c20abfd853e4b5a1018ae09027e8948938de2f661b86101b690697",
+      "bytes": 734844,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utFarmer/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utFarmer/posture/relaxed-actions/idle.ani",
+      "sha256": "23049bb1597c6b7238add525a387a8ef19d980db6a6ef4e3bb2737b36afcfdb4",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utFarmer/utFarmer.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utFarmer/utFarmer.mdl",
+      "sha256": "4e15fe514691daab6a8268b2b3518f254fdf3c053876077f7aded23159d540c6",
+      "bytes": 721339,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utFisher/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utFisher/posture/relaxed-actions/idle.ani",
+      "sha256": "7a08f0add7de1a46055d16cb0016b033370bc8a1ee94732003d72da2712ac66e",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utFisher/utFisher.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utFisher/utFisher.mdl",
+      "sha256": "8f217d983faf9841f657f818e21f380f1f3d41626a2a4ceb2e6057468c21ea93",
+      "bytes": 754939,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utForester/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utForester/posture/relaxed-actions/idle.ani",
+      "sha256": "aedf44983f0eae7ce87c88480ef22094a2458020f75fe5dc6713a7795405e103",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utForester/seated/utForester.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utForester/seated/utForester.mdl",
+      "sha256": "65fde8f8583a858d8651cc83ab66e42a4caf2e0e5888d16bafc05578d064d7c6",
+      "bytes": 755733,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utForester/utForester.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utForester/utForester.mdl",
+      "sha256": "319f60c12b2d679b45f694755207bd3dc35e20c87202dfef47f0fbed4bc2271e",
+      "bytes": 755733,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utMetallurgist/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utMetallurgist/posture/relaxed-actions/idle.ani",
+      "sha256": "e627d0d18d5e2826e0926048142ffbc12f8b19e53406445b01337b7f1d985d12",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utMetallurgist/utMetallurgist.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utMetallurgist/utMetallurgist.mdl",
+      "sha256": "160488ee8402df62d4cdd2190ba6ce2ac998a056c8c10fdcc82401c13eab06cb",
+      "bytes": 717899,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utMiner/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utMiner/posture/relaxed-actions/idle.ani",
+      "sha256": "2cae751e6c6e2c51ba9e68d7b78e2699efe340890084d32a1a6b5c6636f791de",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utMiner/utMiner.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utMiner/utMiner.mdl",
+      "sha256": "a39ee20b458711e114342923da7a395c5e3a9c01bbcc732f6f585c08270b8ebb",
+      "bytes": 716699,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utMoneyChanger/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utMoneyChanger/posture/relaxed-actions/idle.ani",
+      "sha256": "dfdc266a5223b4f2d0bd462d657a7b6e5f8bc74e4820aefcf3a2a5248a22f99b",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utMoneyChanger/utMoneyChanger.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utMoneyChanger/utMoneyChanger.mdl",
+      "sha256": "2e65a6a5732001d0595f03da2e3eee49591c68ffcb2a2bfb03a7731a5821c4c0",
+      "bytes": 726539,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utRecruit/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utRecruit/posture/relaxed-actions/idle.ani",
+      "sha256": "f31e7c511ac1c4a2eca8077947d39428015296c7601493fc57720ac3b93865e8",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utRecruit/utRecruit.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utRecruit/utRecruit.mdl",
+      "sha256": "42539f1268d8ce962ebf4f45ffe2b3e609641782dfa93fbd112c35d3213477ae",
+      "bytes": 708539,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utSaltWorker/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utSaltWorker/posture/relaxed-actions/idle.ani",
+      "sha256": "696b82a9b70e3787392a40708386a5b066024bd1a6e1d4ba7da3f22c3af8f323",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utSaltWorker/utSaltWorker.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utSaltWorker/utSaltWorker.mdl",
+      "sha256": "9e1fe2bdadfeef2bae7da6497e7755110b006916c34ac089a7c8c7db0aba5631",
+      "bytes": 738373,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utSerf/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utSerf/posture/relaxed-actions/idle.ani",
+      "sha256": "1354616853cbb6ed3072cff34ba48497f2dfe6bf7eb88a7ac1c2304561a82f14",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utSerf/utSerf.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utSerf/utSerf.mdl",
+      "sha256": "9f3002085a390429c3991a6191e8c546bfe6027f2073c0d240ac6c30f09dce9f",
+      "bytes": 706373,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utSmith/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utSmith/posture/relaxed-actions/idle.ani",
+      "sha256": "9cc617f0ed28f5c8b06802a0cc4059499f9e2f294fd1febe9caad26478434514",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utSmith/utSmith.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utSmith/utSmith.mdl",
+      "sha256": "6e36359e77980d4a25b716719c41835ec674d33dacd87b3670b4cc060466823b",
+      "bytes": 728933,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utStonecutter/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utStonecutter/posture/relaxed-actions/idle.ani",
+      "sha256": "6099dc30f2464bdd3acbf086fe4860d1f160cbf0c3a114a82e13accd355b8b36",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utStonecutter/utStonecutter.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utStonecutter/utStonecutter.mdl",
+      "sha256": "26413067af4e8f768f250e1a593e6d2a11ae680ceea5b08b1513094b5f503e05",
+      "bytes": 732779,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utStonemason/posture/relaxed-actions/idle.ani",
+      "target": "LegacySource/assets/tripo-cast-v1/utStonemason/posture/relaxed-actions/idle.ani",
+      "sha256": "63c96d763ca67dea04dbfccf789079adaab43a57e70a3b6f8cee3addd5c27a5a",
+      "bytes": 120098,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utStonemason/utStonemason.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utStonemason/utStonemason.mdl",
+      "sha256": "408979cf9f1b6d1e43ccb6fe9b2d90a9bbd19b64130778edde4addc670272dbc",
+      "bytes": 728379,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utWoodcutter/utWoodcutter.mdl",
+      "target": "LegacySource/assets/tripo-cast-v1/utWoodcutter/utWoodcutter.mdl",
+      "sha256": "83aa2db11832e5852f002cf5a6197a49eebcb1b064c64e9350e05b7551f766ed",
+      "bytes": 771659,
+      "kind": "runtime-input-or-texture; not an editable-source substitute"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/workstation-profiles.json",
+      "target": "LegacySource/assets/tripo-cast-v1/workstation-profiles.json",
+      "sha256": "a644491ad46a12e4f50f987f7735ad95acadab2d7ad3f7c1bf5963ea989d10ab",
+      "bytes": 1608325,
+      "kind": "statically-resolved-export-dependency"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/compile_bank.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/compile_bank.py",
+      "sha256": "5dbe8a8ba61f7b6282c9bc09f5b8473fe780482ab033acbaaa08e8cf4baa9abb",
+      "bytes": 5022,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/adjust.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/adjust.py",
+      "sha256": "45296d827a7ba4c9d5773d3ee1fbdeb2eab747d1fcc284fe66b7eeaf8e4d3000",
+      "bytes": 8219,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/arrival.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/arrival.py",
+      "sha256": "0370f0c64a78e7fff3ebc234a4fb3a6217b1346de42a1974e42017dadf989210",
+      "bytes": 1866,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/author.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/author.py",
+      "sha256": "82a3b3c149ba73ab659c34bf5e8fc6d03c5e5a53b433ef64ec388ccb7dc316df",
+      "bytes": 16028,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/clavicle.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/clavicle.py",
+      "sha256": "8c639f969c37760f9dfa096834ef7c4fccce4c7f89f1b44f76d05b5292093ef1",
+      "bytes": 5115,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/direct.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/direct.py",
+      "sha256": "aa6e5bad35c3012d85d850b50cd16f22ecea4695b2571af1330d288e98e00985",
+      "bytes": 3766,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/fingers.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/fingers.py",
+      "sha256": "cd4fc96a1932aa8fd450ff6e836babc252f20651109b47c53a96d92beee92e0a",
+      "bytes": 7558,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/knuckles.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/knuckles.py",
+      "sha256": "c5e3db7de023e938fe0a02c0f3599e7fdf6aa580bb10753c508a170cd828c73d",
+      "bytes": 2125,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/lift.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/lift.py",
+      "sha256": "34d9bbce897bea083fe9bd3b687e3565b9892b2aa104e390d516f8dcb84377e5",
+      "bytes": 3680,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/loaded_arm.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/loaded_arm.py",
+      "sha256": "b22619207e07039c8b0af6f23594a142cf96be68cc60df7b479957b302125bc0",
+      "bytes": 10042,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/locked.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/locked.py",
+      "sha256": "5bc4ac26e93e4c28817b0b6185241a3e133935f22d97616ee80281f7bcd779c3",
+      "bytes": 8585,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/nudge.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/nudge.py",
+      "sha256": "3afefd880fa6beda0a544c1d60ecd0393640b950ca18b27d67d8fcdd9b7ec57a",
+      "bytes": 5584,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/prop.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/prop.py",
+      "sha256": "d757df6928646fd70007bbe0d6345a4e3a9e97a39325099df4ecfee03f9473be",
+      "bytes": 1308,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/rigid.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/rigid.py",
+      "sha256": "5c7b31f39ece4bd5ff269b63a7f1dd6c3256c65c93acbe62c24d2819e616a2b6",
+      "bytes": 7906,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/roll_balance.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/roll_balance.py",
+      "sha256": "afdfa63fbc85b30b2af3e3f8e40cc78839f0f1f979f4797c8fe492aae949589f",
+      "bytes": 3144,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/spindle.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/spindle.py",
+      "sha256": "d3107103b07011394d8849b3f0b423bda6f44ed026ff8353201584b4c53a416f",
+      "bytes": 6324,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/timing.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/timing.py",
+      "sha256": "533b180d183af2d50a0c859d835300878cc0e9b34cd9aa7857f5a144e5176c8c",
+      "bytes": 1758,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utAnimalBreeder/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utAnimalBreeder/dine/seat.blend",
+      "sha256": "588b59224e18e8037e42907193763f4cbd2bfed566f8079979a7145f1371307b",
+      "bytes": 1217207,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBaker/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBaker/dine_left/seat.blend",
+      "sha256": "69b449e6eb36549d627d89599a9cb48fce8039699959bc37044e09a36cdfbafa",
+      "bytes": 1166853,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBuilder/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBuilder/dine/seat.blend",
+      "sha256": "c8ca40a4fb08e4d14163ef28c195115c41b4d611c827d513cb7a569934b33d8e",
+      "bytes": 1158014,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBuilder/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utBuilder/dine_left/seat.blend",
+      "sha256": "5095b20b0d07514cda180ad0226c59f1418ec3ce2cd207443698020bd5a82991",
+      "bytes": 1149773,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utButcher/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utButcher/dine/seat.blend",
+      "sha256": "a738d85d0f908a7bd8b93cdf9d529427b2a24bc1b93595f991b5fdd8db488599",
+      "bytes": 1218073,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utButcher/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utButcher/dine_left/seat.blend",
+      "sha256": "afafb2aaac56dae7c89e7183bbc88cbf1478a01436778f0921710c124a587b3e",
+      "bytes": 1196994,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utCarpenter/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utCarpenter/dine/seat.blend",
+      "sha256": "9fc5a13ad90ea71e951866d12799e36fbf1a816bae430cd433cc745c1dffefd4",
+      "bytes": 1284034,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utCarpenter/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utCarpenter/dine_left/seat.blend",
+      "sha256": "9db31fef242522233e25507e10b6ad2b6cb7d51c4de679708f30a3a8bb7c2752",
+      "bytes": 1245448,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFarmer/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFarmer/dine/seat.blend",
+      "sha256": "a70d403dace54ca8550967f21b1b3789dc3f83ead091476d8f3f16a125f0f92b",
+      "bytes": 1185598,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFarmer/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFarmer/dine_left/seat.blend",
+      "sha256": "b2cae372b7c7854456243c43c7c7db78cca0044a7ffb7d58e34938f68f04c7b4",
+      "bytes": 1244774,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFisher/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFisher/dine/seat.blend",
+      "sha256": "50b26670412cb2887bde6b2354affc21539091396121136cde9dd3f995d223bd",
+      "bytes": 1184738,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFisher/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utFisher/dine_left/seat.blend",
+      "sha256": "4c47c86f7f751fb6d1c92d330ff5f3b2a7d2af6d6246e9fa155d85e35d6edcc5",
+      "bytes": 1153209,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utForester/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utForester/dine/seat.blend",
+      "sha256": "20d202cb1cdc9ee1a87bc5c08b4b7d7001c2a5222127347614ec555263b6fc05",
+      "bytes": 1193386,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMetallurgist/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMetallurgist/dine/seat.blend",
+      "sha256": "ca2dab3f1ce93f8e52272e1e85f61e402f8f3fae6bce4e19b53f4b2836ee1eae",
+      "bytes": 1169560,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMetallurgist/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMetallurgist/dine_left/seat.blend",
+      "sha256": "f40ba0281f2e0da9fb8805aee745e5c9326beca98f5519b2cefd7f65c9de71af",
+      "bytes": 1177731,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiller/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiller/dine/seat.blend",
+      "sha256": "1c4e0451f7e7655e539b9cdc01d4fd1f7e9ba93dc93c01f4cc3bced759d4da66",
+      "bytes": 1562768,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiller/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiller/dine_left/seat.blend",
+      "sha256": "22f179764fd65c5c5880eea2932536600d7d23ca84c1be01e15599fc2c07ec46",
+      "bytes": 1561685,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiner/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiner/dine/seat.blend",
+      "sha256": "9d30e4befb2d1c4006ba896baa07ca4e888e53c885e6b8fbfcd08fc439c5da00",
+      "bytes": 1160644,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiner/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMiner/dine_left/seat.blend",
+      "sha256": "8708f7ba3031fa9ce7a57f2fe39c4c8e49cb3824fdc9b2a11ef91cbecc5f50a3",
+      "bytes": 1140925,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMoneyChanger/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMoneyChanger/dine/seat.blend",
+      "sha256": "13924fd695f7adb436d1b643b2601097de471fbfe595bc78b505d5569eef41ff",
+      "bytes": 1160328,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMoneyChanger/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utMoneyChanger/dine_left/seat.blend",
+      "sha256": "1031f92b6991ff43418eaee6607256ec283350fe750cbab368d135592a9a6efe",
+      "bytes": 1288046,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utRecruit/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utRecruit/dine/seat.blend",
+      "sha256": "d4211cc64335b26e25cb003310e8abf728c215f6ce6854f63a84cf39c732c6b1",
+      "bytes": 1162166,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utRecruit/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utRecruit/dine_left/seat.blend",
+      "sha256": "b2ef08bec02986aadd479d2e68409d17b0cfb2407cccdbbf87b2cb6e0a4452fc",
+      "bytes": 1145845,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSaltWorker/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSaltWorker/dine/seat.blend",
+      "sha256": "281fa06101ba235c5a743e7e1dcbdd8152339d8aeae3fc7560a38e325acb8b76",
+      "bytes": 1176793,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSaltWorker/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSaltWorker/dine_left/seat.blend",
+      "sha256": "425430ec73a352990a0eb3e5e80a7a86e5fa06892af1c1c5bf8bb88cfbebd714",
+      "bytes": 1177982,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSerf/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSerf/dine/seat.blend",
+      "sha256": "3d218c9ffbf5f6f44772f45a91d9acea338afe33843f864c03b98024283510cc",
+      "bytes": 1165275,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSerf/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSerf/dine_left/seat.blend",
+      "sha256": "e5b645d891e28ff68cc5fd6f975b21726279334f923bac2c4ff5236693f4d168",
+      "bytes": 1131855,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSmith/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSmith/dine/seat.blend",
+      "sha256": "dca54196b93a5dbd386956cc1e9f57aabb9b0a3eb16df9d51c79aac51a882b78",
+      "bytes": 1174934,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSmith/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utSmith/dine_left/seat.blend",
+      "sha256": "abdf3ff5cec8df42b56bd1fa3ec9c2a318f8116cf29be50bfc1479f1456748bc",
+      "bytes": 1146007,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonecutter/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonecutter/dine/seat.blend",
+      "sha256": "3da4e626411c33af7998a5e1f0e0bc6a6bb61dd5210a2a3a083e86fd0e2ebc32",
+      "bytes": 1284756,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonecutter/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonecutter/dine_left/seat.blend",
+      "sha256": "98b114d25c8b1288ac4bf44c8a56d70e3ae2a1194e8c9d5c95b9f2335b441234",
+      "bytes": 1273551,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonemason/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utStonemason/dine_left/seat.blend",
+      "sha256": "e1692b3466f3664e52f9fd56e83694c02ed2984565a7af3df7b35e9875a27dde",
+      "bytes": 1173076,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTanner/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTanner/dine/seat.blend",
+      "sha256": "158e5c969e91958380f7046f60ba05fb2b20c727eda138339925e5bcb8885639",
+      "bytes": 1557569,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTownOfficer/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTownOfficer/dine/seat.blend",
+      "sha256": "2167b696126e6a92768c8a9957919cdbf3c62730851ffeaa002c6a73cd4f81cd",
+      "bytes": 1587619,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTownOfficer/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utTownOfficer/dine_left/seat.blend",
+      "sha256": "1d18b0430d3300da759ee182789114b11ebc909e979a53ecb61653ded2b4af2a",
+      "bytes": 1629093,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utVintner/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utVintner/dine/seat.blend",
+      "sha256": "8b2bdeb6a1a5084cd391855bcf84d38d69a157e2359becc8d2d6966771abdca2",
+      "bytes": 1541490,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utVintner/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utVintner/dine_left/seat.blend",
+      "sha256": "ab07a91fff7b93ca5efa16a14d762ba49fe965f31712085aa7e8ce5dd3cf8024",
+      "bytes": 1522749,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWoodcutter/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWoodcutter/dine/seat.blend",
+      "sha256": "70c3b58d67f69d56379b8129696995de411ad4c6cc1a77b285482e59ca87c7f3",
+      "bytes": 1188556,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWoodcutter/dine_left/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWoodcutter/dine_left/seat.blend",
+      "sha256": "ca194cabde0961512cc2d65200c2bab745f42acbaefeef0c12b3ef21601e492c",
+      "bytes": 1169310,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWorksClerk/dine/seat.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon-seat/utWorksClerk/dine/seat.blend",
+      "sha256": "22b13f73339453701d2e9f917ce08b78be9d4d8809d4d28d82aa5a19db1d98f8",
+      "bytes": 1556550,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/author.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/author.py",
+      "sha256": "8808911c0041759dc436bd547fdf4615507a5d7891f5d2c5b43934128ffeb49c",
+      "bytes": 36659,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/clear_smooth.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/clear_smooth.py",
+      "sha256": "491ecbdbd8f7e4567013e6c0f710e44f8ef198958a5fed7ffc99735b0605a102",
+      "bytes": 6449,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/clearance.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/clearance.py",
+      "sha256": "a1f288a4e0a614be4049b85582a7b0c1f6976f02609130cd618faff2037e9ea3",
+      "bytes": 4439,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/fit_route.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/fit_route.py",
+      "sha256": "c1881867b7d73006277cd33a78469108f1184bb02952af755592aa7be3da53af",
+      "bytes": 8602,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/guide.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/guide.py",
+      "sha256": "9e4ea2631278cc8337e7333f842072aa84db18c348326ee7fd70a96162134ff0",
+      "bytes": 9179,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/idle_fix.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/idle_fix.py",
+      "sha256": "1a5c9faf91f549102c7c2e8b63d766f108cbc280b7ef5b6ba1c56a2c463c15e8",
+      "bytes": 2393,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/import_rig.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/import_rig.py",
+      "sha256": "e276a3d464573b2311d94978cec8090c1b28f30aec153e670503583e84aaf20d",
+      "bytes": 9852,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/inspect_cycle.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/inspect_cycle.py",
+      "sha256": "396636273712a0452f579994a012f843e7b6009296aca4bc9f92a23eb1f294d3",
+      "bytes": 5570,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/landmarks.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/landmarks.py",
+      "sha256": "47ba4be214751710124781b080970b3f0a94ec5a2903afa026694be11b6277e0",
+      "bytes": 3327,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/mouth_fix.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/mouth_fix.py",
+      "sha256": "439c1178d64f31521a1ead536a51420ac577f6310f6f4dfc2c52d1b9f5bb4902",
+      "bytes": 5189,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/neutral_contact.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/neutral_contact.py",
+      "sha256": "062c740a961fe9c905bd30c5c4dcba06e23cc253c643545fc2150d61051b273a",
+      "bytes": 5505,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/smooth.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/smooth.py",
+      "sha256": "7500d63b0cbe26643712a97f9aa2c9b605b4ac8670b5832f28e421cf0fce286c",
+      "bytes": 5595,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/surface.py",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/surface.py",
+      "sha256": "7bb204246d63c4357a6248fd89209fd3ebfdc55d15d901fa870fb2bf94e81201",
+      "bytes": 3354,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utAnimalBreeder/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utAnimalBreeder/dine/cycle.blend",
+      "sha256": "99a050ac354de1cdd84e3714277a2b44009b217be4c2356f2cc5ddfe2192972c",
+      "bytes": 1026954,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utAnimalBreeder/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utAnimalBreeder/dine_left/cycle.blend",
+      "sha256": "1e7fdae6126578532c343fb4cbea5fa347f7aec3128d03386025180be2cb095e",
+      "bytes": 1029771,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBaker/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBaker/dine/cycle.blend",
+      "sha256": "b8983a13f733d3ce3664f652856958ff18085b6e252f2b1adf45aee408821457",
+      "bytes": 977622,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBaker/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBaker/dine_left/cycle.blend",
+      "sha256": "8a943fc01fe6acfe1edd903b941892b5fad757fd2537ef39f5ca31a5e5cac8f0",
+      "bytes": 978628,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrewer/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrewer/dine/cycle.blend",
+      "sha256": "d5014ee763589dec8c632b695bd6c7fe3ebda5a150b20c86d51879b7c338384a",
+      "bytes": 988390,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrewer/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrewer/dine_left/cycle.blend",
+      "sha256": "f6c3142febe66d07a6323c6cf2b9fa8057f1f81fb4e3793df2a0c2e1d88d06fb",
+      "bytes": 989718,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrineDrawer/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrineDrawer/dine/cycle.blend",
+      "sha256": "50c28c62065b0f94edde3325522f50b2927e56cd301366f6c7006a85a95fd931",
+      "bytes": 1345413,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrineDrawer/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBrineDrawer/dine_left/cycle.blend",
+      "sha256": "4ff3057e66a9e4be21543d7651fdef95308b80fa091d0f17ea71e5862405bfbb",
+      "bytes": 1347136,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBuilder/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBuilder/dine/cycle.blend",
+      "sha256": "7c077c6632caffc0832f58145a2cb2bc754d35406ad8a3089f6e983101b390df",
+      "bytes": 980905,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBuilder/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utBuilder/dine_left/cycle.blend",
+      "sha256": "b70debaa83524672ec626f22dfd644e34116e205d58b8ae6476116980926fc6c",
+      "bytes": 959245,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utButcher/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utButcher/dine/cycle.blend",
+      "sha256": "2883f6573164e66a9c39eac431963e1fcc0644d5ca26b8fec79c83097803b19f",
+      "bytes": 983367,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utButcher/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utButcher/dine_left/cycle.blend",
+      "sha256": "078bb3bcccd82f45b4e781179ee03556e041985a68fbfbf212ef9e51ca05f852",
+      "bytes": 991761,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utCarpenter/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utCarpenter/dine/cycle.blend",
+      "sha256": "77c1c2729474f8021b54a20b624e728ebce12787638d9bad8dfd76e2bcd19c9d",
+      "bytes": 984183,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utCarpenter/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utCarpenter/dine_left/cycle.blend",
+      "sha256": "8dd1bafb1d3adb10ad33f76a6962b2236b1b367a8fef3f9bdb92123dfdb69d81",
+      "bytes": 987230,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utFarmer/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utFarmer/dine/cycle.blend",
+      "sha256": "3166e34da5a38ed49d2af7942d3d1b1b5e2cd90d80ffd0dd6fd1a824b3fc0ce4",
+      "bytes": 991818,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utFarmer/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utFarmer/dine_left/cycle.blend",
+      "sha256": "90bbf71c3e9eb580d69f9f0c093c5f5cdff4f416a24ef4e1154adfc6264fa12a",
+      "bytes": 984501,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utFisher/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utFisher/dine/cycle.blend",
+      "sha256": "5754881c233e89b63685889c7a3c38aa42797c0c2032d398928799428170cad4",
+      "bytes": 988619,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utFisher/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utFisher/dine_left/cycle.blend",
+      "sha256": "68f1f29b859eecd240aa7e75b829e79a6e6baed364fdec355eef6e870f288994",
+      "bytes": 969966,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utForester/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utForester/dine/cycle.blend",
+      "sha256": "807014a2cc9830218e91bfc9d30197b81a21da202430c23f4b4613650396a70c",
+      "bytes": 1001225,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utForester/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utForester/dine_left/cycle.blend",
+      "sha256": "3846454f8a45dc3a547c39b9ac04f100f62380d74d5408b2f4f6d84fb41551a4",
+      "bytes": 1003099,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMetallurgist/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMetallurgist/dine/cycle.blend",
+      "sha256": "b547e73fe09e32c2095fb08783d7c827c235292947c4d6708da899bb706f56a3",
+      "bytes": 978472,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMetallurgist/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMetallurgist/dine_left/cycle.blend",
+      "sha256": "bce8481d6179b13a0164283daaacd523022435c2a568625bee56a9dd6cceb8b2",
+      "bytes": 982749,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiller/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiller/dine/cycle.blend",
+      "sha256": "7ebe818d6b5d72c92394a9069989d4730f94c1d01eeaaf6a6abaacb7980b5714",
+      "bytes": 1376985,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiller/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiller/dine_left/cycle.blend",
+      "sha256": "ab8ef6f68acf7680bce8335956d7c55d66099ea98b66fa5342626b1937c6e2e5",
+      "bytes": 1376723,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiner/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiner/dine/cycle.blend",
+      "sha256": "2dd5e5e7d4947842a91097cfe8b82d509afe0055f935c8a3e17897b871d77d4f",
+      "bytes": 974548,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiner/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMiner/dine_left/cycle.blend",
+      "sha256": "6a4fddfa9852a1f35b6afa7ab3703a883281f6402c18a9bb2d2dfd7f6a8e2943",
+      "bytes": 954947,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMoneyChanger/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMoneyChanger/dine/cycle.blend",
+      "sha256": "0f7e3f8bbb34108bbd5f1484932360a2cd6459815a94f1cb3f82f8ecb342e327",
+      "bytes": 968335,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMoneyChanger/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utMoneyChanger/dine_left/cycle.blend",
+      "sha256": "ee64459fdeff0e977633539f435e76678a3f06fb2730772cc24b4b2b0fc7893d",
+      "bytes": 991200,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utRecruit/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utRecruit/dine/cycle.blend",
+      "sha256": "f75134508235dded4f92789fbcd984d2fbd468ddd6e5b6f74f78df4db9d49eba",
+      "bytes": 973608,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utRecruit/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utRecruit/dine_left/cycle.blend",
+      "sha256": "e727e1378fb5636893e7db2a0ac9b8c4bb22bd859ef37d93ec90ebd3150bc7e5",
+      "bytes": 954289,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSaltWorker/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSaltWorker/dine/cycle.blend",
+      "sha256": "42b743b2aa2923fb677fa3b97340ed26147eb39959d8272db954c2194e9ad201",
+      "bytes": 985356,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSaltWorker/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSaltWorker/dine_left/cycle.blend",
+      "sha256": "9f8278efaf26e3355a435e00669cd3764cf623420d043d5ced1d62a309b8ad52",
+      "bytes": 987574,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSerf/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSerf/dine_left/cycle.blend",
+      "sha256": "e9333b32921317e141e719f10b846614ff4076de960c1db167fe24e2e9faf978",
+      "bytes": 948902,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSmith/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSmith/dine/cycle.blend",
+      "sha256": "f920cf0aac682e4aed9ba1e3d1887fd1fcab9a3247ba8ee7c1faed20daf3cbfb",
+      "bytes": 960978,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSmith/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utSmith/dine_left/cycle.blend",
+      "sha256": "06127d2b68630988d0ff527b983c76206263d60bd9fbc933624a049fb707e83c",
+      "bytes": 961936,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonecutter/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonecutter/dine/cycle.blend",
+      "sha256": "fb2b4e768e8e5762b8c61fe5d1da3d4b7dc0955adb6851fbde953e85e461ef81",
+      "bytes": 979449,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonecutter/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonecutter/dine_left/cycle.blend",
+      "sha256": "3c2e8610442ec72374b499b241eec175312c85a5336366f8b7953f19d2b05006",
+      "bytes": 982441,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonemason/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonemason/dine/cycle.blend",
+      "sha256": "53afa04b2615de0b2f61f97efcffcd26dd0985b1bdcd0db0f329d23e1038e4bb",
+      "bytes": 963365,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonemason/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utStonemason/dine_left/cycle.blend",
+      "sha256": "313bb5cf353b3eb412f01ae09170139627c2a71d9145edd341df9cb528a70577",
+      "bytes": 984587,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utTanner/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utTanner/dine/cycle.blend",
+      "sha256": "9c400161c8833c47e8d5d7c50ce0d8e40b685d65c148ea17c575ab8eb8428649",
+      "bytes": 1361434,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utTanner/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utTanner/dine_left/cycle.blend",
+      "sha256": "68bf2b9d0936bd1bbfe6e1396d017aeeef664c7ae539eb4ba4925d198f73e509",
+      "bytes": 1383318,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utTownOfficer/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utTownOfficer/dine/cycle.blend",
+      "sha256": "0480f15a932db1ce6969dfa09dafd264b491ded84399754a565b358a604bceca",
+      "bytes": 1396842,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utTownOfficer/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utTownOfficer/dine_left/cycle.blend",
+      "sha256": "7ed73d783ebb34933b19ae366227882f01d5e866e7bc32454623b362cd8bdd9f",
+      "bytes": 1400137,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utVintner/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utVintner/dine/cycle.blend",
+      "sha256": "ac6d0251bb64c7417a9d65885525d4c20d9f23f5ceb367712a36634b0dd81d69",
+      "bytes": 1340516,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utVintner/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utVintner/dine_left/cycle.blend",
+      "sha256": "187df018467a5ff91fbdbacf54b6af5fb1e6ec336effe54407d00c9c952d9776",
+      "bytes": 1338035,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utWoodcutter/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utWoodcutter/dine/cycle.blend",
+      "sha256": "336fadb006091523630a8b85be0d3a8ed356e3f5cd7fb689904ffbc8fa7df16d",
+      "bytes": 991792,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utWoodcutter/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utWoodcutter/dine_left/cycle.blend",
+      "sha256": "7f2a0e7296d0f533cf8b279c436c1915e372e7d9e26392de827e5e8f8ab28fa4",
+      "bytes": 972651,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utWorksClerk/dine/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utWorksClerk/dine/cycle.blend",
+      "sha256": "3d5d4a10fcfc1dda6582696134ca89b2517e87841e83551571c652a368e31dde",
+      "bytes": 1371107,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/dining-repair-v1/spoon/utWorksClerk/dine_left/cycle.blend",
+      "target": "LegacySource/docs/recovery/dining-repair-v1/spoon/utWorksClerk/dine_left/cycle.blend",
+      "sha256": "f33985271713b14dc34a30a01c0faba077bf15a41b1fce3c162c162aefe408b5",
+      "bytes": 1368832,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/build.py",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/build.py",
+      "sha256": "b015d7c2187ae67cad69806fa4212aba938f094565c7ae9152d4714e499fa102",
+      "bytes": 13331,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/check_geometry.py",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/check_geometry.py",
+      "sha256": "7a8ecaabedf77eb677ae78ff580ff30c450a05e00e8a501e12bc1144fbfd389f",
+      "bytes": 2753,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/contact_sheets.py",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/contact_sheets.py",
+      "sha256": "8b21d42159da6c30fc89d903f9c6be1cb0ca95ac0832260cea06c1b781287fa8",
+      "bytes": 2269,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/contact_sheets_v2.py",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/contact_sheets_v2.py",
+      "sha256": "e2cd34fae4202bacd97ce530a0a2bde19364eeb855b9da9779bf2243a925f598",
+      "bytes": 2295,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/craft.py",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/craft.py",
+      "sha256": "cd6fb64e81d01f164133b283155328c03f7ff47db1410ee30491baee25f6041e",
+      "bytes": 21312,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/freeze.py",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/freeze.py",
+      "sha256": "a7b638bedc76c3f2f7888d2fde950f1618cf4a2b42899961faa02c9526a9d738",
+      "bytes": 6094,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/freeze_v2.py",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/freeze_v2.py",
+      "sha256": "ecd4cae0da3cca5eb04810510e87fb917fca60cdf76814f95043388c8fafb69c",
+      "bytes": 5146,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/htBakery.blend",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/htBakery.blend",
+      "sha256": "90140564e8df57858875b696deef67f21987e42bf7f796ab55cfc71385d562b6",
+      "bytes": 2824278,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/htMill.blend",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/htMill.blend",
+      "sha256": "194bce978557128a5a7aca90475fb2a675b09fa559ca064d1f35e91b962d3c96",
+      "bytes": 2338421,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/htStables.blend",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/htStables.blend",
+      "sha256": "29fbec868c440a3bef291adcba33d373a9c07ab6d91b1ece00f41dd80b143ccb",
+      "bytes": 3543407,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/htWoodcutters.blend",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/htWoodcutters.blend",
+      "sha256": "db1b2d974cc689e5cb480e1dd0a766fed236f03f6295d87b0c055ebb9e1ad73a",
+      "bytes": 2227656,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/render_saved.py",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/render_saved.py",
+      "sha256": "eae59d1121f084e90f3c790b59451c8b56b93bbcc04803eaf47b610386289f6c",
+      "bytes": 990,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/source_meshes.py",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/source_meshes.py",
+      "sha256": "7345e7959a608f26789739625e86d37bdba2929929949a01fdccad8c82d3a965",
+      "bytes": 3832,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/woodcutters_build.py",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/woodcutters_build.py",
+      "sha256": "ccab10af0f0a6f8a3feeb0f015d57be358e9f6c9029f48a33f39799aae781464",
+      "bytes": 12142,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/woodcutters_clearance.py",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/woodcutters_clearance.py",
+      "sha256": "7c506c54fa4de1fc7e139d02e119f7cf00a9efb431f354936d1e136152eb3df3",
+      "bytes": 4558,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/woodcutters_craft.py",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/woodcutters_craft.py",
+      "sha256": "929a5ced50442ea49227ccc0fc0ba7a46df2493583730492d8ae2a0422953a6a",
+      "bytes": 8076,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/author/woodcutters_source.py",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/author/woodcutters_source.py",
+      "sha256": "4bfac5a6c86ddbbe2a7166a705e8f459b491c9c77aab9fbf11054bd9aa7aad8f",
+      "bytes": 1788,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/roof-redesign-v1/sol/audit_contracts.py",
+      "target": "LegacySource/docs/recovery/roof-redesign-v1/sol/audit_contracts.py",
+      "sha256": "1b2e5594a6de1782fbba802489dc5d35045a520e4869598a58b8b1d88205dec1",
+      "bytes": 15099,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/audit.py",
+      "target": "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/audit.py",
+      "sha256": "a0ee90110a28c5d24574af60ca7431852ee6a9381ba0f8f9b06afe77e510acb6",
+      "bytes": 3854,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/author.py",
+      "target": "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/author.py",
+      "sha256": "d7dec75d1b4183d0ccfa32f319582d0ee004000e56926f1a2fa226d4878e2fd1",
+      "bytes": 30120,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/fixtures.py",
+      "target": "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/fixtures.py",
+      "sha256": "46f52f3b39b5d652a1739331290125daea9dcd631d9a0327e66fa2bfb103392a",
+      "bytes": 3055,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/fold.py",
+      "target": "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/fold.py",
+      "sha256": "24cc7e9088877916309c0e2f9befd8ec790161956407be54404cc9466108141c",
+      "bytes": 1152,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/utSerf-dine-final.blend",
+      "target": "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/utSerf-dine-final.blend",
+      "sha256": "942d7810d1ee160c80454a871f6ccaad68856968697f106e7d77703345f5328f",
+      "bytes": 975691,
+      "kind": "editable-original"
+    },
+    {
+      "source": "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/verify_release.py",
+      "target": "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/verify_release.py",
+      "sha256": "64d99cb2b9dea2e92ab3d7c76b169e0d99ff6ae06af6c4ca59763439ae9a3406",
+      "bytes": 2181,
+      "kind": "original-export-or-helper-script"
+    },
+    {
+      "source": "LegacySource/scripts/pipeline/building_exterior_lod.py",
+      "target": "LegacySource/scripts/pipeline/building_exterior_lod.py",
+      "sha256": "4e07e7ff8ca34247174ea9e44e33620cec042e3c91e6079ba6766f080acbc7d8",
+      "bytes": 14475,
+      "kind": "original-export-or-helper-script"
+    }
+  ],
+  "bytes": 329277693,
+  "existingEditableModified": false,
+  "wholeGameComplete": false,
+  "independentOpenVerified": false,
+  "exportExecuted": false,
+  "gaps": [
+    "art-source/occupation-characters-v1/tripo/processed/utMiller/relaxed-actions/actions.blend",
+    "art-source/occupation-characters-v1/tripo/processed/utBrineDrawer/relaxed-actions/actions.blend",
+    "art-source/occupation-characters-v1/tripo/processed/utWorksClerk/relaxed-actions/actions.blend",
+    "art-source/occupation-characters-v1/tripo/processed/utTanner/relaxed-actions/actions.blend",
+    "art-source/occupation-characters-v1/tripo/processed/utTownOfficer/relaxed-actions/actions.blend",
+    "art-source/occupation-characters-v1/tripo/processed/utVintner/relaxed-actions/actions.blend",
+    "art-source/interiors-v1/architecture/htCoalMine.blend",
+    "art-source/interiors-v1/architecture/htGoldMine.blend",
+    "art-source/interiors-v1/architecture/htIronMine.blend",
+    "art-source/interiors-v1/architecture/htQuarry.blend"
+  ],
+  "warning": "This is a bounded maintenance candidate archive. Original scripts may overwrite runtime outputs or reconstruct scenes; never execute automatically. Unresolved static configs/internal Blender links and production ancestry remain pending."
+}

@@ -1,0 +1,55 @@
+{
+  "status": "in-progress; visual acceptance failed",
+  "reference": "../ANIMATION_MIGRATION_REFERENCE.md",
+  "referenceHashesMatched": 28,
+  "sourceComparison": {
+    "gait": "Scene.updateActors calls Skinned.WalkStride and DistantActors.Distance before Actors.Update; adapter now invokes the original Distance function. Earlier fallback-only correction was incomplete.",
+    "interiors": "Original World.Definition → CastStations.Definition → ProductionMotion.StationDefinition selects full prefab; ProductionMotion.ApplyInterior then replaces declared furniture. All 43 building/recipe selections are now staged.",
+    "rendering": "Offline executeMethod loop stays at Unity Time.frameCount=1. Actual SMR.bones match sampled Transform instances; foot rotates 22.48447 degrees and BakeMesh vertices move 0.266019m while first render caches the skin pose. Controlled forceMatrixRecalculationPerRender changes rendered silhouette at the same pose. Capture-only refresh added; ordinary player rendering still needs verification."
+  },
+  "failedEvidence": [
+    "../../Captures/ProductionMotion/baker-source-motion.mp4",
+    "../../Captures/ProductionMotion/carrier-source-motion.mp4",
+    "../../Captures/ProductionMotionResolved"
+  ],
+  "unacceptedNewEvidence": "../../../Captures/ProductionMotionIntegrated",
+  "independentQa": {
+    "reviewer": "Astra, one explicitly requested review; subsequent default is Sol",
+    "findings": [
+      "First pass: body/table intersection",
+      "Resolved prefab: body/table visibly improved, hand/workpiece contact still fails",
+      "Synchronous capture: translated character retains fixed boot silhouette; old/new frames byte identical"
+    ],
+    "reference": "runtime-presentation-coverage.md"
+  },
+  "tests": {
+    "sourceState1000Ticks": "passed; not visual acceptance",
+    "footTransformAndFurnitureSource": "2 passed; not rendered mesh acceptance",
+    "editorCheckpoint": {
+      "report": "../../../Reports/workpiece-integration-tests.xml",
+      "passed": 49,
+      "failed": 0,
+      "scope": "workpiece integration + storage/UI/authority; subsequent machines/environment integration requires new run"
+    },
+    "isolatedGait": {
+      "cases": 4,
+      "phasesPerCase": 8,
+      "matrixReport": "../../../Reports/walk-matrix-comparison.json",
+      "maxPositionMetres": 1.53e-07,
+      "maxAngleDegrees": 5.63e-06,
+      "sourceReaders": "original UMD/UANI helpers; original tolerance unchanged"
+    }
+  },
+  "remaining": [
+    "rendered feet and contact with ground",
+    "complete workpiece/tool/object/machine update chain",
+    "dining, stairs, doors, LOD and every profession",
+    "actual player rendering and full runtime parity"
+  ],
+  "remotePush": false,
+  "visualReview": {
+    "reviewer": "Sol/root",
+    "baker": "Dough now appears and deforms; current facade rail occludes contact. Needs close high-angle capture before acceptance.",
+    "carrier": "Actual frames show alternating feet on clear road; initial roof occlusion and actual player still require verification."
+  }
+}

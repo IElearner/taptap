@@ -1,0 +1,251 @@
+{
+  "schema": "merchant-knights-delivery-preparation-1",
+  "createdAt": "2026-12-07T11:54:14.859964+00:00",
+  "prepared": true,
+  "unityLaunched": false,
+  "blenderLaunched": false,
+  "remoteWritten": false,
+  "steps": [
+    {
+      "script": "Tools/prepare_baseline.py",
+      "scriptSHA256": "2fcfec4e09e6fcc330d51243148e5ba861e0ecf2afd9a6bdc13d2297c0b12ab5",
+      "returncode": 0,
+      "log": ".local-evidence/delivery/01-prepare_baseline.log"
+    },
+    {
+      "script": "Tools/prepare_native_authority.py",
+      "scriptSHA256": "c870391d8c27f91cb6ea2fe7d05df67561737bc620af6932c1d99949c3ae94e6",
+      "returncode": 0,
+      "log": ".local-evidence/delivery/02-prepare_native_authority.log"
+    },
+    {
+      "script": "Tools/prepare_asset_probes.py",
+      "scriptSHA256": "f119699c7b1460745fcc6561746c2e571cf9019b6f085ecbf29272eee0fe6697",
+      "returncode": 0,
+      "log": ".local-evidence/delivery/03-prepare_asset_probes.log"
+    },
+    {
+      "script": "Tools/prepare_calibration.py",
+      "scriptSHA256": "fdb30e22fd65cc2a6dbcfa7c18eb3d9789260274bd1fad47aec2b97940ffd97c",
+      "returncode": 0,
+      "log": ".local-evidence/delivery/04-prepare_calibration.log"
+    },
+    {
+      "script": "Tools/prepare_visual_calibration.py",
+      "scriptSHA256": "0741991cb2b97884e8135530217d040bc6e996a642d8ebd29d2ba2cc26f69ed9",
+      "returncode": 0,
+      "log": ".local-evidence/delivery/05-prepare_visual_calibration.log"
+    },
+    {
+      "script": "Tools/export_legacy_catalog.lua",
+      "scriptSHA256": "f0973d2f9229aa329228f533863bea3796a85b2654f2b86b42002793f6d6e000",
+      "returncode": 0,
+      "log": ".local-evidence/delivery/06-export_legacy_catalog.log"
+    },
+    {
+      "script": "Tools/audit_runtime_catalog.py",
+      "scriptSHA256": "8ee38c2e0a6e2456eec750efda9b17b4b4a7f9e03dab0dcc9449664a97623139",
+      "returncode": 0,
+      "log": ".local-evidence/delivery/07-audit_runtime_catalog.log"
+    },
+    {
+      "script": "Tools/prepare_town_assets.py",
+      "scriptSHA256": "d11a7c372e220585074d18dbc3a0c21b1123af41b02f875f692ed912df26540d",
+      "returncode": 0,
+      "log": ".local-evidence/delivery/08-prepare_town_assets.log"
+    },
+    {
+      "script": "Tools/prepare_ui_assets.py",
+      "scriptSHA256": "7c62c851bbf4ce84081d74b48b1b33c1f0f1c286a0f9aac5d280ab6a092ed901",
+      "returncode": 0,
+      "log": ".local-evidence/delivery/09-prepare_ui_assets.log"
+    },
+    {
+      "script": "Tools/prepare_review_save.py",
+      "scriptSHA256": "4d56343945b70e317cd3bea145d0ac622d1281a5a6d4f503344d40dd949bc4de",
+      "returncode": 0,
+      "log": ".local-evidence/delivery/10-prepare_review_save.log"
+    },
+    {
+      "script": "Tools/convert_road_shader.py",
+      "scriptSHA256": "a33b5753f2f436d7ebe75e139b7b0f7745014635588164d4e4e55fa041048d30",
+      "returncode": 0,
+      "log": ".local-evidence/delivery/11-convert_road_shader.log"
+    },
+    {
+      "script": "Tools/prepare_geometry_oracle.lua",
+      "scriptSHA256": "009a9756d3ea50148ba6456ed099eebb303ac20d58354ed5eb6b823012d482c4",
+      "returncode": 0,
+      "log": ".local-evidence/delivery/12-prepare_geometry_oracle.log"
+    },
+    {
+      "script": "Tools/prepare_restore_oracle.lua",
+      "scriptSHA256": "2fa729dc29b71fe484db46dacb3e7e95c2abbfc1c2d20e6a330f1e22cc575b73",
+      "returncode": 0,
+      "log": ".local-evidence/delivery/13-prepare_restore_oracle.log"
+    },
+    {
+      "script": "Tools/prepare_walk_probes.lua",
+      "scriptSHA256": "0825d4de177f7192683b3c795213ae93eb834b8abe7a1161189ecd315530cc50",
+      "returncode": 0,
+      "log": ".local-evidence/delivery/14-prepare_walk_probes.log"
+    }
+  ],
+  "preflight": {
+    "schema": "merchant-knights-delivery-audit-1",
+    "createdAt": "2026-12-07T11:54:14.874103+00:00",
+    "scope": "worktree and current index; no remote or historical secret clearance",
+    "head": "479a4aaad59c29902bf237a6ef0f860513587c8a",
+    "blockers": [],
+    "frozenBaseline": {
+      "expected": 388,
+      "missing": [],
+      "different": [],
+      "passed": true
+    },
+    "extraOriginalInputs": {
+      "expected": 1,
+      "missing": [],
+      "different": [],
+      "passed": true
+    },
+    "runtimeJsonInputs": {
+      "expected": 84,
+      "missing": [],
+      "different": [],
+      "passed": true
+    },
+    "unmanifestedInputs": [],
+    "transferManifest": {
+      "path": "../LegacyPrivate/BackupBundle/TRANSFER_MANIFEST.json",
+      "sha256": "ad469634b1e9e927bfd66e5633e08fb2a27cfcf519efab1465c4b7b81e6eb4b7",
+      "trust": "Local verified handoff required; hash inventory is integrity evidence, not distribution authorization."
+    },
+    "lua54Source": {
+      "expected": 59,
+      "missing": [],
+      "different": [],
+      "passed": true
+    },
+    "unity": {
+      "editor": "2022.3.62f1c1",
+      "revisionPinned": true,
+      "directPackages": 33,
+      "lockEntries": 35,
+      "unmatchedLock": [],
+      "packageRegistryNetworkOrCacheRequired": true,
+      "editorLaunched": false
+    },
+    "tools": {
+      "lua": {
+        "available": true,
+        "source": "sibling Toolchain/bin"
+      },
+      "git-lfs": {
+        "available": true,
+        "source": "sibling Toolchain/bin"
+      },
+      "clang": {
+        "available": true,
+        "source": "PATH"
+      },
+      "unity-editor": {
+        "available": true,
+        "source": "sibling Toolchain/bin"
+      }
+    },
+    "lfs": {
+      "indexEntries": 14,
+      "missingOrDifferent": [],
+      "passed": true,
+      "verification": "SHA256 of materialized worktree files versus index LFS OID; no fsck repair"
+    },
+    "unityMeta": {
+      "missing": [],
+      "notYetTracked": [
+        "UnityProject/Assets/Game/Editor/CaptureProductionMotion.cs.meta",
+        "UnityProject/Assets/Game/Editor/CaptureTownInterface.cs.meta",
+        "UnityProject/Assets/Game/Editor/CaptureWalkProbes.cs.meta",
+        "UnityProject/Assets/Game/Editor/DiagnoseSkinning.cs.meta",
+        "UnityProject/Assets/Game/Runtime/OriginalTownInterface.cs.meta",
+        "UnityProject/Assets/Game/Runtime/TownAttachments.cs.meta",
+        "UnityProject/Assets/Game/Runtime/TownInteraction.cs.meta",
+        "UnityProject/Assets/Game/Runtime/TownMinimapView.cs.meta",
+        "UnityProject/Assets/Game/Tests/Editor/FormalGameplayTests.cs.meta",
+        "UnityProject/Assets/Game/Tests/Editor/InterfaceTests.cs.meta",
+        "UnityProject/Assets/Game/Tests/Editor/PresentationRegressionTests.cs.meta",
+        "UnityProject/Assets/Game/Tests/Editor/ProductionAttachmentTests.cs.meta"
+      ],
+      "unexplainedOrphan": [
+        "UnityProject/Assets/Game/Calibration.meta",
+        "UnityProject/Assets/Game/Imported.meta",
+        "UnityProject/Assets/Game/Plugins/macOS/libmk_lua54.dylib.meta"
+      ],
+      "generatedTreeMetas": "Ignored with generated trees; Unity import required after preparation. Imported assets GUID stability is not proven by this static check."
+    },
+    "publicSurface": {
+      "candidateFiles": 427,
+      "findings": [],
+      "unexpectedlyVisibleIgnoredInputs": [],
+      "legacyPrivateTracked": [],
+      "limits": "Heuristic worktree scan only. Does not prove every secret/private chapter absent; historic Git objects and ownership require separate review."
+    },
+    "artSource": {
+      "integrity": {
+        "expected": 18,
+        "missing": [],
+        "different": [],
+        "passed": true
+      },
+      "editableScenes": 4,
+      "completeGameCoverage": false,
+      "independentOpen": {
+        "status": "previously recorded only; not rerun",
+        "tool": "Blender 5.1.2",
+        "evidence": "ArtSource/source-integrity.json",
+        "dependencies": "Editable scenes record embedded images; original scenes retain shared external texture paths. Preserve Original/assets and relative directories.",
+        "exportReimport": "pending"
+      },
+      "uncoveredTypes": [
+        "retained building bases/interiors",
+        "actors/rigs/animation",
+        "props/tools/production machinery",
+        "terrain/environment",
+        "UI/font/audio"
+      ],
+      "rights": "Per-asset public redistribution evidence is not recorded in a complete reviewed manifest. AGPL code and integrity hashes do not license all binary assets."
+    },
+    "releaseBlockers": [
+      "whole-game-art-source-coverage",
+      "per-asset-redistribution-rights-review",
+      "clean-checkout-full-preparation-and-Unity-build",
+      "complete-game-acceptance",
+      "historical-git-private-content-review",
+      "new-meta-not-yet-committed"
+    ],
+    "preflightPassed": true,
+    "releaseReady": false
+  },
+  "luaVersion": "Lua 5.4.8  Copyright (C) 1994-2025 Lua.org, PUC-Rio",
+  "allSourceAssets": {
+    "expected": 42748,
+    "missing": [],
+    "different": [],
+    "passed": true
+  },
+  "unmanifestedAssetNames": [],
+  "generatedResourceHashes": {
+    "LegacyAttachments.lua.txt": "fb8901075fb95f33e8d869c6b23f53093f4542dbd6dd43bbf11a6dcdbd328465",
+    "LegacyAuthority.lua.txt": "6080ae5e1a0cfb483b92112f8ff735103eff6aa30ff369bc8207d7030b48577c",
+    "LegacyFrontend.lua.txt": "5b84a4efc2f05942b67782817e84b04ed675f4dfc448206c36c5c6f7c29acc6f",
+    "LegacyGraphics.lua.txt": "1e48faffcfeccd4eb868eb3565723e4c3f7c92c35762141ec29997eb9d27a60c",
+    "LegacyInterface.lua.txt": "fcd0926c75ec9b401be473f51558fbeda35bc09fc83f40266356f04ab5e4a0ca",
+    "LegacyPresentation.lua.txt": "cc82bf5e6832e6ef7e21298ed9c12e941ea5bdddc32e6de16fc630fd03db685c",
+    "LegacyProduction.lua.txt": "a07cb2d8c336b216218484e3d8e7820171603935562087c4596e4429afba86da",
+    "LegacySpatial.lua.txt": "2386d4199bca258daa6a7336c4b71c85d9015fa90ea42aec9eb02c183d30bc31"
+  },
+  "acceptance": "Source preparation only. Unity import, complete Editor tests, Mac/WebGL build/runtime, game parity, art maintenance coverage and publication review remain separate gates.",
+  "verificationScope": "Isolated snapshot of current tracked + nonignored untracked worktree files, copied materialized LFS and local .git; generated trees and fixtures excluded. Not a committed clean checkout and not a Unity build.",
+  "sourceAssetsVerified": 42748,
+  "logsLocation": ".local-evidence/delivery-snapshot/ (retained locally; not in Git)"
+}

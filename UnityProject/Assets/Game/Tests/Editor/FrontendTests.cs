@@ -42,9 +42,19 @@ namespace MerchantKnights.Tests
             var state=host.Start(1280,960);renderer.Render(state.Table("root"));
             var frame=root.Q("menu-frame");Assert.That(frame,Is.Not.Null);Assert.That(frame.style.unitySliceTop.value,Is.EqualTo(28));Assert.That(frame.style.backgroundImage.value.texture,Is.Not.Null);Assert.That(root.Q<Label>("game-title").text,Is.EqualTo("商人与骑士·新生"));
             state=Click(host,state,"menu-new");state=Click(host,state,"map-options");renderer.Render(state.Table("root"));
-            var field=root.Q<TextField>("map-seed");Assert.That(field,Is.Not.Null);Assert.That(field.childCount,Is.GreaterThan(0),"TextField's internal editing controls must be retained.");
+            var field=root.Q<TextField>("map-seed");Assert.That(field,Is.Not.Null);Assert.That(field.Q<Label>("legacy-placeholder").text,Is.EqualTo("留空随机"));Assert.That(field.childCount,Is.GreaterThan(0),"TextField's internal editing controls must be retained.");
             state=host.Event(Find(state.Table("root"),"map-seed").Integer("uid"),"onChange","123");renderer.Render(state.Table("root"));
             Assert.That(root.Q<TextField>("map-seed"),Is.SameAs(field));Assert.That(field.value,Is.EqualTo("123"));Assert.That(field.style.unityFont.value,Is.SameAs(assets.Font));
+        }
+        [Test]public void OriginalDprScalingAndSafeAreaKeepPhysicalInsets()
+        {
+            using var host=new LuaFrontend(Resources.Load<TextAsset>("LegacyAuthority.lua").text,Resources.Load<TextAsset>("LegacyFrontend.lua").text,new GenerationSaveStore(new Files()));
+            var state=host.Start(1170,2532,3);Assert.That(TownValues.Number(state.Get("scale")),Is.EqualTo(3));
+            Assert.That(TownValues.Number(Find(state.Table("root"),"menu-frame").Table("props").Get("width")),Is.EqualTo(362));
+            var root=new VisualElement();var renderer=new OriginalWidgetTree(root,new OriginalUiAssets(),(_,__,___)=>{});
+            renderer.SetDisplayMetrics(3,new Rect(0,102,1170,2298),1170,2532);renderer.Render(state.Table("root"));
+            var safe=root[0][2];Assert.That(safe.style.top.value.value,Is.EqualTo(44));Assert.That(safe.style.height.value.value,Is.EqualTo(766));
+            Assert.That(safe.style.width.value.value,Is.EqualTo(390));
         }
     }
 }

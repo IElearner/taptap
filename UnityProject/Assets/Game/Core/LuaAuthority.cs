@@ -35,6 +35,11 @@ namespace MerchantKnights.Core
                 : "__mk_world=require('sim.Game').New(" + options + ");return ''");
             if (presentationEnabled) vm.Execute("__mk_presentation.Attach(__mk_session);return ''");
         }
+        public LuaFrontend CreateInterface(string widgetAdapter,string interfaceAdapter,GenerationSaveStore storage)
+        {
+            if(presentationEnabled)throw new InvalidOperationException("Create widgets before loading the original presentation modules.");
+            return new LuaFrontend(vm,widgetAdapter,interfaceAdapter,storage);
+        }
         public void EnablePresentation(string verifiedAdapter)
         {
             if (!nativeSession) throw new InvalidOperationException("The original 3D presentation needs NativeSession.");
@@ -98,11 +103,32 @@ namespace MerchantKnights.Core
             if(!nativeSession)throw new InvalidOperationException("Terrain recording requires NativeSession.");
             vm.Execute("__mk_graphics=(function()\n"+verifiedRecorder+"\nend)();return ''");geometryEnabled=true;
         }
+        public void EnableAttachments(string spatialMath,string attachmentRecorder)
+        {
+            if(!presentationEnabled)throw new InvalidOperationException("Presentation is not enabled.");
+            vm.Execute("__mk_spatial=(function()\n"+spatialMath+"\nend)();__mk_presentation.Attachments((function()\n"+attachmentRecorder+"\nend)());return ''");
+        }
+        public void EnableProduction(string productionAdapter)
+        {
+            if(!presentationEnabled)throw new InvalidOperationException("Presentation is not enabled.");
+            vm.Execute("__mk_presentation.Production((function()\n"+productionAdapter+"\nend)());return ''");
+        }
+        public void InspectPresentation(long id,bool cutaway)
+            =>vm.Execute("local s=__mk_presentation.State();s.selectedId="+id.ToString(CultureInfo.InvariantCulture)+";s.cutaway="+(cutaway?"true":"false")+";return ''");
         public string EnvironmentInstances()
         {
             if(!geometryEnabled)throw new InvalidOperationException("Environment recording is not enabled.");
             return vm.Execute("return __mk_graphics.Instances(__mk_session.view)");
         }
+        public string ConstructionFrame(double time)
+            =>vm.Execute("return __mk_graphics.ConstructionFrame(__mk_session.view,"+time.ToString("R",CultureInfo.InvariantCulture)+",false)");
+        public byte[] ConstructionGeometry()=>vm.ExecuteBytes("return __mk_graphics.ConstructionGeometry()");
+        public void EnableDeposits(string adapter,string metadata)
+            =>vm.Execute("__mk_deposits=(function()\n"+adapter+"\nend)();__mk_deposits.Configure(cjson.decode("+Quote(metadata)+"));return ''");
+        public string DepositFrame(long? cutawayId=null)
+            =>vm.Execute("return __mk_deposits.Frame(__mk_session.view,{cutawayId="+(cutawayId?.ToString(CultureInfo.InvariantCulture)??"nil")+"})");
+        public byte[] DepositGeometry()=>vm.ExecuteBytes("return __mk_deposits.Geometry()");
+        public void ResetAuxiliaryViews()=>vm.Execute("__mk_graphics.ResetConstruction();__mk_deposits.Reset();return ''");
         public byte[] TerrainGeometry()
         {
             if(!geometryEnabled)throw new InvalidOperationException("Geometry recording is not enabled.");

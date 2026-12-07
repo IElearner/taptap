@@ -1,5 +1,7 @@
 {
   "name": "MerchantKnights.Runtime",
   "rootNamespace": "MerchantKnights.Runtime",
-  "references": ["MerchantKnights.Core"]
+  "references": ["MerchantKnights.Core"],
+  "overrideReferences": true,
+  "precompiledReferences": ["Newtonsoft.Json.dll"]
 }

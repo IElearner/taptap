@@ -1,0 +1,126 @@
+{
+  "schema": "merchant-knights-independent-blend-open-1",
+  "blenderVersion": "5.1.2",
+  "file": "utSerf-dine-final.blend",
+  "objects": 22,
+  "meshes": 5,
+  "armatures": [
+    {
+      "name": "utSerf | editable dining rig",
+      "bones": 69,
+      "poseBones": 69,
+      "action": "dine",
+      "constraints": 9
+    }
+  ],
+  "actions": [
+    {
+      "name": "dine",
+      "frameRange": [
+        1.0,
+        91.0
+      ],
+      "slots": 1
+    }
+  ],
+  "images": [
+    {
+      "name": "0-diffuse.jpg",
+      "path": "//../../../../assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.jpg",
+      "resolvedExists": true,
+      "packed": false,
+      "insideIsolatedRoot": true,
+      "source": "FILE"
+    },
+    {
+      "name": "0-diffuse.jpg.001",
+      "path": "//../../../../assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.jpg",
+      "resolvedExists": true,
+      "packed": false,
+      "insideIsolatedRoot": true,
+      "source": "FILE"
+    },
+    {
+      "name": "0-normal.png",
+      "path": "//../../../../assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-normal.png",
+      "resolvedExists": true,
+      "packed": false,
+      "insideIsolatedRoot": true,
+      "source": "FILE"
+    },
+    {
+      "name": "0-specular.png",
+      "path": "//../../../../assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-specular.png",
+      "resolvedExists": true,
+      "packed": false,
+      "insideIsolatedRoot": true,
+      "source": "FILE"
+    },
+    {
+      "name": "ServedFood.png",
+      "path": "//../../../../assets/dining-food-v2/Textures/ServedFood.png",
+      "resolvedExists": false,
+      "packed": false,
+      "insideIsolatedRoot": true,
+      "source": "FILE"
+    },
+    {
+      "name": "TimberAndStone_D.png",
+      "path": "//../../../../assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+      "resolvedExists": true,
+      "packed": false,
+      "insideIsolatedRoot": true,
+      "source": "FILE"
+    },
+    {
+      "name": "TimberAndStone_N.png",
+      "path": "//../../../../assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+      "resolvedExists": true,
+      "packed": false,
+      "insideIsolatedRoot": true,
+      "source": "FILE"
+    },
+    {
+      "name": "WorkshopColor.png",
+      "path": "//../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+      "resolvedExists": false,
+      "packed": false,
+      "insideIsolatedRoot": true,
+      "source": "FILE"
+    },
+    {
+      "name": "WorkshopColor.png.001",
+      "path": "//../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+      "resolvedExists": false,
+      "packed": false,
+      "insideIsolatedRoot": true,
+      "source": "FILE"
+    },
+    {
+      "name": "WorkshopNormal.png",
+      "path": "//../../../../assets/scheme1-v4-tools/Textures/WorkshopNormal.png",
+      "resolvedExists": false,
+      "packed": false,
+      "insideIsolatedRoot": true,
+      "source": "FILE"
+    },
+    {
+      "name": "WorkshopNormal.png.001",
+      "path": "//../../../../assets/scheme1-v4-tools/Textures/WorkshopNormal.png",
+      "resolvedExists": false,
+      "packed": false,
+      "insideIsolatedRoot": true,
+      "source": "FILE"
+    }
+  ],
+  "libraries": [],
+  "unresolvedImages": [
+    "ServedFood.png",
+    "WorkshopColor.png",
+    "WorkshopColor.png.001",
+    "WorkshopNormal.png",
+    "WorkshopNormal.png.001"
+  ],
+  "originalSaved": false,
+  "autoexecEnabled": false
+}

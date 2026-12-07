@@ -1,0 +1,133 @@
+{
+  "schema": "gameplay-regression-1",
+  "machine": "macOS-27.2.1-arm64-arm-64bit",
+  "lua": "Lua 5.4.8  Copyright (C) 1994-2025 Lua.org, PUC-Rio",
+  "command": "python3 Tools/gameplay_regression.py --cases nativegenerations",
+  "bundleSha256": "6080ae5e1a0cfb483b92112f8ff735103eff6aa30ff369bc8207d7030b48577c",
+  "sourceFreezeSha256": "fc949fa0d0a84eec3ce70735737bcd5e70f3d682b466ae6d3b798b0606891689",
+  "cases": [
+    {
+      "case": "nativegenerations",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 15.523,
+          "log": ".local-fixtures/gameplay-regression/nativegenerations/source/run.log",
+          "result": {
+            "cases": [
+              {
+                "bothInvalidRetained": true,
+                "damagedGenerationRepaired": true,
+                "fallbackTick": 0,
+                "latestTick": 25,
+                "scenario": "peace-normal"
+              },
+              {
+                "bothInvalidRetained": true,
+                "damagedGenerationRepaired": true,
+                "fallbackTick": 0,
+                "latestTick": 25,
+                "scenario": "conquest-novice"
+              },
+              {
+                "bothInvalidRetained": true,
+                "damagedGenerationRepaired": true,
+                "fallbackTick": 0,
+                "latestTick": 25,
+                "scenario": "conquest-normal"
+              },
+              {
+                "bothInvalidRetained": true,
+                "damagedGenerationRepaired": true,
+                "fallbackTick": 0,
+                "latestTick": 25,
+                "scenario": "conquest-master"
+              },
+              {
+                "bothInvalidRetained": true,
+                "damagedGenerationRepaired": true,
+                "fallbackTick": 0,
+                "latestTick": 25,
+                "scenario": "tutorial-novice"
+              }
+            ],
+            "scope": "original NativeSave alternating generations and corruption recovery; in-memory file handles only"
+          },
+          "checkpoints": {
+            "conquest-master-fallback.json": "7a7cef3897491a367be14a88347bae9e2d51578f55dca68b5ecbac48fe3cafef",
+            "tutorial-novice-fallback.json": "6a304d302a41d75053bab7c9e4970a077754999b0001fc3eead8e4a602a2f8d9",
+            "conquest-novice-fallback.json": "7f728bd44b31659f09410323be1c0f255771c706b71cefe17b3b544e9bae7657",
+            "conquest-normal-fallback.json": "5662eea9abaab3b1cf271036d186521544994c31e6375efdf32a6f5529236229",
+            "peace-normal-fallback.json": "0c2d84f3da31f1eb29903482436dc115e5e047180947ec88372c3c31fb019fc1"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 15.503,
+          "log": ".local-fixtures/gameplay-regression/nativegenerations/bundle/run.log",
+          "result": {
+            "cases": [
+              {
+                "bothInvalidRetained": true,
+                "damagedGenerationRepaired": true,
+                "fallbackTick": 0,
+                "latestTick": 25,
+                "scenario": "peace-normal"
+              },
+              {
+                "bothInvalidRetained": true,
+                "damagedGenerationRepaired": true,
+                "fallbackTick": 0,
+                "latestTick": 25,
+                "scenario": "conquest-novice"
+              },
+              {
+                "bothInvalidRetained": true,
+                "damagedGenerationRepaired": true,
+                "fallbackTick": 0,
+                "latestTick": 25,
+                "scenario": "conquest-normal"
+              },
+              {
+                "bothInvalidRetained": true,
+                "damagedGenerationRepaired": true,
+                "fallbackTick": 0,
+                "latestTick": 25,
+                "scenario": "conquest-master"
+              },
+              {
+                "bothInvalidRetained": true,
+                "damagedGenerationRepaired": true,
+                "fallbackTick": 0,
+                "latestTick": 25,
+                "scenario": "tutorial-novice"
+              }
+            ],
+            "scope": "original NativeSave alternating generations and corruption recovery; in-memory file handles only"
+          },
+          "checkpoints": {
+            "conquest-master-fallback.json": "7a7cef3897491a367be14a88347bae9e2d51578f55dca68b5ecbac48fe3cafef",
+            "tutorial-novice-fallback.json": "6a304d302a41d75053bab7c9e4970a077754999b0001fc3eead8e4a602a2f8d9",
+            "conquest-novice-fallback.json": "7f728bd44b31659f09410323be1c0f255771c706b71cefe17b3b544e9bae7657",
+            "conquest-normal-fallback.json": "5662eea9abaab3b1cf271036d186521544994c31e6375efdf32a6f5529236229",
+            "peace-normal-fallback.json": "0c2d84f3da31f1eb29903482436dc115e5e047180947ec88372c3c31fb019fc1"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    }
+  ],
+  "limitations": [
+    "Pure Lua CLI: C# bridge and Unity UI require their own Editor tests.",
+    "Focused historical mechanics fixtures inject setup stock/units and do not prove formal victory.",
+    "30-tick official mode probes are not full playthroughs.",
+    "300 demonstration is not zero-death challenge; 100 ticks is not long-term population acceptance."
+  ],
+  "passed": true,
+  "generatedAt": "2026-12-07T11:41:21Z",
+  "bundleSha256After": "6080ae5e1a0cfb483b92112f8ff735103eff6aa30ff369bc8207d7030b48577c",
+  "bundleUnchangedDuringRun": true
+}

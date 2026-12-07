@@ -5,14 +5,32 @@ using UnityEngine;
 
 namespace MerchantKnights.Runtime
 {
-    [Serializable] public sealed class TownBuildingAsset { public string Kind, Exterior, Interior; public string[] RoofNodes; }
+    [Serializable] public sealed class TownBuildingInterior { public int RecipeIndex;public string LegacyPath,Resource;public string[] RoofNodes; }
+    [Serializable] public sealed class TownBuildingAsset
+    {
+        public string Kind, Exterior, Interior; public string[] RoofNodes;public TownBuildingInterior[] Interiors;
+        public TownBuildingInterior InteriorFor(long recipe)
+        {
+            foreach(var entry in Interiors)if(entry.RecipeIndex==recipe)return entry;
+            throw new InvalidOperationException("Unresolved original interior "+Kind+" recipe "+recipe);
+        }
+    }
     [Serializable] public sealed class TownActorAsset { public string Key, Role, SimulationRole, Model, Resource; }
-    [Serializable] public sealed class TownResource { public string LegacyPath, Resource; }
+    [Serializable] public sealed class TownResource { public string LegacyPath, Resource, ModelResource; }
+    [Serializable] public sealed class TownConstructionAsset { public string LegacyPath, Resource, RangeJson; }
     public sealed class TownAssetCatalog : ScriptableObject
     {
         public TownBuildingAsset[] Buildings;
         public TownActorAsset[] Actors, AlternateActors;
         public TownResource[] Animations, Materials, Props;
+        public TownConstructionAsset[] Construction;
+        public string ConstructionPrefab(string path)=>ConstructionEntry(path).Resource;
+        public string ConstructionRanges(string path)=>ConstructionEntry(path).RangeJson;
+        private TownConstructionAsset ConstructionEntry(string path)
+        {
+            foreach(var row in Construction)if(row.LegacyPath==path)return row;
+            throw new InvalidOperationException("Missing original construction prefab: "+path);
+        }
         [TextArea] public string SkeletonMetadata;
         public string SourceManifestSha256;
         private Dictionary<string,TownBuildingAsset> buildings;
@@ -36,6 +54,11 @@ namespace MerchantKnights.Runtime
             foreach(var row in Actors)if(row.Model==path)return row;
             foreach(var row in AlternateActors)if(row.Model==path)return row;
             throw new InvalidOperationException("Missing original actor model: "+path);
+        }
+        public string EnvironmentProp(string kind)
+        {
+            foreach(var row in Props)if(row.LegacyPath==kind)return row.ModelResource;
+            throw new InvalidOperationException("Missing original environment model: "+kind);
         }
         public string Prop(string kind)
         {

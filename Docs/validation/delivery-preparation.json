@@ -1,0 +1,144 @@
+{
+  "schema": "merchant-knights-delivery-preparation-1",
+  "createdAt": "2026-12-07T11:58:28.093016+00:00",
+  "prepared": false,
+  "unityLaunched": false,
+  "blenderLaunched": false,
+  "remoteWritten": false,
+  "steps": [],
+  "preflight": {
+    "schema": "merchant-knights-delivery-audit-1",
+    "createdAt": "2026-12-07T11:58:28.110335+00:00",
+    "scope": "worktree and current index; no remote or historical secret clearance",
+    "head": "479a4aaad59c29902bf237a6ef0f860513587c8a",
+    "blockers": [],
+    "frozenBaseline": {
+      "expected": 388,
+      "missing": [],
+      "different": [],
+      "passed": true
+    },
+    "extraOriginalInputs": {
+      "expected": 1,
+      "missing": [],
+      "different": [],
+      "passed": true
+    },
+    "runtimeJsonInputs": {
+      "expected": 84,
+      "missing": [],
+      "different": [],
+      "passed": true
+    },
+    "unmanifestedInputs": [],
+    "transferManifest": {
+      "path": "../LegacyPrivate/BackupBundle/TRANSFER_MANIFEST.json",
+      "sha256": "ad469634b1e9e927bfd66e5633e08fb2a27cfcf519efab1465c4b7b81e6eb4b7",
+      "trust": "Local verified handoff required; hash inventory is integrity evidence, not distribution authorization."
+    },
+    "lua54Source": {
+      "expected": 59,
+      "missing": [],
+      "different": [],
+      "passed": true
+    },
+    "unity": {
+      "editor": "2022.3.62f1c1",
+      "revisionPinned": true,
+      "directPackages": 33,
+      "lockEntries": 35,
+      "unmatchedLock": [],
+      "packageRegistryNetworkOrCacheRequired": true,
+      "editorLaunched": false
+    },
+    "tools": {
+      "lua": {
+        "available": true,
+        "source": "sibling Toolchain/bin"
+      },
+      "git-lfs": {
+        "available": true,
+        "source": "sibling Toolchain/bin"
+      },
+      "clang": {
+        "available": true,
+        "source": "PATH"
+      },
+      "unity-editor": {
+        "available": true,
+        "source": "sibling Toolchain/bin"
+      }
+    },
+    "lfs": {
+      "indexEntries": 14,
+      "missingOrDifferent": [],
+      "passed": true,
+      "verification": "SHA256 of materialized worktree files versus index LFS OID; no fsck repair"
+    },
+    "unityMeta": {
+      "missing": [],
+      "notYetTracked": [
+        "UnityProject/Assets/Game/Editor/CaptureProductionMotion.cs.meta",
+        "UnityProject/Assets/Game/Editor/CaptureTownInterface.cs.meta",
+        "UnityProject/Assets/Game/Editor/CaptureWalkProbes.cs.meta",
+        "UnityProject/Assets/Game/Editor/DiagnoseSkinning.cs.meta",
+        "UnityProject/Assets/Game/Runtime/OriginalTownInterface.cs.meta",
+        "UnityProject/Assets/Game/Runtime/TownAttachments.cs.meta",
+        "UnityProject/Assets/Game/Runtime/TownInteraction.cs.meta",
+        "UnityProject/Assets/Game/Runtime/TownMinimapView.cs.meta",
+        "UnityProject/Assets/Game/Tests/Editor/FormalGameplayTests.cs.meta",
+        "UnityProject/Assets/Game/Tests/Editor/InterfaceTests.cs.meta",
+        "UnityProject/Assets/Game/Tests/Editor/PresentationRegressionTests.cs.meta",
+        "UnityProject/Assets/Game/Tests/Editor/ProductionAttachmentTests.cs.meta"
+      ],
+      "unexplainedOrphan": [],
+      "generatedTreeMetas": "Ignored with generated trees; Unity import required after preparation. Imported assets GUID stability is not proven by this static check."
+    },
+    "publicSurface": {
+      "candidateFiles": 436,
+      "findings": [],
+      "unexpectedlyVisibleIgnoredInputs": [],
+      "legacyPrivateTracked": [],
+      "limits": "Heuristic worktree scan only. Does not prove every secret/private chapter absent; historic Git objects and ownership require separate review."
+    },
+    "artSource": {
+      "integrity": {
+        "expected": 18,
+        "missing": [],
+        "different": [],
+        "passed": true
+      },
+      "editableScenes": 4,
+      "completeGameCoverage": false,
+      "independentOpen": {
+        "status": "previously recorded only; not rerun",
+        "tool": "Blender 5.1.2",
+        "evidence": "ArtSource/source-integrity.json",
+        "dependencies": "Editable scenes record embedded images; original scenes retain shared external texture paths. Preserve Original/assets and relative directories.",
+        "exportReimport": "pending"
+      },
+      "uncoveredTypes": [
+        "retained building bases/interiors",
+        "actors/rigs/animation",
+        "props/tools/production machinery",
+        "terrain/environment",
+        "UI/font/audio"
+      ],
+      "rights": "Per-asset public redistribution evidence is not recorded in a complete reviewed manifest. AGPL code and integrity hashes do not license all binary assets."
+    },
+    "previousPreparation": {
+      "scriptDrift": [],
+      "scope": "Script hashes only; dependent adapter/runtime changes still require fresh preparation and Unity validation."
+    },
+    "releaseBlockers": [
+      "whole-game-art-source-coverage",
+      "per-asset-redistribution-rights-review",
+      "clean-checkout-full-preparation-and-Unity-build",
+      "complete-game-acceptance",
+      "historical-git-private-content-review",
+      "new-meta-not-yet-committed"
+    ],
+    "preflightPassed": true,
+    "releaseReady": false
+  }
+}

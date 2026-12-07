@@ -1,0 +1,299 @@
+{
+  "schema": "merchant-knights-serf-maintenance-1",
+  "createdAt": "2026-12-07T12:38:38.052267+00:00",
+  "toolHashes": {
+    "Tools/delivery_serf_maintenance.py": "938c2537d1db9b92e68c4d6faf5437387548f9f464d4ed49181b372f28e01a63",
+    "Tools/delivery_blend_inspect.py": "877889921004145973454e9b196cfb8fe6b082aa293df47f434ad1ae25a80718",
+    "Tools/delivery_serf_pose.py": "63337fc552ba00293a57b52030bb2d46ebe98d52c3ccb2737268e3a8561472ee",
+    "Tools/delivery_serf_compare.py": "fc682c5aa9691c277c3d3f7da9676ec148f0793371373837f778c0b5088709db",
+    "Tools/delivery_serf_offline.py": "ffca83ad8f23b7c02ac5c67208d30ef5a3d3727a97d9ded23cce5a5d9e6c5bd1"
+  },
+  "sandbox": ".local-evidence/delivery-serf-_yhsjluj",
+  "blender": "Blender 5.1.2",
+  "sourceSHA256": "942d7810d1ee160c80454a871f6ccaad68856968697f106e7d77703345f5328f",
+  "catalogSHA256": "7b3987ad5cc4e0ccf4f7a9d8233a3523555acb5af6b24d05b780ef2ad12a8a0a",
+  "nativeHelperSHA256": "ea4ae585ca43f66ab5fc7a35af977c24083691680b2d05a293ee4f48c63e3e8b",
+  "originalVerificationScript": "docs/recovery/serf-dining-grip-v1/authoring/verify_release.py",
+  "historicalScriptGaps": [
+    "Original verify_release.py requires missing serf actions.json; selected frozen catalog record supplies the same adopted clip and hash.",
+    "Bundled Blender Python lacks SciPy; reopened pose matrices are evaluated in Blender and compared/exported using the existing isolated numeric-oracle environment.",
+    "author.py reconstructs a scene and is not used as a reopened-source exporter."
+  ],
+  "initialMissingImageNames": [
+    "0-diffuse.jpg",
+    "0-diffuse.jpg.001",
+    "0-normal.png",
+    "0-specular.png",
+    "ServedFood.png",
+    "TimberAndStone_D.png",
+    "TimberAndStone_N.png",
+    "WorkshopColor.png",
+    "WorkshopColor.png.001",
+    "WorkshopNormal.png",
+    "WorkshopNormal.png.001"
+  ],
+  "finalOpen": {
+    "schema": "merchant-knights-independent-blend-open-1",
+    "blenderVersion": "5.1.2",
+    "file": "utSerf-dine-final.blend",
+    "objects": 22,
+    "meshes": 5,
+    "armatures": [
+      {
+        "name": "utSerf | editable dining rig",
+        "bones": 69,
+        "poseBones": 69,
+        "action": "dine",
+        "constraints": 9
+      }
+    ],
+    "actions": [
+      {
+        "name": "dine",
+        "frameRange": [
+          1.0,
+          91.0
+        ],
+        "slots": 1
+      }
+    ],
+    "images": [
+      {
+        "name": "0-diffuse.jpg",
+        "path": "//../../../../assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.jpg",
+        "resolvedExists": true,
+        "packed": false,
+        "insideIsolatedRoot": true,
+        "source": "FILE"
+      },
+      {
+        "name": "0-diffuse.jpg.001",
+        "path": "//../../../../assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.jpg",
+        "resolvedExists": true,
+        "packed": false,
+        "insideIsolatedRoot": true,
+        "source": "FILE"
+      },
+      {
+        "name": "0-normal.png",
+        "path": "//../../../../assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-normal.png",
+        "resolvedExists": true,
+        "packed": false,
+        "insideIsolatedRoot": true,
+        "source": "FILE"
+      },
+      {
+        "name": "0-specular.png",
+        "path": "//../../../../assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-specular.png",
+        "resolvedExists": true,
+        "packed": false,
+        "insideIsolatedRoot": true,
+        "source": "FILE"
+      },
+      {
+        "name": "ServedFood.png",
+        "path": "//../../../../assets/dining-food-v2/Textures/ServedFood.png",
+        "resolvedExists": true,
+        "packed": false,
+        "insideIsolatedRoot": true,
+        "source": "FILE"
+      },
+      {
+        "name": "TimberAndStone_D.png",
+        "path": "//../../../../assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+        "resolvedExists": true,
+        "packed": false,
+        "insideIsolatedRoot": true,
+        "source": "FILE"
+      },
+      {
+        "name": "TimberAndStone_N.png",
+        "path": "//../../../../assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+        "resolvedExists": true,
+        "packed": false,
+        "insideIsolatedRoot": true,
+        "source": "FILE"
+      },
+      {
+        "name": "WorkshopColor.png",
+        "path": "//../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+        "resolvedExists": true,
+        "packed": false,
+        "insideIsolatedRoot": true,
+        "source": "FILE"
+      },
+      {
+        "name": "WorkshopColor.png.001",
+        "path": "//../../../../assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+        "resolvedExists": true,
+        "packed": false,
+        "insideIsolatedRoot": true,
+        "source": "FILE"
+      },
+      {
+        "name": "WorkshopNormal.png",
+        "path": "//../../../../assets/scheme1-v4-tools/Textures/WorkshopNormal.png",
+        "resolvedExists": true,
+        "packed": false,
+        "insideIsolatedRoot": true,
+        "source": "FILE"
+      },
+      {
+        "name": "WorkshopNormal.png.001",
+        "path": "//../../../../assets/scheme1-v4-tools/Textures/WorkshopNormal.png",
+        "resolvedExists": true,
+        "packed": false,
+        "insideIsolatedRoot": true,
+        "source": "FILE"
+      }
+    ],
+    "libraries": [],
+    "unresolvedImages": [],
+    "originalSaved": false,
+    "autoexecEnabled": false
+  },
+  "inputs": [
+    {
+      "source": "LegacySource/docs/recovery/serf-dining-grip-v1/authoring/utSerf-dine-final.blend",
+      "target": "docs/recovery/serf-dining-grip-v1/authoring/utSerf-dine-final.blend",
+      "sha256": "942d7810d1ee160c80454a871f6ccaad68856968697f106e7d77703345f5328f"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-000.mdl",
+      "target": "assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-000.mdl",
+      "sha256": "b71770300f644b4352f1fe4fb9c28145c3aeafb63da0d4f45bb33dc3a7e4bc2e"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-009.mdl",
+      "target": "assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-009.mdl",
+      "sha256": "4457056166472aa6b131fb530c1aca0e32eabfc07287af8920ecf27ecfa42f94"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-018.mdl",
+      "target": "assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-018.mdl",
+      "sha256": "110d0f9697b1f2667dee1e9b0106aa52d073c40f32f3e68e7627b380ee0fc137"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-029.mdl",
+      "target": "assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-029.mdl",
+      "sha256": "df344712499a18827f6416fdad202892b10a855c8f72bbffac302231c45cc565"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-039.mdl",
+      "target": "assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-039.mdl",
+      "sha256": "22deaac589457a48528f9c7e3e01c150f3d60e43ddf61097362173b924fe067d"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-050.mdl",
+      "target": "assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-050.mdl",
+      "sha256": "dcfb30affcde95f595070018b8ddc6408f3b1716987bb44212c2dad6d7e7b5f6"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-061.mdl",
+      "target": "assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-061.mdl",
+      "sha256": "d1e365944ad6877f15daf97bbd37d8a62a5861c2b03e79050aaa4a4d981aa3d0"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-071.mdl",
+      "target": "assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-071.mdl",
+      "sha256": "bc2d5ff93b22d4585e556f5dd0cdfe45128b40632996ac2c9f6efb8eb95b805e"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-082.mdl",
+      "target": "assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-082.mdl",
+      "sha256": "1ef53affb5f8d653689e539fb23c3f63e2629263195688d619c946727aa73696"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-091.mdl",
+      "target": "assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-091.mdl",
+      "sha256": "15c848236ad97b375733497af3ab18f5ce7d26885a73c0e1f70c033abcff3190"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-100.mdl",
+      "target": "assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine-100.mdl",
+      "sha256": "947013d5b6365b57ae5ca67d5e18179e99090482bab9e40972bbfef4ae84a4a7"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine.ani",
+      "target": "assets/tripo-cast-v1/serf-dining-grip-v1/utSerf/dine.ani",
+      "sha256": "06a77a3ff63d778d8cb1dd370809a757a2c40c4b1ccc3e782668c390d615ac2c"
+    },
+    {
+      "source": "LegacyPublish/assets/tripo-cast-v1/utSerf/utSerf.mdl",
+      "target": "assets/tripo-cast-v1/utSerf/utSerf.mdl",
+      "sha256": "9f3002085a390429c3991a6191e8c546bfe6027f2073c0d240ac6c30f09dce9f"
+    },
+    {
+      "source": "LegacyPublish/assets/dining-food-v2/Textures/ServedFood.png",
+      "target": "assets/dining-food-v2/Textures/ServedFood.png",
+      "sha256": "1372a282d94a5b51cb93e8f13a97733dc38925f97858777a2ea6e01dc224c302"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.jpg",
+      "target": "assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-diffuse.jpg",
+      "sha256": "f24b5a17f6876cdc4415919447df4b8afc790c04f6b6fc86f61f83abf1684485"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-normal.png",
+      "target": "assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-normal.png",
+      "sha256": "7e26c16f7278f929cef090b51e8efb29378b9d924a0433d8953c2087934c8a5b"
+    },
+    {
+      "source": "LegacyPublish/assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-specular.png",
+      "target": "assets/runtime-textures-v1/tripo-cast-v1/utSerf/0-specular.png",
+      "sha256": "1504ada981d8b08bfe8e30df37c37bc3e98105712e3c20a2b17bd5fc6882d0ab"
+    },
+    {
+      "source": "LegacyPublish/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+      "target": "assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+      "sha256": "cc2690a93dacfb25f8eedb6949ac3740dca1957ab5ce1474f1cbfb2aa5198a68"
+    },
+    {
+      "source": "LegacyPublish/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+      "target": "assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+      "sha256": "93f370e8464347c18f1da64b5c6397f33c5b85f7e6cf585728afb7fdc928f51c"
+    },
+    {
+      "source": "LegacyPublish/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+      "target": "assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+      "sha256": "5917e290c2d0afac3fbd3b47c846230b588f9edb0b2c36a4e035400835dd19e8"
+    },
+    {
+      "source": "LegacyPublish/assets/scheme1-v4-tools/Textures/WorkshopNormal.png",
+      "target": "assets/scheme1-v4-tools/Textures/WorkshopNormal.png",
+      "sha256": "0a06f95dcfff23a07b63b0a81fd37f5766775ed7b56f7627ce7da3cc73fe27a1"
+    }
+  ],
+  "originalFilesUnchanged": true,
+  "sourceSceneUnchanged": true,
+  "autoexecEnabled": false,
+  "maintenanceRoundtrip": {
+    "schema": "merchant-knights-serf-maintenance-roundtrip-1",
+    "samples": 181,
+    "bones": 55,
+    "duration": 6.0,
+    "numpyVersion": "2.0.2",
+    "scipyVersion": "1.13.1",
+    "originalAnimationSHA256": "06a77a3ff63d778d8cb1dd370809a757a2c40c4b1ccc3e782668c390d615ac2c",
+    "exportedAnimationSHA256": "0a5b064b42fe4f2ec2339599dd08c372b75ab0ff4a2379df366315f31ccd7c16",
+    "bytesIdentical": false,
+    "reopenedVsAdopted": {
+      "maxJointPositionMM": 0.0006240497774921153,
+      "maxJointAngleDegrees": 0.0007607099966036324
+    },
+    "exportedVsAdopted": {
+      "maxJointPositionMM": 0.0006034901253143669,
+      "maxJointAngleDegrees": 0.0007302563793579134
+    },
+    "exportedVsReopened": {
+      "maxJointPositionMM": 0.0005416835241959806,
+      "maxJointAngleDegrees": 0.0002040829284962796
+    },
+    "passed": true,
+    "unityImportVerified": false,
+    "method": "Original native_rig reader/sampler/writer, original verify_release basis transform; no scene reconstruction or author.py execution."
+  },
+  "unityLaunched": false,
+  "unityImportVerified": false,
+  "wholeGameCoverageComplete": false
+}

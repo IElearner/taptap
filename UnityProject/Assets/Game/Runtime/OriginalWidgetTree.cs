@@ -12,13 +12,24 @@ namespace MerchantKnights.Runtime
     // Unity provides Yoga layout, text rasterization, scrolling and pointer dispatch.
     public sealed class OriginalWidgetTree
     {
+        private float pixelScale=1;private Rect safeArea;private int physicalWidth,physicalHeight;
+        public void SetDisplayMetrics(float scale,Rect safe,int width,int height){pixelScale=scale;safeArea=safe;physicalWidth=width;physicalHeight=height;}
+        public bool TextInputFocused
+        {
+            get
+            {
+                var element=root.panel?.focusController?.focusedElement as VisualElement;
+                while(element!=null){if(element is TextField)return true;element=element.parent;}
+                return false;
+            }
+        }
         private readonly VisualElement root;
         private readonly OriginalUiAssets assets;
-        private readonly Action<long,string,string> dispatch;
+        private readonly Action<long,string,object> dispatch;
         private readonly Dictionary<long,VisualElement> widgets=new Dictionary<long,VisualElement>();
         private readonly Dictionary<long,long> scrollRevisions=new Dictionary<long,long>();
         private readonly Dictionary<long,LuaTable> properties=new Dictionary<long,LuaTable>();
-        public OriginalWidgetTree(VisualElement root,OriginalUiAssets assets,Action<long,string,string> dispatch){this.root=root;this.assets=assets;this.dispatch=dispatch;}
+        public OriginalWidgetTree(VisualElement root,OriginalUiAssets assets,Action<long,string,object> dispatch){this.root=root;this.assets=assets;this.dispatch=dispatch;}
         public void Render(LuaTable tree)
         {
             var seen=new HashSet<long>();var top=Reconcile(tree,seen);
@@ -34,11 +45,13 @@ namespace MerchantKnights.Runtime
                 else if(kind=="Label")element=new Label();
                 else if(kind=="TextField")
                 {
-                    var input=new TextField();input.RegisterValueChangedCallback(e=>dispatch(uid,"onChange",e.newValue));element=input;
+                    var input=new TextField();input.isDelayed=false;input.RegisterValueChangedCallback(e=>dispatch(uid,"onChange",e.newValue));element=input;
                 }
                 else if(kind=="ScrollView")element=new ScrollView(ScrollViewMode.Vertical);
                 else element=new VisualElement();
                 widgets.Add(uid,element);
+                if(kind!="Button"&&kind!="TextField"&&node.Table("events").Get("onClick")is bool click&&click)
+                    element.RegisterCallback<ClickEvent>(e=>{dispatch(uid,"onClick",new LuaTable{{"x",(double)e.position.x},{"y",(double)e.position.y}});e.StopPropagation();});
                 if(kind=="Button")
                 {
                     element.RegisterCallback<PointerEnterEvent>(_=>Image(uid,"hoverBackgroundImage"));
@@ -48,6 +61,12 @@ namespace MerchantKnights.Runtime
                 }
             }
             Apply(element,p,kind);
+            if(kind=="SafeAreaView"&&physicalWidth>0&&physicalHeight>0)
+            {
+                var safe=safeArea.width>0&&safeArea.height>0?safeArea:new Rect(0,0,physicalWidth,physicalHeight);
+                element.style.position=Position.Absolute;element.style.left=safe.xMin/pixelScale;element.style.top=(physicalHeight-safe.yMax)/pixelScale;
+                element.style.width=safe.width/pixelScale;element.style.height=safe.height/pixelScale;
+            }
             if(kind=="TextField")return element;
             var target=element is ScrollView scroll?scroll.contentContainer:element;
             var children=node.Table("children").OrderBy(x=>(long)x.Key).Select(x=>Reconcile((LuaTable)x.Value,seen)).ToArray();
@@ -113,15 +132,33 @@ namespace MerchantKnights.Runtime
             s.unityBackgroundScaleMode=fit=="contain"?ScaleMode.ScaleToFit:fit=="cover"?ScaleMode.ScaleAndCrop:ScaleMode.StretchToFill;
             var slice=p.Get("backgroundSlice")as LuaTable;s.unitySliceTop=slice==null?0:(int)Number(slice[1L]);s.unitySliceRight=slice==null?0:(int)Number(slice[2L]);s.unitySliceBottom=slice==null?0:(int)Number(slice[3L]);s.unitySliceLeft=slice==null?0:(int)Number(slice[4L]);
             if(e is TextElement label)label.text=p.Get("text")as string??"";
-            if(e is TextField field){field.maxLength=(int)Number(p.Get("maxLength"),-1);field.SetValueWithoutNotify(p.Get("value")as string??field.value);}
+            if(e is TextField field)
+            {
+                field.maxLength=(int)Number(p.Get("maxLength"),-1);field.SetValueWithoutNotify(p.Get("value")as string??field.value);
+                var hint=field.Q<Label>("legacy-placeholder");
+                if(hint==null){hint=new Label{name="legacy-placeholder",pickingMode=PickingMode.Ignore};hint.style.position=Position.Absolute;hint.style.left=4;hint.style.right=4;hint.style.top=0;hint.style.bottom=0;hint.style.unityTextAlign=TextAnchor.MiddleLeft;hint.style.color=(Color)new Color32(110,82,51,255);field.Add(hint);}
+                hint.text=p.Get("placeholder")as string??"";hint.style.display=string.IsNullOrEmpty(field.value)?DisplayStyle.Flex:DisplayStyle.None;
+            }
+        }
+        public LuaTable Measure(LuaTable requests)
+        {
+            var result=new LuaTable();long index=0;
+            var label=new Label();label.style.unityFont=assets.Font;
+            foreach(LuaTable request in requests.Values)
+            {
+                label.style.fontSize=Number(request.Get("size"));string text=(string)request.Get("text");
+                var size=label.MeasureTextSize(text,0,VisualElement.MeasureMode.Undefined,0,VisualElement.MeasureMode.Undefined);
+                if(!float.IsNaN(size.x)&&!float.IsInfinity(size.x))result[++index]=new LuaTable{{"key",request.Get("key")},{"width",(double)size.x}};
+            }
+            return result;
         }
         public LuaTable Layout()
         {
             var result=new LuaTable();long index=0;
             foreach(var entry in widgets)
             {
-                var r=entry.Value.layout;if(float.IsNaN(r.width)||float.IsNaN(r.height))continue;
-                result[++index]=new LuaTable{{"uid",entry.Key},{"x",(double)r.x},{"y",(double)r.y},{"w",(double)r.width},{"h",(double)r.height}};
+                var r=entry.Value.layout;var absolute=entry.Value.worldBound;if(float.IsNaN(r.width)||float.IsNaN(r.height))continue;
+                result[++index]=new LuaTable{{"uid",entry.Key},{"x",(double)r.x},{"y",(double)r.y},{"ax",(double)absolute.x},{"ay",(double)absolute.y},{"w",(double)r.width},{"h",(double)r.height}};
             }
             return result;
         }

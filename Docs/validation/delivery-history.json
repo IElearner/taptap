@@ -1,0 +1,21 @@
+{
+  "schema": "merchant-knights-delivery-history-1",
+  "createdAt": "2026-12-07T11:55:32.943129+00:00",
+  "scope": "present blobs reachable from local refs; missing promisor objects counted; no fetch or remote clearance",
+  "scannedBlobs": 421,
+  "unavailablePromisorObjectCount": 1280,
+  "highConfidenceFindings": [],
+  "termReview": [
+    {
+      "file": "Docs/MIGRATION_HANDOFF.md",
+      "type": "private-content-or-credential-variable-term-review"
+    },
+    {
+      "file": "Docs/requirements-ledger.json",
+      "type": "private-content-or-credential-variable-term-review"
+    }
+  ],
+  "skipped": [],
+  "completePrivateChapterClearance": false,
+  "limits": "Heuristics cannot establish provenance, detect every credential, or determine whether private prose was approved. Binary/LFS objects are excluded from content scan."
+}

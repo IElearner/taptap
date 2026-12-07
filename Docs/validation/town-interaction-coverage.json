@@ -1,0 +1,62 @@
+{
+  "baseline": "v1.2.29/20261206.02",
+  "status": "in_progress",
+  "implementation": {
+    "rules": "Original scheme1.NormalPlay.Action/Preview/Place/RoadStroke and ArmyOrders run in the shared authority VM without changing original modules",
+    "pointer": "Unity ground projection and triangle/proximity selection forwards map coordinates and actual IDs",
+    "guides": "Original NormalPlay guide CustomGeometry and EntranceFlag recorded to MKG2, rendered through existing TownTerrainView",
+    "keyboard": "Escape via Interface.Back; B U M O I Q E F5 Space via original interface; shortcuts do not depend on pointer hover",
+    "touch": "Original release semantics: single-finger pan/select/road strokes, two-finger zoom; road/field mode two-finger pan plus zoom; no rotation in release mode.",
+    "minimap": "Unchanged game.Minimap.Render records nvg rectangles; Unity custom mesh draws with original inset clipping. Original onClick retains map projection.",
+    "storage": "Every LuaFrontend write-capable entry runs in a resumable Lua coroutine. GenerationSaveStore acknowledges disk write/verification before original Store.Write returns; original error dialog and save-before-exit gating see failures.",
+    "lifecycle": "Screen changes deferred to TownBoot.Update; return disposes old authority; failed in-town load preserves current authority and original UI feedback; original load-legacy button restored with original NativeSave latest reader and single Attach.",
+    "autosave": "Original Scene conditions and 3000 authority-tick interval; no wall-clock timers; original Persistence.Write; review/paused/disabled/preparation/loadFailure guards.",
+    "display": "Original Style.Scale and source DPR; WebGL devicePixelRatio and Android display density bridge; Unity safeArea applied only to original SafeAreaView wrappers; keyboard shortcuts respect text focus.",
+    "loadedCamera": "Original Scene.Start focus upvalue, temporarily suppressing only cameraUpdate and Hud.Refresh engine effects; same workflowTown/Catalog.Keys ids[11] fallback, original W.Center/Bounds/BaseY/Orbit.Fit, source HUD side, then optional saved-camera override. Fresh menu entry resets source yaw/pitch defaults; in-town load keeps angles.",
+    "iosDpr": "iOS-only Objective-C++ plugin reads UIScreen.mainScreen.scale, exposed through __Internal DllImport; actual point-to-device-pixel scale, no model/DPI heuristic.",
+    "interactionDrawableIdentity": "Each interaction/construction node uses original recorder node ID in its export key. Previously repeated CellEdge/RoadPlan names collided in Unity chunk dictionaries, leaving only one edge/cell visible; terrain identity remains unchanged.",
+    "construction": "Original ConstructionView.Create/Update, Snapshot, Stage and dressing/stock/entrance selection run directly. Prefab and Ranges calls record commands for imported original assemblies; dedicated TownConstructionView applies original geometry/LOD prefix ranges and whole-installation/temporary-node behavior. Root is integrating catalog resources and shared session glue."
+  },
+  "verified_lua": [
+    "Original menu pause/resume, display speed, build/recruit pages and save-slot write",
+    "Valid and invalid building placement; entrance preview; MKG2 guide export/removal",
+    "Road stroke stages no command until confirmation; undo and cancellation; confirmation",
+    "Field stroke confirmation",
+    "Empty/stale soldier selection rejects army order",
+    "Adopted 300-person save: real squad selection, hold, stop, moveTroops, attackMove, right-click placement cancellation",
+    "NativeSession.Check after command sequences",
+    "Original minimap Render terrain/fog/units/buildings/camera rectangle capture and onClick mapFocus coordinates",
+    "Actual 6000 NativeSession steps: autosave boundary and paused/disabled/review guards; no duplicate writes",
+    "Storage acknowledgement failure and recovery, profile update, original save-error dialog, separate save/index acknowledgements",
+    "NativeSave legacy missing/corrupt/fallback generation selection; full subsequent Game.Restore+Native.Attach world matches original single-load chain exactly",
+    "Quality fixed at map-entry and changed on re-entry; original Profile settings persist",
+    "Loaded camera matches original pre/post-HUD focus chain exactly for formal and adopted 300-person worlds, desktop/portrait/3x DPR, missing/full/partial camera and prior camera angles",
+    "MKG2 decoding: every footprint edge and staged road cell has a unique drawable; original erase red edges, flag cloth/pole vertex counts, stable delta, cancel/undo disabled chunks; Native.Check"
+  ],
+  "commands": [
+    "../Toolchain/bin/lua Tools/check_interface_adapter.lua",
+    "../Toolchain/bin/lua Tools/check_town_interaction.lua",
+    "../Toolchain/bin/lua Tools/check_frontend_adapter.lua",
+    "../Toolchain/bin/lua Tools/check_interface_storage.lua",
+    "../Toolchain/bin/lua Tools/check_interface_autosave.lua",
+    "../Toolchain/bin/lua Tools/check_loaded_camera.lua",
+    "../Toolchain/bin/lua Tools/check_interaction_geometry.lua"
+  ],
+  "not_verified": [
+    "Unity compilation and actual pointer/guide rendering (root manages serial Editor)",
+    "Touch gesture operation on device",
+    "Enemy unit/building attack ray target in actual Unity scene",
+    "Building interior/cutaway/section rendering consumes extra.selectedId/cutaway/sectionFloor in TownSession",
+    "Mineral selection requires original Deposit_ resource drawables in Unity scene; currently absent",
+    "Full menu callback and error-message visual acceptance",
+    "Editor fault-injected disk save tests and safe-area/DPR tests added but not run by subagent",
+    "iOS UIKit SDK is not installed locally; native DPR bridge compilation, iOS build and device measurements remain unverified",
+    "Mini-game SDK nativeMenuInset still requires its platform menu rectangle integration",
+    "Loaded camera Unity rendering/physical screen framing needs root Editor capture after TownSession.LoadSnapshot glue",
+    "Construction assembly prefab/range import and dedicated Unity renderer integration pending root verification",
+    "No source world selection ring/soldier ground marker exists in the effective Scene/NormalPlay path; original HUD selection is retained, no new marker UX added"
+  ],
+  "references": {
+    "iosScreenScale": "https://developer.apple.com/documentation/uikit/uiscreen/scale.md"
+  }
+}

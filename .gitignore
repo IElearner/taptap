@@ -52,3 +52,9 @@ UnityProject/Assets/Game/Calibration/
 UnityProject/Assets/Game/Imported/
 
 UnityProject/Assets/Game/Resources/LegacyFrontend.lua.txt
+UnityProject/Assets/Game/Resources/LegacyInterface.lua.txt
+UnityProject/Assets/Game/Resources/LegacyAttachments.lua.txt
+UnityProject/Assets/Game/Resources/LegacySpatial.lua.txt
+UnityProject/Assets/Game/Resources/LegacyProduction.lua.txt
+UnityProject/Assets/Game/Resources/LegacyDeposits.lua.txt
+UnityProject/Assets/Game/Resources/LegacyDepositsData.json

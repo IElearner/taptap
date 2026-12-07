@@ -1,0 +1,443 @@
+{
+  "schema": "current-plan-attempts-1",
+  "passed": false,
+  "rulesChanged": false,
+  "stockPeopleConditionOrTimeInjected": false,
+  "attempts": [
+    {
+      "evidence": "gameplay-formal300-source-current-plan-v2.json",
+      "runDirectory": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-qsl1kiy6/source-run",
+      "status": "failed",
+      "planName": "v2",
+      "planSha256": "0dcf45d6c38fb195c8f101db12d999afc3228bde91d8ef65b5676200a32efe1d",
+      "tick": 81024,
+      "population": 64,
+      "civilians": 64,
+      "military": 0,
+      "hungerDeaths": 1,
+      "formations": 0,
+      "peopleWithTwoMeals": 0,
+      "stock": {
+        "wtBread": 47,
+        "wtCuredMeat": 0,
+        "wtSaltFish": 0,
+        "wtWine": 0
+      },
+      "firstDeath": {
+        "actorPosition": {
+          "x": 27.0,
+          "y": 38.872148148148
+        },
+        "actorType": "utBuilder",
+        "conditionPace": 8,
+        "event": {
+          "kind": "hungerDeath",
+          "tick": 81024,
+          "unitId": 12
+        },
+        "minimumCondition": 360,
+        "nearestInns": [
+          {
+            "distance": 3.4624192592592,
+            "door": {
+              "x": 30,
+              "y": 40
+            },
+            "food": {
+              "wtBread": 7,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 1001,
+            "seatsOccupied": 1
+          },
+          {
+            "distance": 13.947851851852,
+            "door": {
+              "x": 29,
+              "y": 52
+            },
+            "food": {
+              "wtBread": 8,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 905,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 15.332148148148,
+            "door": {
+              "x": 21,
+              "y": 26
+            },
+            "food": {
+              "wtBread": 7,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 236,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 30.922148148148,
+            "door": {
+              "x": 22,
+              "y": 10
+            },
+            "food": {
+              "wtBread": 7,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 3,
+            "seatsOccupied": 0
+          }
+        ],
+        "firstPreceding": {
+          "action": "walk",
+          "condition": 100.0,
+          "conditionTicker": 80224,
+          "position": {
+            "x": 27.0,
+            "y": 38.872148148148
+          },
+          "state": "idle",
+          "task": {
+            "kind": "construction",
+            "phase": "prepare"
+          },
+          "tick": 80224,
+          "type": "utBuilder",
+          "unitId": 12,
+          "waitReason": "目的地不可通行"
+        },
+        "lastPreceding": {
+          "action": "walk",
+          "condition": 1.0,
+          "conditionTicker": 81023,
+          "position": {
+            "x": 27.0,
+            "y": 38.872148148148
+          },
+          "state": "idle",
+          "task": {
+            "kind": "construction",
+            "phase": "prepare"
+          },
+          "tick": 81023,
+          "type": "utBuilder",
+          "unitId": 12,
+          "waitReason": "目的地不可通行"
+        }
+      },
+      "passed": false,
+      "humanDeaths": 1,
+      "nativeCheckPassed": true
+    },
+    {
+      "evidence": "gameplay-formal300-source-current-plan-v3.json",
+      "runDirectory": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-ccvxo393/source-run",
+      "status": "failed",
+      "planName": "v3",
+      "planSha256": "def99443534a7a10ab210a1a6eea4495667a3ab537a550cc1f992ee0e3b662fb",
+      "tick": 215017,
+      "population": 69,
+      "civilians": 69,
+      "military": 0,
+      "hungerDeaths": 1,
+      "formations": 0,
+      "peopleWithTwoMeals": 0,
+      "stock": {
+        "wtBread": 21,
+        "wtCuredMeat": 0,
+        "wtSaltFish": 0,
+        "wtWine": 0
+      },
+      "firstDeath": {
+        "actorPosition": {
+          "x": 47.026210617633,
+          "y": 27.0
+        },
+        "actorType": "utFarmer",
+        "conditionPace": 8,
+        "event": {
+          "kind": "hungerDeath",
+          "tick": 215017,
+          "unitId": 2913
+        },
+        "minimumCondition": 360,
+        "nearestInns": [
+          {
+            "distance": 25.176210617633,
+            "door": {
+              "x": 28,
+              "y": 42
+            },
+            "food": {
+              "wtBread": 0,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 2772,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 26.436210617633,
+            "door": {
+              "x": 21,
+              "y": 26
+            },
+            "food": {
+              "wtBread": 3,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 236,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 31.06074635323,
+            "door": {
+              "x": 42,
+              "y": 56
+            },
+            "food": {
+              "wtBread": 4,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 2963,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 31.39074635323,
+            "door": {
+              "x": 29,
+              "y": 51
+            },
+            "food": {
+              "wtBread": 2,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 905,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 31.996210617633,
+            "door": {
+              "x": 22,
+              "y": 10
+            },
+            "food": {
+              "wtBread": 3,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 3,
+            "seatsOccupied": 0
+          }
+        ],
+        "firstPreceding": {
+          "action": "walk",
+          "condition": 100.0,
+          "conditionTicker": 18799,
+          "pathLength": 113,
+          "position": {
+            "x": 14.0,
+            "y": 47.173419140029
+          },
+          "state": "idle",
+          "task": {
+            "id": "economy:2913:28",
+            "kind": "economyReturn"
+          },
+          "tick": 214224,
+          "type": "utFarmer",
+          "unitId": 2913,
+          "workplaceId": 2836
+        },
+        "lastPreceding": {
+          "action": "walk",
+          "condition": 1.0,
+          "conditionTicker": 19591,
+          "pathLength": 28,
+          "position": {
+            "x": 47.026210617633,
+            "y": 27.0
+          },
+          "state": "idle",
+          "task": {
+            "id": "economy:2913:28",
+            "kind": "economyReturn"
+          },
+          "tick": 215016,
+          "type": "utFarmer",
+          "unitId": 2913,
+          "workplaceId": 2836
+        }
+      },
+      "passed": false,
+      "humanDeaths": 1,
+      "nativeCheckPassed": true
+    },
+    {
+      "evidence": "gameplay-formal300-source-current-plan-v4.json",
+      "runDirectory": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-sb6612lo/source-run",
+      "status": "running",
+      "planName": "v4",
+      "planSha256": "e5a78e77b093fc0e9192c56893dee07e46ee3a1de3c122fd3781b5c4bf5354ba",
+      "tick": 559000,
+      "population": 118,
+      "civilians": 118,
+      "military": 0,
+      "hungerDeaths": 0,
+      "formations": 0,
+      "peopleWithTwoMeals": 0,
+      "stock": {
+        "wtBread": 135,
+        "wtCuredMeat": 4,
+        "wtSaltFish": 0,
+        "wtWine": 9
+      }
+    },
+    {
+      "evidence": "gameplay-formal300-source-current-plan.json",
+      "runDirectory": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-ft61nx_j/source-run",
+      "status": "failed",
+      "planName": "",
+      "planSha256": "179a668090961d1a630a10e1dc74cdddece3159dc4421e354d32f2547721a4b5",
+      "tick": 165935,
+      "population": 52,
+      "civilians": 52,
+      "military": 0,
+      "hungerDeaths": 1,
+      "formations": 0,
+      "peopleWithTwoMeals": 0,
+      "stock": {
+        "wtBread": 62,
+        "wtCuredMeat": 0,
+        "wtSaltFish": 0,
+        "wtWine": 0
+      },
+      "firstDeath": {
+        "actorPosition": {
+          "x": 32,
+          "y": 53
+        },
+        "actorType": "utBuilder",
+        "conditionPace": 8,
+        "event": {
+          "kind": "hungerDeath",
+          "tick": 165935,
+          "unitId": 556
+        },
+        "minimumCondition": 360,
+        "nearestInns": [
+          {
+            "distance": 9.41,
+            "door": {
+              "x": 33,
+              "y": 44
+            },
+            "food": {
+              "wtBread": 8,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 817,
+            "seatsOccupied": 0
+          },
+          {
+            "distance": 13.28,
+            "door": {
+              "x": 24,
+              "y": 63
+            },
+            "food": {
+              "wtBread": 7,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 1527,
+            "seatsOccupied": 1
+          },
+          {
+            "distance": 32.1,
+            "door": {
+              "x": 22,
+              "y": 25
+            },
+            "food": {
+              "wtBread": 7,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 236,
+            "seatsOccupied": 1
+          },
+          {
+            "distance": 47.1,
+            "door": {
+              "x": 22,
+              "y": 10
+            },
+            "food": {
+              "wtBread": 8,
+              "wtCuredMeat": 0,
+              "wtSaltFish": 0,
+              "wtWine": 0
+            },
+            "id": 3,
+            "seatsOccupied": 0
+          }
+        ],
+        "firstPreceding": {
+          "action": "idle",
+          "condition": 100.0,
+          "conditionTicker": 124137,
+          "position": {
+            "x": 32,
+            "y": 53
+          },
+          "state": "idle",
+          "tick": 165136,
+          "type": "utBuilder",
+          "unitId": 556,
+          "waitReason": "附近没有空闲候工位"
+        },
+        "lastPreceding": {
+          "action": "idle",
+          "condition": 1.0,
+          "conditionTicker": 124935,
+          "position": {
+            "x": 32,
+            "y": 53
+          },
+          "state": "idle",
+          "tick": 165934,
+          "type": "utBuilder",
+          "unitId": 556,
+          "waitReason": "附近没有空闲候工位"
+        }
+      },
+      "passed": false,
+      "humanDeaths": 1,
+      "nativeCheckPassed": true
+    }
+  ],
+  "note": "Every failed attempt remains a separate formal Native.New0 run. Public player policy changes and manual public orders are recorded; no historical checkpoint is used as game input."
+}

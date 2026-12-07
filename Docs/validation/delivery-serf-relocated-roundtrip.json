@@ -1,0 +1,31 @@
+{
+  "schema": "merchant-knights-serf-maintenance-roundtrip-1",
+  "samples": 181,
+  "bones": 55,
+  "duration": 6.0,
+  "numpyVersion": "2.0.2",
+  "scipyVersion": "1.13.1",
+  "originalAnimationSHA256": "06a77a3ff63d778d8cb1dd370809a757a2c40c4b1ccc3e782668c390d615ac2c",
+  "exportedAnimationSHA256": "0a5b064b42fe4f2ec2339599dd08c372b75ab0ff4a2379df366315f31ccd7c16",
+  "bytesIdentical": false,
+  "reopenedVsAdopted": {
+    "maxJointPositionMM": 0.0006240497774921153,
+    "maxJointAngleDegrees": 0.0007607099966036324
+  },
+  "exportedVsAdopted": {
+    "maxJointPositionMM": 0.0006034901253143669,
+    "maxJointAngleDegrees": 0.0007302563793579134
+  },
+  "exportedVsReopened": {
+    "maxJointPositionMM": 0.0005416835241959806,
+    "maxJointAngleDegrees": 0.0002040829284962796
+  },
+  "passed": true,
+  "unityImportVerified": false,
+  "method": "Original native_rig reader/sampler/writer, original verify_release basis transform; no scene reconstruction or author.py execution.",
+  "offlineBundleOnly": true,
+  "sourceUnchanged": true,
+  "relocatedBundle": true,
+  "originalAssetDirectoryReadByTools": false,
+  "sameExportAsFirstRun": true
+}

@@ -20,6 +20,7 @@ namespace MerchantKnights.Editor
         public const string CalibrationOutput = "Assets/Game/Calibration/Converted";
         public const string TownRoot = "Assets/Game/Imported/Legacy";
         private readonly string input, output;
+        public IReadOnlyDictionary<string,string> ModelOverrides;
         private readonly Dictionary<string, Material> materials = new Dictionary<string, Material>();
         public UrhoXmlAssets(string inputRoot, string outputRoot) { input = inputRoot.TrimEnd('/'); output = outputRoot.TrimEnd('/'); }
         public static XElement Read(string file)
@@ -152,7 +153,8 @@ namespace MerchantKnights.Editor
                 {
                     string type = (string)component.Attribute("type");
                     if (type != "StaticModel") throw new NotSupportedException("Prefab component needs mapping: " + type);
-                    string modelPath = Attribute(component, "Model").Split(';').Last();
+                    string originalModel = Attribute(component, "Model").Split(';').Last();
+                    string modelPath=ModelOverrides!=null&&ModelOverrides.TryGetValue(originalModel,out var replacement)?replacement:originalModel;
                     var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(Source(modelPath));
                     if (!prefab) throw new FileNotFoundException("Model not imported: " + modelPath);
                     var model = (GameObject)PrefabUtility.InstantiatePrefab(prefab);

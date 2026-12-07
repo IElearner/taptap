@@ -1,0 +1,982 @@
+{
+  "schema": "gameplay-regression-1",
+  "machine": "macOS-27.2.1-arm64-arm-64bit",
+  "lua": "Lua 5.4.8  Copyright (C) 1994-2025 Lua.org, PUC-Rio",
+  "command": "python3 Tools/gameplay_regression.py",
+  "bundleSha256": "6080ae5e1a0cfb483b92112f8ff735103eff6aa30ff369bc8207d7030b48577c",
+  "sourceFreezeSha256": "fc949fa0d0a84eec3ce70735737bcd5e70f3d682b466ae6d3b798b0606891689",
+  "cases": [
+    {
+      "case": "peace-novice",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 2.248,
+          "log": ".local-fixtures/gameplay-regression/peace-novice/source/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "peace",
+            "requestedDifficulty": "novice",
+            "resolvedDifficulty": "normal",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e",
+            "tick25.json": "2309c67d797fb9e07db3a785915bfb1e148596f47d04463b9cf480583c3024b9",
+            "tick0.json": "bf8fd297239ab8dd0761ed502598f68860c03e49f4bdce34e7b31343e22972b1",
+            "continued-exact1.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 2.354,
+          "log": ".local-fixtures/gameplay-regression/peace-novice/bundle/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "peace",
+            "requestedDifficulty": "novice",
+            "resolvedDifficulty": "normal",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e",
+            "tick25.json": "2309c67d797fb9e07db3a785915bfb1e148596f47d04463b9cf480583c3024b9",
+            "tick0.json": "bf8fd297239ab8dd0761ed502598f68860c03e49f4bdce34e7b31343e22972b1",
+            "continued-exact1.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    },
+    {
+      "case": "peace-normal",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 2.264,
+          "log": ".local-fixtures/gameplay-regression/peace-normal/source/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "peace",
+            "requestedDifficulty": "normal",
+            "resolvedDifficulty": "normal",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e",
+            "tick25.json": "2309c67d797fb9e07db3a785915bfb1e148596f47d04463b9cf480583c3024b9",
+            "tick0.json": "bf8fd297239ab8dd0761ed502598f68860c03e49f4bdce34e7b31343e22972b1",
+            "continued-exact1.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 2.355,
+          "log": ".local-fixtures/gameplay-regression/peace-normal/bundle/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "peace",
+            "requestedDifficulty": "normal",
+            "resolvedDifficulty": "normal",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e",
+            "tick25.json": "2309c67d797fb9e07db3a785915bfb1e148596f47d04463b9cf480583c3024b9",
+            "tick0.json": "bf8fd297239ab8dd0761ed502598f68860c03e49f4bdce34e7b31343e22972b1",
+            "continued-exact1.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    },
+    {
+      "case": "peace-elite",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 2.288,
+          "log": ".local-fixtures/gameplay-regression/peace-elite/source/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "peace",
+            "requestedDifficulty": "elite",
+            "resolvedDifficulty": "normal",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e",
+            "tick25.json": "2309c67d797fb9e07db3a785915bfb1e148596f47d04463b9cf480583c3024b9",
+            "tick0.json": "bf8fd297239ab8dd0761ed502598f68860c03e49f4bdce34e7b31343e22972b1",
+            "continued-exact1.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 2.37,
+          "log": ".local-fixtures/gameplay-regression/peace-elite/bundle/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "peace",
+            "requestedDifficulty": "elite",
+            "resolvedDifficulty": "normal",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e",
+            "tick25.json": "2309c67d797fb9e07db3a785915bfb1e148596f47d04463b9cf480583c3024b9",
+            "tick0.json": "bf8fd297239ab8dd0761ed502598f68860c03e49f4bdce34e7b31343e22972b1",
+            "continued-exact1.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    },
+    {
+      "case": "peace-master",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 2.275,
+          "log": ".local-fixtures/gameplay-regression/peace-master/source/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "peace",
+            "requestedDifficulty": "master",
+            "resolvedDifficulty": "normal",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e",
+            "tick25.json": "2309c67d797fb9e07db3a785915bfb1e148596f47d04463b9cf480583c3024b9",
+            "tick0.json": "bf8fd297239ab8dd0761ed502598f68860c03e49f4bdce34e7b31343e22972b1",
+            "continued-exact1.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 2.343,
+          "log": ".local-fixtures/gameplay-regression/peace-master/bundle/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "peace",
+            "requestedDifficulty": "master",
+            "resolvedDifficulty": "normal",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e",
+            "tick25.json": "2309c67d797fb9e07db3a785915bfb1e148596f47d04463b9cf480583c3024b9",
+            "tick0.json": "bf8fd297239ab8dd0761ed502598f68860c03e49f4bdce34e7b31343e22972b1",
+            "continued-exact1.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    },
+    {
+      "case": "conquest-novice",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 3.738,
+          "log": ".local-fixtures/gameplay-regression/conquest-novice/source/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "conquest",
+            "requestedDifficulty": "novice",
+            "resolvedDifficulty": "novice",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "da83e76277d2c936a5890983cb1f86921c9f626ab216f4de8278a8d484db311a",
+            "tick25.json": "0d8014a221f7b355ac70c5475ea4bca89793e205b5d75bd1424f10b8559d0540",
+            "tick0.json": "839a4238a965ced12c499aa8f3228cc25f3691a3d85cd2ae9e8d3dc6e6c02dbd",
+            "continued-exact1.json": "da83e76277d2c936a5890983cb1f86921c9f626ab216f4de8278a8d484db311a"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 3.795,
+          "log": ".local-fixtures/gameplay-regression/conquest-novice/bundle/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "conquest",
+            "requestedDifficulty": "novice",
+            "resolvedDifficulty": "novice",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "da83e76277d2c936a5890983cb1f86921c9f626ab216f4de8278a8d484db311a",
+            "tick25.json": "0d8014a221f7b355ac70c5475ea4bca89793e205b5d75bd1424f10b8559d0540",
+            "tick0.json": "839a4238a965ced12c499aa8f3228cc25f3691a3d85cd2ae9e8d3dc6e6c02dbd",
+            "continued-exact1.json": "da83e76277d2c936a5890983cb1f86921c9f626ab216f4de8278a8d484db311a"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    },
+    {
+      "case": "conquest-normal",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 3.771,
+          "log": ".local-fixtures/gameplay-regression/conquest-normal/source/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "conquest",
+            "requestedDifficulty": "normal",
+            "resolvedDifficulty": "normal",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "f2000ec9c6c6bc9cce86a52abdb3c84a177bd5accfc3554c793eab98502a66c9",
+            "tick25.json": "09542f8f414b4b4d3088df7000a49e939c2696c3c4a99cbc24bd61ccf41bf3c1",
+            "tick0.json": "6dc362add44bacd9e50c0ae48fd454c90b38a14983bf1a28b1ae0e0c4b4b358c",
+            "continued-exact1.json": "f2000ec9c6c6bc9cce86a52abdb3c84a177bd5accfc3554c793eab98502a66c9"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 3.86,
+          "log": ".local-fixtures/gameplay-regression/conquest-normal/bundle/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "conquest",
+            "requestedDifficulty": "normal",
+            "resolvedDifficulty": "normal",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "f2000ec9c6c6bc9cce86a52abdb3c84a177bd5accfc3554c793eab98502a66c9",
+            "tick25.json": "09542f8f414b4b4d3088df7000a49e939c2696c3c4a99cbc24bd61ccf41bf3c1",
+            "tick0.json": "6dc362add44bacd9e50c0ae48fd454c90b38a14983bf1a28b1ae0e0c4b4b358c",
+            "continued-exact1.json": "f2000ec9c6c6bc9cce86a52abdb3c84a177bd5accfc3554c793eab98502a66c9"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    },
+    {
+      "case": "conquest-elite",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 3.372,
+          "log": ".local-fixtures/gameplay-regression/conquest-elite/source/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "conquest",
+            "requestedDifficulty": "elite",
+            "resolvedDifficulty": "elite",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "4ea173eb3b3cb5e3def32eb9c93f379cca78adf6ffe1980853b9c31394f86c65",
+            "tick25.json": "2437c5fa71b696267b7c1ed512e75eba1f3b9451ed9a1e201ffd46368036fdef",
+            "tick0.json": "a07376dd1e0d230551e81033bbcef45e07c6e3fc656ebffd749f55ef229d0405",
+            "continued-exact1.json": "4ea173eb3b3cb5e3def32eb9c93f379cca78adf6ffe1980853b9c31394f86c65"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 3.376,
+          "log": ".local-fixtures/gameplay-regression/conquest-elite/bundle/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "conquest",
+            "requestedDifficulty": "elite",
+            "resolvedDifficulty": "elite",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "4ea173eb3b3cb5e3def32eb9c93f379cca78adf6ffe1980853b9c31394f86c65",
+            "tick25.json": "2437c5fa71b696267b7c1ed512e75eba1f3b9451ed9a1e201ffd46368036fdef",
+            "tick0.json": "a07376dd1e0d230551e81033bbcef45e07c6e3fc656ebffd749f55ef229d0405",
+            "continued-exact1.json": "4ea173eb3b3cb5e3def32eb9c93f379cca78adf6ffe1980853b9c31394f86c65"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    },
+    {
+      "case": "conquest-master",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 3.923,
+          "log": ".local-fixtures/gameplay-regression/conquest-master/source/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "conquest",
+            "requestedDifficulty": "master",
+            "resolvedDifficulty": "master",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "89cd7089f265f5c8d0fd0590bf9c4f7e047491d3d6a6b6f2497c1303cec2b9d7",
+            "tick25.json": "99ef9df68855152413155871b316d01aa8ee8f1873df3f3b93506e4079247d27",
+            "tick0.json": "6e9bf5a0365a949ccdbdea19637a8248584450919b3ee8d197392c0b21c2246f",
+            "continued-exact1.json": "89cd7089f265f5c8d0fd0590bf9c4f7e047491d3d6a6b6f2497c1303cec2b9d7"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 3.976,
+          "log": ".local-fixtures/gameplay-regression/conquest-master/bundle/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "conquest",
+            "requestedDifficulty": "master",
+            "resolvedDifficulty": "master",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "89cd7089f265f5c8d0fd0590bf9c4f7e047491d3d6a6b6f2497c1303cec2b9d7",
+            "tick25.json": "99ef9df68855152413155871b316d01aa8ee8f1873df3f3b93506e4079247d27",
+            "tick0.json": "6e9bf5a0365a949ccdbdea19637a8248584450919b3ee8d197392c0b21c2246f",
+            "continued-exact1.json": "89cd7089f265f5c8d0fd0590bf9c4f7e047491d3d6a6b6f2497c1303cec2b9d7"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    },
+    {
+      "case": "invasion-novice",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 1,
+          "wallSeconds": 0.141,
+          "log": ".local-fixtures/gameplay-regression/invasion-novice/source/run.log",
+          "checkpoints": {}
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 1,
+          "wallSeconds": 0.229,
+          "log": ".local-fixtures/gameplay-regression/invasion-novice/bundle/run.log",
+          "checkpoints": {}
+        }
+      ],
+      "passed": false,
+      "sourceBundleExactCheckpointsEqual": false,
+      "classification": "original-source opening failure: ScenarioSetup.lua cannot place htQuarry at seed17"
+    },
+    {
+      "case": "invasion-normal",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 2.46,
+          "log": ".local-fixtures/gameplay-regression/invasion-normal/source/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "invasion",
+            "requestedDifficulty": "normal",
+            "resolvedDifficulty": "normal",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "79bc59b574b976c00ad2732c33e741793ce50fee03964e105405b01535862040",
+            "tick25.json": "7210842faeb523650fe6436a45f85c8f5d9ebab52ab68fcc4b44e63ddf6bf0d1",
+            "tick0.json": "1cd06dd89becc274c2249a47363eee9fa7f16871863304e6975a4e69d63fd1f0",
+            "continued-exact1.json": "79bc59b574b976c00ad2732c33e741793ce50fee03964e105405b01535862040"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 2.56,
+          "log": ".local-fixtures/gameplay-regression/invasion-normal/bundle/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "invasion",
+            "requestedDifficulty": "normal",
+            "resolvedDifficulty": "normal",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "79bc59b574b976c00ad2732c33e741793ce50fee03964e105405b01535862040",
+            "tick25.json": "7210842faeb523650fe6436a45f85c8f5d9ebab52ab68fcc4b44e63ddf6bf0d1",
+            "tick0.json": "1cd06dd89becc274c2249a47363eee9fa7f16871863304e6975a4e69d63fd1f0",
+            "continued-exact1.json": "79bc59b574b976c00ad2732c33e741793ce50fee03964e105405b01535862040"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    },
+    {
+      "case": "invasion-elite",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 2.334,
+          "log": ".local-fixtures/gameplay-regression/invasion-elite/source/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "invasion",
+            "requestedDifficulty": "elite",
+            "resolvedDifficulty": "elite",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "5e89c149adb6e8497d313c3838aa9655b1ce05ed3bcccabebf8bf1ab92d40914",
+            "tick25.json": "16f110adbbcbcb981fd43878d3e441a70621bfbdabc27b02b615484dc4b99cb5",
+            "tick0.json": "0831dbc53f873b12488178a5e66c693dccccbed3850828f74f0debf248b11aa6",
+            "continued-exact1.json": "5e89c149adb6e8497d313c3838aa9655b1ce05ed3bcccabebf8bf1ab92d40914"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 2.458,
+          "log": ".local-fixtures/gameplay-regression/invasion-elite/bundle/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "invasion",
+            "requestedDifficulty": "elite",
+            "resolvedDifficulty": "elite",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "5e89c149adb6e8497d313c3838aa9655b1ce05ed3bcccabebf8bf1ab92d40914",
+            "tick25.json": "16f110adbbcbcb981fd43878d3e441a70621bfbdabc27b02b615484dc4b99cb5",
+            "tick0.json": "0831dbc53f873b12488178a5e66c693dccccbed3850828f74f0debf248b11aa6",
+            "continued-exact1.json": "5e89c149adb6e8497d313c3838aa9655b1ce05ed3bcccabebf8bf1ab92d40914"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    },
+    {
+      "case": "invasion-master",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 2.295,
+          "log": ".local-fixtures/gameplay-regression/invasion-master/source/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "invasion",
+            "requestedDifficulty": "master",
+            "resolvedDifficulty": "master",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "7acab6dfe503694690a0e75be2273fa94b0a4c019a8aaffe0664a6d363718a73",
+            "tick25.json": "c359a089b3dd2f831622287d26e3193cfe96aaf444d96c8c07a12568f9ca1ca1",
+            "tick0.json": "ed699a75c54c838bce7c5df7ef928c2e986ee496bf0483c474f920ead7957868",
+            "continued-exact1.json": "7acab6dfe503694690a0e75be2273fa94b0a4c019a8aaffe0664a6d363718a73"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 2.353,
+          "log": ".local-fixtures/gameplay-regression/invasion-master/bundle/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "invasion",
+            "requestedDifficulty": "master",
+            "resolvedDifficulty": "master",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "7acab6dfe503694690a0e75be2273fa94b0a4c019a8aaffe0664a6d363718a73",
+            "tick25.json": "c359a089b3dd2f831622287d26e3193cfe96aaf444d96c8c07a12568f9ca1ca1",
+            "tick0.json": "ed699a75c54c838bce7c5df7ef928c2e986ee496bf0483c474f920ead7957868",
+            "continued-exact1.json": "7acab6dfe503694690a0e75be2273fa94b0a4c019a8aaffe0664a6d363718a73"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    },
+    {
+      "case": "tutorial-novice",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 2.081,
+          "log": ".local-fixtures/gameplay-regression/tutorial-novice/source/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "tutorial",
+            "requestedDifficulty": "novice",
+            "resolvedDifficulty": "novice",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e",
+            "tick25.json": "187b048b454b1f3b5e06a4a2cc1b56a98f42e7d04c159ead3ecdcba58bdf2e03",
+            "tick0.json": "c828e555258ac43f0409af15a115f17bf06857d4e10d8c33744c2bab994475d1",
+            "continued-exact1.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 2.174,
+          "log": ".local-fixtures/gameplay-regression/tutorial-novice/bundle/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "tutorial",
+            "requestedDifficulty": "novice",
+            "resolvedDifficulty": "novice",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e",
+            "tick25.json": "187b048b454b1f3b5e06a4a2cc1b56a98f42e7d04c159ead3ecdcba58bdf2e03",
+            "tick0.json": "c828e555258ac43f0409af15a115f17bf06857d4e10d8c33744c2bab994475d1",
+            "continued-exact1.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    },
+    {
+      "case": "tutorial-normal",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 2.337,
+          "log": ".local-fixtures/gameplay-regression/tutorial-normal/source/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "tutorial",
+            "requestedDifficulty": "normal",
+            "resolvedDifficulty": "novice",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e",
+            "tick25.json": "187b048b454b1f3b5e06a4a2cc1b56a98f42e7d04c159ead3ecdcba58bdf2e03",
+            "tick0.json": "c828e555258ac43f0409af15a115f17bf06857d4e10d8c33744c2bab994475d1",
+            "continued-exact1.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 2.212,
+          "log": ".local-fixtures/gameplay-regression/tutorial-normal/bundle/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "tutorial",
+            "requestedDifficulty": "normal",
+            "resolvedDifficulty": "novice",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e",
+            "tick25.json": "187b048b454b1f3b5e06a4a2cc1b56a98f42e7d04c159ead3ecdcba58bdf2e03",
+            "tick0.json": "c828e555258ac43f0409af15a115f17bf06857d4e10d8c33744c2bab994475d1",
+            "continued-exact1.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    },
+    {
+      "case": "tutorial-elite",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 2.075,
+          "log": ".local-fixtures/gameplay-regression/tutorial-elite/source/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "tutorial",
+            "requestedDifficulty": "elite",
+            "resolvedDifficulty": "novice",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e",
+            "tick25.json": "187b048b454b1f3b5e06a4a2cc1b56a98f42e7d04c159ead3ecdcba58bdf2e03",
+            "tick0.json": "c828e555258ac43f0409af15a115f17bf06857d4e10d8c33744c2bab994475d1",
+            "continued-exact1.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 2.215,
+          "log": ".local-fixtures/gameplay-regression/tutorial-elite/bundle/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "tutorial",
+            "requestedDifficulty": "elite",
+            "resolvedDifficulty": "novice",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e",
+            "tick25.json": "187b048b454b1f3b5e06a4a2cc1b56a98f42e7d04c159ead3ecdcba58bdf2e03",
+            "tick0.json": "c828e555258ac43f0409af15a115f17bf06857d4e10d8c33744c2bab994475d1",
+            "continued-exact1.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    },
+    {
+      "case": "tutorial-master",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 2.137,
+          "log": ".local-fixtures/gameplay-regression/tutorial-master/source/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "tutorial",
+            "requestedDifficulty": "master",
+            "resolvedDifficulty": "novice",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e",
+            "tick25.json": "187b048b454b1f3b5e06a4a2cc1b56a98f42e7d04c159ead3ecdcba58bdf2e03",
+            "tick0.json": "c828e555258ac43f0409af15a115f17bf06857d4e10d8c33744c2bab994475d1",
+            "continued-exact1.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 2.189,
+          "log": ".local-fixtures/gameplay-regression/tutorial-master/bundle/run.log",
+          "result": {
+            "codecFormats": [
+              "exact1",
+              "exact2"
+            ],
+            "mode": "tutorial",
+            "requestedDifficulty": "master",
+            "resolvedDifficulty": "novice",
+            "scope": "formal opening + legal queued recruitment/sale + negative commands + exact-format continuation; no victory claim",
+            "seed": 17,
+            "ticks": 30
+          },
+          "checkpoints": {
+            "continued-exact2.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e",
+            "tick25.json": "187b048b454b1f3b5e06a4a2cc1b56a98f42e7d04c159ead3ecdcba58bdf2e03",
+            "tick0.json": "c828e555258ac43f0409af15a115f17bf06857d4e10d8c33744c2bab994475d1",
+            "continued-exact1.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    },
+    {
+      "case": "mechanics",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 1,
+          "wallSeconds": 53.377,
+          "log": ".local-fixtures/gameplay-regression/mechanics/source/run.log",
+          "result": {
+            "failures": [
+              {
+                "error": "...kupBundle/LegacySource/tests/kam-systems-v2/Fixtures.lua:26: first tuition haul never reserved (tick 200)\nstack traceback:\n\t[C]: in function 'assert'\n\t...kupBundle/LegacySource/tests/kam-systems-v2/Fixtures.lua:26: in function 'Fixtures.untilTick'\n\t...ckupBundle/LegacySource/tests/kam-systems-v2/Economy.lua:237: in function <...ckupBundle/LegacySource/tests/kam-systems-v2/Economy.lua:226>\n\t[C]: in function 'xpcall'\n\t...�发/商人与骑士新生/Game/Tools/gameplay_probe.lua:21: in main chunk\n\t[C]: in ?",
+                "name": "Economy.tradePreservesExistingTuitionReservation"
+              },
+              {
+                "error": "...gacyPrivate/LegacyPublish/scripts/game/ScenarioSetup.lua:57: 无法放置起步建筑 htQuarry\nstack traceback:\n\t[C]: in function 'error'\n\t...gacyPrivate/LegacyPublish/scripts/game/ScenarioSetup.lua:57: in upvalue 'addHouse'\n\t...gacyPrivate/LegacyPublish/scripts/game/ScenarioSetup.lua:64: in function 'game.ScenarioSetup.Apply'\n\t...生/LegacyPrivate/LegacyPublish/scripts/sim/Campaign.lua:74: in function 'sim.Campaign.Initialize'\n\t...新生/LegacyPrivate/LegacyPublish/scripts/sim/World.lua:60: in function 'sim.World.New'\n\t...�新生/LegacyPrivate/LegacyPublish/scripts/sim/Game.lua:8: in function 'sim.Game.New'\n\t...BackupBundle/LegacySource/tests/kam-systems-v2/Enemy.lua:80: in function <...BackupBundle/LegacySource/tests/kam-systems-v2/Enemy.lua:79>\n\t[C]: in function 'xpcall'\n\t...�发/商人与骑士新生/Game/Tools/gameplay_probe.lua:21: in main chunk\n\t[C]: in ?",
+                "name": "Enemy.invasionMobilizesExistingTroops"
+              },
+              {
+                "error": "...gacyPrivate/LegacyPublish/scripts/game/ScenarioSetup.lua:57: 无法放置起步建筑 htQuarry\nstack traceback:\n\t[C]: in function 'error'\n\t...gacyPrivate/LegacyPublish/scripts/game/ScenarioSetup.lua:57: in upvalue 'addHouse'\n\t...gacyPrivate/LegacyPublish/scripts/game/ScenarioSetup.lua:64: in function 'game.ScenarioSetup.Apply'\n\t...生/LegacyPrivate/LegacyPublish/scripts/sim/Campaign.lua:74: in function 'sim.Campaign.Initialize'\n\t...新生/LegacyPrivate/LegacyPublish/scripts/sim/World.lua:60: in function 'sim.World.New'\n\t...�新生/LegacyPrivate/LegacyPublish/scripts/sim/Game.lua:8: in function 'sim.Game.New'\n\t...BackupBundle/LegacySource/tests/kam-systems-v2/Enemy.lua:108: in function <...BackupBundle/LegacySource/tests/kam-systems-v2/Enemy.lua:105>\n\t[C]: in function 'xpcall'\n\t...�发/商人与骑士新生/Game/Tools/gameplay_probe.lua:21: in main chunk\n\t[C]: in ?",
+                "name": "Enemy.openingsAllDifficulties"
+              },
+              {
+                "error": "...gacyPrivate/LegacyPublish/scripts/game/ScenarioSetup.lua:57: 无法放置起步建筑 htQuarry\nstack traceback:\n\t[C]: in function 'error'\n\t...gacyPrivate/LegacyPublish/scripts/game/ScenarioSetup.lua:57: in upvalue 'addHouse'\n\t...gacyPrivate/LegacyPublish/scripts/game/ScenarioSetup.lua:64: in function 'game.ScenarioSetup.Apply'\n\t...生/LegacyPrivate/LegacyPublish/scripts/sim/Campaign.lua:74: in function 'sim.Campaign.Initialize'\n\t...新生/LegacyPrivate/LegacyPublish/scripts/sim/World.lua:60: in function 'sim.World.New'\n\t...�新生/LegacyPrivate/LegacyPublish/scripts/sim/Game.lua:8: in function 'sim.Game.New'\n\t...BackupBundle/LegacySource/tests/kam-systems-v2/Enemy.lua:161: in function <...BackupBundle/LegacySource/tests/kam-systems-v2/Enemy.lua:160>\n\t[C]: in function 'xpcall'\n\t...�发/商人与骑士新生/Game/Tools/gameplay_probe.lua:21: in main chunk\n\t[C]: in ?",
+                "name": "Enemy.legacyInvasionKeepsRoster"
+              }
+            ],
+            "passed": 30,
+            "scope": "original focused mechanics fixtures; injected initial fixture state, not formal victory proof"
+          },
+          "checkpoints": {}
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 1,
+          "wallSeconds": 56.591,
+          "log": ".local-fixtures/gameplay-regression/mechanics/bundle/run.log",
+          "result": {
+            "failures": [
+              {
+                "error": "...kupBundle/LegacySource/tests/kam-systems-v2/Fixtures.lua:26: first tuition haul never reserved (tick 200)\nstack traceback:\n\t[C]: in function 'assert'\n\t...kupBundle/LegacySource/tests/kam-systems-v2/Fixtures.lua:26: in function 'Fixtures.untilTick'\n\t...ckupBundle/LegacySource/tests/kam-systems-v2/Economy.lua:237: in function <...ckupBundle/LegacySource/tests/kam-systems-v2/Economy.lua:226>\n\t[C]: in function 'xpcall'\n\t...�发/商人与骑士新生/Game/Tools/gameplay_probe.lua:21: in main chunk\n\t[C]: in ?",
+                "name": "Economy.tradePreservesExistingTuitionReservation"
+              },
+              {
+                "error": "UnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:1535: 无法放置起步建筑 htQuarry\nstack traceback:\n\t[C]: in function 'error'\n\tUnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:1535: in upvalue 'addHouse'\n\tUnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:1542: in function 'game.ScenarioSetup.Apply'\n\tUnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:19638: in function 'sim.Campaign.Initialize'\n\tUnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:18004: in function 'sim.World.New'\n\tUnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:16301: in function 'sim.Game.New'\n\t...BackupBundle/LegacySource/tests/kam-systems-v2/Enemy.lua:80: in function <...BackupBundle/LegacySource/tests/kam-systems-v2/Enemy.lua:79>\n\t[C]: in function 'xpcall'\n\t...�发/商人与骑士新生/Game/Tools/gameplay_probe.lua:21: in main chunk\n\t[C]: in ?",
+                "name": "Enemy.invasionMobilizesExistingTroops"
+              },
+              {
+                "error": "UnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:1535: 无法放置起步建筑 htQuarry\nstack traceback:\n\t[C]: in function 'error'\n\tUnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:1535: in upvalue 'addHouse'\n\tUnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:1542: in function 'game.ScenarioSetup.Apply'\n\tUnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:19638: in function 'sim.Campaign.Initialize'\n\tUnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:18004: in function 'sim.World.New'\n\tUnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:16301: in function 'sim.Game.New'\n\t...BackupBundle/LegacySource/tests/kam-systems-v2/Enemy.lua:108: in function <...BackupBundle/LegacySource/tests/kam-systems-v2/Enemy.lua:105>\n\t[C]: in function 'xpcall'\n\t...�发/商人与骑士新生/Game/Tools/gameplay_probe.lua:21: in main chunk\n\t[C]: in ?",
+                "name": "Enemy.openingsAllDifficulties"
+              },
+              {
+                "error": "UnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:1535: 无法放置起步建筑 htQuarry\nstack traceback:\n\t[C]: in function 'error'\n\tUnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:1535: in upvalue 'addHouse'\n\tUnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:1542: in function 'game.ScenarioSetup.Apply'\n\tUnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:19638: in function 'sim.Campaign.Initialize'\n\tUnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:18004: in function 'sim.World.New'\n\tUnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt:16301: in function 'sim.Game.New'\n\t...BackupBundle/LegacySource/tests/kam-systems-v2/Enemy.lua:161: in function <...BackupBundle/LegacySource/tests/kam-systems-v2/Enemy.lua:160>\n\t[C]: in function 'xpcall'\n\t...�发/商人与骑士新生/Game/Tools/gameplay_probe.lua:21: in main chunk\n\t[C]: in ?",
+                "name": "Enemy.legacyInvasionKeepsRoster"
+              }
+            ],
+            "passed": 30,
+            "scope": "original focused mechanics fixtures; injected initial fixture state, not formal victory proof"
+          },
+          "checkpoints": {}
+        }
+      ],
+      "passed": false,
+      "sourceBundleExactCheckpointsEqual": false,
+      "sourceBundleMechanicsOutcomesEqual": true,
+      "classification": "4 failures reproduced in untouched frozen source and bundled source; no rule/fixture relaxation"
+    },
+    {
+      "case": "review300",
+      "runs": [
+        {
+          "backend": "source",
+          "exitCode": 0,
+          "wallSeconds": 13.959,
+          "log": ".local-fixtures/gameplay-regression/review300/source/run.log",
+          "result": {
+            "buildings": 118,
+            "civilianLosses": 35,
+            "endTick": 577100,
+            "militaryLosses": 9,
+            "newDeaths": 0,
+            "population": 300,
+            "scope": "100 source ticks of historical demonstration save; not formal 300 zero-death challenge or stability acceptance",
+            "startTick": 577000,
+            "zeroDeathHonorGranted": false
+          },
+          "checkpoints": {
+            "review300-end.json": "3233e73fdeaed8500167da7659681bd4016ce505c01c2a8747a6c3de72ec9a2d",
+            "review300-start.json": "df2e2187d35d36bb9e94fe00f456d1d498dfb052beb6db615e20bf0ebdcf60a5"
+          }
+        },
+        {
+          "backend": "bundle",
+          "exitCode": 0,
+          "wallSeconds": 13.775,
+          "log": ".local-fixtures/gameplay-regression/review300/bundle/run.log",
+          "result": {
+            "buildings": 118,
+            "civilianLosses": 35,
+            "endTick": 577100,
+            "militaryLosses": 9,
+            "newDeaths": 0,
+            "population": 300,
+            "scope": "100 source ticks of historical demonstration save; not formal 300 zero-death challenge or stability acceptance",
+            "startTick": 577000,
+            "zeroDeathHonorGranted": false
+          },
+          "checkpoints": {
+            "review300-end.json": "3233e73fdeaed8500167da7659681bd4016ce505c01c2a8747a6c3de72ec9a2d",
+            "review300-start.json": "df2e2187d35d36bb9e94fe00f456d1d498dfb052beb6db615e20bf0ebdcf60a5"
+          }
+        }
+      ],
+      "passed": true,
+      "sourceBundleExactCheckpointsEqual": true
+    }
+  ],
+  "limitations": [
+    "Pure Lua CLI: C# bridge and Unity UI require their own Editor tests.",
+    "Focused historical mechanics fixtures inject setup stock/units and do not prove formal victory.",
+    "30-tick official mode probes are not full playthroughs.",
+    "300 demonstration is not zero-death challenge; 100 ticks is not long-term population acceptance."
+  ],
+  "passed": false,
+  "generatedAt": "2026-12-07T11:42:07Z",
+  "interpretation": "15/16 requested mode/difficulty combinations pass source-vs-bundle exact opening/commands/codec continuation. One hidden invasion opening and four historical focused fixtures fail in both backends. Required long formal victories and 300 stability remain unvalidated."
+}

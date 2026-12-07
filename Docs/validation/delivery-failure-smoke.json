@@ -1,0 +1,10 @@
+{
+  "schema": "merchant-knights-delivery-failure-smoke-1",
+  "case": "missing tracked Lua interpreter source in isolated snapshot",
+  "expected": "preflight fails before any generator",
+  "returncode": 1,
+  "generatorsRun": 0,
+  "passed": true,
+  "sourceWorktreeModified": false,
+  "unityLaunched": false
+}

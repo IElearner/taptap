@@ -19,7 +19,7 @@ namespace MerchantKnights.Tests
             var catalog=Resources.Load<TownAssetCatalog>("Town/catalog");var store=new TownAssetStore();
             foreach(LuaTable row in frame.Table("instances").Values)
             {
-                var model=store.Load<GameObject>(catalog.Prop((string)row.Get("kind")));Assert.That(model.GetComponent<UrhoImportedModel>(),Is.Not.Null);
+                var model=store.Load<GameObject>(catalog.EnvironmentProp((string)row.Get("kind")));Assert.That(model.GetComponent<UrhoImportedModel>(),Is.Not.Null);
                 Assert.That(model.GetComponentsInChildren<MeshFilter>().Length,Is.GreaterThan(0));
             }
             authority.TerrainGeometry();Assert.That(RecordedGeometry.Decode(authority.TerrainGeometry()).Length,Is.EqualTo(0));

@@ -7,9 +7,10 @@ namespace MerchantKnights.Runtime
 {
     public sealed class TownRigView:MonoBehaviour
     {
-        private UrhoPoseSampler sampler;private UrhoImportedModel model;
+        private UrhoPoseSampler sampler;private UrhoImportedModel model;private TownAttachments attachments;
+        public int AttachmentCount=>attachments?attachments.Count:0;
         public string ModelPath;
-        public void Bind(string source){ModelPath=source;model=GetComponent<UrhoImportedModel>();sampler=gameObject.AddComponent<UrhoPoseSampler>();sampler.Bind(model);}
+        public void Bind(string source){ModelPath=source;model=GetComponent<UrhoImportedModel>();sampler=gameObject.AddComponent<UrhoPoseSampler>();sampler.Bind(model);attachments=gameObject.AddComponent<TownAttachments>();attachments.Bind(model);}
         public void Apply(LuaTable row,TownAssetCatalog catalog,TownAssetStore store)
         {
             transform.localPosition=TownValues.Vector(row.Table("position"));transform.localRotation=Quaternion.Euler(0,TownValues.Heading(row),0);
@@ -25,6 +26,7 @@ namespace MerchantKnights.Runtime
                 var excluded=new HashSet<string>();foreach(var entry in layer.Table("excluded"))if(entry.Value is bool excludedBone&&excludedBone)excluded.Add((string)entry.Key);
                 sampler.SetLayerAnimation(clip);sampler.SampleLayer(TownValues.Number(layer.Get("time")),1,excluded);
             }
+            attachments.Apply(animation.Get("attachments")as LuaTable,catalog,store);
         }
     }
 }

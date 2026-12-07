@@ -88,5 +88,10 @@
     "release": "first migrated Unity version; do not tag or publish partial stages",
     "userInstructionDate": "2026-12-07"
   },
-  "ruleBackendDecision": "Preserve original Lua 5.4.8 NativeSession behind a narrow C# API; seed17 100-tick world/actors/cargo parity demonstrated in Editor, Mac player and actual WebGL/IL2CPP browser. Wider regression and presentation migration remain. Pure original Scene pose queries now pass Editor and Mac player without changing authority; new WebGL browser runtime check awaits unlocked desktop."
+  "ruleBackendDecision": "Preserve original Lua 5.4.8 NativeSession behind a narrow C# API; seed17 100-tick world/actors/cargo parity demonstrated in Editor, Mac player and actual WebGL/IL2CPP browser. Wider regression and presentation migration remain. Pure original Scene pose queries now pass Editor and Mac player without changing authority; new WebGL browser runtime check awaits unlocked desktop.",
+  "responsiveTargets": [
+    "desktop 1920x1080 and 1280x960",
+    "mobile landscape 844x390",
+    "mobile portrait 390x844"
+  ]
 }

@@ -1,0 +1,92 @@
+{
+  "schema": "formal300-current-replay-audit-1",
+  "passed": false,
+  "targetTick": 364000,
+  "historicalStableFrom": 318000,
+  "actualFromTick": 0,
+  "actualEndTick": 12600,
+  "freshFormalNativeNew": true,
+  "historicalArchiveMembersVerified": 72,
+  "historicalFrozenSourcesVerified": 344,
+  "currentVsHistoricalChangedModules": 105,
+  "initialStateMatchesHistorical": false,
+  "failure": {
+    "line": 70,
+    "historical": {
+      "accepted": true,
+      "command": {
+        "houseType": "htGoldMine",
+        "kind": "planBuilding",
+        "x": 47,
+        "y": 11
+      },
+      "result": 267,
+      "source": "controller",
+      "tick": 12600
+    },
+    "current": {
+      "accepted": false,
+      "command": {
+        "houseType": "htGoldMine",
+        "kind": "planBuilding",
+        "x": 47,
+        "y": 11
+      },
+      "originalCommand": {
+        "houseType": "htGoldMine",
+        "kind": "planBuilding",
+        "x": 47,
+        "y": 11
+      },
+      "result": "必须覆盖该矿场所需的未耗尽原矿",
+      "source": "controller",
+      "tick": 12600
+    }
+  },
+  "population": 13,
+  "roles": {
+    "utSerf": 6,
+    "utBuilder": 3,
+    "utWoodcutter": 1,
+    "utCarpenter": 1,
+    "utFarmer": 1,
+    "utBaker": 1
+  },
+  "civilianDeaths": 0,
+  "militaryDeaths": 0,
+  "nativeCheckPassed": true,
+  "buildingInventoriesAtFailure": {
+    "wtBread": 53,
+    "wtCopper": 160,
+    "wtCuredMeat": 0,
+    "wtStone": 10,
+    "wtTimber": 37,
+    "wtTrunk": 6
+  },
+  "physicalStockScope": "Sum of non-destroyed friendly building inventories only; excludes carried and ground stock. Native.Check separately validates all reservations.",
+  "sourceBundleExact": {
+    "initial.json": true,
+    "commands.jsonl": true,
+    "events.jsonl": true,
+    "progress.jsonl": true,
+    "failure-native-state.json": true
+  },
+  "timing": {
+    "sourceCpuSeconds": 8.253794,
+    "sourceWallSeconds": 8.38,
+    "bundleCpuSeconds": 8.337815,
+    "bundleWallSeconds": 8.466,
+    "nominalPlayerSecondsAtDisplay1x": 2520.0
+  },
+  "conclusion": "Archived zero-death strategy cannot be replayed unchanged on current formal world: the mine location is no longer legal. Both frozen source and migrated bundle agree exactly. This does not pass M6 or identify a Unity-only regression.",
+  "remaining": [
+    "Current-baseline legal strategy reaching first 300",
+    "Current-baseline stable 318000-364000 segment or equivalent at least 40000 ticks with all 300 residents receiving at least two real meals",
+    "Zero deaths and no food/ingredient imports during the stable segment",
+    "Native ledger, exact save readback, nutrition and stock conservation through full completed run"
+  ],
+  "prohibitedWorkaroundsUsed": false,
+  "rulesModified": false,
+  "resourcesOrPeopleInjected": false,
+  "referenceCheckpointLoadedAsGameInput": false
+}

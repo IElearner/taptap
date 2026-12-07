@@ -56,6 +56,17 @@ namespace MerchantKnights.Runtime
         }
         private static Vector3 V(float[] keys, int at) => new Vector3(keys[at], keys[at+1], keys[at+2]);
         private static Quaternion Q(float[] keys, int at) => new Quaternion(keys[at+1], keys[at+2], keys[at+3], keys[at]);
+        // Urho Quaternion::Slerp's native path. Unity's fast Slerp approximation
+        // introduced measurable local-rotation error in the eight-phase source comparison.
+        private static Quaternion OriginalSlerp(Quaternion a,Quaternion b,float t)
+        {
+            double dot=(double)a.w*b.w+(double)a.x*b.x+(double)a.y*b.y+(double)a.z*b.z;
+            double sign=dot<0?-1:1;dot=Math.Abs(dot);double angle=Math.Acos(Math.Min(1,dot)),sin=Math.Sin(angle);
+            double left=1-t,right=t;
+            if(sin>.001){left=Math.Sin((1-t)*angle)/sin;right=Math.Sin(t*angle)/sin;}
+            right*=sign;
+            return new Quaternion((float)(a.x*left+b.x*right),(float)(a.y*left+b.y*right),(float)(a.z*left+b.z*right),(float)(a.w*left+b.w*right));
+        }
         public void Sample(float sourceTime)=>SampleLayer(sourceTime,1,null);
         public void SampleLayer(float sourceTime,float weight,HashSet<string> excluded)
         {
@@ -73,7 +84,7 @@ namespace MerchantKnights.Runtime
                 int offset = 1; var target = targets[i];
                 if ((track.Channels & 1) != 0) { target.localPosition = Vector3.LerpUnclamped(target.localPosition,Vector3.LerpUnclamped(V(track.Keys,left+offset),V(track.Keys,right+offset),alpha),weight); offset += 3; }
                 // Upstream Urho3D AnimationState applies Slerp to UANI quaternion keys.
-                if ((track.Channels & 2) != 0) { target.localRotation = Quaternion.SlerpUnclamped(target.localRotation,Quaternion.SlerpUnclamped(Q(track.Keys,left+offset),Q(track.Keys,right+offset),alpha),weight); offset += 4; }
+                if ((track.Channels & 2) != 0) { target.localRotation = OriginalSlerp(target.localRotation,OriginalSlerp(Q(track.Keys,left+offset),Q(track.Keys,right+offset),alpha),weight); offset += 4; }
                 if ((track.Channels & 4) != 0) target.localScale = Vector3.LerpUnclamped(target.localScale,Vector3.LerpUnclamped(V(track.Keys,left+offset),V(track.Keys,right+offset),alpha),weight);
             }
         }

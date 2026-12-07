@@ -27,10 +27,32 @@ def model_record(key, definition):
     return dict(key=key, model=model, materials=materials)
 
 buildings = []
+node_transforms = {}
+def prefab_transforms(relative):
+    if relative in node_transforms:
+        return
+    values = {}
+    for node in ET.parse(assets / relative).getroot().iter('node'):
+        attributes = {a.get('name'): a.get('value') for a in node.findall('attribute')}
+        name = attributes.get('Name')
+        if name and name not in values:
+            rotation = [float(x) for x in attributes.get('Rotation', '1 0 0 0').split()]
+            values[name] = dict(position=[float(x) for x in attributes.get('Position', '0 0 0').split()],
+                                rotationXYZW=rotation[1:] + rotation[:1],
+                                scale=[float(x) for x in attributes.get('Scale', '1 1 1').split()])
+    node_transforms[relative] = values
+
 for kind, definition in catalog['buildings'].items():
     exterior = catalog['exteriors'][kind]
     record = model_record(kind, exterior)
-    record.update(prefab=resource(definition['prefab']), roofNodes=definition.get('roofNodes', []))
+    resolved = catalog['resolvedBuildings'][kind]
+    record.update(prefab=resource(resolved[0]['prefab']), roofNodes=resolved[0].get('roofNodes', []))
+    record['interiors'] = [dict(recipeIndex=row['recipeIndex'], prefab=resource(row['prefab']), roofNodes=row.get('roofNodes', [])) for row in resolved]
+    for row in resolved:
+        prefab_transforms(row['prefab'])
+    record['interiorReplacements'] = catalog['production'].get(kind, {}).get('interiorReplacements', {})
+    for path in record['interiorReplacements'].values():
+        resource(path)
     buildings.append(record)
 actors = []
 alternates = {}
@@ -60,16 +82,35 @@ for kind, group in [('mobile', catalog['actors']['mobile']), ('byBuilding', cata
             alternates[seated['model']] = model_record(seated['model'], alternate)
         actors.append(record)
 props = []
-prop_definitions = dict(catalog['props'])
+prop_definitions = dict(catalog['stations'].get('props',{}))
+prop_definitions.update(catalog['props'])
 prop_definitions.update(catalog['equipment'].get('environmentProps',{}))
 crops = json.loads((assets / 'crop-care-v1/catalog.json').read_text())
 for key, stage in crops['stages'].items():
     prop_definitions['wheat_' + key] = stage['near']
 for key, definition in prop_definitions.items():
     if definition.get('model'):
-        props.append(model_record(key, definition))
+        record = model_record(key, definition)
+        if definition.get('prefab'):
+            record['prefab'] = resource(definition['prefab'])
+        props.append(record)
     for field in ('prefab', 'scene'):
         resource(definition.get(field))
+construction = {}
+for profile in catalog['construction'].values():
+    # ConstructionView.AssemblyVariant deliberately retains real near masonry
+    # for every unfinished site; serialized far candidates are inactive/missing.
+    for label in ('near', 'boundNear'):
+        variant = profile.get('variants', {}).get(label)
+        if not variant:
+            continue
+        path = resource(variant['prefab'])
+        if path in construction and construction[path] != variant:
+            raise ValueError(f'Conflicting original construction variant: {path}')
+        construction[path] = variant
+    for key in ('prefab', 'boundPrefab'):
+        resource(profile.get(key))
+
 terrain = ['scheme1/environment/ContactShadow.xml', 'scheme1/environment/alluvium-v1/Soil.xml', 'scheme1/environment/cliff-v1/Bedrock.xml',
            'scheme1/environment/kam-road/StoneSurface.xml',
            'scheme1/environment/MeadowTurfMaterial.xml', 'scheme1-v5/shared/Materials/scheme1-v4-TimberAndStone.xml',
@@ -143,6 +184,7 @@ def bones(path):
 
 models = sorted({row['model'] for row in actors} | set(alternates))
 data = dict(schema='merchant-knights-town-assets-1', buildings=buildings, actors=actors, alternateActors=list(alternates.values()), props=props,
+            nodeTransforms=node_transforms, construction=construction,
             terrainMaterials=terrain, files=[records[key] for key in sorted(records)],
             skeletons=[dict(model=path, bones=bones(path)) for path in models],
             fullGameAcceptance=False, frameMeshesDeferred='Distant baked-frame meshes remain in the audited archive; no deletion or full LOD acceptance asserted.')
