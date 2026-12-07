@@ -1,0 +1,402 @@
+{
+  "schema": "merchant-knights-github-asset-transfer-1",
+  "archive": {
+    "name": "merchant-knights-unity-assets-20261206.tar.gz",
+    "bytes": 3245326295,
+    "sha256": "91cd2469a546aa1e6f4ae65bce102f20ad6c7b8ef1f15db342e360fc316b17e9"
+  },
+  "parts": [
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part001",
+      "bytes": 50331648,
+      "sha256": "51f30c92f84cfd5b5c862de8ec4bb445afbe491c85d32a3e44919fcbc80e2f81",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/9b2e1728db8f600e544fcd7ce757cae49d744d8c/parts/merchant-knights-unity-assets-20261206.tar.gz.part001"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part002",
+      "bytes": 50331648,
+      "sha256": "d39539bacaaf202ff5bbc9351c0f545ad7c8b4fc9bb619d52d6caf2ff88cf870",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/9b2e1728db8f600e544fcd7ce757cae49d744d8c/parts/merchant-knights-unity-assets-20261206.tar.gz.part002"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part003",
+      "bytes": 50331648,
+      "sha256": "315b51de690f4d2460ac7b3366851bb474d302b1132271601633f6541545257d",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/9b2e1728db8f600e544fcd7ce757cae49d744d8c/parts/merchant-knights-unity-assets-20261206.tar.gz.part003"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part004",
+      "bytes": 50331648,
+      "sha256": "6e1fd2f397e24daed0869f8d7a2b2336e9eddb9d5ffd3c028bc18441a8f2b2d5",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/9b2e1728db8f600e544fcd7ce757cae49d744d8c/parts/merchant-knights-unity-assets-20261206.tar.gz.part004"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part005",
+      "bytes": 50331648,
+      "sha256": "65b864f0c31344d5f4f64887c27e2bb994bbaa27f1f7b56efa195dcfcc0c6e14",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/9b2e1728db8f600e544fcd7ce757cae49d744d8c/parts/merchant-knights-unity-assets-20261206.tar.gz.part005"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part006",
+      "bytes": 50331648,
+      "sha256": "22615d8d1655361f3cca0fcebaacfc0f6cf2ec4dad5f6e36ea54acc27fcb966a",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/9b2e1728db8f600e544fcd7ce757cae49d744d8c/parts/merchant-knights-unity-assets-20261206.tar.gz.part006"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part007",
+      "bytes": 50331648,
+      "sha256": "67e2558f05ef260fc025eb5aa1db99a3dc3656abaa8479408b3398833616c302",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/9b2e1728db8f600e544fcd7ce757cae49d744d8c/parts/merchant-knights-unity-assets-20261206.tar.gz.part007"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part008",
+      "bytes": 50331648,
+      "sha256": "c04feeaf1c18a74fb17ced51471cbb83a553f46bc4fadc14607db0ab03f6079f",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/9b2e1728db8f600e544fcd7ce757cae49d744d8c/parts/merchant-knights-unity-assets-20261206.tar.gz.part008"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part009",
+      "bytes": 50331648,
+      "sha256": "c26b72e82112fb7643344ad8aa6d6e918bc6fcf87cee9316a22501711cd4419a",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/c594e519375a89592bc2c5efaca976643a769cee/parts/merchant-knights-unity-assets-20261206.tar.gz.part009"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part010",
+      "bytes": 50331648,
+      "sha256": "a32306ec066e7604abd0b1aa71918d804144822f194585a735648c894a1ee1eb",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/c594e519375a89592bc2c5efaca976643a769cee/parts/merchant-knights-unity-assets-20261206.tar.gz.part010"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part011",
+      "bytes": 50331648,
+      "sha256": "317b0b19b81b1da33748515a178dc86597953c36fae5282c579d1ea87014def7",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/c594e519375a89592bc2c5efaca976643a769cee/parts/merchant-knights-unity-assets-20261206.tar.gz.part011"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part012",
+      "bytes": 50331648,
+      "sha256": "019e088574eb4cf499a1e115ac502ff1f958601b3e973c2e9e8ba609d48ab18f",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/c594e519375a89592bc2c5efaca976643a769cee/parts/merchant-knights-unity-assets-20261206.tar.gz.part012"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part013",
+      "bytes": 50331648,
+      "sha256": "e5d88b228b9ba10d3c48c1654f38b738ec90c7370ebc55c39adcd2bfec623fc6",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/c594e519375a89592bc2c5efaca976643a769cee/parts/merchant-knights-unity-assets-20261206.tar.gz.part013"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part014",
+      "bytes": 50331648,
+      "sha256": "aebd345106b63e19b10a9967600a345b5e2b1bbbcc083a6fa52a494fe78bde9a",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/c594e519375a89592bc2c5efaca976643a769cee/parts/merchant-knights-unity-assets-20261206.tar.gz.part014"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part015",
+      "bytes": 50331648,
+      "sha256": "553470e94a9f1fb73a0de33f20640df242c203a4e0ce7c0437a2ce1a7969434d",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/c594e519375a89592bc2c5efaca976643a769cee/parts/merchant-knights-unity-assets-20261206.tar.gz.part015"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part016",
+      "bytes": 50331648,
+      "sha256": "8b8eb4958cb00e44c08fed9ff81062ffed428b7ae49aabdb7752220c0e926f57",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/c594e519375a89592bc2c5efaca976643a769cee/parts/merchant-knights-unity-assets-20261206.tar.gz.part016"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part017",
+      "bytes": 50331648,
+      "sha256": "2536a9763df37280353b17eabe5fc5076baf46a259b4b63ee652aff9906bbf70",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/fa614e603e2a6c41023257cd884e2ab020881032/parts/merchant-knights-unity-assets-20261206.tar.gz.part017"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part018",
+      "bytes": 50331648,
+      "sha256": "99bdd0364d895b996b2f5d6aa3715227aab334df81f63d10d924d71edc662bc0",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/fa614e603e2a6c41023257cd884e2ab020881032/parts/merchant-knights-unity-assets-20261206.tar.gz.part018"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part019",
+      "bytes": 50331648,
+      "sha256": "e3033251ef2ca70849c74c413f63870a59f15181b3b7c8c221bede1e690a5dd9",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/fa614e603e2a6c41023257cd884e2ab020881032/parts/merchant-knights-unity-assets-20261206.tar.gz.part019"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part020",
+      "bytes": 50331648,
+      "sha256": "d13c4c8ec324d551a797177522392a7cea860351b04ecd9fbbc4f94f8de2a05e",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/fa614e603e2a6c41023257cd884e2ab020881032/parts/merchant-knights-unity-assets-20261206.tar.gz.part020"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part021",
+      "bytes": 50331648,
+      "sha256": "18d4615c5910977fa9bf3516b166b7b07b5c8acadaf0d57e68514a1477aa4820",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/fa614e603e2a6c41023257cd884e2ab020881032/parts/merchant-knights-unity-assets-20261206.tar.gz.part021"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part022",
+      "bytes": 50331648,
+      "sha256": "5918a531ffd2f46cfb6f5997f254e1398b7a26b44d012879d1aedd142abeb796",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/fa614e603e2a6c41023257cd884e2ab020881032/parts/merchant-knights-unity-assets-20261206.tar.gz.part022"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part023",
+      "bytes": 50331648,
+      "sha256": "be64fd9571f6cfbf871f1f324c9754235a15b5f7b77e72e6a3141ebe226f18db",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/fa614e603e2a6c41023257cd884e2ab020881032/parts/merchant-knights-unity-assets-20261206.tar.gz.part023"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part024",
+      "bytes": 50331648,
+      "sha256": "22f7a4fc7461743080c565a74d886d33a8fdbbf5985a4f95f4a4bd9c77eed076",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/fa614e603e2a6c41023257cd884e2ab020881032/parts/merchant-knights-unity-assets-20261206.tar.gz.part024"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part025",
+      "bytes": 50331648,
+      "sha256": "300b3ab17566dc9c839c46c4a087c196bbb8097dfa9b3990200db5fb56da378b",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/da0ade87fb94586e11a90dc702bf933fababca14/parts/merchant-knights-unity-assets-20261206.tar.gz.part025"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part026",
+      "bytes": 50331648,
+      "sha256": "223978450e9b06ada79f3dac55a5f5549b0fd00ffc07a82b410e8e230d979be0",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/da0ade87fb94586e11a90dc702bf933fababca14/parts/merchant-knights-unity-assets-20261206.tar.gz.part026"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part027",
+      "bytes": 50331648,
+      "sha256": "7da27306bde1daaf91e4a3cbbeff09c068582cc7a81ef3c67257594bf97e7f35",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/da0ade87fb94586e11a90dc702bf933fababca14/parts/merchant-knights-unity-assets-20261206.tar.gz.part027"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part028",
+      "bytes": 50331648,
+      "sha256": "1828c895985dd9a8dd563df43280c97fc5e8152acfd50b975933ff8bd491f6dd",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/da0ade87fb94586e11a90dc702bf933fababca14/parts/merchant-knights-unity-assets-20261206.tar.gz.part028"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part029",
+      "bytes": 50331648,
+      "sha256": "e39353279518e4a455a4fd9ad0da8fc708a6baf52630b50bdf5eaf5ebd71dd35",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/da0ade87fb94586e11a90dc702bf933fababca14/parts/merchant-knights-unity-assets-20261206.tar.gz.part029"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part030",
+      "bytes": 50331648,
+      "sha256": "44bc68a244b006b086503ddae5157abee556fb406d8701650cc200a067f9abbe",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/da0ade87fb94586e11a90dc702bf933fababca14/parts/merchant-knights-unity-assets-20261206.tar.gz.part030"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part031",
+      "bytes": 50331648,
+      "sha256": "ba10c0f0728964eae214cccd05cd349313c44cbe1f1d442e5ac84c8e78e1fa67",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/da0ade87fb94586e11a90dc702bf933fababca14/parts/merchant-knights-unity-assets-20261206.tar.gz.part031"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part032",
+      "bytes": 50331648,
+      "sha256": "f133d582a0176f16cb86aafa7fc9af4c7f8c763dd56a1fab7f074e7f59416c79",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/da0ade87fb94586e11a90dc702bf933fababca14/parts/merchant-knights-unity-assets-20261206.tar.gz.part032"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part033",
+      "bytes": 50331648,
+      "sha256": "05c47cebc578fd585a1b043946431ca5db0313b3780510df73cd7ecdd5d73e8c",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/2a490b8d184ff9932741c68069c514b6be26ed3b/parts/merchant-knights-unity-assets-20261206.tar.gz.part033"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part034",
+      "bytes": 50331648,
+      "sha256": "9983a94b4ea906e357674ce5a6282e76fccc436c7585dc6865352d19223b5a57",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/2a490b8d184ff9932741c68069c514b6be26ed3b/parts/merchant-knights-unity-assets-20261206.tar.gz.part034"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part035",
+      "bytes": 50331648,
+      "sha256": "4600937be68f6ff8e6d9ff4dcc48d8d13954e6846b3d56918014301e712c9f2a",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/2a490b8d184ff9932741c68069c514b6be26ed3b/parts/merchant-knights-unity-assets-20261206.tar.gz.part035"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part036",
+      "bytes": 50331648,
+      "sha256": "153c1db83d9839ce4b3766a4ff65c81c5bffd59a7b046bca5a14acf872ad4c16",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/2a490b8d184ff9932741c68069c514b6be26ed3b/parts/merchant-knights-unity-assets-20261206.tar.gz.part036"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part037",
+      "bytes": 50331648,
+      "sha256": "edf2aae715f87f615826fe6f186dfa3519e451950dfe8e3838f60092c075a388",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/2a490b8d184ff9932741c68069c514b6be26ed3b/parts/merchant-knights-unity-assets-20261206.tar.gz.part037"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part038",
+      "bytes": 50331648,
+      "sha256": "de5404af2da755057d089e59adbb5adcc9df78ee1fd0adeec64238a5d1491383",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/2a490b8d184ff9932741c68069c514b6be26ed3b/parts/merchant-knights-unity-assets-20261206.tar.gz.part038"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part039",
+      "bytes": 50331648,
+      "sha256": "298975f1d497357facbc4de5464f9560f5e6232007677af30843ed9e6ffa866f",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/2a490b8d184ff9932741c68069c514b6be26ed3b/parts/merchant-knights-unity-assets-20261206.tar.gz.part039"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part040",
+      "bytes": 50331648,
+      "sha256": "e794303c1cb6c1ae516b220b3141b756d4a1b391642bdd7bc347c5cba2f0d15c",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/2a490b8d184ff9932741c68069c514b6be26ed3b/parts/merchant-knights-unity-assets-20261206.tar.gz.part040"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part041",
+      "bytes": 50331648,
+      "sha256": "fc4bb9231fc8cbecff2acb9442d840fd26add887e2d0a6c76759ed7c94bc56e4",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/0caf3c14242a264bc5aa79450cafa606bac5a378/parts/merchant-knights-unity-assets-20261206.tar.gz.part041"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part042",
+      "bytes": 50331648,
+      "sha256": "cd7c6050119d64a4b071db4f67a40617fee69a17a5b36273cc75aecc5694ae12",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/0caf3c14242a264bc5aa79450cafa606bac5a378/parts/merchant-knights-unity-assets-20261206.tar.gz.part042"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part043",
+      "bytes": 50331648,
+      "sha256": "ac248ee1c491d7e7e1b6e968e39aeb35e376d3b438d14311760742213ef73407",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/0caf3c14242a264bc5aa79450cafa606bac5a378/parts/merchant-knights-unity-assets-20261206.tar.gz.part043"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part044",
+      "bytes": 50331648,
+      "sha256": "abd1fc44e8012f2f8885e658ef97d39268b29ab54e1b2e52f158b0ad739bcf68",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/0caf3c14242a264bc5aa79450cafa606bac5a378/parts/merchant-knights-unity-assets-20261206.tar.gz.part044"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part045",
+      "bytes": 50331648,
+      "sha256": "5f9955d6b151ad7eef9949bdc79cfb315a7a3d2d3632f5430f33b62d963dbb42",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/0caf3c14242a264bc5aa79450cafa606bac5a378/parts/merchant-knights-unity-assets-20261206.tar.gz.part045"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part046",
+      "bytes": 50331648,
+      "sha256": "4d08b89ae12192dc69bc5a38fd03970cb10b06fea15d6e63ccb06f248a63b35e",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/0caf3c14242a264bc5aa79450cafa606bac5a378/parts/merchant-knights-unity-assets-20261206.tar.gz.part046"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part047",
+      "bytes": 50331648,
+      "sha256": "6b7f8c92868fba0f3c36b50d54bddb60049271b41b83d394767749f9483d3875",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/0caf3c14242a264bc5aa79450cafa606bac5a378/parts/merchant-knights-unity-assets-20261206.tar.gz.part047"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part048",
+      "bytes": 50331648,
+      "sha256": "496454a830a0a96e253e47d3f30d40b875080e226bdf6e882aaba2a0bbcd8755",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/0caf3c14242a264bc5aa79450cafa606bac5a378/parts/merchant-knights-unity-assets-20261206.tar.gz.part048"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part049",
+      "bytes": 50331648,
+      "sha256": "23a489743dc7b30987c8e8f595728ef761b26fbc9552f686d28d1be8b9cafca1",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/6a38ebf47ac29975e22886606d290f5dee8997ca/parts/merchant-knights-unity-assets-20261206.tar.gz.part049"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part050",
+      "bytes": 50331648,
+      "sha256": "17bb95d12ce86f98ac4ddfe85a1c6d9a962de5ae9d2e60fd575b853f0820975b",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/6a38ebf47ac29975e22886606d290f5dee8997ca/parts/merchant-knights-unity-assets-20261206.tar.gz.part050"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part051",
+      "bytes": 50331648,
+      "sha256": "d8943c3234296a41045571c4fdd3540765da68d9c579a1df79ade1289edd75b4",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/6a38ebf47ac29975e22886606d290f5dee8997ca/parts/merchant-knights-unity-assets-20261206.tar.gz.part051"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part052",
+      "bytes": 50331648,
+      "sha256": "74f5b9d8f5687521fd44f57ce4a98ad53993725a5149a005a5bd6a2d23e3f684",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/6a38ebf47ac29975e22886606d290f5dee8997ca/parts/merchant-knights-unity-assets-20261206.tar.gz.part052"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part053",
+      "bytes": 50331648,
+      "sha256": "1d3c25e3e170e70ff302bf45a3d77a520c70fc4c61c3b28b5717fd1b49fa1f1c",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/6a38ebf47ac29975e22886606d290f5dee8997ca/parts/merchant-knights-unity-assets-20261206.tar.gz.part053"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part054",
+      "bytes": 50331648,
+      "sha256": "dea46a3f720de6a417a8f7044a92a46148676a0abcbebea00c1ec641469c6024",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/6a38ebf47ac29975e22886606d290f5dee8997ca/parts/merchant-knights-unity-assets-20261206.tar.gz.part054"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part055",
+      "bytes": 50331648,
+      "sha256": "384e26f5b0e85446d469c72c5e9becbf1396ca515af5f0e3fb9d877b7ccb7b5c",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/6a38ebf47ac29975e22886606d290f5dee8997ca/parts/merchant-knights-unity-assets-20261206.tar.gz.part055"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part056",
+      "bytes": 50331648,
+      "sha256": "93e92ad4a14bd59269e8a48eabfbd406036664935946989517aa445835feeb21",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/6a38ebf47ac29975e22886606d290f5dee8997ca/parts/merchant-knights-unity-assets-20261206.tar.gz.part056"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part057",
+      "bytes": 50331648,
+      "sha256": "b210eeb5d6db10f41558984a96a73c90aa77938dbb77b5bd406032311c57c97a",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/c6a36b178e9b131598e51a7d1ddd97bbd76d1cb1/parts/merchant-knights-unity-assets-20261206.tar.gz.part057"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part058",
+      "bytes": 50331648,
+      "sha256": "1bc910282391d8053ffa9e153673c6c6afb746297c2d87f054aba04b24bf2302",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/c6a36b178e9b131598e51a7d1ddd97bbd76d1cb1/parts/merchant-knights-unity-assets-20261206.tar.gz.part058"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part059",
+      "bytes": 50331648,
+      "sha256": "1310885355e1a5799d0e99a1a86e4efbe694030ba2c0b0204fa729f7525bb80a",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/c6a36b178e9b131598e51a7d1ddd97bbd76d1cb1/parts/merchant-knights-unity-assets-20261206.tar.gz.part059"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part060",
+      "bytes": 50331648,
+      "sha256": "f4590c067a99c1c55a105b611d93f617cb032306ad5e04cd66944037062e3246",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/c6a36b178e9b131598e51a7d1ddd97bbd76d1cb1/parts/merchant-knights-unity-assets-20261206.tar.gz.part060"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part061",
+      "bytes": 50331648,
+      "sha256": "a29cbb8689eb8194dd973505f628f53f71fa89d1d55e8609174c540b5ac1f77d",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/c6a36b178e9b131598e51a7d1ddd97bbd76d1cb1/parts/merchant-knights-unity-assets-20261206.tar.gz.part061"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part062",
+      "bytes": 50331648,
+      "sha256": "a9b8504816d4ac9b4ffdb30020c38656e4cac161871f347524a71a39c4a3b68d",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/c6a36b178e9b131598e51a7d1ddd97bbd76d1cb1/parts/merchant-knights-unity-assets-20261206.tar.gz.part062"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part063",
+      "bytes": 50331648,
+      "sha256": "3b81558a25ed9a565e47796de1113e25c9d26a2612dd997757c7c741660c8bcd",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/c6a36b178e9b131598e51a7d1ddd97bbd76d1cb1/parts/merchant-knights-unity-assets-20261206.tar.gz.part063"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part064",
+      "bytes": 50331648,
+      "sha256": "6ce43ca00a4dde8b7665a59e3a339948f89b36c2860b8207e4e842a6cc680498",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/c6a36b178e9b131598e51a7d1ddd97bbd76d1cb1/parts/merchant-knights-unity-assets-20261206.tar.gz.part064"
+    },
+    {
+      "name": "merchant-knights-unity-assets-20261206.tar.gz.part065",
+      "bytes": 24100823,
+      "sha256": "c077bf3c127dca0d41380eb39589aa7882859f9a1475d0737fa8c4db69ee111b",
+      "url": "https://raw.githubusercontent.com/IElearner/taptap/a7a350669e58d8e83dfe2277f6207aeaf11b152e/parts/merchant-knights-unity-assets-20261206.tar.gz.part065"
+    }
+  ],
+  "migrationOnly": true,
+  "changesOriginalAssets": false
+}
