@@ -14,7 +14,7 @@ identities={'actors':{'mobile':dict.fromkeys(catalog['actors']['mobile'],True),'
 program="assert(loadfile('UnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt'))();assert(loadfile('Tools/spatial_math.lua'))();local f=assert(io.open('.local-fixtures/distant-actor-identities.json'));local c=cjson.decode(f:read('a'));f:close();local d=assert(loadfile('Tools/distant_actor_recording.lua'))().Dependencies(c);local o=assert(io.open('.local-fixtures/distant-actor-selection.json','w'));o:write(cjson.encode(d));o:close()"
 subprocess.run([str(ROOT.parent/'Toolchain/bin/lua'),'-e',program],cwd=ROOT,check=True)
 selection=json.loads((fixture/'distant-actor-selection.json').read_text());manifest=json.loads((ROOT.parent/'LegacyPrivate/BackupBundle/TRANSFER_MANIFEST.json').read_text())['files']
-pending=[r['path']for r in selection['references']];records={};models={};materials={};mesh_lods=[]
+pending=[r['path']for r in selection['references']];records={};models={};materials={};mesh_lods=[];mesh_bounds={}
 def geometry_count(raw):
  assert raw[:4]==b'UMD2';offset=4
  def take(fmt):
@@ -29,7 +29,7 @@ def geometry_count(raw):
   mapping=take('I');offset+=mapping*4;count=take('I');lods.append(count);offset+=count*24
  assert take('I')==0,'Selected original static model has unsupported morph targets'
  assert take('I')==0,'Selected distant resource unexpectedly has a skeleton'
- return geometries,lods
+ return geometries,lods,list(take('6f'))
 while pending:
  name=pending.pop()
  if name in records:continue
@@ -38,7 +38,8 @@ while pending:
  assert sha(path)==expected['sha256'],'Frozen original hash mismatch '+name
  records[name]=dict(expected)
  if path.suffix=='.mdl':
-  count,lods=geometry_count(path.read_bytes());models[name]={'numGeometries':count}
+  count,lods,bounds=geometry_count(path.read_bytes());models[name]={'numGeometries':count}
+  if any(n>1 for n in lods):mesh_bounds[name]=bounds
   for index,levels in enumerate(lods):
    if levels!=1:mesh_lods.append({'file':name,'geometry':index,'type':'multiple-mesh-lods','count':levels})
  elif path.suffix=='.xml':
@@ -53,7 +54,7 @@ while pending:
 (ROOT/'Docs/validation/delivery-distant-static-geometry.json').write_text(json.dumps({'schema':'delivery-distant-static-geometry-1','models':len(models),'allSelectedModelsStatic':True,'allSelectedModelsStaticWithSingleMeshLod':not mesh_lods,'modelsWithAdditionalMeshLods':len(set(r['file']for r in mesh_lods)),'exceptions':mesh_lods,'geometryLodDistanceSelectionVerified':False,'unityVerified':False},indent=2)+'\n')
 data={'models':models,'materials':materials,'prefabs':{}}
 (fixture/'distant-actor-data.json').write_text(json.dumps(data,separators=(',',':'))+'\n')
-output={'schema':'merchant-knights-distant-actor-assets-1','source':'Original Skinned.Definition + LodPose selected authored/grip/overview banks, AnimalModels.RiderLOD/Mount and PropDefinition','files':records,'selectedClips':selection['selected']}
+output={'schema':'merchant-knights-distant-actor-assets-1','source':'Original Skinned.Definition + LodPose selected authored/grip/overview banks, AnimalModels.RiderLOD/Mount and PropDefinition','files':records,'meshLodBounds':mesh_bounds,'selectedClips':selection['selected']}
 (fixture/'distant-actor-assets.json').write_text(json.dumps(output,indent=2)+'\n')
 if a.stage:
  for name,row in records.items():

@@ -12,7 +12,7 @@ namespace MerchantKnights.Runtime
     // Opt-in real player-frame evidence. Does not change ordinary game launches.
     public sealed class TownVisualPlayerCheck:MonoBehaviour
     {
-        private string output;private TownSession session;private int firstFrame,lastFrame;private bool professions;
+        private string output;private TownSession session;private int firstFrame,lastFrame;private bool professions;private string snapshotPath,selection;private int renderedFrames;
         private readonly List<object> records=new List<object>();
         private void Awake()
         {
@@ -20,6 +20,8 @@ namespace MerchantKnights.Runtime
             if(option==null){enabled=false;return;}
             output=Path.GetFullPath(option.Substring("--town-visual-check=".Length));Directory.CreateDirectory(output);
             professions=System.Environment.GetCommandLineArgs().Contains("--town-visual-professions");
+            snapshotPath=Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith("--town-visual-snapshot=",StringComparison.Ordinal))?.Substring("--town-visual-snapshot=".Length);
+            selection=Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith("--town-visual-selection=",StringComparison.Ordinal))?.Substring("--town-visual-selection=".Length);
             session=GetComponent<TownSession>();session.AutoStart=false;session.BundledReview=true;session.EnableOriginalInterface=false;session.enabled=false;
             var input=GetComponent<TownInput>();if(input)input.enabled=false;
         }
@@ -37,7 +39,15 @@ namespace MerchantKnights.Runtime
         }
         private IEnumerator Run()
         {
-            yield return session.Initialize();session.SetPaused(false);firstFrame=Time.frameCount;
+            yield return session.Initialize();
+            if(snapshotPath!=null)
+            {
+                File.Copy(snapshotPath,Path.Combine(output,"qa-input-snapshot.exact2.json"),true);
+                var data=(LuaTable)ExactSaveCodec.Decode(File.ReadAllText(snapshotPath)).Data;data["version"]=1L;
+                yield return session.LoadSnapshot(ExactSaveCodec.Encode(data,1));
+            }
+            session.SetPaused(false);session.SetSpeed(1);firstFrame=Time.frameCount;
+            File.WriteAllText(Path.Combine(output,"initial-snapshot.exact2.json"),session.Authority.Snapshot());
             foreach(var skin in session.GetComponentsInChildren<SkinnedMeshRenderer>())
                 if(skin.forceMatrixRecalculationPerRender)throw new InvalidOperationException("Player test must use ordinary skin refresh.");
             long initialTick=session.Tick;
@@ -48,6 +58,7 @@ namespace MerchantKnights.Runtime
                     .OrderBy(x=>x.Key.Contains("|dine|")?0:x.Key.Contains("|work|")?1:x.Key.Contains("|rest|")?2:3).ThenBy(x=>x.Key,StringComparer.Ordinal).Select(x=>new{Key=x.Key,Id=(long)x.First().Key}).ToArray();
                 foreach(var item in cases)
                 {
+                    if(selection!=null&&!selection.Split(';').Any(part=>item.Key.IndexOf(part,StringComparison.OrdinalIgnoreCase)>=0||item.Id.ToString()==part))continue;
                     if(!session.PoseFrame.Table("units").ContainsKey(item.Id))continue;
                     var original=(LuaTable)world.Table("units")[item.Id];long building=original.Get("inBuildingId")is long inside?inside:original.Get("workplaceId")is long workplace?workplace:0;
                     if(building>0)session.InspectBuilding(building);
@@ -62,11 +73,11 @@ namespace MerchantKnights.Runtime
                 yield return Record(carrier,"carrier",110,25,180);
             }
             session.Authority.Check();lastFrame=Time.frameCount;
-            if(lastFrame-firstFrame<360)throw new InvalidOperationException("Capture did not advance actual player frames.");
+            if(renderedFrames==0||lastFrame-firstFrame<renderedFrames)throw new InvalidOperationException("Capture did not advance actual player frames.");
             File.WriteAllText(Path.Combine(output,"final-snapshot.exact2.json"),session.Authority.Snapshot());
             // Compare in an external source process after releasing the rendered
             // town, rather than retaining another complete authority VM here.
-            File.WriteAllText(Path.Combine(output,"result.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{passed=false,renderCapturePassed=true,firstFrame,lastFrame,initialTick,finalTick=session.Tick,cases=records,ordinarySkinRefresh=true,sourceStateExact=false,externalSourceComparisonPending=true,fullMigrationAccepted=false},Newtonsoft.Json.Formatting.Indented));
+            File.WriteAllText(Path.Combine(output,"result.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{passed=false,renderCapturePassed=true,firstFrame,lastFrame,initialTick,finalTick=session.Tick,initialSnapshot="initial-snapshot.exact2.json",qaSnapshotProvided=snapshotPath!=null,cases=records,ordinarySkinRefresh=true,sourceStateExact=false,externalSourceComparisonPending=true,fullMigrationAccepted=false},Newtonsoft.Json.Formatting.Indented));
             Debug.Log("TOWN_VISUAL_PLAYER_CHECK_PASS "+output);
         }
         private IEnumerator Record(long unit,string label,float yaw,float pitch,int count)
@@ -81,7 +92,7 @@ namespace MerchantKnights.Runtime
                 for(int i=0;i<count;i++)
                 {
                     session.Advance(1d/30);var row=(LuaTable)session.PoseFrame.Table("units")[unit];rig.Focus=TownValues.Vector(row.Table("position"))+Vector3.up*.85f;rig.Apply();
-                    yield return null;
+                    yield return null;renderedFrames++;
                     camera.Render();RenderTexture.active=target;image.ReadPixels(new Rect(0,0,1280,720),0,0);image.Apply();File.WriteAllBytes(Path.Combine(directory,i.ToString("D4")+".png"),image.EncodeToPNG());
                     if(i%15==0)samples.Add(new{i,tick=session.Tick,role=row.Get("role"),building=row.Get("buildingKind"),mode=row.Get("mode"),clip=row.Table("animation").Get("clip")});
                 }

@@ -26,6 +26,9 @@ namespace MerchantKnights.Runtime
         public bool Paused=>clock.Paused;
         public int DisplaySpeed=>clock.DisplaySpeed;
         public long Tick=>frame==null?0:frame.Integer("tick");
+        public Action<string,double> PerformanceSample;
+        private long TimerStart()=>PerformanceSample==null?0:System.Diagnostics.Stopwatch.GetTimestamp();
+        private void Timed(ref long start,string phase){if(PerformanceSample==null)return;long now=System.Diagnostics.Stopwatch.GetTimestamp();PerformanceSample(phase,(now-start)*1000d/System.Diagnostics.Stopwatch.Frequency);start=now;}
         public TownTerrainView Terrain{get;private set;}
         public TownEnvironmentView EnvironmentView{get;private set;}
         public TownWorkpieces Workpieces{get;private set;}
@@ -75,7 +78,7 @@ namespace MerchantKnights.Runtime
             catalog=Resources.Load<TownAssetCatalog>("Town/catalog");if(!catalog)throw new InvalidOperationException("Build the adopted town catalog first.");
             Authority=new LuaAuthority(Resources.Load<TextAsset>("LegacyAuthority.lua").text,true);
             if(EnableOriginalInterface)Widgets=Authority.CreateInterface(Resources.Load<TextAsset>("LegacyFrontend.lua").text,Resources.Load<TextAsset>("LegacyInterface.lua").text,Saves);
-            Authority.EnablePresentation(Resources.Load<TextAsset>("LegacyPresentation.lua").text);Authority.ConfigurePresentation(catalog.SkeletonMetadata);
+            Authority.EnablePresentation(Resources.Load<TextAsset>("LegacyPresentation.lua").text);Authority.EnablePresentationBinary(Resources.Load<TextAsset>("LegacyPresentationBinary.lua").text);Authority.ConfigurePresentation(catalog.SkeletonMetadata);
             Authority.NewGame(Mode,Difficulty,Seed);
             if(BundledReview)Authority.OpenPeace300Review(Resources.Load<TextAsset>("Reviews/peace300").text);
             Authority.SetDisplaySpeed(1);Authority.EnableGeometryRecording(Resources.Load<TextAsset>("LegacyGraphics.lua").text);
@@ -122,7 +125,7 @@ namespace MerchantKnights.Runtime
             ProductionObjects=new GameObject("OriginalProductionObjects").AddComponent<TownProductionObjectView>();ProductionObjects.transform.SetParent(transform,false);ProductionObjects.Bind(objects,store);
             Rooms=new GameObject("OriginalRooms").AddComponent<TownRoomView>();Rooms.transform.SetParent(transform,false);Rooms.Bind(objects,store);Authority.ResetObjectGeometry();
             MountedView=new GameObject("OriginalMountsAndLivestock").AddComponent<TownMountedView>();MountedView.transform.SetParent(transform,false);MountedView.Bind(objects,Resources.Load<TownMountedCatalog>("Mounted/catalog"),store);
-            DistantView=new GameObject("OriginalDistantActors").AddComponent<TownDistantActorView>();DistantView.transform.SetParent(transform,false);DistantView.Bind(Resources.Load<TownDistantActorCatalog>("DistantActors/catalog"),store);
+            DistantView=new GameObject("OriginalDistantActors").AddComponent<TownDistantActorView>();DistantView.transform.SetParent(transform,false);DistantView.Bind(Resources.Load<TownDistantActorCatalog>("DistantActors/catalog"),store);if(CameraRig)DistantView.LodCamera=CameraRig.Camera;
             EffectsView=new GameObject("OriginalCropAndProductionEffects").AddComponent<TownSourceEffects>();EffectsView.transform.SetParent(transform,false);EffectsView.Bind(Resources.Load<TownProductionObjectCatalog>("SourceEffects/catalog"),store);
             NightView=new GameObject("OriginalNightLighting").AddComponent<TownNightLighting>();NightView.transform.SetParent(transform,false);NightView.Bind(Resources.Load<TownProductionObjectCatalog>("Night/catalog"),objects,store);
             MoneyView=new GameObject("OriginalMoneyHouse").AddComponent<TownMoneyHouseView>();MoneyView.transform.SetParent(transform,false);MoneyView.Bind(Resources.Load<TownMoneyHouseCatalog>("MoneyHouse/catalog"),store);
@@ -196,9 +199,10 @@ namespace MerchantKnights.Runtime
         }
         private LuaTable ReadFrame()
         {
-            if(Widgets!=null&&CameraRig){var camera=CameraRig.Snapshot();camera["cameraMoving"]=CameraRig.Moving;camera["viewClock"]=Time.realtimeSinceStartupAsDouble;Authority.PresentationCamera(camera);}
-            double delta=presentationEngineDelta;presentationEngineDelta=0;
-            return(LuaTable)ExactSaveCodec.Decode(Authority.PresentationFrame(clock.Accumulator/SimulationClock.WallStepSeconds,clock.Paused,delta,++presentationFrameToken)).Data;
+            if(CameraRig){var camera=CameraRig.Snapshot();camera["cameraMoving"]=CameraRig.Moving;camera["displayWidth"]=(double)CameraRig.DisplayWidth;camera["displayHeight"]=(double)CameraRig.DisplayHeight;camera["pixelRatio"]=(double)TownDisplayMetrics.PixelRatio(InterfaceView?InterfaceView.PixelRatio:1);camera["viewClock"]=Time.realtimeSinceStartupAsDouble;Authority.PresentationCamera(camera);}
+            double delta=presentationEngineDelta;presentationEngineDelta=0;long timer=TimerStart();
+            byte[] payload=Authority.PresentationFrameBinary(clock.Accumulator/SimulationClock.WallStepSeconds,clock.Paused,delta,++presentationFrameToken);Timed(ref timer,"lua-frame-and-binary-encode");
+            var result=PresentationBinaryCodec.DecodeTable(payload);Timed(ref timer,"managed-frame-binary-decode");return result;
         }
         private IEnumerable<string> RequiredModels(LuaTable value)
         {
@@ -232,12 +236,12 @@ namespace MerchantKnights.Runtime
             if(!Ready)throw new InvalidOperationException("Town is not ready.");
             presentationEngineDelta=seconds;
             if(InterfaceView){var extra=InterfaceView.Extra;inspectedBuilding=extra.Get("selectedId")is long selected?selected:(long?)null;}
-            int steps=clock.Advance(seconds,()=>Authority.Step());frame=ReadFrame();bool environmentChanged=environmentDistant!=EnvironmentDistant;if(steps>0||environmentChanged)environmentFrame=ReadEnvironment();
-            ReadAuxiliaryFrames();
+            long timer=TimerStart();int steps=clock.Advance(seconds,()=>Authority.Step());Timed(ref timer,"simulation");frame=ReadFrame();Timed(ref timer,"read-frame-total");bool environmentChanged=environmentDistant!=EnvironmentDistant;if(steps>0||environmentChanged)environmentFrame=ReadEnvironment();Timed(ref timer,"environment-record-and-decode");
+            ReadAuxiliaryFrames();Timed(ref timer,"auxiliary-record-and-decode");
             foreach(string path in RequiredModels(frame).Concat(EnvironmentView.RequiredModels(environmentFrame,catalog)).Concat(AuxiliaryModels()).Distinct())if(!store.Get<GameObject>(path))Request<GameObject>(path);
-            foreach(string path in RequiredAnimations(frame).Distinct())if(!store.Get<UrhoAnimationAsset>(path))Request<UrhoAnimationAsset>(path);
-            ApplyFrame(frame);EnvironmentView.Apply(environmentFrame,catalog,store);if(steps>0)Terrain.Apply(Authority.TerrainGeometry());
-            ApplyAuxiliaryFrames();
+            foreach(string path in RequiredAnimations(frame).Distinct())if(!store.Get<UrhoAnimationAsset>(path))Request<UrhoAnimationAsset>(path);Timed(ref timer,"resource-lookups");
+            ApplyFrame(frame);Timed(ref timer,"apply-frame-total");EnvironmentView.Apply(environmentFrame,catalog,store);if(steps>0)Terrain.Apply(Authority.TerrainGeometry());Timed(ref timer,"apply-environment-and-terrain");
+            ApplyAuxiliaryFrames();Timed(ref timer,"apply-auxiliary");
             foreach(var request in TownActorResources.Requests(frame))if(actorResources.Begin(request)){if(editorSynchronous)actorResources.LoadSynchronously(request);else StartCoroutine(Guard(actorResources.Load(request)));}
         }
         private void Request<T>(string path)where T:UnityEngine.Object

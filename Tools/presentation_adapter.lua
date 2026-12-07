@@ -30,11 +30,12 @@ local pose=upvalue(Scene.Update,'pose')
 local snapshot=upvalue(Scene.Update,'snapshotPositions')
 local state
 local skeletons,animationActors,recordAttachments
-local production,catalogData,productionObjects,rooms,mounted,distantActors,readiness,transitions,night,money,meadow
+local production,catalogData,productionObjects,rooms,mounted,distantActors,readiness,transitions,night,money,meadow,binaryEncoder
 local fields={'position','mode','direction','nativeYaw','visible','time','distance','walkPhase','stairDirection',
  'carry','military','buildingKind','cargoSourceKind','cargoSourceRecipe','dineProgress','workElapsed',
  'workProgress','workCount','workTotal','timer','fieldAction','nativeMode'}
 local api={}
+function api.Binary(encoder)assert(type(encoder)=='function');binaryEncoder=encoder end
 function api.Production(recorder)production=recorder;if catalogData then production.Configure(catalogData)end end
 function api.ProductionObjects(recorder)productionObjects=recorder end
 function api.Rooms(recorder)rooms=recorder end
@@ -45,7 +46,16 @@ function api.MoneyHouse(recorder)money=recorder end
 function api.Meadow(recorder)meadow=recorder end
 function api.Readiness(recorder)readiness=recorder end
 function api.Transitions(recorder)transitions=recorder end
-function api.Camera(camera)assert(state).cameraInput=camera end
+function api.Camera(camera)
+ assert(state).cameraInput=camera;for key,value in pairs(camera)do state[key]=value end
+ if __mk_frontend and camera.displayWidth then __mk_frontend.Size(camera.displayWidth,camera.displayHeight,camera.pixelRatio)end
+ -- The source engine exposes display metrics even when its UI is absent.
+ -- Preserve the frontend's own graphics boundary when it has been installed.
+ if not graphics then graphics={
+  GetWidth=function()return (assert(state.cameraInput.displayWidth,'Missing native display width'))end,
+  GetHeight=function()return (assert(state.cameraInput.displayHeight,'Missing native display height'))end,
+  GetDPR=function()return (assert(state.cameraInput.pixelRatio,'Missing native pixel ratio'))end}end
+end
 function api.AnimationActors()return animationActors end
 function api.Attachments(recorder)recordAttachments=recorder end
 function api.Configure(data)
@@ -151,7 +161,7 @@ function api.Attach(session)
 end
 function api.State()return assert(state)end
 function api.BeforeStep()snapshot(assert(state,'Presentation is not attached'))end
-function api.Frame(alpha,paused,engineDelta,frameToken)
+function api.Frame(alpha,paused,engineDelta,frameToken,binary)
  local s=assert(state,'Presentation is not attached')
  s.world.paused=paused;s.accumulator=alpha*Native.wallStepSeconds
  s.time=s.world.tick*Game.stepSeconds+(paused and 0 or alpha*Game.stepSeconds)
@@ -173,7 +183,7 @@ function api.Frame(alpha,paused,engineDelta,frameToken)
  if productionObjects then productionObjects.Prepare(s)end
  if rooms then rooms.BeforeActors(s)end
  if meadow and s.cameraFrame then frame.meadow=meadow.Frame(s,__mk_graphics.Environment(s.world),__mk_graphics.FoliageEnvironment(s.world),__mk_graphics)end
- if night and rooms then frame.night=night.Update(s,rooms.Views(),meadow and meadow.State()or __mk_graphics and __mk_graphics.Environment(s.world))end
+ if night and rooms and s.span then frame.night=night.Update(s,rooms.Views(),meadow and meadow.State()or __mk_graphics and __mk_graphics.Environment(s.world))end
  if money and rooms then money.Update(s,rooms.Views())end
  if mounted then mounted.BeginFrame()end
  if distantActors then distantActors.Begin(s)end
@@ -232,6 +242,7 @@ function api.Frame(alpha,paused,engineDelta,frameToken)
  if rooms then frame.rooms=rooms.Frame(s,animationActors)end
  if money then frame.moneyHouse=money.Frame()end
  frame.visualSelection=s.visualSelection
+ if binary then assert(binaryEncoder,'Presentation binary transport is not configured');return binaryEncoder(frame)end
  return Codec.Encode(frame,1)
 end
 return api

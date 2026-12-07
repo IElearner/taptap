@@ -1,5 +1,6 @@
 -- SPDX-License-Identifier: AGPL-3.0-only
--- The worker/cargo selection body below is extracted verbatim from frozen SkinnedActors.Update.
+-- Rest/dining/military/worker/cargo decisions follow frozen SkinnedActors.Update.
+-- Military add selection is retained; bow-body/string setup runs once after real bones.
 local M=require('scheme1.SkinnedActors')
 local A=require('scheme1.Assets')
 local Stations=require('scheme1.CastStations')

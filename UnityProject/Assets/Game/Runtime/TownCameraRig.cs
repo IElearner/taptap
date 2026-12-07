@@ -13,9 +13,10 @@ namespace MerchantKnights.Runtime
         public Vector3 Focus;
         public float Span=30,Yaw=30,Pitch=32,SideInset;
         public TownSceneSurface SceneSurface;
+        public Vector2Int DisplaySizeOverride;
         private bool NativePixels=>SceneSurface&&SceneSurface.Active;
-        private int DisplayWidth=>NativePixels?Screen.width:Camera.pixelWidth;
-        private int DisplayHeight=>NativePixels?Screen.height:Camera.pixelHeight;
+        public int DisplayWidth=>DisplaySizeOverride.x>0?DisplaySizeOverride.x:NativePixels?Screen.width:Camera.pixelWidth;
+        public int DisplayHeight=>DisplaySizeOverride.y>0?DisplaySizeOverride.y:NativePixels?Screen.height:Camera.pixelHeight;
         public Ray PointerRay(Vector2 pixel)=>NativePixels?Camera.ViewportPointToRay(new Vector3(pixel.x/Mathf.Max(1,Screen.width),pixel.y/Mathf.Max(1,Screen.height),0)):Camera.ScreenPointToRay(pixel);
         public Vector3 DisplayPoint(Vector3 world)
         {

@@ -11,6 +11,25 @@ namespace MerchantKnights.Editor
 {
     public static class BuildTownPlayer
     {
+        private static void CopyLegal(string app)
+        {
+            string root=Path.GetFullPath(Path.Combine(Application.dataPath,"../.."));string target=Path.Combine(app,"Contents/Resources/Legal");Directory.CreateDirectory(target);
+            foreach(string name in new[]{"LICENSE","Docs/LEGACY_THIRD_PARTY_NOTICES.md","Docs/licenses/FusionPixel-OFL.txt"})File.Copy(Path.Combine(root,name),Path.Combine(target,Path.GetFileName(name)),true);
+        }
+        public static void MacScripts()
+        {
+            string path=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../Builds/MacTownIntegration.app"));
+            if(!Directory.Exists(path))throw new InvalidOperationException("Build the complete Mac data first.");
+            int architecture=PlayerSettings.GetArchitecture(BuildTargetGroup.Standalone);
+            try
+            {
+                PlayerSettings.SetArchitecture(BuildTargetGroup.Standalone,1);
+                var result=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=new[]{"Assets/Game/Scenes/Boot.unity","Assets/Game/Scenes/Town.unity"},locationPathName=path,target=BuildTarget.StandaloneOSX,options=BuildOptions.Development|BuildOptions.CompressWithLz4HC|BuildOptions.BuildScriptsOnly});
+                if(result.summary.result!=BuildResult.Succeeded)throw new InvalidOperationException("Mac script update failed: "+result.summary.result);
+                CopyLegal(path);Debug.Log("TOWN_MAC_SCRIPTS_BUILD_PASS "+path);
+            }
+            finally{PlayerSettings.SetArchitecture(BuildTargetGroup.Standalone,architecture);}
+        }
         public static void Mac()
         {
             PlayerSettings.colorSpace=ColorSpace.Linear;
@@ -23,6 +42,7 @@ namespace MerchantKnights.Editor
             var input=session.gameObject.AddComponent<TownInput>();input.Session=session;input.Rig=rig;
             session.gameObject.AddComponent<TownPlayerCheck>();
             session.gameObject.AddComponent<TownVisualPlayerCheck>();
+            session.gameObject.AddComponent<TownAcceptancePlayerCheck>();
             Directory.CreateDirectory(Path.GetDirectoryName(scene));EditorSceneManager.SaveScene(created,scene);
             const string boot="Assets/Game/Scenes/Boot.unity";
             var entry=EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
@@ -33,9 +53,9 @@ namespace MerchantKnights.Editor
             try
             {
                 PlayerSettings.SetArchitecture(BuildTargetGroup.Standalone,1);
-                var result=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=new[]{boot,scene},locationPathName=path,target=BuildTarget.StandaloneOSX,options=BuildOptions.Development});
+                var result=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=new[]{boot,scene},locationPathName=path,target=BuildTarget.StandaloneOSX,options=BuildOptions.Development|BuildOptions.CompressWithLz4HC});
                 if(result.summary.result!=BuildResult.Succeeded)throw new InvalidOperationException("Town integration build failed: "+result.summary.result);
-                Debug.Log("TOWN_MAC_BUILD_PASS "+path);
+                CopyLegal(path);Debug.Log("TOWN_MAC_BUILD_PASS "+path);
             }
             finally{PlayerSettings.SetArchitecture(BuildTargetGroup.Standalone,architecture);}
         }

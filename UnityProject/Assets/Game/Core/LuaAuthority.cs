@@ -10,6 +10,7 @@ namespace MerchantKnights.Core
         private readonly NativeLuaState vm;
         private readonly bool nativeSession;
         private bool presentationEnabled;
+        private bool presentationBinaryEnabled;
         private bool geometryEnabled;
         public LuaAuthority(string verifiedSourceBundle, bool nativeSession = false)
         {
@@ -46,6 +47,17 @@ namespace MerchantKnights.Core
             // The adapter returns its API without changing any frozen module source.
             vm.Execute("__mk_presentation=(function()\n" + verifiedAdapter + "\nend)();if __mk_session then __mk_presentation.Attach(__mk_session) end;return ''");
             presentationEnabled = true;
+        }
+        public void EnablePresentationBinary(string adapter)
+        {
+            if(!presentationEnabled)throw new InvalidOperationException("Presentation is not enabled.");
+            vm.Execute("__mk_presentation_binary=(function()\n"+adapter+"\nend)();__mk_presentation.Binary(__mk_presentation_binary.Encode);return ''");presentationBinaryEnabled=true;
+        }
+        public byte[] PresentationFrameBinary(double interpolationFraction,bool paused=false,double engineDelta=0,long frameToken=0)
+        {
+            if(!presentationBinaryEnabled)throw new InvalidOperationException("Presentation binary transport is not enabled.");
+            if(double.IsNaN(interpolationFraction)||interpolationFraction<0||interpolationFraction>1)throw new ArgumentOutOfRangeException(nameof(interpolationFraction));
+            return vm.ExecuteBytes("return __mk_presentation.Frame("+interpolationFraction.ToString("R",CultureInfo.InvariantCulture)+","+(paused?"true":"false")+","+engineDelta.ToString("R",CultureInfo.InvariantCulture)+","+frameToken.ToString(CultureInfo.InvariantCulture)+",true)");
         }
         public string PresentationFrame(double interpolationFraction, bool paused = false,double engineDelta=0,long frameToken=0)
         {

@@ -16,7 +16,8 @@ namespace MerchantKnights.Runtime
         {
             int width=(int)selection.Integer("renderWidth"),height=(int)selection.Integer("renderHeight");
             // Native resolution needs no extra blit; source Size never upsamples.
-            bool limited=width<Screen.width||height<Screen.height;
+            int displayWidth=selection.Get("displayWidth")==null?Screen.width:(int)TownValues.Number(selection.Get("displayWidth")),displayHeight=selection.Get("displayHeight")==null?Screen.height:(int)TownValues.Number(selection.Get("displayHeight"));
+            bool limited=width<displayWidth||height<displayHeight;
             if(!limited){Release();return;}
             if(texture&&texture.width==width&&texture.height==height)return;
             Release();

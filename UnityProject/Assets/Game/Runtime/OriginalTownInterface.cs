@@ -82,7 +82,8 @@ namespace MerchantKnights.Runtime
             if(!Session||!Session.Ready||Failure!=null)return;
             try
             {
-                if(width!=Screen.width||height!=Screen.height||safeArea!=Screen.safeArea||PixelRatio!=TownDisplayMetrics.PixelRatio(PixelRatio)){width=Screen.width;height=Screen.height;safeArea=Screen.safeArea;PixelRatio=TownDisplayMetrics.PixelRatio(PixelRatio);Apply(Session.Widgets.ResizeTown(width,height,PixelRatio));}
+                int displayWidth=panel.targetTexture?panel.targetTexture.width:Screen.width,displayHeight=panel.targetTexture?panel.targetTexture.height:Screen.height;var displaySafeArea=panel.targetTexture?new Rect(0,0,displayWidth,displayHeight):Screen.safeArea;
+                if(width!=displayWidth||height!=displayHeight||safeArea!=displaySafeArea||PixelRatio!=TownDisplayMetrics.PixelRatio(PixelRatio)){width=displayWidth;height=displayHeight;safeArea=displaySafeArea;PixelRatio=TownDisplayMetrics.PixelRatio(PixelRatio);Apply(Session.Widgets.ResizeTown(width,height,PixelRatio));}
                 if(lastTick!=Session.Tick){Refresh();lastTick=Session.Tick;}
                 if(Input.GetKeyDown(KeyCode.Escape))Apply(Session.Widgets.BackTown());
                 if(!(state.Table("extra").Get("modal")is string)&&!tree.TextInputFocused)

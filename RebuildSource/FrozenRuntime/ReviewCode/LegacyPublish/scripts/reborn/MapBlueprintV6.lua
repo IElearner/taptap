@@ -1,0 +1,32 @@
+-- A map is editable data, not a backdrop: tiles, passages, roads and node groups.
+return {
+ id='river-terraces-v6',name='溪谷开拓',version=6,width=64,height=52,floraCount=650,terrainSeed=421,
+ landmasses={{22,18,26,18},{25,30,25,13},{52,18,12,17},{34,44,26,10}},
+ safeArea={x0=4,x1=29,y0=4,y1=20,level=1},
+ river={x=43,yMax=38,halfWidth=1.8,widthWave=.6},
+ branch={y=34,xMin=2,halfWidth=1.1},
+ villagePlateau={xMax=40,y=23,level=1},
+ eastPlateau={xMin=43,yMax=25,level=1},
+ shelves={{x=54,y=12,rx=8.5,ry=9,level=2,terrain='grass'},
+  {x=55,y=5,rx=4,ry=2.6,level=3,terrain='mountain',blocked=true},
+  {x=46,y=46,rx=5,ry=2.5,level=2,terrain='mountain',blocked=true}},
+ tiles={},
+ buildings={{kind='htStore',x=8,y=14},{kind='htSchool',x=18,y=7},{kind='htInn',x=8,y=7},{kind='htMoneyHouse',x=19,y=14}},
+ rampHints={{22,24,0},{34,23,0},{52,25,0},{48,17,1}},
+ bridgeHints={{orientation='EW',axis=25,near=43},{orientation='NS',axis=25,near=34}},
+ targets={{name='东岸矿区',x=53,y=28},{name='南部林地',x=34,y=43}},
+ resources={
+  {kind='tree',x=5,y=13,rx=4,ry=3,n=8,q=1},
+  {kind='tree',x=12,y=26,rx=6,ry=4,n=24,q=1},
+  {kind='tree',x=32,y=28,rx=5,ry=4,n=20,q=1},
+  {kind='tree',x=38,y=45,rx=7,ry=4,n=22,q=1},
+  {kind='tree',x=55,y=29,rx=4,ry=3,n=12,q=1},
+  {kind='stone',x=27,y=26,rx=4,ry=3,n=8,q=40},
+  {kind='coal',x=52,y=10,rx=4,ry=3,n=6,q=100},
+  {kind='iron',x=53,y=17,rx=4,ry=3,n=6,q=100},
+  {kind='gold',x=56,y=23,rx=4,ry=3,n=6,q=100},
+  {kind='brine',x=23,y=43,rx=3,ry=2,n=3,q=200}
+ },
+ focus={{name='村镇',x=15,y=14,zoom=.9},{name='林石',x=20,y=26,zoom=.85},
+  {name='矿脉',x=53,y=16,zoom=.85},{name='河岸',x=43,y=25,zoom=.9}}
+}

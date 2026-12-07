@@ -100,13 +100,25 @@ def main():
   if path:
    value=json.loads(path.read_text());staged_checks.append(staged(path.relative_to(ROOT).as_posix(),value['files'].items()))
    for row in value.get('unresolvedEngineResources',[]):failures.append({'file':row['path'],'type':'unresolved-required-original-engine-resource'})
+   if stem=='distant-actor':
+    from delivery_mesh_lod_audit import model as read_static_mdl
+    bounds=value.get('meshLodBounds')
+    if not isinstance(bounds,dict)or len(bounds)!=83:failures.append({'file':path.relative_to(ROOT).as_posix(),'type':'missing-complete-original-mesh-lod-bounds'})
+    else:
+     for name,expected in bounds.items():
+      original=ROOT/'UnityProject/Assets/Game/Imported/Legacy'/name
+      try:
+       actual=read_static_mdl(original)
+       if expected!=actual['bounds']or not any(len(g)>1 for g in actual['geometries']):failures.append({'file':name,'type':'different-original-mesh-lod-bounds'})
+      except (AssertionError,OSError,ValueError,IndexError):failures.append({'file':name,'type':'invalid-original-mesh-lod-input'})
+
   original=need('.local-fixtures/'+stem+'-data.json')
   generated=need('UnityProject/Assets/Game/Resources/'+({'production-object':'LegacyProductionObjectsData.json','distant-actor':'LegacyDistantActorsData.json','source-effects':'LegacySourceEffectsData.json','night':'LegacyNightData.json','money-house':'LegacyMoneyHouseData.json','meadow':'LegacyMeadowData.json'}[stem]))
   if original and generated and sha(original)!=sha(generated):failures.append({'file':generated.relative_to(ROOT).as_posix(),'type':'stale-selected-resource-metadata'})
  mounted=need('UnityProject/Assets/Game/Imported/mounted-animations.json')
  if mounted:
   value=json.loads(mounted.read_text());staged_checks.append(staged(mounted.relative_to(ROOT).as_posix(),value['animations'].items()))
- for source,target in (('production_object_recording','LegacyProductionObjects'),('room_recording','LegacyRooms'),('mounted_recording','LegacyMounted'),('actor_line_recording','LegacyActorLines'),('distant_actor_recording','LegacyDistantActors'),('actor_readiness_recording','LegacyActorReadiness'),('source_effect_recording','LegacySourceEffects'),('original_pose_transition','LegacyPoseTransitions'),('night_model_recording','LegacyNightModels'),('night_quality_recording','LegacyNightQuality'),('night_recording','LegacyNight'),('money_house_recording','LegacyMoneyHouse'),('meadow_recording','LegacyMeadow')):
+ for source,target in (('delivery_presentation_binary','LegacyPresentationBinary'),('production_object_recording','LegacyProductionObjects'),('room_recording','LegacyRooms'),('mounted_recording','LegacyMounted'),('actor_line_recording','LegacyActorLines'),('distant_actor_recording','LegacyDistantActors'),('actor_readiness_recording','LegacyActorReadiness'),('source_effect_recording','LegacySourceEffects'),('original_pose_transition','LegacyPoseTransitions'),('night_model_recording','LegacyNightModels'),('night_quality_recording','LegacyNightQuality'),('night_recording','LegacyNight'),('money_house_recording','LegacyMoneyHouse'),('meadow_recording','LegacyMeadow')):
   source_path=need('Tools/'+source+'.lua');target_path=need('UnityProject/Assets/Game/Resources/'+target+'.lua.txt')
   if source_path and target_path and sha(source_path)!=sha(target_path):failures.append({'file':target_path.relative_to(ROOT).as_posix(),'type':'stale-render-recording-adapter'})
  adapter=ROOT/'Tools/deposit_recording.lua';bundle=ROOT/'UnityProject/Assets/Game/Resources/LegacyDeposits.lua.txt'

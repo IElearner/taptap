@@ -1,0 +1,2 @@
+-- Shared with Blender: six table-side parking poses, clear of the ceramic rim.
+return {{["spoon"]={-9.37,0.7222999999999999,3.61},["spoonRotation"]={0,90,0}},{["spoon"]={-8.91,0.7222999999999999,3.61},["spoonRotation"]={0,-90,0}},{["spoon"]={-6.5,0.7222999999999999,3.61},["spoonRotation"]={0,90,0}},{["spoon"]={-6.04,0.7222999999999999,3.61},["spoonRotation"]={0,-90,0}},{["spoon"]={-3.63,0.7222999999999999,3.61},["spoonRotation"]={0,90,0}},{["spoon"]={-3.17,0.7222999999999999,3.61},["spoonRotation"]={0,-90,0}}}

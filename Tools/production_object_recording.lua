@@ -279,6 +279,14 @@ function M.Actor(actor,pose,records,id)
   end
   for key,node in pairs(actor.objectAttachmentNodes)do if not live[key]then if not actor.objectAttachmentShared[key]then node:Remove()end;actor.objectAttachmentNodes[key]=nil;actor.objectAttachmentShared[key]=nil end end
   actor.attachments=attachments
+  -- Frozen SkinnedActors.Attach restores held toolN visibility after the
+  -- room toolsHeld pass hides the parked draw. Borrow that same source node.
+  if actor.visible then
+   local A=require('scheme1.Assets')
+   for _,item in ipairs(actor.attachments)do
+    if item.key:match('^tool%d+$')then A.SetCompositeEnabled(item.node,true)end
+   end
+  end
   require('scheme1.ProductionMotion').UpdateTools(actor)
   require('scheme1.ProductionObjectMotion').Update(actor)
   pose.inView=previous

@@ -1,0 +1,51 @@
+{
+  "schema": "environment-animation-regression-composite-1",
+  "scope": "Latest result per case across actual runs; this is not a fresh full-suite execution or whole migration acceptance.",
+  "runs": [
+    {
+      "file": "../../Reports/full-environment-animation-tests.xml",
+      "sha256": "a6558d173bcbcaf755be752a5773d1f03dbfd9c789ee7f3afd195f6c4dd5bfc9",
+      "total": 70,
+      "passed": 63,
+      "failed": 7,
+      "end": "2026-12-07 20:00:10Z"
+    },
+    {
+      "file": "../../Reports/environment-corrective-tests.xml",
+      "sha256": "f74460554b1c391872c75ff80acc6d41b15a1d6992ffec248687206d457366ec",
+      "total": 16,
+      "passed": 14,
+      "failed": 2,
+      "end": "2026-12-07 20:26:09Z"
+    },
+    {
+      "file": "../../Reports/held-tool-lod-corrective-tests.xml",
+      "sha256": "3d48b29d75e69c5161d4085ff59e76053d29d37d5faec8a4aaec5449cad04e07",
+      "total": 8,
+      "passed": 7,
+      "failed": 1,
+      "end": "2026-12-07 20:36:14Z"
+    },
+    {
+      "file": "../../Reports/camera-save-combined-repairs-tests.xml",
+      "sha256": "fd563f4fbc2c9dd4e4131cd39691b2f1eeb41668ef55aaa3bfcb9a4255ba1fa1",
+      "total": 4,
+      "passed": 4,
+      "failed": 0,
+      "end": "2026-12-07 20:41:32Z"
+    }
+  ],
+  "uniqueCases": 75,
+  "latestPassed": 75,
+  "latestFailed": {},
+  "wholeMigrationAccepted": false,
+  "binaryViewportRetest": {
+    "file": "../../Reports/binary-viewport-regression-tests.xml",
+    "total": 13,
+    "passed": 13,
+    "failed": 0,
+    "sha256": "01c39936e5886c30f5e57a81b4bf7a54f0fe087fa2f32bf24a913921a43b5494"
+  },
+  "newBinaryBoundaryTests": 3,
+  "newBinaryLiveFrameTest": "pending"
+}

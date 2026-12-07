@@ -1,0 +1,21 @@
+-- Generated from map-world-v2/manifest.json; pixel bounds are half-open.
+return {
+["conifer"]={path="art/map-world-v2/objects/conifer.png",bbox={30,16,99,120}},
+["broadleaf"]={path="art/map-world-v2/objects/broadleaf.png",bbox={18,24,109,120}},
+["stone"]={path="art/map-world-v2/objects/stone.png",bbox={26,84,101,120}},
+["coal"]={path="art/map-world-v2/objects/coal.png",bbox={32,80,95,120}},
+["iron"]={path="art/map-world-v2/objects/iron.png",bbox={32,80,96,120}},
+["gold"]={path="art/map-world-v2/objects/gold.png",bbox={32,80,95,120}},
+["grass"]={path="art/map-world-v2/materials/grass.png",bbox={0,0,40,40}},
+["earth"]={path="art/map-world-v2/materials/earth.png",bbox={0,0,40,40}},
+["cobble"]={path="art/map-world-v2/materials/cobble.png",bbox={0,0,40,40}},
+["water"]={path="art/map-world-v2/materials/water.png",bbox={0,0,40,40}},
+["rock"]={path="art/map-world-v2/materials/rock.png",bbox={0,0,40,40}},
+["sand"]={path="art/map-world-v2/materials/sand.png",bbox={0,0,40,40}},
+["stump"]={path="art/map-world-v2/objects/stump.png",bbox={46,96,82,120}},
+["fish"]={path="art/map-world-v2/objects/fish.png",bbox={52,108,75,120}},
+["sapling"]={path="art/map-world-v2/objects/sapling.png",bbox={50,80,78,120}},
+["depleted"]={path="art/map-world-v2/objects/depleted.png",bbox={42,110,86,120}},
+["grass_tuft"]={path="art/map-world-v2/objects/grass_tuft.png",bbox={44,110,84,120}},
+["flowers"]={path="art/map-world-v2/objects/flowers.png",bbox={48,106,79,120}},
+}

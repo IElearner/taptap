@@ -23,15 +23,24 @@ def main():
     parser.add_argument('--prepare', action='store_true')
     parser.add_argument('--isolated',action='store_true',help='Copy current public working files to an isolated Game/, then prepare there; no Unity/Blender or Git metadata copy.')
     parser.add_argument('--output', type=Path, default=ROOT/'Docs/validation/delivery-preparation.json')
+    parser.add_argument('--frozen-input-isolation',action='store_true',help='Prepare a sibling public worktree snapshot using bundled frozen inputs only; OS denies original Game/LegacyPrivate/Handoff reads.')
     args = parser.parse_args()
-    if args.isolated:
+    if args.isolated or args.frozen_input_isolation:
         from delivery_snapshot import run_isolated
-        return run_isolated(args.output,args.prepare)
+        return run_isolated(args.output,args.prepare,args.frozen_input_isolation)
     report = dict(schema='merchant-knights-delivery-preparation-1', createdAt=datetime.now(timezone.utc).isoformat(),
                   prepared=False, unityLaunched=False, blenderLaunched=False, remoteWritten=False, steps=[])
     args.output.parent.mkdir(parents=True, exist_ok=True)
     def save():
         args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n')
+    # A Git/LFS checkout carries the exact frozen reconstruction source pack.
+    # Only a missing sibling input root is restored; never merge/overwrite it.
+    bundled=ROOT/'RebuildSource/FrozenRuntime/manifest.json'
+    originals=ROOT.parent/'LegacyPrivate'
+    if args.prepare and bundled.is_file() and not originals.exists():
+        from delivery_frozen_inputs import restore
+        report['bundledFrozenInputRestoration']=restore(bundled.parent,originals)
+        save()
     preflight = audit()
     report['preflight'] = preflight
     save()

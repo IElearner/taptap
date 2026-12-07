@@ -60,6 +60,14 @@ cache={
 -- own readback. Use its public configuration field; frozen source stays intact.
 require('platform.Codec').maxPayloadBytes=256*1024*1024
 ''')
+# Confirmed original conquest defect: annexed civilians keep campId; after
+# lawful military training the enemy guard branch dereferences missing guardX/Y.
+# Preserve all frozen modules, then install only the independently audited loader.
+combat_source = (legacy / 'scripts/sim/Combat.lua').read_text()
+combat_delimiter = '='
+while ']' + combat_delimiter + ']' in combat_source:
+    combat_delimiter += '='
+parts.append('local combatCompatibility=(function()\n' + (game / 'Tools/gameplay_combat_camp_compatibility.lua').read_text() + '\nend)();combatCompatibility.InstallSource([' + combat_delimiter + '[' + combat_source + ']' + combat_delimiter + '], "frozen/sim/Combat.lua")\n')
 # Stamp only newly created modern warehouse actor rows. Original RestoreSlots
 # remains intact for old saves; its omitted marker otherwise destroys new paths.
 parts.append('local storageCompatibility=(function()\n' + (game / 'Tools/storage_compatibility.lua').read_text() + '\nend)();storageCompatibility.InstallWarehouseDoorMarker()\n')
@@ -69,11 +77,11 @@ resources.mkdir(exist_ok=True)
 bundle = resources / 'LegacyAuthority.lua.txt'
 bundle.write_text(''.join(parts))
 (resources / 'LegacyPresentation.lua.txt').write_text((game / 'Tools/presentation_adapter.lua').read_text())
+(resources / 'LegacyPresentationBinary.lua.txt').write_text((game / 'Tools/delivery_presentation_binary.lua').read_text())
 # Preserve the adopted worker/cargo decision body verbatim, rather than reimplementing it.
 skinned_source = (legacy / 'scripts/scheme1/SkinnedActors.lua').read_text()
-attachment_body = skinned_source.split("    local field=s.mode=='work' and fieldAction(s)", 1)[1].split('\nend\nfunction M.Attach', 1)[0]
-rest_dining = "    if (s.mode=='rest' or s.mode=='restStart')" + skinned_source.split("    if (s.mode=='rest' or s.mode=='restStart')", 1)[1].split('    if a.horse and a.horse.controller then', 1)[0]
-attachment_source = (game / 'Tools/attachment_recording_prefix.lua').read_text() + rest_dining + "    local field=s.mode=='work' and fieldAction(s)" + attachment_body + "\n return a.recordedAttachments\nend\n"
+from extract_actor_attachments import build as build_actor_attachments
+attachment_source = build_actor_attachments(skinned_source, (game / 'Tools/attachment_recording_prefix.lua').read_text())
 (resources / 'LegacyAttachments.lua.txt').write_text(attachment_source)
 (resources / 'LegacyProduction.lua.txt').write_text((game / 'Tools/production_adapter.lua').read_text())
 # Execute the original building motion loop and its closed-over door helpers.

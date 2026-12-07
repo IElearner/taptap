@@ -193,7 +193,7 @@ return function(host)
   state.lastDetailActors=detailActors
   local frame=state.cameraFrame;local eye=frame.eye
   if state.sectionFloor then eye={};for axis=1,3 do eye[axis]=frame.target[axis]+frame.back[axis]*.84 end end
-  state.visualSelection={quality=state.options.quality,renderLongEdge=state.options.renderLongEdge,renderWidth=targetWidth,renderHeight=targetHeight,
+  state.visualSelection={displayWidth=width,displayHeight=height,pixelRatio=dpr,quality=state.options.quality,renderLongEdge=state.options.renderLongEdge,renderWidth=targetWidth,renderHeight=targetHeight,
    detailHeight=Q.RenderHeight(state),actorPixels=projectedHeight,grassFade=Q.GrassFade(state),
    environmentDistant=state.environment.distant,buildingEnvironmentDistant=candidateDistant,nearBuildings=near,productionOverview=overview,
    buildings=buildingRows,constructionDistant=constructionDistant,actorInView=actorInView,detailActors=detailActors,actorCandidates=candidates,

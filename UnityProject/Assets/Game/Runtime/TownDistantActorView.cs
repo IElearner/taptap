@@ -9,33 +9,38 @@ namespace MerchantKnights.Runtime
  // Original pre-baked static meshes only. No skeletons, BakeMesh or new poses.
  public sealed class TownDistantActorView:MonoBehaviour
  {
-  private sealed class Part{public Mesh Mesh;public int Slot;public Matrix4x4 Local;}
-  private sealed class Batch{public Part[] Parts;public Material[] Materials;public Matrix4x4[] Matrices;public bool Shadows;}
+  private sealed class Part{public Mesh Mesh;public int Slot,Lod;public float Distance;public Matrix4x4 Local;}
+  private sealed class ModelParts{public Part[] Parts;public bool MultipleLods;public Bounds Bounds;}
+  private sealed class Batch{public string Key;public ModelParts Model;public Part[] Parts;public Matrix4x4[] EnabledMatrices;public Material[] Materials;public Matrix4x4[] Matrices;public bool Shadows;}
   private TownDistantActorCatalog catalog;private TownAssetStore store;
-  private readonly Dictionary<string,Part[]> parts=new Dictionary<string,Part[]>();
+  private readonly Dictionary<string,ModelParts> parts=new Dictionary<string,ModelParts>();
   private readonly Dictionary<string,Material> materials=new Dictionary<string,Material>();
   private List<Batch> batches=new List<Batch>();private readonly Matrix4x4[] draw=new Matrix4x4[1023];
   public int InstanceCount{get;private set;}public int GroupCount=>batches.Count;
   public int DrawCallsLastCamera{get;private set;}
+  public long TrianglesLastCamera{get;private set;}public int Lod1PartsLastCamera{get;private set;}
+  public Camera LodCamera{get;set;}
   public bool UsesSynchronousLocalResources=>true;
   public void Bind(TownDistantActorCatalog source,TownAssetStore assets){catalog=source;store=assets;}
   private static Quaternion Q(LuaTable t)=>new Quaternion(TownValues.Number(t[1L]),TownValues.Number(t[2L]),TownValues.Number(t[3L]),TownValues.Number(t[4L]));
-  private Part[] Model(string path)
+  private ModelParts Model(string path)
   {
    if(parts.TryGetValue(path,out var known))return known;
    var source=store.Load<GameObject>(catalog.Model(path));
    if(source.GetComponentsInChildren<SkinnedMeshRenderer>(true).Length!=0)throw new InvalidOperationException("Distant source must be an original static model "+path);
-   var list=new List<Part>();
+   var list=new List<Part>();var provenance=source.GetComponent<UrhoImportedModel>();
+   if(!provenance||provenance.SourceLodRenderers==null||provenance.SourceLodDistances==null||provenance.SourceLodRenderers.Length!=provenance.SourceLodDistances.Length)throw new InvalidOperationException("Missing original mesh LOD metadata "+path);
    foreach(var filter in source.GetComponentsInChildren<MeshFilter>(true))
    {
     string name=filter.name;int end=name.IndexOf("_LOD",StringComparison.Ordinal);
     if(!name.StartsWith("Geometry",StringComparison.Ordinal)||end<=8)throw new InvalidOperationException("Original static geometry label changed "+path+"/"+name);
-    if(!filter.gameObject.activeSelf)continue; // Preserve the original importer-selected mesh LOD; all raw variants remain in the prefab.
+    int lod=int.Parse(name.Substring(end+4),System.Globalization.CultureInfo.InvariantCulture);
+    int metadata=Array.IndexOf(provenance.SourceLodRenderers,filter.GetComponent<Renderer>());if(metadata<0)throw new InvalidOperationException("Missing original LOD distance "+path+"/"+name);
     if(filter.sharedMesh.subMeshCount!=1)throw new InvalidOperationException("Original imported geometry must retain one submesh "+path);
-    list.Add(new Part{Mesh=filter.sharedMesh,Slot=int.Parse(name.Substring(8,end-8),System.Globalization.CultureInfo.InvariantCulture),Local=source.transform.worldToLocalMatrix*filter.transform.localToWorldMatrix});
+    list.Add(new Part{Mesh=filter.sharedMesh,Lod=lod,Distance=provenance.SourceLodDistances[metadata],Slot=int.Parse(name.Substring(8,end-8),System.Globalization.CultureInfo.InvariantCulture),Local=source.transform.worldToLocalMatrix*filter.transform.localToWorldMatrix});
    }
    if(list.Count==0)throw new InvalidOperationException("Original distant mesh has no geometry "+path);
-   return parts[path]=list.ToArray();
+   bool multiple=list.Exists(x=>x.Lod>0);return parts[path]=new ModelParts{Parts=list.ToArray(),MultipleLods=multiple,Bounds=multiple?catalog.OriginalBounds(path):default};
   }
   private Material Material(string path)
   {
@@ -52,21 +57,43 @@ namespace MerchantKnights.Runtime
    {
     var row=(LuaTable)pair.Value;var model=Model((string)row.Get("model"));var descriptors=row.Table("materials");var mats=new Material[descriptors.Count];
     for(int i=0;i<mats.Length;i++){var descriptor=(LuaTable)descriptors[(long)i+1];if(descriptor.Get("parameters")is LuaTable parameters&&parameters.Count!=0)throw new InvalidOperationException("Unmapped distant material overrides");mats[i]=Material((string)descriptor.Get("path"));}
-    foreach(var part in model)if(part.Slot>=mats.Length)throw new InvalidOperationException("Original distant material slot missing");
-    var instances=new List<Matrix4x4>();foreach(var instance in row.Table("instances").Values)
+    foreach(var part in model.Parts)if(part.Slot>=mats.Length)throw new InvalidOperationException("Original distant material slot missing");
+    var instances=new List<Matrix4x4>();var enabledInstances=new List<Matrix4x4>();foreach(var instance in row.Table("instances").Values)
     {
      var pose=(LuaTable)instance;if(pose.Get("enabled")is bool enabled&&!enabled)continue;
-     var scale=TownValues.Vector(pose.Table("scale"));if(scale==Vector3.zero)continue;
-     instances.Add(Matrix4x4.TRS(TownValues.Vector(pose.Table("position")),Q(pose.Table("rotationXYZW")),scale));
+     var scale=TownValues.Vector(pose.Table("scale"));var matrix=Matrix4x4.TRS(TownValues.Vector(pose.Table("position")),Q(pose.Table("rotationXYZW")),scale);enabledInstances.Add(matrix);if(scale==Vector3.zero)continue;
+     instances.Add(matrix);
     }
-    if(instances.Count>0){count+=instances.Count;next.Add(new Batch{Parts=model,Materials=mats,Matrices=instances.ToArray(),Shadows=row.Get("castShadows")is bool shadows&&shadows});}
+    if(instances.Count>0){count+=instances.Count;next.Add(new Batch{Key=Convert.ToString(pair.Key,System.Globalization.CultureInfo.InvariantCulture),Model=model,EnabledMatrices=enabledInstances.ToArray(),Materials=mats,Matrices=instances.ToArray(),Shadows=row.Get("castShadows")is bool shadows&&shadows});}
    }
    batches=next;InstanceCount=count;
   }
-  private void LateUpdate()=>DrawForCamera(null);
+  public void PrepareForCamera(Camera camera)
+  {
+   camera=camera?camera:(LodCamera?LodCamera:Camera.main);TrianglesLastCamera=0;Lod1PartsLastCamera=0;
+   foreach(var batch in batches)
+   {
+    float distance=0;
+    if(batch.Model.MultipleLods)
+    {
+     if(!camera)throw new InvalidOperationException("Bind the original scene camera before mesh LOD selection");
+     var bounds=OriginalMeshLod.GroupBounds(batch.Model.Bounds,batch.EnabledMatrices,transform.localToWorldMatrix);
+     float actualDistance=camera.orthographic?Mathf.Abs((camera.worldToCameraMatrix*new Vector4(bounds.center.x,bounds.center.y,bounds.center.z,1)).z):Vector3.Distance(camera.transform.position,bounds.center);
+     distance=OriginalMeshLod.Distance(camera.orthographic,camera.orthographicSize*2,actualDistance,bounds);
+    }
+    var selected=new Dictionary<int,Part>();
+    // The threshold belongs to the NEXT LOD. Equality retains the previous LOD.
+    foreach(var part in batch.Model.Parts)if(part.Lod==0)selected.Add(part.Slot,part);
+    foreach(var part in batch.Model.Parts)if(part.Lod>0&&distance>part.Distance&&part.Lod>selected[part.Slot].Lod)selected[part.Slot]=part;
+    batch.Parts=new List<Part>(selected.Values).ToArray();Array.Sort(batch.Parts,(a,b)=>a.Slot.CompareTo(b.Slot));
+    foreach(var part in batch.Parts){TrianglesLastCamera+=(long)part.Mesh.GetIndexCount(0)/3*batch.Matrices.Length;if(part.Lod>0)Lod1PartsLastCamera++;}
+   }
+  }
+  public int SelectedLod(string group,int geometry){foreach(var batch in batches)if(batch.Key==group&&batch.Parts!=null)foreach(var part in batch.Parts)if(part.Slot==geometry)return part.Lod;throw new InvalidOperationException("Prepare the original group for a camera first");}
+  private void LateUpdate()=>DrawForCamera(LodCamera?LodCamera:Camera.main);
   public void DrawForCamera(Camera camera)
   {
-   DrawCallsLastCamera=0;
+   PrepareForCamera(camera);DrawCallsLastCamera=0;
    if(InstanceCount>0&&!SystemInfo.supportsInstancing)throw new NotSupportedException("Original distant static rendering requires GPU instancing support");
    foreach(var batch in batches)foreach(var part in batch.Parts)for(int offset=0;offset<batch.Matrices.Length;offset+=1023)
    {

@@ -1,0 +1,90 @@
+{
+  "actualInitialMasterSoldiers": 20,
+  "authorityUnchanged": true,
+  "bowsThroughRealSelection": 2,
+  "definitionModes": 56,
+  "definitions": [
+    {
+      "equipment": 1,
+      "modes": 4,
+      "role": "utLanceCarrier"
+    },
+    {
+      "equipment": 1,
+      "modes": 4,
+      "role": "utBowman"
+    },
+    {
+      "equipment": 1,
+      "modes": 4,
+      "role": "utRebel"
+    },
+    {
+      "equipment": 1,
+      "modes": 4,
+      "role": "utBarbarian"
+    },
+    {
+      "equipment": 1,
+      "modes": 4,
+      "role": "utMilitia"
+    },
+    {
+      "equipment": 1,
+      "modes": 4,
+      "role": "utVagabond"
+    },
+    {
+      "equipment": 2,
+      "modes": 4,
+      "role": "utScout"
+    },
+    {
+      "equipment": 2,
+      "modes": 4,
+      "role": "utAxeFighter"
+    },
+    {
+      "equipment": 1,
+      "modes": 4,
+      "role": "utPikeman"
+    },
+    {
+      "equipment": 2,
+      "modes": 4,
+      "role": "utSwordFighter"
+    },
+    {
+      "equipment": 1,
+      "modes": 4,
+      "role": "utWarrior"
+    },
+    {
+      "equipment": 1,
+      "modes": 4,
+      "role": "utCrossbowman"
+    },
+    {
+      "equipment": 2,
+      "modes": 4,
+      "role": "utKnight"
+    },
+    {
+      "equipment": 1,
+      "modes": 4,
+      "role": "utRogue"
+    }
+  ],
+  "militaryDefinitions": 14,
+  "originalMeshDraws": 72,
+  "schema": "original-military-attachment-selection-1",
+  "sourceBodyNoBowSetup": true,
+  "unityGpuVerified": false,
+  "weaponSelections": 72,
+  "negativeControl": "Removing only original military add block reproduces empty weapon entry; CLI negative control passed",
+  "generator": "Tools/extract_actor_attachments.py",
+  "generatorSHA256": "db72413bc8de3c12ddbe33ff75493cf3f73bd58a3f1b854fc9fc25204f7b67a0",
+  "source": "Frozen SkinnedActors.Update military equipment/socket/PropDefinition/add guards; only bow setup delegated to existing post-bones once",
+  "csharpStaging": ".local-evidence/military-attachment-staging/Tests/Editor/MilitaryAttachmentTests.cs",
+  "actualOpening": "conquest/master/seed17,20 actual soldiers; peace forces normal and has no initial army"
+}
