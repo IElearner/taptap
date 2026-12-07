@@ -1,0 +1,9 @@
+{
+  "source": "Shaders/BLGL/Scheme1ContactShadow.shader",
+  "sourceSha256": "81edbf486247e52e3b8d372e811296936d68293934a7243efdb2d5cb7dd37537",
+  "target": "UnityProject/Assets/Game/Runtime/ContactShadow.shader",
+  "targetSha256": "c63faf08fdbfa4a7316a3aab0a107bb7377ca307b3b83bfcc73e240e86523d12",
+  "change": "GLSL vec2/3 \u2192 HLSL float2/3; identical q, edge, smoothstep, albedo and alpha constants; transparent mix/cull disabled/depth-write disabled",
+  "unityOffscreenCaptured": true,
+  "oldEngineVisualAccepted": false
+}

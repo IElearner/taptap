@@ -72,6 +72,20 @@ namespace MerchantKnights.Core
                 +"if __mk_session then native.Close(__mk_session)end;__mk_session=candidate;__mk_world=candidate.authority;return ''");
             if(presentationEnabled)vm.Execute("__mk_presentation.Attach(__mk_session);return ''");
         }
+        public void OpenPeace300Review(string verifiedSnapshot)
+        {
+            if(!nativeSession)throw new InvalidOperationException("Review requires NativeSession.");
+            // Original reader validates the domain, checkpoint tick, 240/60 population and native ledger.
+            vm.Execute("__mk_files['saves/peace-population-300.json']="+Quote(verifiedSnapshot)+";local candidate,why=require('game.Persistence').ReadPeace300Review();assert(candidate,why);"
+                +"if __mk_session then require('scheme1.NativeSession').Close(__mk_session)end;__mk_session=candidate;__mk_world=candidate.authority;return ''");
+            if(presentationEnabled)vm.Execute("__mk_presentation.Attach(__mk_session);return ''");
+        }
+        public double Ground(double x,double z)
+        {
+            if(!nativeSession)throw new InvalidOperationException("Original ground coordinates require NativeSession.");
+            if(double.IsNaN(x)||double.IsInfinity(x)||double.IsNaN(z)||double.IsInfinity(z))throw new ArgumentOutOfRangeException();
+            return double.Parse(vm.Execute("return string.format('%.17g',require('scheme1.World').Ground(__mk_session.view,"+x.ToString("R",CultureInfo.InvariantCulture)+","+z.ToString("R",CultureInfo.InvariantCulture)+"))"),CultureInfo.InvariantCulture);
+        }
         public void Step(int count = 1)
         {
             if (count < 0) throw new ArgumentOutOfRangeException(nameof(count));
@@ -83,6 +97,11 @@ namespace MerchantKnights.Core
         {
             if(!nativeSession)throw new InvalidOperationException("Terrain recording requires NativeSession.");
             vm.Execute("__mk_graphics=(function()\n"+verifiedRecorder+"\nend)();return ''");geometryEnabled=true;
+        }
+        public string EnvironmentInstances()
+        {
+            if(!geometryEnabled)throw new InvalidOperationException("Environment recording is not enabled.");
+            return vm.Execute("return __mk_graphics.Instances(__mk_session.view)");
         }
         public byte[] TerrainGeometry()
         {

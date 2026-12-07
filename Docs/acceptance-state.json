@@ -53,12 +53,16 @@
       "evidence": []
     },
     "M6-population-300": {
-      "status": "not-started",
-      "evidence": []
+      "status": "in-progress",
+      "evidence": [
+        "validation/town-integration.json"
+      ]
     },
     "M7-builds-devices": {
-      "status": "not-started",
-      "evidence": []
+      "status": "in-progress",
+      "evidence": [
+        "validation/town-integration.json"
+      ]
     },
     "M8-delivery": {
       "status": "not-started",
@@ -69,7 +73,7 @@
   "differences": [],
   "zeroDeathHonorGrantedByFixture": false,
   "platforms": {
-    "mac-native": "not-tested",
+    "mac-native": "partial development player: 4 buildings/9 actors/100 ticks passed; complete migrated game pending",
     "taptap-mobile": "not-tested",
     "taptap-pc-click-to-play": "not-tested",
     "wechat-minigame": "not-tested",

@@ -21,6 +21,7 @@ namespace MerchantKnights.Editor
                 var camera=new GameObject("TownCamera").AddComponent<Camera>();camera.clearFlags=CameraClearFlags.SolidColor;camera.backgroundColor=new Color(.36f,.40f,.30f);camera.allowHDR=false;
                 var rig=camera.gameObject.AddComponent<TownCameraRig>();rig.Camera=camera;
                 var game=new GameObject("TownSession").AddComponent<TownSession>();game.CameraRig=rig;
+                var input=game.gameObject.AddComponent<TownInput>();input.Session=game;input.Rig=rig;
                 Directory.CreateDirectory("Assets/Game/Scenes");EditorSceneManager.SaveScene(EditorSceneManager.GetActiveScene(),"Assets/Game/Scenes/Town.unity");
                 game.InitializeSynchronously();
                 string output=Path.GetFullPath(Path.Combine(Application.dataPath,"../../../Captures/Town"));Directory.CreateDirectory(output);

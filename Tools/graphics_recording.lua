@@ -18,6 +18,11 @@ V.__div=function(a,b)return vector(a.x/b,a.y/b,a.z/b)end
 V.__unm=function(a)return vector(-a.x,-a.y,-a.z)end
 Vector3=setmetatable({},{__call=function(_,x,y,z)return vector(x,y,z)end})
 Vector3.UP=vector(0,1,0)
+Quaternion=function(x,y,z)
+ if x==nil then return{x=0,y=0,z=0,w=1}end
+ assert(x==0 and z==0,'Only original environment yaw is supported by this recorder')
+ return{x=0,y=f32(math.sin(math.rad(y)*.5)),z=0,w=f32(math.cos(math.rad(y)*.5))}
+end
 Vector2=function(x,y)return{x=f32(x),y=f32(y)}end
 Vector4=function(x,y,z,w)return{x=f32(x),y=f32(y),z=f32(z),w=f32(w)}end
 Color=function(r,g,b,a)return{r=f32(r),g=f32(g),b=f32(b),a=f32(a==nil and 1 or a)}end
@@ -43,6 +48,7 @@ _G.Material={new=function()return material('')end}
 local textures={}
 local originalGetResource=cache.GetResource
 cache.GetResource=function(self,kind,path)
+ if kind=='Model'then return{path=path}end
  if kind=='Material'then return material(path)end
  if kind=='Technique'then return{path=path}end
  if kind=='Image'then return{path=path}end
@@ -86,21 +92,30 @@ function Geometry:Commit()
  self.dirty=true
 end
 function Geometry:SetMaterial(slot,value)self.groups[slot+1].material=value end
+local Group={};Group.__index=Group
+function Group:SetMaterial(slot,value)self.materials[slot+1]=value;return true end
+function Group:GetMaterial(slot)return self.materials[slot+1]end
+function Group:AddInstanceNode(node)self.instances[node]=true end
+function Group:RemoveInstanceNode(node)self.instances[node]=nil end
+local nextNode=0
 local Node={};Node.__index=Node
+function Node:SetEnabled(value)self.enabled=value end
 function Node:Remove()
  self.removed=true
  for _,geometry in ipairs(self.geometry)do geometry.enabled=false;geometry.dirty=true end
  for _,child in ipairs(self.children)do child:Remove()end
 end
 function Node:CreateChild(name)
- local child=setmetatable({name=name,path=self.path==''and name or self.path..'/'..name,children={},geometry={},enabled=true},Node)
+ nextNode=nextNode+1
+ local child=setmetatable({id=nextNode,position=vector(0,0,0),scale=vector(1,1,1),rotation=Quaternion(),name=name,path=self.path==''and name or self.path..'/'..name,children={},geometry={},enabled=true},Node)
  self.children[#self.children+1]=child;return child
 end
 function Node:CreateComponent(kind)
+ if kind=='StaticModelGroup'then return setmetatable({node=self,instances={},materials={},enabled=true},Group)end
  assert(kind=='CustomGeometry','Unsupported recorded component '..kind)
  local geometry=setmetatable({node=self,groups={},enabled=true},Geometry);self.geometry[#self.geometry+1]=geometry;return geometry
 end
-local environment
+local environment,foliage
 function G.Terrain(world)
  if environment and environment.world==world then
   require('scheme1.HeightView').Update(environment);require('scheme1.HeightView').Fog(environment)
@@ -142,6 +157,39 @@ function G.Export()
   for _,child in ipairs(node.children)do visit(child)end
  end
  visit(assert(environment).scene)
+ if foliage and foliage.source==environment.world then visit(foliage.scene)end
  return 'MKG2'..string.pack('<I4',#chunks)..table.concat(chunks)
+end
+-- The unchanged Environment module owns tree selection, stumps, growth, fog visibility,
+-- crop stage models and parcel beds. Terrain/roads use the primary recorder above;
+-- geology, bridges, roadwork, meadow blades and canopy cutaways are still separate stages.
+local function scopedEnvironment(fn)
+ local H=require('scheme1.HeightView');local R=require('scheme1.KamStoneRoad')
+ local old={H.Create,H.Update,H.Fog,R.Create,R.Update}
+ H.Create=function(e)e.relief=e.world.mapStyle=='river-valley-relief-v1'end
+ H.Update=function()end;H.Fog=function()end
+ R.Create=function()return{specials={}}end;R.Update=function()end
+ local ok,value=pcall(fn)
+ H.Create,H.Update,H.Fog,R.Create,R.Update=table.unpack(old)
+ if not ok then error(value)end;return value
+end
+function G.Instances(world)
+ local view=foliage and foliage.source==world and foliage.view or setmetatable({},{__index=world})
+ -- This read-only rendering projection omits geological resources; no authority data is edited.
+ view.resources={};for id,r in pairs(world.resources)do if r.kind=='tree'then view.resources[id]=r end end
+ if not foliage or foliage.source~=world then
+  local scene=setmetatable({path='OriginalEnvironment',children={},geometry={},enabled=true},Node)
+  local state=scopedEnvironment(function()return require('scheme1.Environment').Create(scene,view,true,true)end)
+  foliage={source=world,view=view,scene=scene,state=state}
+ else scopedEnvironment(function()require('scheme1.Environment').Update(foliage.state)end)end
+ local rows={}
+ for _,entry in pairs(foliage.state.groups)do
+  local group=entry.drawable
+  for node in pairs(group.instances)do if not node.removed and node.enabled~=false and math.max(node.scale.x,node.scale.y,node.scale.z)>0 then
+   local p,q,s=node.position,node.rotation,node.scale
+   rows[node.id]={kind=entry.kind,model=group.model.path,position={p.x,p.y,p.z},rotation={q.x,q.y,q.z,q.w},scale={s.x,s.y,s.z},castShadows=group.castShadows==true}
+  end end
+ end
+ return require('platform.Codec').Encode({instances=rows},1)
 end
 return G

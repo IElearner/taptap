@@ -50,6 +50,8 @@ namespace MerchantKnights.Editor
             }
             var actors=new List<TownActorAsset>();
             foreach(var row in data["actors"])actors.Add(new TownActorAsset{Key=(string)row["key"],Role=(string)row["role"],SimulationRole=(string)row["simulationRole"],Model=(string)row["model"],Resource=Model(row)});
+            var alternates=new List<TownActorAsset>();
+            foreach(var row in data["alternateActors"])alternates.Add(new TownActorAsset{Key=(string)row["key"],Model=(string)row["model"],Resource=Model(row)});
             var props=new List<TownResource>();
             foreach(var row in data["props"])props.Add(new TownResource{LegacyPath=(string)row["key"],Resource=Model(row)});
             var animations=new List<TownResource>();
@@ -61,6 +63,7 @@ namespace MerchantKnights.Editor
                 string path=ResourcesRoot+"/Animations/"+Digest(legacy)+".asset";
                 Directory.CreateDirectory(Path.GetDirectoryName(path));
                 var existing=AssetDatabase.LoadAssetAtPath<UrhoAnimationAsset>(path);
+                if(existing&&existing.SourceSha256==source.SourceSha256){animations.Add(new TownResource{LegacyPath=legacy,Resource=ResourcePath(path)});continue;}
                 if(existing)EditorUtility.CopySerialized(source,existing);
                 else AssetDatabase.CreateAsset(UnityEngine.Object.Instantiate(source),path);
                 animations.Add(new TownResource{LegacyPath=legacy,Resource=ResourcePath(path)});
@@ -68,16 +71,22 @@ namespace MerchantKnights.Editor
             string catalogPath=ResourcesRoot+"/catalog.asset";
             var catalog=AssetDatabase.LoadAssetAtPath<TownAssetCatalog>(catalogPath);
             if(!catalog){catalog=ScriptableObject.CreateInstance<TownAssetCatalog>();AssetDatabase.CreateAsset(catalog,catalogPath);}
-            catalog.Buildings=buildings.ToArray();catalog.Actors=actors.ToArray();catalog.Props=props.ToArray();catalog.Animations=animations.ToArray();
+            catalog.Buildings=buildings.ToArray();catalog.Actors=actors.ToArray();catalog.AlternateActors=alternates.ToArray();catalog.Props=props.ToArray();catalog.Animations=animations.ToArray();
             // Strings keep the catalog from eagerly loading every rig, texture and clip.
             catalog.SkeletonMetadata=new JObject{["skeletons"]=data["skeletons"].DeepClone()}.ToString(Newtonsoft.Json.Formatting.None);
             catalog.SourceManifestSha256=AssetDigest.Sha(File.ReadAllBytes(file));
             var terrain=new List<TownResource>();
-            foreach(string legacy in new[]{"scheme1/environment/alluvium-v1/Soil.xml","scheme1/environment/cliff-v1/Bedrock.xml","river-meadow-v2/MeadowTurf.xml","river-meadow-v2/RiverWater.xml","river-meadow-v2/WetBankSurface.xml","scheme1/environment/kam-road/StoneSurface.xml"})
+            foreach(string legacy in new[]{"scheme1/environment/ContactShadow.xml","scheme1/environment/alluvium-v1/Soil.xml","scheme1/environment/cliff-v1/Bedrock.xml","river-meadow-v2/MeadowTurf.xml","river-meadow-v2/RiverWater.xml","river-meadow-v2/WetBankSurface.xml","scheme1/environment/kam-road/StoneSurface.xml"})
                 terrain.Add(new TownResource{LegacyPath=legacy,Resource=ResourcePath(AssetDatabase.GetAssetPath(converter.Material(legacy)))});
             string fogPath=ResourcesRoot+"/Fog.mat";var fog=AssetDatabase.LoadAssetAtPath<Material>(fogPath);
             if(!fog){fog=new Material(Shader.Find("MerchantKnights/LegacyUnlit"));AssetDatabase.CreateAsset(fog,fogPath);}
             terrain.Add(new TownResource{LegacyPath="",Resource=ResourcePath(fogPath)});
+            foreach(var entry in new[]{new[]{"@NoTexture","MerchantKnights/LegacyLit"},new[]{"@NoTextureUnlit","MerchantKnights/LegacyUnlit"}})
+            {
+                string path=ResourcesRoot+"/"+entry[0].Substring(1)+".mat";var material=AssetDatabase.LoadAssetAtPath<Material>(path);
+                if(!material){material=new Material(Shader.Find(entry[1]));AssetDatabase.CreateAsset(material,path);}
+                terrain.Add(new TownResource{LegacyPath=entry[0],Resource=ResourcePath(path)});
+            }
             catalog.Materials=terrain.ToArray();
             EditorUtility.SetDirty(catalog);AssetDatabase.SaveAssets();AssetDatabase.Refresh();
             Debug.Log("TOWN_CATALOG_PASS buildings="+buildings.Count+" actors="+actors.Count+" animations="+animations.Count+" props="+props.Count);

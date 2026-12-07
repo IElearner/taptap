@@ -22,7 +22,7 @@ namespace MerchantKnights.Runtime
         {
             if(materials.TryGetValue(json,out var existing))return existing;
             var d=JsonUtility.FromJson<Descriptor>(json);Material result;
-            result=new Material(store.Load<Material>(catalog.Material(d.path??"")));
+            result=new Material(store.Load<Material>(catalog.Material(string.IsNullOrEmpty(d.path)?(d.technique!=null&&d.technique.Contains("NoTextureUnlit")?"@NoTextureUnlit":"@NoTexture"):d.path)));
             if(d.vertexColor)result.SetFloat("_UseVertexColor",1);
             if(d.parameters?.MatDiffColor!=null)result.SetVector("_MatDiffColor",V(d.parameters.MatDiffColor));
             if(d.parameters?.MatSpecColor!=null){result.SetVector("_MatSpecColor",V(d.parameters.MatSpecColor));result.SetVector("_SpecColor",V(d.parameters.MatSpecColor));}

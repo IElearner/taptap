@@ -56,3 +56,9 @@ python3 Tools/prepare_baseline.py --verify-csharp
 `Tools/export_legacy_catalog.lua` 运行冻结的正式选择逻辑，`Tools/audit_runtime_catalog.py` 追踪其 XML 依赖，结果在 `.local-fixtures/runtime-asset-map.json`，摘要在 `Docs/validation/catalog-dependencies.json`。当前覆盖建筑/人物/生产/屋顶/外观/矿点目录，UI、地形及其余动态入口仍需继续补齐，不能称为全游戏资源闭包已经完成。
 
 用户最新发布约定：整体迁移与必要验收全部完成后才一次性推送远端，标记迁移初代版本；阶段工作只做本地提交。
+
+本地开发检查更新：32 项 Editor 整组测试通过，原版主菜单另有 2 项检查通过；已生成 Mac 开发构建并在实际 Player 中通过正式开局 100 tick 检查。原版 300 人测试城镇已在 Unity 载入 118 栋建筑、300 名居民并运行 10 tick，拒绝覆盖个人存档。它不是长期稳定经营或零死亡荣誉验收。菜单复用冻结 Lua 与 123 份原有 UI 资源，桌面/手机离屏画面已生成；完整游戏 HUD、环境、生产交互、视觉与性能验收仍在迁移。
+
+补充资源准备命令：`python3 Tools/prepare_ui_assets.py`、`python3 Tools/prepare_review_save.py`。`MerchantKnights.Editor.BuildTownPlayer.Mac` 生成本地开发构建；普通入口为原版菜单，`--town-check=/绝对路径/result.json` 为隔离检查入口，不写个人存档。阶段代码只在本地提交，整体迁移和必需验收完成前不推送。
+
+环境接入后整组 Editor 检查为 35/35 通过。冻结 Environment/CropFields/CropGrowth 生成正式开局 13 个、300 人城镇 388 个可见树木/树桩/葡萄/麦田实例，原版田地地面与建筑接触阴影已接入；地质矿层、桥与道路施工外观、草丛、树冠遮挡和 LOD 仍待迁移。Mac 开发构建的通过记录早于这批环境变化，需在后续构建复验。

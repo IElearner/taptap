@@ -5,8 +5,9 @@
     "buildings": 35,
     "rigSelections": 68,
     "animations": 2103,
-    "props": 160,
-    "referenceStyle": "resource addresses; no eager rig/texture references"
+    "props": 168,
+    "referenceStyle": "resource addresses; no eager rig/texture references",
+    "alternateModels": 1
   },
   "liveTown": {
     "mode": "peace",
@@ -14,33 +15,98 @@
     "tick": 100,
     "buildings": 4,
     "actors": 9,
-    "terrainVertices": 517776,
+    "terrainVertices": 518118,
     "capture": "../../Captures/Town/formal-peace-seed17-tick100.png"
   },
   "editorTests": {
-    "casesValidated": 30,
-    "latestFullRun": {
-      "passed": 29,
-      "failed": 1,
-      "report": "../../Reports/town-and-persistence-tests.xml",
-      "sha256": "02b1b7167546726d052e02c4145f1ceaff4b9f735ac9c010f8f98bc426e6c4e0"
-    },
-    "targetedRestoreRetest": {
-      "passed": 1,
+    "casesValidated": 35,
+    "fullRun": {
+      "passed": 35,
       "failed": 0,
-      "report": "../../Reports/persistence-restore-oracle-tests.xml",
-      "sha256": "ad5aa5d2142338338ec57ae779ec553f431bf6245478381c8da5ec3b8ada7695"
+      "report": "../../Reports/town-environment-full-tests.xml",
+      "sha256": "0a4109dfecb54280eddf28af611cdce001c1da5b7d0c5d14b400f6635169a9b4"
     }
   },
   "restorationDifference": "Unmodified original restore increments navigationRevision and corresponding path cache generation tokens. Full restored result is checked against original Persistence.Write/Read; continuous gameplay comparison normalizes only this revision in world and the two path-cache strings.",
   "terrainComparison": "Independent CLI/embedded-Lua recordings preserve all triangle float bits and winding; chunk/triangle emission order is not guaranteed by original Lua table traversal. Math/GPU equivalence to original engine remains pending.",
   "remaining": [
-    "complete frontend and input",
-    "full environment and production interactions",
-    "all modes and population300",
+    "complete original in-town interface and commands",
+    "full environment, crops and production interactions",
+    "all modes and long-term population300",
     "streaming/fades/LOD performance",
     "original engine visual comparison",
     "platform acceptance"
   ],
-  "remotePush": false
+  "remotePush": false,
+  "macPlayer": {
+    "passed": true,
+    "build": "../../Builds/MacTownIntegration.app",
+    "developmentBuild": true,
+    "bytesApprox": 2800000000,
+    "test": {
+      "report": "../../Reports/town-mac-player-check.json",
+      "sha256": "50e093f42f3481e595256b292e928440070af09bda824a4ce4c14cb40f7050bd"
+    },
+    "tick": 100,
+    "buildings": 4,
+    "actors": 9,
+    "terrainVertices": 518094,
+    "graphicsCheckedInPlayer": false,
+    "fullMigrationAccepted": false,
+    "builtBeforeLatestEnvironment": true
+  },
+  "bundledPeace300": {
+    "passed": true,
+    "counts": {
+      "buildings": 118,
+      "people": 300
+    },
+    "sourceTick": 577000,
+    "continuedTick": 577010,
+    "personalSaveRefused": true,
+    "evidence": {
+      "report": "../../Captures/Town/peace300-integration.json",
+      "sha256": "3922ac592dfc2786e1dc8f74c7ad1a2f38efa50f3a05b5c424c2d31b15d72abb"
+    },
+    "capture": "../../Captures/Town/peace300-integration-overview.png",
+    "longTermAcceptance": false,
+    "zeroDeathHonorGranted": false,
+    "environmentInstances": 388,
+    "terrainVertices": 501018
+  },
+  "originalFrontend": {
+    "script": "unchanged game.Frontend/Style executed by a widget host",
+    "assets": 123,
+    "checks": {
+      "report": "../../Reports/frontend-tests.xml",
+      "sha256": "186e63438399adfbf2ca9b68fcbfbe205f9d9aea730484a73fa9baaf73c98be3"
+    },
+    "captures": [
+      "../../Captures/Frontend/home-desktop.png",
+      "../../Captures/Frontend/new-game-desktop.png",
+      "../../Captures/Frontend/new-game-mobile.png"
+    ],
+    "visualAcceptance": "Unity desktop/mobile captures inspected after source 96/72 point conversion; original-engine comparison and line-height parity remain pending"
+  },
+  "environment": {
+    "source": "unchanged scheme1.Environment/CropFields/CropGrowth, scoped command recorder",
+    "formalVisibleInstances": 13,
+    "peace300VisibleInstances": 388,
+    "coverage": [
+      "trees",
+      "stumps",
+      "vine patches",
+      "all eight wheat stages",
+      "original parcel beds",
+      "building contact shadows"
+    ],
+    "pending": [
+      "geological deposits",
+      "bridges and road construction views",
+      "meadow blades",
+      "canopy cutaways",
+      "environment LOD"
+    ],
+    "authorityMutation": false
+  }
 }

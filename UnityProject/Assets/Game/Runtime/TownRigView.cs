@@ -16,6 +16,7 @@ namespace MerchantKnights.Runtime
             gameObject.SetActive(!(row.Get("visible")is bool visible)||visible);
             var animation=row.Table("animation");
             if(animation.Get("stance")is LuaTable stance && row.Get("mode")as string!="walk")transform.localPosition+=transform.localRotation*TownValues.Vector(stance);
+            transform.localPosition+=Vector3.up*TownValues.Number(animation.Get("supportOffset"));
             sampler.ResetBindPose();
             foreach(var value in animation.Table("layers").Values)
             {

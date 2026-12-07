@@ -15,16 +15,21 @@ namespace MerchantKnights.Runtime
         public string Mode="peace",Difficulty="normal";public long Seed=17;
         public TownCameraRig CameraRig;
         public bool AutoStart=true;
+        public bool BundledReview;
         public bool Ready{get;private set;}public string Failure{get;private set;}
         public int BuildingCount=>buildings.Count;public int ActorCount=>actors.Count;
+        public bool Paused=>clock.Paused;
+        public int DisplaySpeed=>clock.DisplaySpeed;
         public long Tick=>frame==null?0:frame.Integer("tick");
         public TownTerrainView Terrain{get;private set;}
+        public TownEnvironmentView EnvironmentView{get;private set;}
         public LuaAuthority Authority{get;private set;}
         private TownAssetCatalog catalog;private readonly TownAssetStore store=new TownAssetStore();private readonly SimulationClock clock=new SimulationClock();
         private readonly Dictionary<long,GameObject> buildings=new Dictionary<long,GameObject>();
         private readonly Dictionary<long,TownRigView> actors=new Dictionary<long,TownRigView>();
         private readonly HashSet<string> requested=new HashSet<string>();
-        private LuaTable frame;private Light sun;private bool editorSynchronous;
+        private LuaTable frame,environmentFrame;private Light sun;private bool editorSynchronous;
+        private GenerationSaveStore saves;
         private IEnumerator Start(){if(AutoStart)yield return Guard(Initialize());}
         private IEnumerator Guard(IEnumerator operation)
         {
@@ -44,18 +49,22 @@ namespace MerchantKnights.Runtime
             catalog=Resources.Load<TownAssetCatalog>("Town/catalog");if(!catalog)throw new InvalidOperationException("Build the adopted town catalog first.");
             Authority=new LuaAuthority(Resources.Load<TextAsset>("LegacyAuthority.lua").text,true);
             Authority.EnablePresentation(Resources.Load<TextAsset>("LegacyPresentation.lua").text);Authority.ConfigurePresentation(catalog.SkeletonMetadata);
-            Authority.NewGame(Mode,Difficulty,Seed);Authority.SetDisplaySpeed(1);Authority.EnableGeometryRecording(Resources.Load<TextAsset>("LegacyGraphics.lua").text);
+            Authority.NewGame(Mode,Difficulty,Seed);
+            if(BundledReview)Authority.OpenPeace300Review(Resources.Load<TextAsset>("Reviews/peace300").text);
+            Authority.SetDisplaySpeed(1);Authority.EnableGeometryRecording(Resources.Load<TextAsset>("LegacyGraphics.lua").text);
             Terrain=new GameObject("OriginalTerrain").AddComponent<TownTerrainView>();Terrain.transform.SetParent(transform,false);Terrain.Bind(catalog,store);
             sun=new GameObject("Sun").AddComponent<Light>();sun.transform.SetParent(transform,false);sun.type=LightType.Directional;
             sun.transform.rotation=Quaternion.LookRotation(new Vector3(.35f,-1,-.45f));sun.shadows=LightShadows.Soft;
             RenderSettings.ambientMode=AmbientMode.Flat;
             frame=ReadFrame();
+            EnvironmentView=new GameObject("OriginalEnvironment").AddComponent<TownEnvironmentView>();EnvironmentView.transform.SetParent(transform,false);
+            environmentFrame=ReadEnvironment();
         }
         public IEnumerator Initialize()
         {
             CreateAuthority();
             foreach(var entry in catalog.Materials)yield return store.LoadAsync<Material>(entry.Resource);
-            foreach(string path in RequiredModels(frame).Distinct())yield return store.LoadAsync<GameObject>(path);
+            foreach(string path in RequiredModels(frame).Concat(EnvironmentView.RequiredModels(environmentFrame,catalog)).Distinct())yield return store.LoadAsync<GameObject>(path);
             foreach(string path in RequiredAnimations(frame).Distinct())yield return store.LoadAsync<UrhoAnimationAsset>(path);
             FinishInitialize();
         }
@@ -63,16 +72,17 @@ namespace MerchantKnights.Runtime
         {
             editorSynchronous=true;CreateAuthority();
             foreach(var entry in catalog.Materials)store.Load<Material>(entry.Resource);
-            foreach(string path in RequiredModels(frame).Distinct())store.Load<GameObject>(path);
+            foreach(string path in RequiredModels(frame).Concat(EnvironmentView.RequiredModels(environmentFrame,catalog)).Distinct())store.Load<GameObject>(path);
             foreach(string path in RequiredAnimations(frame).Distinct())store.Load<UrhoAnimationAsset>(path);
             FinishInitialize();
         }
         private void FinishInitialize()
         {
-            Terrain.Apply(Authority.TerrainGeometry());ApplyFrame(frame);
-            if(CameraRig!=null&&frame.Table("buildings").Count>0)CameraRig.FocusBuilding((LuaTable)frame.Table("buildings").OrderBy(x=>(long)x.Key).First().Value);
+            Terrain.Apply(Authority.TerrainGeometry());ApplyFrame(frame);EnvironmentView.Apply(environmentFrame,catalog,store);
+            if(CameraRig!=null)CameraRig.Overview(frame.Table("buildings"));
             Ready=true;Debug.Log("TOWN_READY buildings="+BuildingCount+" actors="+ActorCount+" terrainVertices="+Terrain.VertexCount+" tick="+Tick);
         }
+        private LuaTable ReadEnvironment()=>(LuaTable)ExactSaveCodec.Decode(Authority.EnvironmentInstances()).Data;
         private LuaTable ReadFrame()=>(LuaTable)ExactSaveCodec.Decode(Authority.PresentationFrame(clock.Accumulator/SimulationClock.WallStepSeconds,clock.Paused)).Data;
         private IEnumerable<string> RequiredModels(LuaTable value)
         {
@@ -84,7 +94,7 @@ namespace MerchantKnights.Runtime
             string model=(string)row.Table("animation").Get("model");
             var actor=catalog.Actor((string)row.Get("role"),row.Get("buildingKind")as string);
             if(actor.Model==model)return actor;
-            return catalog.Actors.FirstOrDefault(x=>x.Model==model)??throw new InvalidOperationException("Alternate original model is not registered: "+model);
+            return catalog.Model(model);
         }
         private IEnumerable<string> RequiredAnimations(LuaTable value)
         {
@@ -93,10 +103,10 @@ namespace MerchantKnights.Runtime
         public void Advance(double seconds)
         {
             if(!Ready)throw new InvalidOperationException("Town is not ready.");
-            int steps=clock.Advance(seconds,()=>Authority.Step());frame=ReadFrame();
-            foreach(string path in RequiredModels(frame).Distinct())if(!store.Get<GameObject>(path))Request<GameObject>(path);
+            int steps=clock.Advance(seconds,()=>Authority.Step());frame=ReadFrame();if(steps>0)environmentFrame=ReadEnvironment();
+            foreach(string path in RequiredModels(frame).Concat(EnvironmentView.RequiredModels(environmentFrame,catalog)).Distinct())if(!store.Get<GameObject>(path))Request<GameObject>(path);
             foreach(string path in RequiredAnimations(frame).Distinct())if(!store.Get<UrhoAnimationAsset>(path))Request<UrhoAnimationAsset>(path);
-            ApplyFrame(frame);if(steps>0)Terrain.Apply(Authority.TerrainGeometry());
+            ApplyFrame(frame);EnvironmentView.Apply(environmentFrame,catalog,store);if(steps>0)Terrain.Apply(Authority.TerrainGeometry());
         }
         private void Request<T>(string path)where T:UnityEngine.Object
         {
@@ -140,6 +150,47 @@ namespace MerchantKnights.Runtime
         }
         private static Color ColorOf(LuaTable table){var v=TownValues.Vector(table);return new Color(v.x,v.y,v.z);}
         private static void Remove(GameObject instance){if(Application.isPlaying)Destroy(instance);else DestroyImmediate(instance);}
+        public void ConfigureStorage(ISaveFiles files)=>saves=new GenerationSaveStore(files);
+        private GenerationSaveStore Saves=>saves??(saves=new GenerationSaveStore(new DiskSaveFiles(Application.persistentDataPath)));
+        private static bool ValidSlot(string slot)=>slot=="auto"||slot=="quick"||slot=="1"||slot=="2"||slot=="3";
+        public void Save(string slot)
+        {
+            if(!Ready)throw new InvalidOperationException("Town is not ready.");
+            if(BundledReview)throw new InvalidOperationException("测试城镇不覆盖个人存档。");
+            if(!ValidSlot(slot))throw new ArgumentException("Unknown save slot.");
+            Authority.Check();var data=(LuaTable)ExactSaveCodec.Decode(Authority.Snapshot()).Data;data["version"]=1L;
+            if(CameraRig)data["camera"]=CameraRig.Snapshot();Saves.Write("save-"+slot,data);
+            var prior=Saves.Read("slots");if(prior.Invalid)throw new InvalidOperationException("Save index is corrupt; original generations retained.");
+            var list=(prior.Envelope?.Data as LuaTable)?.Get("slots")as LuaTable??new LuaTable();
+            var world=data.Table("world");var campaign=world.Get("campaign")as LuaTable;
+            long population=0;foreach(LuaTable unit in world.Table("units").Values)if(unit.Get("alive")is bool alive&&alive&&(!(unit.Get("team")is string team)||team=="player"))population++;
+            object savedSlot=long.TryParse(slot,out var number)?(object)number:slot;
+            list[slot]=new LuaTable{{"slot",savedSlot},{"tick",world.Get("tick")},{"mode",campaign?.Get("mode")??"frontier"},{"difficulty",world.Get("difficulty")??"normal"},{"population",population},{"seed",world.Get("seed")}};list["latest"]=slot;
+            Saves.Write("slots",new LuaTable{{"version",1L},{"slots",list}});
+        }
+        public IEnumerator Load(string slot=null)
+        {
+            if(slot==null)
+            {
+                var index=Saves.Read("slots");if(index.Invalid)throw new InvalidOperationException("Save index is corrupt; files retained.");
+                slot=((index.Envelope?.Data as LuaTable)?.Get("slots")as LuaTable)?.Get("latest")as string;
+            }
+            if(!ValidSlot(slot))throw new InvalidOperationException("No save is available.");
+            var saved=Saves.Read("save-"+slot);if(saved.Envelope==null)throw new InvalidOperationException(saved.Missing?"No save is available.":"Save is corrupt; files retained.");
+            var data=(LuaTable)saved.Envelope.Data;
+            if(!(data.Get("version")is long version)||version!=1)throw new FormatException("Incompatible save version.");
+            // Original RestoreSnapshot validates the candidate before swapping the live authority.
+            Authority.RestoreSnapshot(ExactSaveCodec.Encode(data,saved.Envelope.Generation));
+            Ready=false;BundledReview=false;clock.SetPaused(false);clock.RestoreLegacySpeed(data.Table("world").Integer("speed"));Authority.SetDisplaySpeed(clock.DisplaySpeed);
+            frame=ReadFrame();environmentFrame=ReadEnvironment();
+            Remove(EnvironmentView.gameObject);EnvironmentView=new GameObject("OriginalEnvironment").AddComponent<TownEnvironmentView>();EnvironmentView.transform.SetParent(transform,false);
+            foreach(var instance in buildings.Values)Remove(instance);buildings.Clear();foreach(var actor in actors.Values)Remove(actor.gameObject);actors.Clear();
+            Remove(Terrain.gameObject);Terrain=new GameObject("OriginalTerrain").AddComponent<TownTerrainView>();Terrain.transform.SetParent(transform,false);Terrain.Bind(catalog,store);
+            foreach(string path in RequiredModels(frame).Concat(EnvironmentView.RequiredModels(environmentFrame,catalog)).Distinct())yield return store.LoadAsync<GameObject>(path);
+            foreach(string path in RequiredAnimations(frame).Distinct())yield return store.LoadAsync<UrhoAnimationAsset>(path);
+            FinishInitialize();if(CameraRig&&data.Get("camera")is LuaTable camera)CameraRig.Restore(camera);
+        }
+        public void LoadSlot(string slot=null)=>StartCoroutine(Guard(Load(slot)));
         public void SetPaused(bool paused)=>clock.SetPaused(paused);
         public void SetSpeed(int speed){clock.SetSpeed(speed);Authority.SetDisplaySpeed(speed);}
         private void Update()

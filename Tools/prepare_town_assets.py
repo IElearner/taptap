@@ -33,6 +33,7 @@ for kind, definition in catalog['buildings'].items():
     record.update(prefab=resource(definition['prefab']), roofNodes=definition.get('roofNodes', []))
     buildings.append(record)
 actors = []
+alternates = {}
 for kind, group in [('mobile', catalog['actors']['mobile']), ('byBuilding', catalog['actors']['byBuilding'])]:
     for key, definition in group.items():
         record = model_record(key if kind == 'mobile' else '@' + key, definition)
@@ -55,17 +56,21 @@ for kind, group in [('mobile', catalog['actors']['mobile']), ('byBuilding', cata
                 record['clips'].append(dict(name=motion + suffix, path=path))
         seated = definition.get('seatedModel')
         if seated:
-            resource(seated['model'])
+            alternate = dict(definition, model=seated['model'])
+            alternates[seated['model']] = model_record(seated['model'], alternate)
         actors.append(record)
 props = []
 prop_definitions = dict(catalog['props'])
 prop_definitions.update(catalog['equipment'].get('environmentProps',{}))
+crops = json.loads((assets / 'crop-care-v1/catalog.json').read_text())
+for key, stage in crops['stages'].items():
+    prop_definitions['wheat_' + key] = stage['near']
 for key, definition in prop_definitions.items():
     if definition.get('model'):
         props.append(model_record(key, definition))
     for field in ('prefab', 'scene'):
         resource(definition.get(field))
-terrain = ['scheme1/environment/alluvium-v1/Soil.xml', 'scheme1/environment/cliff-v1/Bedrock.xml',
+terrain = ['scheme1/environment/ContactShadow.xml', 'scheme1/environment/alluvium-v1/Soil.xml', 'scheme1/environment/cliff-v1/Bedrock.xml',
            'scheme1/environment/kam-road/StoneSurface.xml',
            'scheme1/environment/MeadowTurfMaterial.xml', 'scheme1-v5/shared/Materials/scheme1-v4-TimberAndStone.xml',
            'environment-atmosphere-v1/ValleyTurf.xml', 'environment-atmosphere-v1/ValleyTufts.xml',
@@ -136,8 +141,8 @@ def bones(path):
         offset += (4 if mask & 1 else 0) + (24 if mask & 2 else 0)
     return names
 
-models = sorted({row['model'] for row in actors})
-data = dict(schema='merchant-knights-town-assets-1', buildings=buildings, actors=actors, props=props,
+models = sorted({row['model'] for row in actors} | set(alternates))
+data = dict(schema='merchant-knights-town-assets-1', buildings=buildings, actors=actors, alternateActors=list(alternates.values()), props=props,
             terrainMaterials=terrain, files=[records[key] for key in sorted(records)],
             skeletons=[dict(model=path, bones=bones(path)) for path in models],
             fullGameAcceptance=False, frameMeshesDeferred='Distant baked-frame meshes remain in the audited archive; no deletion or full LOD acceptance asserted.')

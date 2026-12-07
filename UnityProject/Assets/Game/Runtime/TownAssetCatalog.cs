@@ -11,13 +11,13 @@ namespace MerchantKnights.Runtime
     public sealed class TownAssetCatalog : ScriptableObject
     {
         public TownBuildingAsset[] Buildings;
-        public TownActorAsset[] Actors;
+        public TownActorAsset[] Actors, AlternateActors;
         public TownResource[] Animations, Materials, Props;
         [TextArea] public string SkeletonMetadata;
         public string SourceManifestSha256;
         private Dictionary<string,TownBuildingAsset> buildings;
         private Dictionary<string,TownActorAsset> actors;
-        private Dictionary<string,string> animations, materials;
+        private Dictionary<string,string> animations, materials, props;
         public TownBuildingAsset Building(string kind)
         {
             if(buildings==null){buildings=new Dictionary<string,TownBuildingAsset>();foreach(var row in Buildings)buildings.Add(row.Kind,row);}
@@ -30,6 +30,18 @@ namespace MerchantKnights.Runtime
             if(buildingKind!=null&&actors.TryGetValue("@"+buildingKind,out var specialized)&&specialized.SimulationRole==role)return specialized;
             if(!actors.TryGetValue(role,out var entry))throw new InvalidOperationException("Missing adopted actor: "+role);
             return entry;
+        }
+        public TownActorAsset Model(string path)
+        {
+            foreach(var row in Actors)if(row.Model==path)return row;
+            foreach(var row in AlternateActors)if(row.Model==path)return row;
+            throw new InvalidOperationException("Missing original actor model: "+path);
+        }
+        public string Prop(string kind)
+        {
+            if(props==null){props=new Dictionary<string,string>();foreach(var row in Props)props.Add(row.LegacyPath,row.Resource);}
+            if(!props.TryGetValue(kind,out var resource))throw new InvalidOperationException("Missing original environment prop: "+kind);
+            return resource;
         }
         public string Animation(string path)
         {

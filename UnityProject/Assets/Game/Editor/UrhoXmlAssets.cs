@@ -50,10 +50,11 @@ namespace MerchantKnights.Editor
             {
                 string surface=(string)source.Element("surfaceshader").Attribute("name");
                 bool road=surface=="Shaders/BLGL/StoneBrickRoad.shader";
-                if(surface!="river-meadow-v2/RiverWater.shader"&&!road)throw new NotSupportedException("Surface shader needs an explicit port: "+surface);
+                bool contact=surface=="Shaders/BLGL/Scheme1ContactShadow.shader";
+                if(surface!="river-meadow-v2/RiverWater.shader"&&!road&&!contact)throw new NotSupportedException("Surface shader needs an explicit port: "+surface);
                 string customPath=Destination(relative,".mat");
                 var custom=AssetDatabase.LoadAssetAtPath<Material>(customPath);
-                var customShader=Shader.Find(road?"MerchantKnights/StoneRoad":"MerchantKnights/RiverWater");
+                var customShader=Shader.Find(contact?"MerchantKnights/ContactShadow":road?"MerchantKnights/StoneRoad":"MerchantKnights/RiverWater");
                 if(!customShader)throw new InvalidOperationException("River water shader missing.");
                 if(!custom){custom=new Material(customShader);AssetDatabase.CreateAsset(custom,customPath);}else custom.shader=customShader;
                 foreach(var texture in source.Elements("surfacetexture"))

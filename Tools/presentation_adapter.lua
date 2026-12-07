@@ -108,7 +108,18 @@ local function animate(id,role,p)
  local layers={};for _,layer in pairs(a.layers)do layers[#layers+1]=layer end
  table.sort(layers,function(x,y)return x.layer<y.layer end)
  local inn=p.mode=='dine'or p.dineProgress~=nil or p.dineInterior or p.buildingKind=='htInn'
- return {model=inn and d.seatedModel and d.seatedModel.model or d.model,clip=a.clip,layers=layers,stopped=a.stopped,stance=clip.stanceAdjustmentLocalNative}
+ local rest=(p.stationProfile or{}).rest
+ local supportOffset=0
+ if clip.supportHeight and rest and rest.seatHeightAboveFloor then
+  local supported=1
+  if name=='rest_cot_enter'then supported=a.clipTime/clip.duration
+  elseif name=='rest_cot_exit'then supported=1-a.clipTime/clip.duration
+  elseif name=='rest_bench'and p.mode~='rest'then
+   supported=math.min(1,a.clipTime/(clip.duration*.18),(clip.duration-a.clipTime)/(clip.duration*.18))
+  end
+  supportOffset=(rest.seatHeightAboveFloor-clip.supportHeight)*supported
+ end
+ return {supportOffset=supportOffset,model=inn and d.seatedModel and d.seatedModel.model or d.model,clip=a.clip,layers=layers,stopped=a.stopped,stance=clip.stanceAdjustmentLocalNative}
 end
 function api.Attach(session)
  state={native=session,world=session.view,accumulator=0,time=0,buildings={},options={releaseGame=true},appearances={}}
