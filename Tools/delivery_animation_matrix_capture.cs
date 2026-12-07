@@ -62,6 +62,13 @@ namespace MerchantKnights.Editor
        var mounted=new GameObject("OriginalMounted").AddComponent<TownMountedView>();mounted.transform.SetParent(root.transform,false);mounted.Bind(objects,Resources.Load<TownMountedCatalog>("Mounted/catalog"),store);mounted.Apply(frame.Table("mounted"),n=>actorViews.TryGetValue(n,out var actor)?actor.UnitRoot:null);
        var atmosphere=frame.Table("atmosphere");Color ColorOf(LuaTable t)=>new Color(TownValues.Number(t[1L]),TownValues.Number(t[2L]),TownValues.Number(t[3L]),1);var rawSun=ColorOf(atmosphere.Table("sun"));var rawAmbient=ColorOf(atmosphere.Table("ambient"));sun.color=rawSun.gamma;sun.intensity=TownValues.Number(atmosphere.Get("power"));RenderSettings.ambientLight=rawAmbient.gamma;
        var cube=Resources.Load<Cubemap>("VisualEnvironment/DaySpecularHDR");if(cube){LegacyVisualEnvironment.Apply(cube,false,new Vector3(rawAmbient.r,rawAmbient.g,rawAmbient.b));}
+       if(Option("--animation-matrix-actor-only")=="true")
+       {
+        // Inspection camera only: preserve all original actor transforms and
+        // attachments, while excluding unrelated canonical building shells.
+        foreach(var actorView in actorViews.Values)foreach(var t in actorView.UnitRoot.GetComponentsInChildren<Transform>(true))t.gameObject.layer=31;
+        camera.cullingMask=1<<31;
+       }
        var actorRoot=actorViews.Values.First().UnitRoot;var focus=actorRoot.position+Vector3.up*.85f;camera.orthographicSize=1.9f;int phaseIndex=sampleNumber++;foreach(float yaw in yaws){camera.transform.position=focus+Quaternion.Euler(pitch,yaw,0)*new Vector3(0,0,-20);camera.transform.LookAt(focus);
        string filename=id+"-"+phaseIndex.ToString("D2")+"-yaw"+yaw.ToString("0.##",System.Globalization.CultureInfo.InvariantCulture)+".png";camera.Render();var old=RenderTexture.active;try{RenderTexture.active=target;image.ReadPixels(new Rect(0,0,960,540),0,0);image.Apply();}finally{RenderTexture.active=old;}File.WriteAllBytes(Path.Combine(output,filename),image.EncodeToPNG());frames++;
        samples.Add(new JObject{{"image",filename},{"input",(string)token["file"]},{"meta",token["meta"].DeepClone()},{"skinnedMeshes",root.GetComponentsInChildren<SkinnedMeshRenderer>(true).Length},{"actualCameraRender",true},{"animationAssetsExplicitlyLoaded",true},{"yaw",yaw},{"pitch",pitch}});}

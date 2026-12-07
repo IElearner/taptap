@@ -1,0 +1,1650 @@
+{
+  "schema": "original-dynamic-actor-adoption-2",
+  "passed": true,
+  "sourceCallChain": [
+    "NativeInterior.queue -> addBench -> ProductionMotion.Bench using InteractionBank",
+    "Scene.pose transferSlot and collectOutput->take",
+    "Skinned.InteractionDefinition switches Sawmill bank/rig for source handoff/carry",
+    "Original returned active definitions; no historical file glob"
+  ],
+  "buildingsEvaluated": 34,
+  "contexts": 1275,
+  "dynamicDefinitions": [
+    {
+      "key": "@interaction:htSawmill:1",
+      "building": "htSawmill",
+      "model": "tripo-cast-v1/utCarpenter/utCarpenter.mdl",
+      "clips": 54,
+      "selectionPose": {
+        "buildingKind": "htSawmill",
+        "dineProgress": 1,
+        "mode": "dine"
+      }
+    },
+    {
+      "key": "@interaction:htSawmill:2",
+      "building": "htSawmill",
+      "model": "tripo-cast-v1/utCarpenter/utCarpenter.mdl",
+      "clips": 94,
+      "selectionPose": {
+        "buildingKind": "htSawmill",
+        "mode": "placeMaterial",
+        "transferSlot": {}
+      }
+    }
+  ],
+  "newAnimations": [
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/close-v9/goods_input_1_e12bbeb96.ani",
+      "sha256": "22544f8e5e47e4b3b976cb3fd6c4e75a314257b4d6b20d3cc399304e1610a15a",
+      "bytes": 164624,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/input/1/wtTrunk/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 1
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/input/1/wtTrunk/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 1
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/full-v6/bench_wtTimber_collectOutput_2.ani",
+      "sha256": "cbded440220e105bca1cefab1317ad15269805094171911d73c90611fd1156f7",
+      "bytes": 164631,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "bench/wtTimber/collectOutput/1",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "bench",
+          "index": 1
+        },
+        {
+          "building": "htSawmill",
+          "context": "bench-held/wtTimber/collectOutput/1",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "bench",
+          "index": 1
+        },
+        {
+          "building": "htSawmill",
+          "context": "bench/wtTimber/collectOutput/2",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "bench",
+          "index": 2
+        },
+        {
+          "building": "htSawmill",
+          "context": "bench-held/wtTimber/collectOutput/2",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "bench",
+          "index": 2
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/full-v6/bench_wtTimber_placeMaterial_1.ani",
+      "sha256": "c2a9af2519ba8bed992d2e256dfbda03d6134eb12444d7449f91638c48cecb08",
+      "bytes": 164631,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "bench/wtTimber/placeMaterial/1",
+          "mode": "placeMaterial",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "bench",
+          "index": 1
+        },
+        {
+          "building": "htSawmill",
+          "context": "bench-held/wtTimber/placeMaterial/1",
+          "mode": "placeMaterial",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "bench",
+          "index": 1
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/full-v6/loaded_tripoLog_71df2.ani",
+      "sha256": "429311af54445502d680c4c0114c8924f176d15bd66cdebec97abddd6861b89e",
+      "bytes": 110862,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/input/3/wtTrunk/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 3
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/input/2/wtTrunk/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 2
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/input/5/wtTrunk/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 5
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/input/4/wtTrunk/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 4
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/input/1/wtTrunk/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 1
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/input/6/wtTrunk/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 6
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/full-v6/loaded_tripoPlank_823b8.ani",
+      "sha256": "af09a52f2d14deb15650f3dc309838faaf4e53e19d4db475139f78e18dcfc2b6",
+      "bytes": 110864,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/26/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 26
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/21/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 21
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/2/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 2
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/24/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 24
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/22/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 22
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/20/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 20
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/12/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 12
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/25/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 25
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/14/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 14
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/19/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 19
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/16/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 16
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/17/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 17
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/10/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 10
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/6/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 6
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/7/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 7
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/13/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 13
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/11/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 11
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/23/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 23
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/5/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 5
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/1/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 1
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/8/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 8
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/4/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 4
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/bench/1/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "bench",
+          "index": 1
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/27/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 27
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/9/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 9
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/15/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 15
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/bench/2/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "bench",
+          "index": 2
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/3/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 3
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/18/wtTimber/walk",
+          "mode": "walk",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 18
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/full-v6/resting_tripoLog_71df2.ani",
+      "sha256": "58d8b3bdbb63cf9aff49f22818b1a4ff514f130417cee081d6385b20f034dcf0",
+      "bytes": 110863,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/input/3/wtTrunk/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 3
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/input/2/wtTrunk/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 2
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/input/5/wtTrunk/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 5
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/input/4/wtTrunk/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 4
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/input/1/wtTrunk/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 1
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/input/6/wtTrunk/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 6
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/full-v6/resting_tripoPlank_823b8.ani",
+      "sha256": "5749833e4812f6bfa19a6b5422740d926b2a3bf12a334a92ec841a75a6fae59a",
+      "bytes": 110865,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/26/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 26
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/21/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 21
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/2/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 2
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/24/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 24
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/22/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 22
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/20/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 20
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/12/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 12
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/25/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 25
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/14/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 14
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/19/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 19
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/16/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 16
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/17/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 17
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/10/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 10
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/6/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 6
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/7/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 7
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/13/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 13
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/11/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 11
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/23/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 23
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/5/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 5
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/1/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 1
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/8/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 8
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/4/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 4
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/bench/1/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "bench",
+          "index": 1
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/27/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 27
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/9/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 9
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/15/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 15
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/bench/2/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "bench",
+          "index": 2
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/3/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 3
+        },
+        {
+          "building": "htSawmill",
+          "context": "carry/wtTimber/output/18/wtTimber/idle",
+          "mode": "idle",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 18
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_input_2_b12068911.ani",
+      "sha256": "00354b96e761394dd3b9a4baebd41760a3c34e8e6f711dde27d44d2f6076d4d8",
+      "bytes": 164624,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/input/2/wtTrunk/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 2
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/input/2/wtTrunk/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 2
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_input_3_b3806d18c.ani",
+      "sha256": "2cf5f3beeb38d56285b8af18833e5dc404a67a6ac79e28dec26be8c6da358d62",
+      "bytes": 164624,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/input/3/wtTrunk/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 3
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/input/3/wtTrunk/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 3
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_input_4_f851c7aaa.ani",
+      "sha256": "b49942a34865e9de77bb2103d445ee193a5e141ae615c1e5974013096c353ea8",
+      "bytes": 164624,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/input/4/wtTrunk/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 4
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/input/4/wtTrunk/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 4
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_input_5_2b4c88ad6.ani",
+      "sha256": "29bbe0180108ff8c8968871fe491e2aa8d1ba3516e5747e04a7f25866ac8b23b",
+      "bytes": 164624,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/input/5/wtTrunk/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 5
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/input/5/wtTrunk/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 5
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_input_6_6723aeaf0.ani",
+      "sha256": "ef1222c0a7fc77d58ab51d3ceacd18e6c1d385e790d9d83b35632af9316974e1",
+      "bytes": 164624,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/input/6/wtTrunk/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 6
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/input/6/wtTrunk/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTrunk",
+          "group": "input",
+          "index": 6
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_10_434d5f056.ani",
+      "sha256": "eca0308d1b40707ef30e9ed917abfcd40808c9cc9595b2773d16d5454e153670",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/10/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 10
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/10/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 10
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_11_9a78ac22e.ani",
+      "sha256": "030e016f44aa2ff33f2ea73e3332b99311a9e790c991af3751c1fbf5d1a405fe",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/11/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 11
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/11/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 11
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_12_f773db90d.ani",
+      "sha256": "0678e0b2790eb576e962e45452c55cd03767fa5740d2928f18719f2af214f0f0",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/12/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 12
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/12/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 12
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_13_eefd41f3e.ani",
+      "sha256": "94ee56016400235152672a50db8c436d3469f13b70dbf01a2f4d067c9efd4711",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/13/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 13
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/13/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 13
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_14_5780de3d6.ani",
+      "sha256": "bb36b24897c90c5be0c4ec2694c3fe6b216ca8fe9a7f1d687614a3ce5678b181",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/14/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 14
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/14/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 14
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_15_cacff73f2.ani",
+      "sha256": "93cde61274fa66818d478aef3cbfe4752bd27343c8e942b643c1952f1acb27d8",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/15/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 15
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/15/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 15
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_16_fd002458f.ani",
+      "sha256": "47bd9775763ead1f6f4dd7d12e9da050712a126952a80eb2e5e4ed4719ef3190",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/16/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 16
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/16/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 16
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_17_26945879b.ani",
+      "sha256": "cc8caa8f6fe3a0fbd75426a33c3962522de6e673343faa29e38c0b81d952ba17",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/17/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 17
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/17/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 17
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_18_f4520402c.ani",
+      "sha256": "8f604ac16e2b67046c57a34cc0006caafe958f944f51d5fc1cb19b5b5a91db8b",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/18/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 18
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/18/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 18
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_19_e5c474d2c.ani",
+      "sha256": "fb3fbb33a23ee871020c4b69564e6fcf28ff91c4fa07b1578e99fe660cd59d02",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/19/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 19
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/19/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 19
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_1_4b383be17.ani",
+      "sha256": "f1793e6792d6b550322c8b7fadaa4805ecb367ee73d93d55d780860a11783bec",
+      "bytes": 164625,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/1/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 1
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/1/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 1
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_20_a2ee56a5e.ani",
+      "sha256": "44f71aa9c3b2ab3597ec3e7e2c9ba200a3480d26dde3daaaa2098bf7572e9fb0",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/20/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 20
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/20/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 20
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_21_cc997fb59.ani",
+      "sha256": "f261690c29c2e31f952938bba214e2791f6ddef7fbf85e797f58475fed19f13b",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/21/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 21
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/21/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 21
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_22_f699a407e.ani",
+      "sha256": "3c6898e9632086b3e84d7ad177476310f7a4aa57557ac8573ec0167a08b53934",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/22/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 22
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/22/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 22
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_23_03a07a246.ani",
+      "sha256": "794e3cd95734a8a987a84f8bfc8cec179e37a8dea25f937bce668ecf33db7291",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/23/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 23
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/23/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 23
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_24_be528928c.ani",
+      "sha256": "cbd8019b96c14b2af1bd2cb5e65207538d9688c080123d21836c86412d90608b",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/24/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 24
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/24/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 24
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_25_0d87222ac.ani",
+      "sha256": "4a4f8d12dd9e51043cc45d87c68b49b59efca0b23a9f1cb812e05dcb50ff41d7",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/25/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 25
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/25/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 25
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_26_2f880cf67.ani",
+      "sha256": "e546d18ce95d944c9a5e731054865bb87105a987a779722f67ec702d048a85cf",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/26/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 26
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/26/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 26
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_27_87e802f79.ani",
+      "sha256": "01c98ef3409693da7fda35c1cd05357e995d4954e7da3bc8729831cef16dc05c",
+      "bytes": 164626,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/27/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 27
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/27/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 27
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_2_021d4b24d.ani",
+      "sha256": "cdc87df6d57525bb679ef4519714308fe168ae5eac64b32bdbea8b422de12c2b",
+      "bytes": 164625,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/2/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 2
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/2/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 2
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_3_3b85887e1.ani",
+      "sha256": "a3cc4f8b98cfa0a8d69858644644eecff4722ca182d0d31e835c9dd4e16e5bc0",
+      "bytes": 164625,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/3/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 3
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/3/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 3
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_4_8376438a1.ani",
+      "sha256": "25a8957dc5e79883dc4926eb4197d48aa45c4876c25c9421810276e8fac80c37",
+      "bytes": 164625,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/4/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 4
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/4/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 4
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_5_d7e6981d0.ani",
+      "sha256": "48e732d52811d735542442c5933a3808cc5d5151d0a4afa4f8288d241b7d1710",
+      "bytes": 164625,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/5/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 5
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/5/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 5
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_6_c01b112c8.ani",
+      "sha256": "7a565bd6c14b1e8975636587d923c3f7193a77b08caffd8da625973093767917",
+      "bytes": 164625,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/6/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 6
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/6/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 6
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_7_a15c43a39.ani",
+      "sha256": "09dbc913ae69c46562ddc6e7af6d7c6a35bd824ee3a423e0f466f3d3113b36ab",
+      "bytes": 164625,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/7/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 7
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/7/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 7
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_8_5f2677940.ani",
+      "sha256": "1b76dd8f6ff7720222fc45c146bd7d97eefff15f8ebbc25f4b6af2916658e8ce",
+      "bytes": 164625,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/8/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 8
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/8/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 8
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    },
+    {
+      "path": "production-motion-amplitude-v1/htSawmill/shelf-refine-v8/goods_output_9_965e88a4c.ani",
+      "sha256": "6c7797e8d01f49ca755b39618269f92d6856748eb9833df35d090ed1b15ae7cd",
+      "bytes": 164625,
+      "exactSelectionContexts": [
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/9/wtTimber/take",
+          "mode": "take",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 9
+        },
+        {
+          "building": "htSawmill",
+          "context": "slot/wtTimber/output/9/wtTimber/put",
+          "mode": "put",
+          "recipe": 1,
+          "ware": "wtTimber",
+          "group": "output",
+          "index": 9
+        }
+      ],
+      "selectionProof": "Original selector on current binding"
+    }
+  ],
+  "newFileCount": 39,
+  "newBytes": 6205353,
+  "allNewFilesAreAni": true,
+  "oldAdoptedFiles": 4403,
+  "newAdoptedFiles": 4442,
+  "newDistantFiles": 507,
+  "newDistantBytes": 29516526,
+  "nearReadyIncludesAllDynamicAnimations": true,
+  "sourceSHA256": {
+    "Tools/export_legacy_catalog.lua": "795a7b25938304c613171d6797ae884a18feedd9eb8e575e24345d2b99e80571",
+    "Tools/delivery_actor_contexts.lua": "050113b0356ed989d2e9f802e8f40bf6df78256d2fa98771ab3421f68ed49e66",
+    "Tools/prepare_town_assets.py": "e0e7e21827b84a86764e5d2bd80fdcbc966c0393f6775696508e02efc42900d8",
+    "Tools/prepare_distant_actor_assets.py": "c449a6aa5e994a60e47db3fbfa0e0f8f859b07238117323311db3d6722acdd7a",
+    "Tools/distant_actor_recording.lua": "919451e53c61d990cbe7144627bd8f2696f257227baa855e6ddc5e14cec89b22",
+    "Tools/prepare_production_object_assets.py": "b06a819d729580c7606d4a23995ef136ae2bda5cb869b0cba574db337eda1063",
+    "Tools/prepare_actor_readiness_assets.py": "6847527637230db7e4e6d2444b9afac6d763db2014ab34f376ef7fdab880e1fe"
+  },
+  "manifestPreview": ".local-fixtures/town-assets.interaction-preview.json",
+  "AssetsWritten": false,
+  "UnityLaunched": false,
+  "GPU": false,
+  "scope": "Current selected dynamic definitions and bindings only; root must stage/import/render, original snapshot reachability and rendered acceptance distinct"
+}

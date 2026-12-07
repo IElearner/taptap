@@ -1,0 +1,71 @@
+{
+  "schema": "presentation-native-binary-proof-1",
+  "passed": true,
+  "sourceHeaderSHA256": "fc0b7a789034fd55357c323dd3fcbf7c364cd90a84726e6893097d6d222995dd",
+  "sourceLuaSHA256": "cd371e92345fb193a88ca1543ccf82c28390c36e61b4252a5d5f1592d897b9ac",
+  "librarySHA256": "91c9bd864596320ff881fbc84503bbbe4bd138cd103d4f5673910245f58c4fd6",
+  "stagingOnly": true,
+  "existingPluginModified": false,
+  "originalAbiUnchanged": true,
+  "frames": [
+    {
+      "name": "edge",
+      "bytes": 310,
+      "allWiresIdentical": true,
+      "luaMilliseconds": 0.026600000000002,
+      "nativeMilliseconds": 0.0040999999999985
+    },
+    {
+      "name": "frame-1",
+      "bytes": 689022,
+      "allWiresIdentical": true,
+      "luaMilliseconds": 28.5676,
+      "nativeMilliseconds": 2.5371
+    },
+    {
+      "name": "frame-2",
+      "bytes": 37240,
+      "allWiresIdentical": true,
+      "luaMilliseconds": 1.4734,
+      "nativeMilliseconds": 0.21089999999999
+    },
+    {
+      "name": "frame-3",
+      "bytes": 37240,
+      "allWiresIdentical": true,
+      "luaMilliseconds": 1.3846,
+      "nativeMilliseconds": 0.2124
+    },
+    {
+      "name": "frame-4",
+      "bytes": 37240,
+      "allWiresIdentical": true,
+      "luaMilliseconds": 1.384,
+      "nativeMilliseconds": 0.2092
+    },
+    {
+      "name": "frame-5",
+      "bytes": 37240,
+      "allWiresIdentical": true,
+      "luaMilliseconds": 1.6584,
+      "nativeMilliseconds": 0.2117
+    },
+    {
+      "name": "frame-6",
+      "bytes": 37240,
+      "allWiresIdentical": true,
+      "luaMilliseconds": 1.4866,
+      "nativeMilliseconds": 0.1808
+    }
+  ],
+  "validationErrorsChecked": 16,
+  "allocationFaultPoints": 8,
+  "allocationFailuresObserved": 5,
+  "temporaryLiveAllocationsAfterEveryCase": 0,
+  "customPairsSupported": true,
+  "normalAndErrorCleanup": "Lua5.4 to-be-closed userdata plus idempotent GC finalizer",
+  "CSharpWireEqualityInherited": "Identical to pure Lua corpus already checked byte-for-byte against C# encoder/decoder",
+  "UnityLaunched": false,
+  "GPU": false,
+  "PlayerFpsMeasured": false
+}

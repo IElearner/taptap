@@ -47,6 +47,7 @@ for kind in pairs(library.buildings)do
   variants[#variants+1]={recipeIndex=index,prefab=definition.prefab,roofNodes=definition.roofNodes,bounds=definition.bounds}
  end
 end
+catalog.actorInteractions=assert(loadfile('Tools/delivery_actor_contexts.lua'))().Collect(actors,stations,library)
 check(catalog,'catalog')
 local f=assert(io.open(output,'wb'));f:write(cjson.encode(catalog));f:close()
 print('Frozen catalog exported: architecture '..library.version..', selected actors and production banks.')

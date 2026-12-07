@@ -1,7 +1,13 @@
 -- SPDX-License-Identifier: AGPL-3.0-only
 -- SDK command recording only. All selection, coordinates and geometry builders
 -- run from the unchanged frozen Environment/DepositView/ConstructionView modules.
-local M={};local xmlData;local states=setmetatable({},{__mode='k'})
+local M={};local binaryEncoder
+function M.Binary(encoder)assert(encoder==nil or type(encoder)=='function','Invalid projection encoder');binaryEncoder=encoder end
+local function encodedProjection(value,binary)
+ if binary then return assert(binaryEncoder,'Configure deposits binary encoder first')(value)end
+ return require('platform.Codec').Encode(value,1)
+end
+local xmlData;local states=setmetatable({},{__mode='k'})
 local function f(v)return(string.unpack('<f',string.pack('<f',v or 0)))end
 local V={};V.__index=function(a,k)if k=='lengthSquared'then return f(f(f(a.x*a.x)+f(a.y*a.y))+f(a.z*a.z))end;return V[k]end
 local function vec(x,y,z)return setmetatable({x=f(x),y=f(y),z=f(z)},V)end
@@ -150,7 +156,7 @@ local function geometryVertices(g)
  end
  g.recordedVertices=rows;return rows
 end
-local function export(state)
+local function export(state,binary)
  local models,geometry={},{}
  local function emit(path,vertices,material,position,rotation,scale,shadow,color)
   if #vertices==0 then return end
@@ -179,9 +185,9 @@ local function export(state)
  local chunks={};for path,body in pairs(geometry)do if lastGeometry[path]~=body then chunks[#chunks+1]=body end end
  for path in pairs(lastGeometry)do if not geometry[path]then chunks[#chunks+1]=text(path)..string.pack('<I4I4',0,0);cachedChunks[path]=nil end end
  table.sort(chunks);stream='MKG2'..string.pack('<I4',#chunks)..table.concat(chunks);lastGeometry=geometry
- return require('platform.Codec').Encode({models=models,audit=state.audit},1)
+ return encodedProjection({models=models,audit=state.audit},binary)
 end
-function M.Frame(world,options)
+function M.Frame(world,options,binary)
  assert(xmlData,'Configure original parsed XML first');options=options or{}
  return scoped(function()
   local E=require('scheme1.Environment');local D=require('scheme1.DepositView')
@@ -202,7 +208,7 @@ function M.Frame(world,options)
   local changed=Clip.Update(state.clip,world);local roadState=state.classification;R.Update(roadState,world,state.clip,changed)
   for key in pairs(roadState.specials)do local r=world.roads[key];if r and(r.roadType~='bridge'or not world.explored or world.explored[key])then roadView(state,key,r);state.audit.roads[key]=state.roads[key].audit end end
   for key,v in pairs(state.roads)do if not roadState.specials[key]then v.root:Remove();state.roads[key]=nil end end
-  return export(state)
+  return export(state,binary)
  end)
 end
 function M.Geometry()return stream end

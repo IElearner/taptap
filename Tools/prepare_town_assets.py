@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Stage adopted architecture, rigs and animation clips; never select directory versions."""
+import argparse
 import hashlib
 import json
 import shutil
@@ -7,9 +8,12 @@ import struct
 import xml.etree.ElementTree as ET
 from pathlib import Path, PurePosixPath
 
+parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--plan-only',action='store_true',help='Resolve all current source references into .local-fixtures only; never write Assets');args=parser.parse_args()
 game = Path(__file__).resolve().parents[1]
 assets = game.parent / 'LegacyPrivate/LegacyPublish/assets'
 catalog = json.loads((game / '.local-fixtures/runtime-catalog.json').read_text())
+assert catalog.get('actorInteractions',{}).get('schema')=='original-dynamic-actor-contexts-1','Regenerate source actor interaction contexts with export_legacy_catalog.lua first'
+transfer=json.loads((game.parent/'LegacyPrivate/BackupBundle/TRANSFER_MANIFEST.json').read_text())['files']
 audited = json.loads((game / '.local-fixtures/runtime-asset-map.json').read_text())['files']
 destination = game / 'UnityProject/Assets/Game/Imported/Legacy'
 pending, records = [], {}
@@ -81,6 +85,26 @@ for kind, group in [('mobile', catalog['actors']['mobile']), ('byBuilding', cata
             alternate = dict(definition, model=seated['model'])
             alternates[seated['model']] = model_record(seated['model'], alternate)
         actors.append(record)
+# Definitions returned by the original runtime InteractionDefinition are live
+# selections (e.g. Sawmill handoffs use a different actor/bank than saw work).
+interaction_records=[]
+for context in catalog.get('actorInteractions',{}).get('definitions',[]):
+    definition=context['definition']
+    record=model_record(context['key'],definition)
+    record['role']=definition['role'];record['simulationRole']=context['role'];record['clips']=[]
+    for name,clip in definition['clips'].items():
+        path=clip.get('file') or definition.get('animationRoot',definition['model'].rsplit('/',1)[0]+'/')+name+'.ani'
+        if (assets/path).is_file():resource(path);record['clips'].append(dict(name=name,path=path))
+        elif clip.get('file'):raise FileNotFoundError('Selected original interaction clip missing: '+path)
+    for field in ('animation','carryAnimation'):resource(definition.get('rackBank',{}).get(field))
+    motion='sawmill' if 'SawSocket' in definition.get('sockets',{}) else definition['role']
+    for suffix in ('-arms.ani','-gait.ani'):
+        path='tripo-cast-v1/body-motion/'+motion+suffix
+        if (assets/path).is_file():resource(path)
+    if not any(a['model']==record['model'] for a in actors):alternates[record['model']]=model_record(record['model'],definition)
+    seated=definition.get('seatedModel')
+    if seated:alternates[seated['model']]=model_record(seated['model'],dict(definition,model=seated['model']))
+    interaction_records.append(record)
 props = []
 prop_definitions = dict(catalog['stations'].get('props',{}))
 prop_definitions.update(catalog['props'])
@@ -132,6 +156,8 @@ while pending:
         raise ValueError(f'Unsafe resource path: {relative}')
     raw = (assets / relative).read_bytes()
     digest = hashlib.sha256(raw).hexdigest()
+    frozen=transfer.get('LegacyPublish/assets/'+relative)
+    assert frozen and digest==frozen['sha256'],'Selected original differs from frozen inventory: '+relative
     if relative in audited:
         assert digest == audited[relative]['sha256'], relative
     dependencies = []
@@ -151,12 +177,12 @@ while pending:
         if (assets / sidecar).is_file():
             dependencies.append(sidecar)
     records[relative] = dict(legacyPath=relative, sha256=digest, bytes=len(raw), dependencies=sorted(set(dependencies)))
-    target = destination / relative
-    target.parent.mkdir(parents=True, exist_ok=True)
-    if target.exists() and hashlib.sha256(target.read_bytes()).hexdigest() != digest:
-        raise RuntimeError(f'Staged asset changed; refusing overwrite: {relative}')
-    if not target.exists():
-        shutil.copyfile(assets / relative, target)
+    if not args.plan_only:
+        target = destination / relative
+        target.parent.mkdir(parents=True, exist_ok=True)
+        if target.exists() and hashlib.sha256(target.read_bytes()).hexdigest() != digest:
+            raise RuntimeError(f'Staged asset changed; refusing overwrite: {relative}')
+        if not target.exists():shutil.copyfile(assets / relative, target)
     pending.extend(dependencies)
 
 # Preserve original skeleton names for the source animation-layer masks.
@@ -186,11 +212,11 @@ def bones(path):
         offset += (4 if mask & 1 else 0) + (24 if mask & 2 else 0)
     return names
 
-models = sorted({row['model'] for row in actors} | set(alternates))
+models = sorted({row['model'] for row in actors+interaction_records} | set(alternates))
 data = dict(schema='merchant-knights-town-assets-1', buildings=buildings, actors=actors, alternateActors=list(alternates.values()), props=props,
-            nodeTransforms=node_transforms, construction=construction,
+            nodeTransforms=node_transforms, construction=construction, interactionActors=interaction_records,interactionContexts=catalog.get('actorInteractions',{}).get('contexts',[]),
             terrainMaterials=terrain, files=[records[key] for key in sorted(records)],
             skeletons=[dict(model=path, bones=bones(path)) for path in models],
             fullGameAcceptance=False, frameMeshesDeferred='Distant baked-frame meshes remain in the audited archive; no deletion or full LOD acceptance asserted.')
-(destination.parent / 'town-assets.json').write_text(json.dumps(data, indent=2) + '\n')
-print(f'Staged {len(records)} adopted source files, {sum(x["bytes"] for x in records.values())} bytes; {len(buildings)} buildings and {len(actors)} rig selections.')
+((game/'.local-fixtures/town-assets.interaction-preview.json') if args.plan_only else (destination.parent/'town-assets.json')).write_text(json.dumps(data, indent=2) + '\n')
+print(f'{"Planned" if args.plan_only else "Staged"} {len(records)} adopted source files, {sum(x["bytes"] for x in records.values())} bytes; {len(buildings)} buildings and {len(actors)} rig selections.')

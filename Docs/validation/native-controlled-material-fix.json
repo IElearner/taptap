@@ -1,0 +1,11 @@
+{
+  "schema": "unity-native-controlled-material-fix-1",
+  "passed": true,
+  "sourceSHA256": "853bb8d6dd5f2e3acffbc87f4a2433e37adf536a23886f83d199c6ada2023416",
+  "source": "Tools/native_controlled_capture.cs",
+  "materialsFromOriginalXml": true,
+  "originalGeometrySlotBinding": "UrhoXmlAssets.AssignMaterials",
+  "catalogProceduralMaterialLookupRemoved": true,
+  "UnityLaunched": false,
+  "GPU": false
+}

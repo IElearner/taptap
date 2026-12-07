@@ -78,6 +78,12 @@ def main():
   actual=town.get('construction',{})
   mismatch=[name for name,row in expected.items() if actual.get(name)!=row]
   if mismatch:failures.extend({'file':n,'type':'missing-or-different-near-construction-profile'} for n in mismatch)
+  interactions=catalog.get('actorInteractions')
+  if not isinstance(interactions,dict)or interactions.get('schema')!='original-dynamic-actor-contexts-1':failures.append({'file':'.local-fixtures/runtime-catalog.json','type':'missing-original-actor-interaction-contexts'})
+  else:
+   adopted={r['legacyPath']for r in town['files']}
+   for row in interactions.get('contexts',[]):
+    if row.get('file')and row['file']not in adopted:failures.append({'file':row['file'],'type':'missing-selected-dynamic-actor-animation'})
   construction={'activeNearOrBoundNearProfiles':len(expected),'preparedProfiles':len(actual),'mismatch':mismatch,
                 'inactiveFarVariantsNotRequired':True,'nodeTransformMetadataPresent':bool(town.get('nodeTransforms'))}
   if not construction['nodeTransformMetadataPresent']:failures.append({'file':str(town_path.relative_to(ROOT)),'type':'missing-building-node-transform-metadata'})

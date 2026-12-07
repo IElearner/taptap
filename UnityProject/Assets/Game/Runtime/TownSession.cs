@@ -143,8 +143,8 @@ namespace MerchantKnights.Runtime
         }
         private void ReadAuxiliaryFrames()
         {
-            constructionFrame=(LuaTable)ExactSaveCodec.Decode(Authority.ConstructionFrame(Convert.ToDouble(frame.Get("time")))).Data;
-            depositFrame=(LuaTable)ExactSaveCodec.Decode(Authority.DepositFrame(inspectedBuilding)).Data;
+            constructionFrame=PresentationBinaryCodec.DecodeTable(Authority.ConstructionFrameBinary(Convert.ToDouble(frame.Get("time"))));
+            depositFrame=PresentationBinaryCodec.DecodeTable(Authority.DepositFrameBinary(inspectedBuilding));
         }
         private IEnumerable<string> AuxiliaryModels()=>ConstructionView.RequiredModels(constructionFrame).Concat(DepositView.RequiredModels(depositFrame));
         private void ApplyAuxiliaryFrames()
@@ -195,7 +195,7 @@ namespace MerchantKnights.Runtime
         private bool EnvironmentDistant=>frame?.Get("visualSelection")is LuaTable selection&&selection.Get("environmentDistant")is bool far&&far;
         private LuaTable ReadEnvironment()
         {
-            var result=(LuaTable)ExactSaveCodec.Decode(Authority.EnvironmentInstances()).Data;environmentDistant=EnvironmentDistant;return result;
+            var result=PresentationBinaryCodec.DecodeTable(Authority.EnvironmentInstancesBinary());environmentDistant=EnvironmentDistant;return result;
         }
         private LuaTable ReadFrame()
         {
@@ -304,7 +304,7 @@ namespace MerchantKnights.Runtime
             var finalFrames=new LuaTable();foreach(var entry in actors)if(value.Table("units").TryGetValue(entry.Key,out var current)){var frames=TownActorLines.Capture(entry.Value,(LuaTable)current);if(frames!=null)finalFrames[entry.Key.ToString(System.Globalization.CultureInfo.InvariantCulture)]=frames;}
             var effectsFrames=new LuaTable();foreach(var entry in actors)if(value.Table("units").TryGetValue(entry.Key,out var current)){var frames=TownSourceEffects.Capture(entry.Value,(LuaTable)current);if(frames!=null)effectsFrames[entry.Key.ToString(System.Globalization.CultureInfo.InvariantCulture)]=frames;}
             if(value.Get("moneyHouse")is LuaTable moneyHouse)MoneyView.Apply(moneyHouse);
-            var finalized=(LuaTable)ExactSaveCodec.Decode(Authority.FinalizeActorPresentation(finalFrames,effectsFrames,MoneyView.CaptureCargoSockets())).Data;
+            var finalized=PresentationBinaryCodec.DecodeTable(Authority.FinalizeActorPresentationBinary(finalFrames,effectsFrames,MoneyView.CaptureCargoSockets()));
             TownActorLines.Apply(finalized.Table("lines"),ProductionObjects,id=>actors.TryGetValue(id,out var actor)?actor:null,transform);EffectsView.Apply(finalized.Table("effects"));
             MoneyView.Apply(finalized.Table("moneyHouse"));
             byte[] geometry=Authority.ObjectGeometry();ProductionObjects.ApplyGeometry(geometry);MoneyView.ApplyGeometry(geometry);ProductionObjects.EndFrame();

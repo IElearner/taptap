@@ -14,6 +14,7 @@ function M.Dependencies(catalog)
  local function prop(name)local d=A.PropDefinition(name);if d then add('Model',d.model);for _,path in ipairs(d.materials or{d.material})do add('Material',path)end end end
  for role in pairs(catalog.actors.mobile)do definitions['role:'..role]=assert(Skin.Definition(role),'Missing selected original mobile '..role)end
  for building,row in pairs(catalog.actors.byBuilding)do definitions['building:'..building]=assert(Skin.Definition(row.role,building),'Missing selected original occupation '..building)end
+ for _,row in ipairs(catalog.interactions or{})do local base=assert(Skin.Definition(row.role,row.buildingKind));definitions['interaction:'..row.key]=assert(Skin.InteractionDefinition(base,row.selectionPose))end
  -- Call the original loader before reading its closed-over, verified manifests.
  local motionSet=up(Skin.LodPose,'motionSet');local gripPose=up(Skin.LodPose,'gripPose')
  for key,d in pairs(definitions)do

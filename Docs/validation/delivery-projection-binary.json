@@ -1,0 +1,259 @@
+{
+  "schema": "projection-binary-bridge-proof-1",
+  "passed": true,
+  "APIs": [
+    "G.Binary(encoder)",
+    "G.Instances(world,selection,binary)",
+    "G.ConstructionFrame(world,time,distant,binary)",
+    "D.Binary(encoder)",
+    "D.Frame(world,options,binary)"
+  ],
+  "defaultJsonUnchanged": true,
+  "MKG2Untouched": true,
+  "originalDepositGeometryByteEqual": true,
+  "constructionUnchangedReadsKeepEmptyGeometryDelta": true,
+  "legalConstructionNearAndFarNonempty": true,
+  "authorityAndFixtureSnapshotsByteUnchanged": true,
+  "cases": [
+    {
+      "name": "environment-seed17-false",
+      "jsonBytes": 4857,
+      "binaryBytes": 4336,
+      "allFieldsAndBitsIdentical": true,
+      "scope": "Original Environment.Create/Update/SetDetail; no authority mutation",
+      "jsonEncodeMilliseconds": 0.34640000000081,
+      "nativeEncodeMilliseconds": 0.012300000000209
+    },
+    {
+      "name": "environment-seed17-true",
+      "jsonBytes": 5000,
+      "binaryBytes": 4479,
+      "allFieldsAndBitsIdentical": true,
+      "scope": "Original Environment.Create/Update/SetDetail; no authority mutation",
+      "jsonEncodeMilliseconds": 0.31899999999894,
+      "nativeEncodeMilliseconds": 0.014400000000592
+    },
+    {
+      "name": "construction-seed17",
+      "jsonBytes": 106,
+      "binaryBytes": 63,
+      "allFieldsAndBitsIdentical": true,
+      "scope": "Original construction at same world/time/detail",
+      "jsonEncodeMilliseconds": 0.0094000000018468,
+      "nativeEncodeMilliseconds": 0.00069999999823267
+    },
+    {
+      "name": "deposits-seed17",
+      "jsonBytes": 120,
+      "binaryBytes": 77,
+      "allFieldsAndBitsIdentical": true,
+      "scope": "Original geological views; same table, MKG2 separate",
+      "jsonEncodeMilliseconds": 0.0096000000013419,
+      "nativeEncodeMilliseconds": 0.00090000000056989
+    },
+    {
+      "name": "environment-review300-false",
+      "jsonBytes": 144821,
+      "binaryBytes": 129730,
+      "allFieldsAndBitsIdentical": true,
+      "scope": "Original Environment.Create/Update/SetDetail; no authority mutation",
+      "jsonEncodeMilliseconds": 10.581999999999,
+      "nativeEncodeMilliseconds": 0.36829999999952
+    },
+    {
+      "name": "environment-review300-true",
+      "jsonBytes": 147369,
+      "binaryBytes": 132278,
+      "allFieldsAndBitsIdentical": true,
+      "scope": "Original Environment.Create/Update/SetDetail; no authority mutation",
+      "jsonEncodeMilliseconds": 10.3567,
+      "nativeEncodeMilliseconds": 0.3294000000011
+    },
+    {
+      "name": "construction-review300",
+      "jsonBytes": 106,
+      "binaryBytes": 63,
+      "allFieldsAndBitsIdentical": true,
+      "scope": "Original construction at same world/time/detail",
+      "jsonEncodeMilliseconds": 0.0052000000010821,
+      "nativeEncodeMilliseconds": 0.00080000000082237
+    },
+    {
+      "name": "deposits-review300",
+      "jsonBytes": 68268,
+      "binaryBytes": 63540,
+      "allFieldsAndBitsIdentical": true,
+      "scope": "Original geological views; same table, MKG2 separate",
+      "jsonEncodeMilliseconds": 3.6429999999996,
+      "nativeEncodeMilliseconds": 0.17740000000117
+    },
+    {
+      "name": "bridge-roadwork",
+      "jsonBytes": 1857,
+      "binaryBytes": 1753,
+      "allFieldsAndBitsIdentical": true,
+      "scope": "Original AddCrossing 5 deck parcels; isolated pre-existing presentation fixture, not formal gameplay",
+      "jsonEncodeMilliseconds": 0.47840000000008,
+      "nativeEncodeMilliseconds": 0.068100000001436
+    },
+    {
+      "name": "construction-legal-false",
+      "jsonBytes": 297,
+      "binaryBytes": 243,
+      "allFieldsAndBitsIdentical": true,
+      "scope": "Original legal plan command, real nonempty initial construction site; no injected stock/progress",
+      "jsonEncodeMilliseconds": 0.018200000002366,
+      "nativeEncodeMilliseconds": 0.0011999999998125
+    },
+    {
+      "name": "construction-legal-true",
+      "jsonBytes": 297,
+      "binaryBytes": 243,
+      "allFieldsAndBitsIdentical": true,
+      "scope": "Original legal plan command, real nonempty initial construction site; no injected stock/progress",
+      "jsonEncodeMilliseconds": 0.025099999999156,
+      "nativeEncodeMilliseconds": 0.0015999999988026
+    },
+    {
+      "name": "finalized-aux",
+      "jsonBytes": 119130,
+      "binaryBytes": 107208,
+      "allFieldsAndBitsIdentical": true,
+      "scope": "Original line/effect AfterBones source fixture outputs + actual legally purchased cashier event; post-bone frames controlled fixture",
+      "jsonEncodeMilliseconds": 7.8251999999992,
+      "nativeEncodeMilliseconds": 0.38279999999986
+    }
+  ],
+  "managedOracle": {
+    "passed": true,
+    "typedValueAndBoundsTests": 3,
+    "nativeLengthBasedAbiVerified": true,
+    "cases": [
+      {
+        "name": "bridge-roadwork",
+        "jsonBytes": 1857,
+        "binaryBytes": 1753,
+        "csharpExactDecodeMilliseconds": 0.039475,
+        "csharpBinaryDecodeMilliseconds": 0.007665000000000001,
+        "originalExactDataEqual": true,
+        "LuaAndCSharpWireByteEqual": true
+      },
+      {
+        "name": "construction-legal-false",
+        "jsonBytes": 297,
+        "binaryBytes": 243,
+        "csharpExactDecodeMilliseconds": 0.00683,
+        "csharpBinaryDecodeMilliseconds": 0.00127,
+        "originalExactDataEqual": true,
+        "LuaAndCSharpWireByteEqual": true
+      },
+      {
+        "name": "construction-legal-true",
+        "jsonBytes": 297,
+        "binaryBytes": 243,
+        "csharpExactDecodeMilliseconds": 0.0066,
+        "csharpBinaryDecodeMilliseconds": 0.0013000000000000002,
+        "originalExactDataEqual": true,
+        "LuaAndCSharpWireByteEqual": true
+      },
+      {
+        "name": "construction-review300",
+        "jsonBytes": 106,
+        "binaryBytes": 63,
+        "csharpExactDecodeMilliseconds": 0.0031200000000000004,
+        "csharpBinaryDecodeMilliseconds": 0.000375,
+        "originalExactDataEqual": true,
+        "LuaAndCSharpWireByteEqual": true
+      },
+      {
+        "name": "construction-seed17",
+        "jsonBytes": 106,
+        "binaryBytes": 63,
+        "csharpExactDecodeMilliseconds": 0.003045,
+        "csharpBinaryDecodeMilliseconds": 0.00036,
+        "originalExactDataEqual": true,
+        "LuaAndCSharpWireByteEqual": true
+      },
+      {
+        "name": "deposits-review300",
+        "jsonBytes": 68268,
+        "binaryBytes": 63540,
+        "csharpExactDecodeMilliseconds": 1.267825,
+        "csharpBinaryDecodeMilliseconds": 0.31546,
+        "originalExactDataEqual": true,
+        "LuaAndCSharpWireByteEqual": true
+      },
+      {
+        "name": "deposits-seed17",
+        "jsonBytes": 120,
+        "binaryBytes": 77,
+        "csharpExactDecodeMilliseconds": 0.004405,
+        "csharpBinaryDecodeMilliseconds": 0.000615,
+        "originalExactDataEqual": true,
+        "LuaAndCSharpWireByteEqual": true
+      },
+      {
+        "name": "environment-review300-false",
+        "jsonBytes": 144821,
+        "binaryBytes": 129730,
+        "csharpExactDecodeMilliseconds": 3.8163900000000006,
+        "csharpBinaryDecodeMilliseconds": 0.94887,
+        "originalExactDataEqual": true,
+        "LuaAndCSharpWireByteEqual": true
+      },
+      {
+        "name": "environment-review300-true",
+        "jsonBytes": 147369,
+        "binaryBytes": 132278,
+        "csharpExactDecodeMilliseconds": 4.068085,
+        "csharpBinaryDecodeMilliseconds": 0.8111550000000001,
+        "originalExactDataEqual": true,
+        "LuaAndCSharpWireByteEqual": true
+      },
+      {
+        "name": "environment-seed17-false",
+        "jsonBytes": 4857,
+        "binaryBytes": 4336,
+        "csharpExactDecodeMilliseconds": 0.07970000000000001,
+        "csharpBinaryDecodeMilliseconds": 0.01895,
+        "originalExactDataEqual": true,
+        "LuaAndCSharpWireByteEqual": true
+      },
+      {
+        "name": "environment-seed17-true",
+        "jsonBytes": 5000,
+        "binaryBytes": 4479,
+        "csharpExactDecodeMilliseconds": 0.10213000000000001,
+        "csharpBinaryDecodeMilliseconds": 0.02046,
+        "originalExactDataEqual": true,
+        "LuaAndCSharpWireByteEqual": true
+      },
+      {
+        "name": "finalized-aux",
+        "jsonBytes": 119130,
+        "binaryBytes": 107208,
+        "csharpExactDecodeMilliseconds": 3.2717199999999997,
+        "csharpBinaryDecodeMilliseconds": 0.694825,
+        "originalExactDataEqual": true,
+        "LuaAndCSharpWireByteEqual": true
+      }
+    ],
+    "scope": "Standalone bundled Mono, not Unity/Player FPS; JSON used only as comparison oracle"
+  },
+  "auxiliarySourceFixturesReused": false,
+  "auxiliaryFixtureSHA256": {
+    "source-lines": "4aca74f88e797ac7992c202027708b19cc233a8c92e169087a7631aad3b17f50",
+    "source-effects": "29baa34e2b6d71dea6f04dc584451a4b4abda5ed57aa0d30d1689be5420be3d1",
+    "source-money": "82cc7af7a095ae94641f26cd9dce48084309748ac9864f632e9fd7b28c054ce5"
+  },
+  "sourceSHA256": {
+    "graphics_recording.lua": "4b81f8d5f3eb343cfd76a593dfc5adfe0fb29a20cebcf9704ffcfe3babbc2eff",
+    "deposit_recording.lua": "f5947839580d2b77e8c436adfacf33c2c3801075ba516b418fdbd6f0bc61bb0f",
+    "delivery_presentation_binary.lua": "cd371e92345fb193a88ca1543ccf82c28390c36e61b4252a5d5f1592d897b9ac",
+    "delivery_presentation_binary_native.h": "fc0b7a789034fd55357c323dd3fcbf7c364cd90a84726e6893097d6d222995dd"
+  },
+  "UnityLaunched": false,
+  "GPU": false,
+  "fieldsRemoved": false,
+  "updateFrequencyChanged": false
+}

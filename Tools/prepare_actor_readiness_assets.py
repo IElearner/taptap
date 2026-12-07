@@ -6,8 +6,8 @@ import argparse,json,struct,shutil
 from pathlib import Path
 import xml.etree.ElementTree as ET
 from delivery_audit import ROOT,sha
-p=argparse.ArgumentParser();p.add_argument('--stage',action='store_true');a=p.parse_args()
-source=ROOT.parent/'LegacyPrivate/LegacyPublish/assets';town=json.loads((ROOT/'UnityProject/Assets/Game/Imported/town-assets.json').read_text())
+p=argparse.ArgumentParser();p.add_argument('--stage',action='store_true');p.add_argument('--town-manifest',type=Path,default=ROOT/'UnityProject/Assets/Game/Imported/town-assets.json');a=p.parse_args()
+source=ROOT.parent/'LegacyPrivate/LegacyPublish/assets';town=json.loads(a.town_manifest.read_text())
 freeze=json.loads((ROOT.parent/'LegacyPrivate/BackupBundle/TRANSFER_MANIFEST.json').read_text())['files'];models={};materials={};animations={};verified={}
 def geometry_count(raw):
  assert raw[:4]==b'UMD2';at=4

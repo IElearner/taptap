@@ -113,7 +113,7 @@ namespace MerchantKnights.Core
         public void EnableGeometryRecording(string verifiedRecorder)
         {
             if(!nativeSession)throw new InvalidOperationException("Terrain recording requires NativeSession.");
-            vm.Execute("__mk_graphics=(function()\n"+verifiedRecorder+"\nend)();return ''");geometryEnabled=true;
+            vm.Execute("__mk_graphics=(function()\n"+verifiedRecorder+"\nend)();if __mk_presentation_binary then __mk_graphics.Binary(__mk_presentation_binary.Encode)end;return ''");geometryEnabled=true;
         }
         public void EnableAttachments(string spatialMath,string attachmentRecorder)
         {
@@ -132,11 +132,20 @@ namespace MerchantKnights.Core
             if(!geometryEnabled)throw new InvalidOperationException("Environment recording is not enabled.");
             return vm.Execute("local s=__mk_presentation and __mk_presentation.State();return __mk_graphics.Instances(__mk_session.view,s and s.visualSelection)");
         }
+        public byte[] EnvironmentInstancesBinary()
+        {
+            if(!geometryEnabled||!presentationBinaryEnabled)throw new InvalidOperationException("Configure geometry and presentation transport.");
+            return vm.ExecuteBytes("local s=__mk_presentation.State();return __mk_graphics.Instances(__mk_session.view,s.visualSelection,true)");
+        }
+        public byte[] ConstructionFrameBinary(double time)
+            =>vm.ExecuteBytes("local s=__mk_presentation.State();return __mk_graphics.ConstructionFrame(__mk_session.view,"+time.ToString("R",CultureInfo.InvariantCulture)+",s.visualSelection and s.visualSelection.constructionDistant or false,true)");
+        public byte[] DepositFrameBinary(long? cutawayId=null)
+            =>vm.ExecuteBytes("return __mk_deposits.Frame(__mk_session.view,{cutawayId="+(cutawayId?.ToString(CultureInfo.InvariantCulture)??"nil")+"},true)");
         public string ConstructionFrame(double time)
             =>vm.Execute("local s=__mk_presentation and __mk_presentation.State();return __mk_graphics.ConstructionFrame(__mk_session.view,"+time.ToString("R",CultureInfo.InvariantCulture)+",s and s.visualSelection and s.visualSelection.constructionDistant or false)");
         public byte[] ConstructionGeometry()=>vm.ExecuteBytes("return __mk_graphics.ConstructionGeometry()");
         public void EnableDeposits(string adapter,string metadata)
-            =>vm.Execute("__mk_deposits=(function()\n"+adapter+"\nend)();__mk_deposits.Configure(cjson.decode("+Quote(metadata)+"));return ''");
+            =>vm.Execute("__mk_deposits=(function()\n"+adapter+"\nend)();__mk_deposits.Configure(cjson.decode("+Quote(metadata)+"));if __mk_presentation_binary then __mk_deposits.Binary(__mk_presentation_binary.Encode)end;return ''");
         public string DepositFrame(long? cutawayId=null)
             =>vm.Execute("return __mk_deposits.Frame(__mk_session.view,{cutawayId="+(cutawayId?.ToString(CultureInfo.InvariantCulture)??"nil")+"})");
         public byte[] DepositGeometry()=>vm.ExecuteBytes("return __mk_deposits.Geometry()");
@@ -159,6 +168,11 @@ namespace MerchantKnights.Core
         {
             var input=new LuaTable{{"lines",lines},{"effects",effects},{"money",money}};
             return vm.Execute("local input=require('platform.Codec').Decode("+Quote(ExactSaveCodec.Encode(input))+");local actors=__mk_presentation.AnimationActors();local state=__mk_presentation.State();local water=__mk_graphics.WaterY(state.world);local lines=__mk_lines.Frame(actors,input.lines,water);local effects=__mk_effects.AfterBones(state,actors,input.effects,water);local money=__mk_money.AfterBones(input.money);return require('platform.Codec').Encode({lines=lines,effects=effects,moneyHouse=money},1)");
+        }
+        public byte[] FinalizeActorPresentationBinary(LuaTable lines,LuaTable effects,LuaTable money)
+        {
+            var input=new LuaTable{{"lines",lines},{"effects",effects},{"money",money}};
+            return vm.ExecuteBytes("local input=require('platform.Codec').Decode("+Quote(ExactSaveCodec.Encode(input))+");local actors=__mk_presentation.AnimationActors();local state=__mk_presentation.State();local water=__mk_graphics.WaterY(state.world);local lines=__mk_lines.Frame(actors,input.lines,water);local effects=__mk_effects.AfterBones(state,actors,input.effects,water);local money=__mk_money.AfterBones(input.money);return __mk_presentation_binary.Encode({lines=lines,effects=effects,moneyHouse=money})");
         }
         public void EnablePoseTransitions(string adapter)=>vm.Execute("local transitions=(function()\n"+adapter+"\nend)();transitions.Configure(__mk_objects);__mk_presentation.Transitions(transitions);return ''");
         public byte[] TerrainGeometry()

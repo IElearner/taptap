@@ -20,7 +20,8 @@ def visit(row):
    elif isinstance(value,(list,dict)):visit(value)
  elif isinstance(row,list):
   for child in row:visit(child)
-for bank in catalog['production'].values():
+active_banks=list(catalog['production'].values())+[row['definition']['productionBank']for row in catalog.get('actorInteractions',{}).get('definitions',[])if row['definition'].get('productionBank')]
+for bank in active_banks:
  for path in bank.get('interiorReplacements',{}).values():reference(path)
  for channel in ('materialPour','ingredientMotion','packageMotion','workSurfaceModels','toolModelMotion'):visit(bank.get(channel))
 for rows in catalog['resolvedBuildings'].values():
@@ -47,7 +48,7 @@ def state_props(row):
  elif isinstance(row,list):
   for value in row:state_props(value)
 state_props(catalog['equipment'].get('states',{}))
-for bank in catalog['production'].values():
+for bank in active_banks:
  if bank.get('toolModelMotion'):prop_names.add(bank['toolModelMotion']['prop'])
  if bank.get('packageMotion'):prop_names.add(bank['packageMotion']['prop'])
 prop_names.add('bow')

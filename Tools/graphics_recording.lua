@@ -1,7 +1,12 @@
 -- SPDX-License-Identifier: AGPL-3.0-only
 -- Record the original procedural terrain into a binary vertex stream for Unity.
 -- This is a command recorder, not an implementation of the old GPU or SDK.
-local G={}
+local G={};local binaryEncoder
+function G.Binary(encoder)assert(encoder==nil or type(encoder)=='function','Invalid projection encoder');binaryEncoder=encoder end
+local function encodedProjection(value,binary)
+ if binary then return assert(binaryEncoder,'Configure graphics binary encoder first')(value)end
+ return require('platform.Codec').Encode(value,1)
+end
 local f32=function(v)return(string.unpack('<f',string.pack('<f',v or 0)))end
 local V={}
 V.__index=V
@@ -221,7 +226,7 @@ local function scopedEnvironment(fn)
  H.Create,H.Update,H.Fog,R.Create,R.Update=table.unpack(old)
  if not ok then error(value)end;return value
 end
-function G.Instances(world,selection)
+function G.Instances(world,selection,binary)
  local view=foliage and foliage.source==world and foliage.view or setmetatable({},{__index=world})
  -- This read-only rendering projection omits geological resources; no authority data is edited.
  view.resources={};for id,r in pairs(world.resources)do if r.kind=='tree'then view.resources[id]=r end end
@@ -249,7 +254,7 @@ function G.Instances(world,selection)
    end end
   end
  end
- return require('platform.Codec').Encode({instances=rows},1)
+ return encodedProjection({instances=rows},binary)
 end
 -- NormalPlay's unchanged preview/stroke geometry, kept separate from terrain deltas.
 local interaction
@@ -360,7 +365,7 @@ function G.ResetConstruction()
  end
  construction=nil
 end
-function G.ConstructionFrame(world,time,distant)
+function G.ConstructionFrame(world,time,distant,binary)
  local W=require('scheme1.World');local V=require('scheme1.ConstructionView')
  if not construction then construction={scene=setmetatable({path='OriginalConstruction',uniquePaths=true,children={},geometry={},enabled=true},Node),views={}}end
  if construction.world~=world then
@@ -399,7 +404,7 @@ function G.ConstructionFrame(world,time,distant)
   local state=view.audit;local x,z=W.Center(world.buildings[id])
   result.sites[id]={kind=world.buildings[id].type,stage=state.stage,assemblyStage=state.assemblyStage,position={x,W.BaseY(world,world.buildings[id]),z},contacts=state.contacts}
  end
- return require('platform.Codec').Encode(result,1)
+ return encodedProjection(result,binary)
 end
 function G.ConstructionGeometry()
  return G.InteractionGeometry(construction and construction.scene or setmetatable({children={},geometry={},enabled=true},Node))

@@ -10,6 +10,7 @@ p=argparse.ArgumentParser();p.add_argument('--stage',action='store_true');a=p.pa
 source=ROOT.parent/'LegacyPrivate/LegacyPublish/assets';fixture=ROOT/'.local-fixtures';fixture.mkdir(exist_ok=True)
 catalog=json.loads((fixture/'runtime-catalog.json').read_text())
 identities={'actors':{'mobile':dict.fromkeys(catalog['actors']['mobile'],True),'byBuilding':{k:{'role':d.get('simulationRole',d['role'])}for k,d in catalog['actors']['byBuilding'].items()}},'props':dict.fromkeys(catalog['props'],True),'stations':{'props':dict.fromkeys(catalog['stations'].get('props',{}),True)},'production':{k:{'toolModelMotion':d['toolModelMotion']}for k,d in catalog['production'].items()if d.get('toolModelMotion')}}
+identities['interactions']=[{k:row[k]for k in ('key','role','buildingKind','selectionPose')}for row in catalog.get('actorInteractions',{}).get('definitions',[])]
 (fixture/'distant-actor-identities.json').write_text(json.dumps(identities,separators=(',',':')))
 program="assert(loadfile('UnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt'))();assert(loadfile('Tools/spatial_math.lua'))();local f=assert(io.open('.local-fixtures/distant-actor-identities.json'));local c=cjson.decode(f:read('a'));f:close();local d=assert(loadfile('Tools/distant_actor_recording.lua'))().Dependencies(c);local o=assert(io.open('.local-fixtures/distant-actor-selection.json','w'));o:write(cjson.encode(d));o:close()"
 subprocess.run([str(ROOT.parent/'Toolchain/bin/lua'),'-e',program],cwd=ROOT,check=True)

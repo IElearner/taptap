@@ -24,7 +24,7 @@ with tempfile.TemporaryDirectory(prefix='delivery-contract-smoke-',dir=actual/'.
  for child in(actual/'UnityProject/Assets/Game/Resources').iterdir():(resources/child.name).symlink_to(child,target_is_directory=child.is_dir())
  # Simulate the next authorized generator stage without touching the frozen
  # current Assets. This deliberately makes source-bundle parity part of baseline.
- adapters={'LegacyProductionObjects':'production_object_recording','LegacyDistantActors':'distant_actor_recording','LegacyActorReadiness':'actor_readiness_recording','LegacyRooms':'room_recording','LegacyMounted':'mounted_recording','LegacyActorLines':'actor_line_recording','LegacySourceEffects':'source_effect_recording','LegacyPoseTransitions':'original_pose_transition','LegacyNightModels':'night_model_recording','LegacyNightQuality':'night_quality_recording','LegacyNight':'night_recording','LegacyMoneyHouse':'money_house_recording','LegacyMeadow':'meadow_recording','LegacyGraphics':'graphics_recording','LegacyPresentation':'presentation_adapter'}
+ adapters={'LegacyPresentationBinary':'delivery_presentation_binary','LegacyProductionObjects':'production_object_recording','LegacyDistantActors':'distant_actor_recording','LegacyActorReadiness':'actor_readiness_recording','LegacyRooms':'room_recording','LegacyMounted':'mounted_recording','LegacyActorLines':'actor_line_recording','LegacySourceEffects':'source_effect_recording','LegacyPoseTransitions':'original_pose_transition','LegacyNightModels':'night_model_recording','LegacyNightQuality':'night_quality_recording','LegacyNight':'night_recording','LegacyMoneyHouse':'money_house_recording','LegacyMeadow':'meadow_recording','LegacyGraphics':'graphics_recording','LegacyPresentation':'presentation_adapter'}
  for resource,source in adapters.items():
   dest=resources/(resource+'.lua.txt')
   if dest.is_symlink():dest.unlink()
@@ -32,7 +32,8 @@ with tempfile.TemporaryDirectory(prefix='delivery-contract-smoke-',dir=actual/'.
  imported=game/'Imported';imported.mkdir()
  for child in(actual/'UnityProject/Assets/Game/Imported').iterdir():
   dest=imported/child.name
-  if child.name in('town-assets.json','source-effects-assets.json','night-assets.json','meadow-assets.json'):shutil.copyfile(child,dest)
+  if child.name=='distant-actor-assets.json':shutil.copyfile(actual/'.local-fixtures/distant-actor-assets.json',dest)
+  elif child.name in('town-assets.json','source-effects-assets.json','night-assets.json','meadow-assets.json'):shutil.copyfile(child,dest)
   else:dest.symlink_to(child,target_is_directory=child.is_dir())
  verifier.ROOT=root;builtin.ROOT=root;builtin.BASE=root/'ArtSource/EngineBuiltins/Urho3D-1.7.1'
  def run(label,expected_type=None):
@@ -48,6 +49,8 @@ with tempfile.TemporaryDirectory(prefix='delivery-contract-smoke-',dir=actual/'.
  money=resources/'LegacyMoneyHouse.lua.txt';raw=money.read_bytes();money.write_bytes(raw+b'\n-- tampered\n');run('tampered-money-house-adapter','stale-render-recording-adapter');money.write_bytes(raw)
  manifest=imported/'night-assets.json';raw=manifest.read_text();data=json.loads(raw);row=next(v for k,v in data['files'].items()if k.endswith('.shader'));row['stagedPath']='unexpected.shader.source.txt';manifest.write_text(json.dumps(data));run('invalid-original-shader-safe-path','invalid-explicit-staged-source-path');manifest.write_text(raw)
  data=json.loads(raw);row=next(v for k,v in data['files'].items()if k.endswith('.shader'));row.pop('stagedPath');manifest.write_text(json.dumps(data));run('missing-original-shader-safe-path','missing-safe-original-shader-mapping');manifest.write_text(raw)
+ lod=imported/'distant-actor-assets.json';raw=lod.read_text();data=json.loads(raw);data.pop('meshLodBounds');lod.write_text(json.dumps(data));run('missing-original-mesh-lod-bounds','missing-complete-original-mesh-lod-bounds');lod.write_text(raw)
+ data=json.loads(raw);next(iter(data['meshLodBounds'].values()))[0]+=1;lod.write_text(json.dumps(data));run('tampered-original-mesh-lod-bounds','different-original-mesh-lod-bounds');lod.write_text(raw)
  run('restored-baseline')
-report={'schema':'delivery-current-contract-smoke-1','checks':checks,'realAssetsModified':False,'unityLaunched':False,'gpuLaunched':False,'baselineScope':'disposable prepared-input view; latest Lua adapters copied only into view; current frozen Assets were not staged','passed':True}
+report={'schema':'delivery-current-contract-smoke-1','checks':checks,'realAssetsModified':False,'unityLaunched':False,'gpuLaunched':False,'baselineScope':'disposable prepared-input view; latest Lua adapters and regenerated distant LOD manifest copied only into view; current frozen Assets were not staged','passed':True}
 (actual/'Docs/validation/delivery-current-contract-smoke.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report))

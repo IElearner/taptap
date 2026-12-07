@@ -1,0 +1,148 @@
+{
+  "schema": "presentation-binary-transport-proof-1",
+  "passed": true,
+  "format": "MKP1 + uint32LE payload bytes + typed recursive values",
+  "keys": "canonical int64 then raw UTF8-string order, matching frozen ExactCodec",
+  "sourceFiles": {
+    "delivery_presentation_binary.lua": "6d3f6acb5fbc20ed4629a9d53ba69ce12c61a80913a314f8f44ecdcd524d384e",
+    "delivery_presentation_binary.cs": "eba6cc496ddd4364704cf3539563bcf1ba7fd7af08c73fe7b54c4a9cf4eded66",
+    "delivery_presentation_binary_tests.cs": "43bd717137645fcc15b0527e472b60f1533a9dbc2a926daa747e27e61b51f016",
+    "delivery_presentation_binary_oracle.cs": "6f76e0af74b97b80a78d1d50881e5d0c327b4b218219c662612c67d815d43cd4"
+  },
+  "nativeLibrarySHA256": "ac8a37441784fbd7d1c9ee51b5315e978f1d66ff64279344cfb112facc987e02",
+  "standaloneCoreCompilerReferences": "mscorlib/System only; real LuaTable source, zero Unity/Newtonsoft dependency",
+  "jsonOracleDependencyOnly": "Existing ExactSaveCodec + Newtonsoft used exclusively by test executable",
+  "nativeLengthBasedAbiVerified": true,
+  "CSharpTestMethods": 3,
+  "luaNegativeCases": 12,
+  "cases": [
+    {
+      "name": "edge",
+      "jsonBytes": 459,
+      "binaryBytes": 310,
+      "csharpExactDecodeMilliseconds": 0.012905,
+      "csharpBinaryDecodeMilliseconds": 0.002535,
+      "originalExactDataEqual": true,
+      "LuaAndCSharpWireByteEqual": true
+    },
+    {
+      "name": "frame-1",
+      "jsonBytes": 753975,
+      "binaryBytes": 689022,
+      "csharpExactDecodeMilliseconds": 22.107395,
+      "csharpBinaryDecodeMilliseconds": 6.661205,
+      "originalExactDataEqual": true,
+      "LuaAndCSharpWireByteEqual": true
+    },
+    {
+      "name": "frame-2",
+      "jsonBytes": 40399,
+      "binaryBytes": 37240,
+      "csharpExactDecodeMilliseconds": 1.18799,
+      "csharpBinaryDecodeMilliseconds": 0.23547500000000002,
+      "originalExactDataEqual": true,
+      "LuaAndCSharpWireByteEqual": true
+    },
+    {
+      "name": "frame-3",
+      "jsonBytes": 40399,
+      "binaryBytes": 37240,
+      "csharpExactDecodeMilliseconds": 1.1078649999999999,
+      "csharpBinaryDecodeMilliseconds": 0.264015,
+      "originalExactDataEqual": true,
+      "LuaAndCSharpWireByteEqual": true
+    },
+    {
+      "name": "frame-4",
+      "jsonBytes": 40399,
+      "binaryBytes": 37240,
+      "csharpExactDecodeMilliseconds": 1.0674800000000002,
+      "csharpBinaryDecodeMilliseconds": 0.29631,
+      "originalExactDataEqual": true,
+      "LuaAndCSharpWireByteEqual": true
+    },
+    {
+      "name": "frame-5",
+      "jsonBytes": 40399,
+      "binaryBytes": 37240,
+      "csharpExactDecodeMilliseconds": 0.9567500000000001,
+      "csharpBinaryDecodeMilliseconds": 0.22458,
+      "originalExactDataEqual": true,
+      "LuaAndCSharpWireByteEqual": true
+    },
+    {
+      "name": "frame-6",
+      "jsonBytes": 40384,
+      "binaryBytes": 37240,
+      "csharpExactDecodeMilliseconds": 0.9202350000000001,
+      "csharpBinaryDecodeMilliseconds": 0.2092,
+      "originalExactDataEqual": true,
+      "LuaAndCSharpWireByteEqual": true
+    }
+  ],
+  "luaCases": [
+    {
+      "binaryBytes": 689022,
+      "index": 1,
+      "jsonBytes": 753975,
+      "luaBinaryEncodeMilliseconds": 25.3968,
+      "luaExactEncodeMilliseconds": 51.301,
+      "source": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-evidence/presentation-binary-staging/review300.exact2.json"
+    },
+    {
+      "binaryBytes": 37240,
+      "index": 2,
+      "jsonBytes": 40399,
+      "luaBinaryEncodeMilliseconds": 1.2306,
+      "luaExactEncodeMilliseconds": 3.1128,
+      "source": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/animation-matrix/htForesters-appearance-2.exact2.json"
+    },
+    {
+      "binaryBytes": 37240,
+      "index": 3,
+      "jsonBytes": 40399,
+      "luaBinaryEncodeMilliseconds": 1.2586,
+      "luaExactEncodeMilliseconds": 3.8948,
+      "source": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/animation-matrix/htForesters-appearance-4.exact2.json"
+    },
+    {
+      "binaryBytes": 37240,
+      "index": 4,
+      "jsonBytes": 40399,
+      "luaBinaryEncodeMilliseconds": 1.5504,
+      "luaExactEncodeMilliseconds": 3.558,
+      "source": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/animation-matrix/htForesters-appearance-3.exact2.json"
+    },
+    {
+      "binaryBytes": 37240,
+      "index": 5,
+      "jsonBytes": 40399,
+      "luaBinaryEncodeMilliseconds": 1.5316,
+      "luaExactEncodeMilliseconds": 3.221,
+      "source": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/animation-matrix/htForesters-appearance-5.exact2.json"
+    },
+    {
+      "binaryBytes": 37240,
+      "index": 6,
+      "jsonBytes": 40384,
+      "luaBinaryEncodeMilliseconds": 1.8408,
+      "luaExactEncodeMilliseconds": 3.6308,
+      "source": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/animation-matrix/htForesters-appearance-1.exact2.json"
+    }
+  ],
+  "payloads": {
+    "frame-5.bin": "2162ebd9a49de46194abd6076b5d78ec68611ee5abb6a7a8d1cf40dc99163154",
+    "frame-4.bin": "dc76b4d40c78f7235f30e2497e4c0ecc428f558d6f5863d2c95d6ba01a15c7c5",
+    "frame-6.bin": "637fca9e4ee82ed16492b674d1ead7182a27b866353d20b98528288b2d754c4b",
+    "frame-3.bin": "4f99206e1db1d2b9116821ee2869a285a47636bb505840b49e7ee802b322e51f",
+    "frame-2.bin": "7e5d6027046034fe3d339ae658aafc307bb1f32465f4cff08abce6ecb4318de2",
+    "edge.bin": "bbeb8b904e8cd18df3a3dc74b4e9e2dde56758f8a1ada92713a8e4aeb58fb6e8",
+    "frame-1.bin": "d7add7cc6e510bc02a2ecdbf86a61373a4f72fb68c7a9cef7bc540690da3a9eb"
+  },
+  "allFieldsComparedViaOriginalExactCodec": true,
+  "LuaAndCSharpBytesIdentical": true,
+  "UnityLaunched": false,
+  "GPU": false,
+  "PlayerFpsMeasured": false,
+  "scope": "Standalone bundled Mono/Lua timings and complete typed-table differential checks; presentation only, not save format or frozen rules"
+}
