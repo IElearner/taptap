@@ -18,8 +18,10 @@ with tempfile.TemporaryDirectory(prefix='delivery-contract-smoke-',dir=actual/'.
   if child.name=='runtime-catalog.json':shutil.copyfile(child,dest)
   elif child.name!='engine-builtins':dest.symlink_to(child,target_is_directory=child.is_dir())
  game=root/'UnityProject/Assets/Game';game.mkdir(parents=True)
- for name in('Runtime','Tests','Calibration','Plugins'):
+ for name in('Tests','Calibration','Plugins'):
   (game/name).symlink_to(actual/'UnityProject/Assets/Game'/name,target_is_directory=True)
+ shutil.copytree(actual/'UnityProject/Assets/Game/Runtime',game/'Runtime')
+ for source,target in [('delivery_visual_ibl_hook.cginc','LegacyVisualIbl.cginc'),('native_pbr_direct_lighting.cginc','LegacyNativePbrDirect.cginc')]:shutil.copyfile(actual/'Tools'/source,game/'Runtime'/target)
  resources=game/'Resources';resources.mkdir()
  for child in(actual/'UnityProject/Assets/Game/Resources').iterdir():(resources/child.name).symlink_to(child,target_is_directory=child.is_dir())
  # Simulate the next authorized generator stage without touching the frozen
@@ -42,6 +44,9 @@ with tempfile.TemporaryDirectory(prefix='delivery-contract-smoke-',dir=actual/'.
   passed=(status==0)if expected_type is None else(status!=0 and any(r['type']==expected_type for r in result['failures']))
   assert passed,(label,result['failures']);checks.append({'case':label,'passed':True,'failureTypes':sorted({r['type']for r in result['failures']})})
  run('baseline-with-next-generated-adapters')
+ direct=game/'Runtime/LegacyNativePbrDirect.cginc';raw=direct.read_bytes();direct.unlink();run('missing-native-pbr-direct-include','missing-native-pbr-direct-shader');direct.write_bytes(raw)
+ direct.write_bytes(raw+b'\n//tampered\n');run('different-native-pbr-direct-include','stale-native-pbr-direct-shader');direct.write_bytes(raw)
+ hook=game/'Runtime/LegacyVisualIbl.cginc';raw=hook.read_bytes();hook.write_text('old standard direct BRDF\n');run('stale-native-pbr-hook','stale-native-pbr-direct-shader');hook.write_bytes(raw)
  pose=resources/'LegacyPoseTransitions.lua.txt';raw=pose.read_bytes();pose.unlink();run('missing-original-pose-transition-resource','missing-or-empty');pose.write_bytes(raw)
  effect=imported/'source-effects-assets.json';raw=effect.read_text();data=json.loads(raw);next(iter(data['files'].values()))['sha256']='0'*64;effect.write_text(json.dumps(data));run('tampered-source-effect-manifest','different-staged-original');effect.write_text(raw)
  catalog=fixture/'runtime-catalog.json';raw=catalog.read_text();data=json.loads(raw);next(iter(data['environmentLOD'].values()))['model']='missing-source-model.mdl';catalog.write_text(json.dumps(data));run('different-original-environment-far-profile','missing-or-different-original-environment-far-prop');catalog.write_text(raw)

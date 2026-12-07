@@ -51,6 +51,7 @@ namespace MerchantKnights.Editor
      if(renderer is SkinnedMeshRenderer skin){skin.forceMatrixRecalculationPerRender=true;skin.updateWhenOffscreen=true;skin.quality=SkinQuality.Bone4;skins++;}
     }
     if(skins==0)throw new InvalidOperationException("No actual original skinned mesh renderer was drawn");
+    if(!material.shader.isSupported||ShaderUtil.ShaderHasError(material.shader))throw new InvalidOperationException("Original PBR shader failed actual platform compilation: "+material.shader.name);
     final=new RenderTexture(640,480,24,RenderTextureFormat.ARGB32,RenderTextureReadWrite.sRGB){antiAliasing=1,filterMode=FilterMode.Point};if(!final.Create())throw new InvalidOperationException("Controlled output RT allocation failed");image=new Texture2D(640,480,TextureFormat.RGBA32,false,true);camera.targetTexture=final;camera.Render();RenderTexture.active=final;image.ReadPixels(new Rect(0,0,640,480),0,0);image.Apply(false);File.WriteAllBytes(Path.Combine(output,"unity-native-controlled.png"),image.EncodeToPNG());
     var clear=image.GetPixel(0,0);int nonuniform=0;foreach(var p in image.GetPixels32())if(Mathf.Abs(p.r/255f-clear.r)+Mathf.Abs(p.g/255f-clear.g)+Mathf.Abs(p.b/255f-clear.b)>.01f)nonuniform++;
     float[] RGBA(Color c)=>new[]{c.r,c.g,c.b,c.a};

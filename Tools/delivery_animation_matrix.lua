@@ -1,9 +1,20 @@
 -- SPDX-License-Identifier: AGPL-3.0-only
 -- Isolated source presentation QA; never creates/changes an authority world.
 local tickSeconds=require('reborn.Game').stepSeconds
-local M={};local SDK,P,Prod,Rooms,Mounted,animate,Codec
+local M={};local SDK,P,Prod,Rooms,Mounted,animate,Codec;local originalAnimalInitializer
 local function read(path)local f=assert(io.open(path,'rb'));local t=f:read('a');f:close();return t end
 local function original(fn,key)for i=1,100 do local n,v=debug.getupvalue(fn,i);if n==key then return v end;if not n then break end end;error('Original callback missing '..key)end
+local function initializeOriginalBeasts(b)
+ if not originalAnimalInitializer then
+  -- Execute the frozen NativeSession.building animal initializer verbatim.
+  -- This block is pure projection data; do not construct an authority world.
+  local source=read('../LegacyPrivate/LegacyPublish/scripts/scheme1/NativeSession.lua')
+  local start=assert(source:find("    if (b.type=='htStables' or b.type=='htSwine') and b.state=='complete' and not p.beasts then",1,true))
+  local stop=assert(source:find('\n    local c=b.construction',start,true))
+  originalAnimalInitializer=assert(load('return function(b,p)\n'..source:sub(start,stop-1)..'\nend','frozen NativeSession building animal initializer','t',{}))()
+ end
+ originalAnimalInitializer(b,b);assert(b.beasts and #b.beasts==5,'Original animal initializer contract changed')
+end
 function M.Initialize()
  Codec=require('platform.Codec');SDK=assert(loadfile('Tools/production_object_recording.lua'))();SDK.Configure(cjson.decode(read('.local-fixtures/production-object-data.json')))
  P=assert(loadfile('Tools/presentation_adapter.lua'))();Prod=assert(loadfile('Tools/production_adapter.lua'))();Prod.BuildingMotion(assert(loadfile('UnityProject/Assets/Game/Resources/LegacyBuildingMotion.lua.txt'))())
@@ -17,6 +28,7 @@ local function stateFor(kind,index)
  local actor=require('scheme1.SkinnedActors').Definition(require('scheme1.CastStations').Data().buildings[kind].role,kind);local role=require('scheme1.CastStations').Data().buildings[kind].role
  local u={id=1,type=role,x=0,y=0,alive=true,inBuildingId=1,task={kind='production',acquired=true}};b.workflowActor={mode='work',materialPlaced=true,key='presentation-qa:work'}
  local w={tick=0,buildings={[1]=b},units={[1]=u},resources={},fields={},couriers={},carriers={},paused=true,book={accounts={['work:1']={stock={}}}}}
+ if kind=='htStables'then initializeOriginalBeasts(b)end
  P.Attach({view=w});local s=P.State();s.time=0;s.cutaway=true;s.selectedId=1;s.buildings[1]={building=b,definition=d};return s,b,u,actor,C.Recipe(b)
 end
 local function renderFrame(s,b,role,p,seconds)
@@ -65,12 +77,24 @@ function M.Transfer(kind,recipeIndex,mode,index,fraction)
  local Motion=require('scheme1.ProductionMotion');local Stations=require('scheme1.CastStations');local s,b,u,d,recipe=stateFor(kind,recipeIndex)
  local station=Stations.Station(kind,recipe);local key=Stations.Key(kind,station);local bank=Motion.InteractionBank(kind);local rows=(bank.benchBindings[key]or bank.benchBindings)[mode];local row=assert(rows[index])
  local binding=assert(Motion.Bench(kind,key,mode,row.ware,row.ordinal,row.animalIndex,row.animalAge));assert(binding.clip==row.clip,'Source bench overload requires a distinct original animal context')
- local slot={};for k,v in pairs(binding)do slot[k]=v end;slot.group='bench';slot.index=row.ordinal or 1;slot.sourceRecipe=key
- d=require('scheme1.SkinnedActors').InteractionDefinition(d,{mode=mode,transferSlot=slot,buildingKind=kind});local clip=assert(d.clips[slot.clip]);local ticks=clip.transferTicks or 12;local timer=ticks*fraction
+ local animalContext
+ if kind=='htStables'and row.animalIndex then
+  local beast=assert(b.beasts[row.animalIndex],'Original animal slot missing');local savedAge=beast.age
+  -- Select the explicitly authored age context without changing the actor
+  -- pose/feet, source animal anchors or original Buildings animal renderer.
+  if row.animalAge~=nil then beast.age=row.animalAge end
+  assert(not beast.removed and not beast.empty and beast.alive~=false,'Original contact animal is unavailable')
+  animalContext={source='Verbatim frozen NativeSession.building animal initializer, rendered by original Buildings.loadDetail/Update',index=row.animalIndex,initializedAge=savedAge,displayAge=beast.age,authoredAgeSelection=row.animalAge~=nil,authorityWorldCreated=false,legalProgressionClaim=false}
+ end
+ local slot={};for k,v in pairs(binding)do slot[k]=v end;slot.group='bench';slot.index=row.ordinal or 1;slot.sourceKind=kind;slot.sourceRecipe=key
+ -- NativeInterior owns the queue name; Scene.pose maps its collectOutput to
+ -- take before SkinnedActors. Keep both names in QA metadata, not in playback.
+ local renderMode=mode=='collectOutput'and'take'or mode
+ d=require('scheme1.SkinnedActors').InteractionDefinition(d,{mode=renderMode,transferSlot=slot,buildingKind=kind});local clip=assert(d.clips[slot.clip]);local ticks=clip.transferTicks or 12;local timer=ticks*fraction
  local held=mode=='placeMaterial'and timer<6 or mode=='collectOutput'and timer>=6
- local p={mode=mode,position={table.unpack(row.feet)},direction=require('scheme1.World').Definition(b).facing,nativeYaw=row.yawDeg,buildingKind=kind,buildingOrigin={0,0,0},stationProfile=station,tools=station.tools,toolsHeld={},activeTool=1,transferSlot=slot,benchTransfer=true,timer=timer,actionDuration=ticks,carry=held and row.ware or nil}
+ local p={mode=renderMode,position={table.unpack(row.feet)},direction=require('scheme1.World').Definition(b).facing,nativeYaw=slot.yawDeg,buildingKind=kind,buildingOrigin={0,0,0},stationProfile=station,tools=station.tools,toolsHeld={},transferSlot=slot,transferTarget={yawDeg=slot.yawDeg,feet={table.unpack(row.feet)}},benchTransfer=true,timer=timer,actionDuration=ticks,carry=held and row.ware or nil,cargoVisual=mode=='collectOutput'and slot or nil,cargoSourceKind=kind,cargoSourceRecipe=key}
  local out,geometry,a=renderFrame(s,b,u.type,p,timer*tickSeconds)
- return out,geometry,{role=u.type,building=kind,recipe=recipeIndex,mode=mode,phase=fraction,selectedClip=a.clip,benchIndex=index,ownershipTick=6,ownershipSource='Original Scene/ProductionMotion.StageTime and object-motion tick-six contract; scalar QA input only',source='Original ProductionMotion.Bench feet/yaw/slot + Skinned.Attach + Tools/ObjectMotion + Room',presentationQA=true,authorityWorldCreated=false}
+ return out,geometry,{role=u.type,building=kind,recipe=recipeIndex,mode=mode,renderMode=renderMode,phase=fraction,selectedClip=a.clip,benchIndex=index,animalContext=animalContext,ownershipTick=6,ownershipSource='Original Scene/ProductionMotion.StageTime and object-motion tick-six contract; scalar QA input only',source='Original ProductionMotion.Bench feet/yaw/slot + Scene collectOutput-to-take/cargoVisual mapping + Skinned.Attach + Tools/ObjectMotion + Room',precedingCarryHistoryVerified=false,toolsHeldContext='Empty transfer tools; NativeInterior addBench supplies no activeTool index',presentationQA=true,authorityWorldCreated=false}
 end
 function M.Field(kind,script,phase,fraction)
  local s,b,u,d,recipe=stateFor(kind,1);local station=require('scheme1.CastStations').Station(kind,recipe);local field=assert(station.field)

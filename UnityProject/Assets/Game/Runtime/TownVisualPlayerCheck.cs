@@ -22,7 +22,7 @@ namespace MerchantKnights.Runtime
             professions=System.Environment.GetCommandLineArgs().Contains("--town-visual-professions");
             snapshotPath=Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith("--town-visual-snapshot=",StringComparison.Ordinal))?.Substring("--town-visual-snapshot=".Length);
             selection=Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith("--town-visual-selection=",StringComparison.Ordinal))?.Substring("--town-visual-selection=".Length);
-            session=GetComponent<TownSession>();session.AutoStart=false;session.BundledReview=true;session.EnableOriginalInterface=false;session.enabled=false;
+            session=GetComponent<TownSession>();session.CameraRig.DisplaySizeOverride=new Vector2Int(1280,720);session.AutoStart=false;session.BundledReview=true;session.EnableOriginalInterface=false;session.enabled=false;
             var input=GetComponent<TownInput>();if(input)input.enabled=false;
         }
         private IEnumerator Start()
@@ -62,7 +62,9 @@ namespace MerchantKnights.Runtime
                     if(!session.PoseFrame.Table("units").ContainsKey(item.Id))continue;
                     var original=(LuaTable)world.Table("units")[item.Id];long building=original.Get("inBuildingId")is long inside?inside:original.Get("workplaceId")is long workplace?workplace:0;
                     if(building>0)session.InspectBuilding(building);
-                    yield return Record(item.Id,"profession-"+records.Count.ToString("D3"),30,55,90);
+                    string framesOption=Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith("--town-visual-frames=",StringComparison.Ordinal));
+                    int frames=framesOption==null?90:int.Parse(framesOption.Substring("--town-visual-frames=".Length));if(frames<2||frames>3600)throw new ArgumentOutOfRangeException("--town-visual-frames");
+                    yield return Record(item.Id,"profession-"+records.Count.ToString("D3"),30,55,frames);
                 }
             }
             else

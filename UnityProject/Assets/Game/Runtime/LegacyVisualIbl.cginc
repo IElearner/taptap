@@ -3,6 +3,7 @@
 #ifndef LEGACY_VISUAL_IBL_HOOK
 #define LEGACY_VISUAL_IBL_HOOK
 #include "UnityPBSLighting.cginc"
+#include "LegacyNativePbrDirect.cginc"
 samplerCUBE _LegacySourceEnvCube;
 float4 _LegacySourceAmbient,_LegacySourceEnvSinCos;
 float _LegacySourceIblEnabled,_LegacySourceSpecIntensity,_LegacySourceRgbm,_LegacySourceAmbientOcclusionIntensity;
@@ -31,8 +32,12 @@ float3 LegacySourceIndirect(SurfaceOutputStandardSpecular s,float3 viewDir)
 inline half4 LightingLegacySource(SurfaceOutputStandardSpecular s,float3 viewDir,UnityGI gi)
 {
  if(_LegacySourceIblEnabled<.5)return LightingStandardSpecular(s,viewDir,gi);
- gi.indirect.diffuse=0;gi.indirect.specular=0;
- half4 c=LightingStandardSpecular(s,viewDir,gi);
+ s.Normal=normalize(s.Normal);
+ half oneMinusReflectivity=1-SpecularStrength(s.Specular);
+ half3 diffuse=s.Albedo*oneMinusReflectivity;
+ half outputAlpha;
+ diffuse=PreMultiplyAlpha(diffuse,s.Alpha,oneMinusReflectivity,outputAlpha);
+ half4 c=half4(LegacyNativeDirectBRDF(diffuse,s.Specular,1-s.Smoothness,s.Normal,viewDir,gi.light.dir)*gi.light.color,outputAlpha);
  #if defined(UNITY_PASS_FORWARDBASE)
   c.rgb+=LegacySourceIndirect(s,viewDir);
  #endif

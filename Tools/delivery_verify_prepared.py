@@ -8,8 +8,20 @@ import sys
 from delivery_audit import ROOT,sha,verify_hashes
 from delivery_inputs import RESOURCE_NAMES,FORMAL_CASES,UNITY_GENERATORS
 
+def native_pbr_contract(root):
+ failures=[];hashes={}
+ for source,target in [('Tools/delivery_visual_ibl_hook.cginc','UnityProject/Assets/Game/Runtime/LegacyVisualIbl.cginc'),('Tools/native_pbr_direct_lighting.cginc','UnityProject/Assets/Game/Runtime/LegacyNativePbrDirect.cginc')]:
+  a,b=root/source,root/target
+  if not a.is_file()or not b.is_file():failures.append({'file':target,'type':'missing-native-pbr-direct-shader'});continue
+  hashes[target]=sha(b)
+  if sha(a)!=sha(b):failures.append({'file':target,'type':'stale-native-pbr-direct-shader'})
+ hook=root/'Tools/delivery_visual_ibl_hook.cginc'
+ if hook.is_file()and('#include "LegacyNativePbrDirect.cginc"'not in hook.read_text()or'LegacyNativeDirectBRDF('not in hook.read_text()):failures.append({'file':str(hook.relative_to(root)),'type':'missing-native-pbr-direct-canonical-hook'})
+ return failures,hashes
+
 def main():
  failures=[];required={}
+ direct_failures,direct_hashes=native_pbr_contract(ROOT);failures.extend(direct_failures);required.update(direct_hashes)
  def need(name):
   path=ROOT/name
   if not path.is_file() or path.stat().st_size==0:failures.append({'file':name,'type':'missing-or-empty'});return None

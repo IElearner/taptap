@@ -3,6 +3,7 @@
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
+NATIVE_PBR_INPUTS=('Tools/native_pbr_direct_lighting.cginc','Tools/check_native_pbr_direct.py','Tools/prepare_native_pbr_direct.py','Tools/check_native_pbr_contract.py')
 FORMAL_CASES=('peace-normal','conquest-novice','conquest-normal','conquest-master','tutorial-novice','invasion-normal','invasion-master')
 RESOURCE_NAMES=('LegacyAuthority.lua.txt','LegacyPresentation.lua.txt','LegacyGraphics.lua.txt',
  'LegacyFrontend.lua.txt','LegacyInterface.lua.txt','LegacyAttachments.lua.txt','LegacyProduction.lua.txt',
@@ -32,7 +33,7 @@ def commands(python,lua,legacy,adapter):
  [python,'Tools/prepare_production_object_assets.py','--stage'],[python,'Tools/prepare_mounted_assets.py','--stage'],
  [python,'Tools/prepare_distant_actor_assets.py','--stage'],[python,'Tools/prepare_actor_readiness_assets.py','--stage'],
  [python,'Tools/prepare_source_effect_assets.py','--stage'],[python,'Tools/prepare_pose_transition_assets.py','--stage'],[python,'Tools/prepare_night_assets.py','--stage'],[python,'Tools/prepare_money_house_assets.py','--stage'],[python,'Tools/prepare_meadow_assets.py','--stage'],
- [python,'Tools/delivery_prepare_visual_pipeline.py'],[python,'Tools/delivery_prepare_visual_ibl.py','--download'],
+ [python,'Tools/delivery_prepare_visual_pipeline.py'],[python,'Tools/delivery_prepare_visual_ibl.py','--download','--stage-shaders'],[python,'Tools/check_native_pbr_direct.py'],[python,'Tools/check_native_pbr_contract.py'],
  [str(lua),'Tools/check_production_object_recording.lua'],[str(lua),'Tools/check_room_recording.lua'],
  [str(lua),'Tools/check_mounted_recording.lua'],[str(lua),'Tools/check_actor_line_recording.lua'],
  [str(lua),'Tools/check_distant_actor_recording.lua'],[str(lua),'Tools/check_actor_readiness_recording.lua'],
@@ -42,7 +43,7 @@ def commands(python,lua,legacy,adapter):
  ]
 
 def required_scripts():
- return sorted(set(ADAPTERS)|{'Tools/delivery_actor_contexts.lua','Tools/extract_actor_attachments.py','Tools/delivery_frozen_inputs.py','Tools/gameplay_combat_camp_compatibility.lua','Tools/delivery_prepare.py','Tools/delivery_audit.py','Tools/delivery_inputs.py','Tools/delivery_snapshot.py','Tools/delivery_verify_prepared.py','Tools/delivery_mesh_lod_audit.py','Tools/delivery_mesh_lod_math.cs','Tools/delivery_mesh_lod_catalog.cs','Tools/delivery_mesh_lod_view.cs','Tools/delivery_mesh_lod_editor.cs','Tools/delivery_mesh_lod_tests.cs','Tools/delivery_mesh_lod_stage.py','Tools/delivery_mesh_lod_cpu_compile.py','Tools/delivery_engine_builtin.py','Tools/delivery_render_pak_extract.mjs','Tools/delivery_visual_postprocess.cs','Tools/delivery_visual_postprocess.shader','Tools/delivery_visual_postprocess_editor.cs','Tools/delivery_visual_ibl_importer.cs','Tools/delivery_visual_ibl_hook.cginc','Tools/delivery_visual_ibl_binding.cs','Tools/night_engine_preset.mjs','Tools/export_night_variant.lua','Tools/delivery_meadow_catalog.cs','Tools/delivery_meadow_view.cs','Tools/delivery_meadow_editor.cs','Tools/delivery_meadow_tufts.shader','Tools/delivery_meadow_plants.shader','Tools/delivery_meadow_tests.cs'}|{c[1] for c in commands('python','lua','legacy','adapter')})
+ return sorted(set(ADAPTERS)|set(NATIVE_PBR_INPUTS)|{'Tools/delivery_actor_contexts.lua','Tools/extract_actor_attachments.py','Tools/delivery_frozen_inputs.py','Tools/gameplay_combat_camp_compatibility.lua','Tools/delivery_prepare.py','Tools/delivery_audit.py','Tools/delivery_inputs.py','Tools/delivery_snapshot.py','Tools/delivery_verify_prepared.py','Tools/delivery_mesh_lod_audit.py','Tools/delivery_mesh_lod_math.cs','Tools/delivery_mesh_lod_catalog.cs','Tools/delivery_mesh_lod_view.cs','Tools/delivery_mesh_lod_editor.cs','Tools/delivery_mesh_lod_tests.cs','Tools/delivery_mesh_lod_stage.py','Tools/delivery_mesh_lod_cpu_compile.py','Tools/delivery_engine_builtin.py','Tools/delivery_render_pak_extract.mjs','Tools/delivery_visual_postprocess.cs','Tools/delivery_visual_postprocess.shader','Tools/delivery_visual_postprocess_editor.cs','Tools/delivery_visual_ibl_importer.cs','Tools/delivery_visual_ibl_hook.cginc','Tools/delivery_visual_ibl_binding.cs','Tools/night_engine_preset.mjs','Tools/export_night_variant.lua','Tools/delivery_meadow_catalog.cs','Tools/delivery_meadow_view.cs','Tools/delivery_meadow_editor.cs','Tools/delivery_meadow_tufts.shader','Tools/delivery_meadow_plants.shader','Tools/delivery_meadow_tests.cs'}|{c[1] for c in commands('python','lua','legacy','adapter')})
 
 def ignored_probes():
  return ['LegacyPrivate/probe','.env','Captures/probe','.local-fixtures/probe','.local-evidence/probe',

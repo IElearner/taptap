@@ -1,0 +1,28 @@
+{
+  "schema": "native-pbr-direct-numeric-1",
+  "passed": true,
+  "test": {
+    "cases": 100000,
+    "failed": 0,
+    "maximumAbsoluteFloat32Error": 0
+  },
+  "originalFunctionsExtracted": [
+    "GGXTerm",
+    "SmithJointGGXVisibilityTerm",
+    "FresnelTerm",
+    "GetLightingColor"
+  ],
+  "sourceHashes": {
+    ".local-evidence/legacy-render-source/Res/Shaders/BLGL/PBR/PBRCommon.glsl": "4596ce43bef7741df77ac57bf11cc18543666caea3da343c184894147589687d",
+    ".local-evidence/legacy-render-source/Res/Shaders/BLGL/PBR/DisneyBRDF.glsl": "3a198551ba022d9b32a31550dbca0d09cff05794be5be2d606b1a7e0efd3e815",
+    ".local-evidence/legacy-render-source/Res/Shaders/BLGL/PBR/MaterialDiffuseResponse.sh": "b965c2887dbb60055d9c09d6bf9ae7fdb7e6d9b6c7f588458da63dd235879500",
+    ".local-evidence/legacy-render-source/Res/Shaders/BLGL/constants.sh": "d6dd69577bf80f6f6fd21cd596794adb47ee420d2d0918df43d6985f2b3c111a",
+    "Tools/native_pbr_direct_lighting.cginc": "b230d6d00cab41920b3f00f875411a49cb62f1158e177e1afab44f7419f01407"
+  },
+  "floatContract": "Original GLSL and staged HLSL literals interpreted as float32; identical CPU vector adapter; no FMA contraction",
+  "lightIntensityChanged": false,
+  "AssetsWritten": false,
+  "GPUExecuted": false,
+  "GPUShaderCompilationVerified": false,
+  "nativePixelClosureVerified": false
+}

@@ -1,0 +1,161 @@
+{
+  "schema": "controlled-native-unity-pixel-difference-1",
+  "nativePNG": ".local-evidence/legacy-rt-reference-butcher-4zxs7u1k/capture/native-rt-reference.png",
+  "unityPNG": ".local-evidence/unity-native-controlled/unity-native-controlled.png",
+  "nativeSHA256": "d907a417e53702511bcf595f48b1c5eb47b78f448e5b6f4105bdf6b7c4319960",
+  "unitySHA256": "c9adee15f710a57fc0805dbdf090dcddccf69470282243ebdae686c63a3f4f08",
+  "width": 640,
+  "height": 480,
+  "nativeCoverage": 23402,
+  "unityCoverage": 23402,
+  "maskXorPixels": 8,
+  "storedBackgroundNative": [
+    117,
+    117,
+    117
+  ],
+  "storedBackgroundUnity": [
+    118,
+    118,
+    118
+  ],
+  "bodyMeanStoredDifferenceRGB": [
+    -0.009317035644072142,
+    -0.0452175399606804,
+    -0.019360629113599453
+  ],
+  "bodyMeanAbsoluteStoredDifferenceRGB": [
+    0.6574920933413112,
+    1.2253184032823319,
+    1.6550559876912556
+  ],
+  "bodyMaxAbsoluteStoredDifferenceRGB": [
+    62.0,
+    80.0,
+    50.0
+  ],
+  "bodyMeanNativeLinearRGB": [
+    0.0920257747626028,
+    0.02535809037515227,
+    0.013820429258714349
+  ],
+  "bodyMeanUnityLinearRGB": [
+    0.09193425351671507,
+    0.025252413032092268,
+    0.013777288960359587
+  ],
+  "bodyMeanLinearRatio": [
+    0.999005482473537,
+    0.9958325985318062,
+    0.9968785124146878
+  ],
+  "bodyMedianPerChannelLinearRatioAboveByte8": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "samples": [
+    {
+      "pixel": [
+        320,
+        170
+      ],
+      "native": [
+        81,
+        38,
+        28
+      ],
+      "unity": [
+        82,
+        39,
+        25
+      ]
+    },
+    {
+      "pixel": [
+        320,
+        210
+      ],
+      "native": [
+        79,
+        38,
+        22
+      ],
+      "unity": [
+        79,
+        37,
+        24
+      ]
+    },
+    {
+      "pixel": [
+        300,
+        240
+      ],
+      "native": [
+        81,
+        38,
+        22
+      ],
+      "unity": [
+        81,
+        38,
+        25
+      ]
+    },
+    {
+      "pixel": [
+        320,
+        285
+      ],
+      "native": [
+        75,
+        28,
+        22
+      ],
+      "unity": [
+        75,
+        30,
+        25
+      ]
+    },
+    {
+      "pixel": [
+        330,
+        320
+      ],
+      "native": [
+        77,
+        28,
+        28
+      ],
+      "unity": [
+        77,
+        31,
+        25
+      ]
+    },
+    {
+      "pixel": [
+        310,
+        360
+      ],
+      "native": [
+        109,
+        69,
+        46
+      ],
+      "unity": [
+        109,
+        68,
+        47
+      ]
+    }
+  ],
+  "gammaDecodedUsing": "IEC sRGB for both only where native formula equals exact high branch; source RGBA8 pre-presentation quantization remains boundary",
+  "pixelEquivalencePassed": false,
+  "GPUExecuted": true,
+  "sourceBRDFFormulaInstalled": true,
+  "fullOriginalSceneValidated": false,
+  "scope": "Actual paired native Metal and Unity Metal raw-UANI controlled body; direct BRDF repaired. Quantization/tone boundary and remaining pixel differences must be examined; no full-scene visual acceptance inferred."
+}

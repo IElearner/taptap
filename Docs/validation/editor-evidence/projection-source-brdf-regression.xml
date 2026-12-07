@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="6" result="Passed" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-07 22:47:02Z" end-time="2026-12-07 22:48:02Z" duration="60.3793459">
+  <test-suite type="TestSuite" id="1124" name="MerchantKnightsReborn" fullname="MerchantKnightsReborn" runstate="Runnable" testcasecount="82" result="Passed" start-time="2026-12-07 22:47:02Z" end-time="2026-12-07 22:48:02Z" duration="60.379346" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1244" name="MerchantKnights.Core.Tests.dll" fullname="/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/UnityProject/Library/ScriptAssemblies/MerchantKnights.Core.Tests.dll" runstate="Runnable" testcasecount="82" result="Passed" start-time="2026-12-07 22:47:02Z" end-time="2026-12-07 22:48:02Z" duration="60.372758" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="60853" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1245" name="MerchantKnights" fullname="MerchantKnights" runstate="Runnable" testcasecount="82" result="Passed" start-time="2026-12-07 22:47:02Z" end-time="2026-12-07 22:48:02Z" duration="60.371417" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1246" name="Tests" fullname="MerchantKnights.Tests" runstate="Runnable" testcasecount="82" result="Passed" start-time="2026-12-07 22:47:02Z" end-time="2026-12-07 22:48:02Z" duration="60.367427" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1213" name="PresentationProjectionWireTests" fullname="MerchantKnights.Tests.PresentationProjectionWireTests" classname="MerchantKnights.Tests.PresentationProjectionWireTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 22:47:02Z" end-time="2026-12-07 22:47:59Z" duration="57.722117" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1214" name="Actual300EnvironmentDepositsConstructionAndPostBoneAuxPreserveTheSameTableAndSessionStillAdvances" fullname="MerchantKnights.Tests.PresentationProjectionWireTests.Actual300EnvironmentDepositsConstructionAndPostBoneAuxPreserveTheSameTableAndSessionStillAdvances" methodname="Actual300EnvironmentDepositsConstructionAndPostBoneAuxPreserveTheSameTableAndSessionStillAdvances" classname="MerchantKnights.Tests.PresentationProjectionWireTests" runstate="Runnable" seed="1005166848" result="Passed" start-time="2026-12-07 22:47:02Z" end-time="2026-12-07 22:47:53Z" duration="51.671378" asserts="0">
+              <properties />
+              <output><![CDATA[TOWN_READY buildings=118 actors=300 terrainVertices=489738 tick=577000
+]]></output>
+            </test-case>
+            <test-case id="1215" name="LegalNonemptyConstructionKeepsFullFieldsAndOriginalGeometryPublication" fullname="MerchantKnights.Tests.PresentationProjectionWireTests.LegalNonemptyConstructionKeepsFullFieldsAndOriginalGeometryPublication" methodname="LegalNonemptyConstructionKeepsFullFieldsAndOriginalGeometryPublication" classname="MerchantKnights.Tests.PresentationProjectionWireTests" runstate="Runnable" seed="429160918" result="Passed" start-time="2026-12-07 22:47:53Z" end-time="2026-12-07 22:47:59Z" duration="6.045182" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1239" name="XmlAssetTests" fullname="MerchantKnights.Tests.XmlAssetTests" classname="MerchantKnights.Tests.XmlAssetTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-07 22:47:59Z" end-time="2026-12-07 22:48:02Z" duration="2.640612" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <output><![CDATA[XML_CALIBRATION_CONVERSION_PASS
+]]></output>
+            <test-case id="1240" name="ConvertedMillPreservesEveryNamedNodePivotAndMaterialSlot" fullname="MerchantKnights.Tests.XmlAssetTests.ConvertedMillPreservesEveryNamedNodePivotAndMaterialSlot" methodname="ConvertedMillPreservesEveryNamedNodePivotAndMaterialSlot" classname="MerchantKnights.Tests.XmlAssetTests" runstate="Runnable" seed="1152653516" result="Passed" start-time="2026-12-07 22:48:00Z" end-time="2026-12-07 22:48:00Z" duration="0.003042" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1241" name="ExtraUrhoXAOUvAndTangentBasisSurviveMeshConversion" fullname="MerchantKnights.Tests.XmlAssetTests.ExtraUrhoXAOUvAndTangentBasisSurviveMeshConversion" methodname="ExtraUrhoXAOUvAndTangentBasisSurviveMeshConversion" classname="MerchantKnights.Tests.XmlAssetTests" runstate="Runnable" seed="1097847846" result="Passed" start-time="2026-12-07 22:48:00Z" end-time="2026-12-07 22:48:02Z" duration="1.867705" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1243" name="PackedAndTransparentMaterialsRetainTheOriginalFactors" fullname="MerchantKnights.Tests.XmlAssetTests.PackedAndTransparentMaterialsRetainTheOriginalFactors" methodname="PackedAndTransparentMaterialsRetainTheOriginalFactors" classname="MerchantKnights.Tests.XmlAssetTests" runstate="Runnable" seed="1289060961" result="Passed" start-time="2026-12-07 22:48:02Z" end-time="2026-12-07 22:48:02Z" duration="0.001192" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1242" name="SourceTextureConfigurationControlsColorSpaceWrapAndPrecision" fullname="MerchantKnights.Tests.XmlAssetTests.SourceTextureConfigurationControlsColorSpaceWrapAndPrecision" methodname="SourceTextureConfigurationControlsColorSpaceWrapAndPrecision" classname="MerchantKnights.Tests.XmlAssetTests" runstate="Runnable" seed="610044507" result="Passed" start-time="2026-12-07 22:48:02Z" end-time="2026-12-07 22:48:02Z" duration="0.000989" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

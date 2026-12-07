@@ -1,0 +1,34 @@
+{
+  "schema": "native-pbr-canonical-contract-1",
+  "passed": true,
+  "checks": [
+    {
+      "case": "fresh-generation-copies-both-canonical-shader-includes",
+      "passed": true
+    },
+    {
+      "case": "missing-direct-include-rejected",
+      "passed": true
+    },
+    {
+      "case": "different-direct-include-rejected",
+      "passed": true
+    },
+    {
+      "case": "old-standard-direct-hook-rejected",
+      "passed": true
+    },
+    {
+      "case": "required-inputs-and-preparation-use-canonical-generator-and-math-check",
+      "passed": true
+    }
+  ],
+  "actualAssetsWritten": false,
+  "realRuntimeShaderHashes": {
+    "/Users/juandanluo/Project/\u6e38\u620f\u5f00\u53d1/\u5546\u4eba\u4e0e\u9a91\u58eb\u65b0\u751f/Game/UnityProject/Assets/Game/Runtime/LegacyVisualIbl.cginc": "ca1ee45441cbdde1b8e09a08007fa95949cb7778ccd32130609b8d216d602f79",
+    "/Users/juandanluo/Project/\u6e38\u620f\u5f00\u53d1/\u5546\u4eba\u4e0e\u9a91\u58eb\u65b0\u751f/Game/UnityProject/Assets/Game/Runtime/LegacyNativePbrDirect.cginc": null
+  },
+  "GPUExecuted": false,
+  "ShaderCompilationVerified": false,
+  "nativePixelClosureVerified": false
+}

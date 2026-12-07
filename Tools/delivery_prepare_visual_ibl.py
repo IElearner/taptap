@@ -18,7 +18,7 @@ def layout(data,row):
   mips.append({'mip':i,'width':extent,'height':extent,'offset':at,'faceBytes':face,'faceSHA256':[hashlib.sha256(data[at+j*face:at+(j+1)*face]).hexdigest()for j in range(6)]});at+=n
  assert at==len(data);return mips
 def main():
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('--download',action='store_true',help='Fetch missing exact public official manifest resource over verified TLS');p.add_argument('--staging',type=Path,default=ROOT/'.local-evidence/visual-ibl-staging');a=p.parse_args();manifests=list((Path.home()/'.taptap-maker/preview').glob('*/storage/runtime-cache/*/src/engine-res/1.36.12/manifest-1a8c3aed.json'));
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--download',action='store_true',help='Fetch missing exact public official manifest resource over verified TLS');p.add_argument('--stage-shaders',action='store_true',help='Copy the two canonical project-owned source PBR includes into this project Assets; no Editor C# overwrite');p.add_argument('--staging',type=Path,default=ROOT/'.local-evidence/visual-ibl-staging');a=p.parse_args();manifests=list((Path.home()/'.taptap-maker/preview').glob('*/storage/runtime-cache/*/src/engine-res/1.36.12/manifest-1a8c3aed.json'));
  if not manifests:
   assert a.download,'Original manifest absent; explicit --download required'
   manifest=ROOT/'.local-evidence/legacy-render-source/manifest-1a8c3aed.json';manifest.parent.mkdir(parents=True,exist_ok=True)
@@ -52,10 +52,17 @@ def main():
   assert len(xmlData)==309 and hashlib.sha256(xmlData).hexdigest()=='a2ca1c5a3b02827696bc4c730a65934568e50ff0f25fdf195b2bb1bbba4d92fd'
   xmlTarget.write_bytes(xmlData)
  assert sha(xmlTarget)=='a2ca1c5a3b02827696bc4c730a65934568e50ff0f25fdf195b2bb1bbba4d92fd'
- for sourceName,destination in [('delivery_visual_ibl_importer.cs','Editor/PrepareLegacyVisualIbl.cs'),('delivery_visual_ibl_hook.cginc','Runtime/LegacyVisualIbl.cginc'),('delivery_visual_ibl_binding.cs','Runtime/LegacyVisualEnvironment.cs')]:
+ stagedHelpers=[]
+ for sourceName,destination in [('delivery_visual_ibl_importer.cs','Editor/PrepareLegacyVisualIbl.cs'),('delivery_visual_ibl_hook.cginc','Runtime/LegacyVisualIbl.cginc'),('native_pbr_direct_lighting.cginc','Runtime/LegacyNativePbrDirect.cginc'),('delivery_visual_ibl_binding.cs','Runtime/LegacyVisualEnvironment.cs')]:
   source=ROOT/'Tools'/sourceName;dest=a.staging/destination;dest.parent.mkdir(exist_ok=True)
+  if dest.exists()and sourceName=='delivery_visual_ibl_hook.cginc'and sha(dest)=='ca1ee45441cbdde1b8e09a08007fa95949cb7778ccd32130609b8d216d602f79':shutil.copyfile(source,dest) # Upgrade only the proven old generated canonical hook.
   if dest.exists():assert sha(dest)==sha(source),'Project-owned helper staging differs; select a new directory'
   else:shutil.copyfile(source,dest)
+  stagedHelpers.append({'source':'Tools/'+sourceName,'destination':destination,'sha256':sha(dest)})
  report={'schema':'legacy-visual-ibl-recovery-1','officialManifestVersion':'engine-res 1.36.12','officialManifestSHA256':sha(manifest),'originalSceneDeclaredResource':'Cube/Day/DaySpecularHDR.dds','runtimeRequestedResource':RESOURCE,'nativeAutoloadPakContainsResource':False,'nativeStandaloneLogsResourceMissing':True,'resources':rows,'originalParameters':{'diffuseIntensityInherited':.3,'specularIntensityOverride':.45,'cubeAngleInherited':290,'followAngleInherited':63.9666,'followAngleSource':'fixed Daytime.xml serialized field; original gameplay Lua has no writes; native Batch reads sum, not camera direction','ambientRGB':[.13,.16,.19]},'samplingContracts':{'rotation':'Batch::Prepare uploads angle+followAngle for V5 ambientSource2; GI.sh rotates reflection.zx about Y, no axis swap','mobileDecode':'sample.rgb * sample.a * 6.0 * specIntensity + ambient','desktopDecode':'sample.rgb * specIntensity + ambient','diffuse':'V5 AMBIENT_COLOR=2: native Batch zeros SH and supplies raw ambient; inherited .3 intensity is inactive'},'confirmedUnityDestination':'Assets/Game/Imported/Resources/VisualEnvironment/DaySpecularHDR.asset','confirmedUnityResourceName':'VisualEnvironment/DaySpecularHDR','runtimeBindingRequiresConfirmedNativePlatform':True,'rawAssetsRedistributionAuthorized':False,'rawResourcesLocation':'ignored local staging only','nativeMacCompatibilityTested':False,'unityImportVerified':False,'noGPU':True}
- (a.staging/'provenance.json').write_text(json.dumps(report,indent=2)+'\n');(ROOT/'Docs/validation/delivery-visual-ibl.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps({'passed':True,'platforms':list(VARIANTS),'staging':str(a.staging),'actualAssetsWritten':False,'gpu':False}))
+ if a.stage_shaders:
+  for sourceName,destination in [('delivery_visual_ibl_hook.cginc','LegacyVisualIbl.cginc'),('native_pbr_direct_lighting.cginc','LegacyNativePbrDirect.cginc')]:
+   target=ROOT/'UnityProject/Assets/Game/Runtime'/destination;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/'Tools'/sourceName,target)
+ report['stagedHelpers']=stagedHelpers;report['nativeDirectBRDF']='Original Lambert diffuse and native GGX visibility/distribution/Fresnel, no Unity legacy pi multiplier';report['nativeDirectCPUReference']='Docs/validation/native-pbr-direct-numeric.json';report['nativeDirectPixelClosureVerified']=False;report['projectOwnedShaderIncludesStaged']=bool(a.stage_shaders);report['actualAssetsWritten']=bool(a.stage_shaders)
+ (a.staging/'provenance.json').write_text(json.dumps(report,indent=2)+'\n');(ROOT/'Docs/validation/delivery-visual-ibl.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps({'passed':True,'platforms':list(VARIANTS),'staging':str(a.staging),'actualAssetsWritten':bool(a.stage_shaders),'gpu':False}))
 if __name__=='__main__':main()

@@ -1,17 +1,12 @@
 {
-  "schema": "latest-editor-cases-1",
-  "scope": "Most recent individual result across full and corrective Editor runs, not a fresh full-suite execution.",
-  "uniqueCases": 80,
-  "passed": 80,
+  "schema": "latest-editor-cases-3",
+  "scope": "Fresh full80-case suite plus post-source-BRDF material/shader and2new projection cases. Full80 was run before the source-direct-BRDF change;4material cases were rerun after. Cold-clone full82 still pending.",
+  "uniqueCases": 82,
+  "passed": 82,
   "notPassed": {},
   "fullMigrationAccepted": false,
   "runs": [
-    "../../Reports/full-environment-animation-tests.xml",
-    "../../Reports/environment-corrective-tests.xml",
-    "../../Reports/held-tool-lod-corrective-tests.xml",
-    "../../Reports/camera-save-combined-repairs-tests.xml",
-    "../../Reports/binary-viewport-regression-tests.xml",
-    "../../Reports/military-full-frame-wire-tests.xml",
-    "../../Reports/military-initial-army-retest.xml"
+    "editor-evidence/latest-full-editor-tests.xml",
+    "editor-evidence/projection-source-brdf-regression.xml"
   ]
 }
