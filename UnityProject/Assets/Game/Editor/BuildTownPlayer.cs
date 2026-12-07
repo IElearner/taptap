@@ -13,10 +13,11 @@ namespace MerchantKnights.Editor
     {
         public static void Mac()
         {
+            PlayerSettings.colorSpace=ColorSpace.Linear;
             PrepareTownCatalog.Run();PrepareOriginalUi.Run();
             const string scene="Assets/Game/Scenes/Town.unity";
             var created=EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
-            var camera=new GameObject("TownCamera").AddComponent<Camera>();camera.clearFlags=CameraClearFlags.SolidColor;camera.backgroundColor=new Color(.36f,.40f,.30f);camera.allowHDR=false;
+            var camera=new GameObject("TownCamera").AddComponent<Camera>();camera.clearFlags=CameraClearFlags.SolidColor;camera.backgroundColor=new Color(.36f,.40f,.30f);camera.allowHDR=true;
             var rig=camera.gameObject.AddComponent<TownCameraRig>();rig.Camera=camera;
             var session=new GameObject("TownSession").AddComponent<TownSession>();session.CameraRig=rig;session.EnableOriginalInterface=true;
             var input=session.gameObject.AddComponent<TownInput>();input.Session=session;input.Rig=rig;

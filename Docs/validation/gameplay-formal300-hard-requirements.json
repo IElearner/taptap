@@ -1,0 +1,118 @@
+{
+  "schema": "migration-M6-documented-requirements-1",
+  "capturedUnixSeconds": 1796673520.492857,
+  "sourceWitness": {
+    "documentedHardRequirementsPassed": true,
+    "checks": {
+      "formalPeaceNormalNew0": true,
+      "actual300With240CiviliansAnd60Militia": true,
+      "allHistoricalHumanDeathsZero": true,
+      "samePopulationAnd5FormationsAcrossRecordedStableSamples": true,
+      "stableAtLeast40000ActualTicks": true,
+      "everyActualPersonHasTwoDistinctRealMeals": true,
+      "fiveActualNative12Person4By3Formations": true,
+      "stableNoBirthDeathEquipmentReset": true,
+      "all4FoodsActuallyProducedDeliveredConsumed": true,
+      "all4FoodStockLedgersConserved": true,
+      "noFoodOrIngredientImportOrdersOrPurchasesThroughoutWholeChallenge": true,
+      "formalInitial4Buildings9People": true,
+      "actualBodyNutritionLedgerConserved": true,
+      "multipleCompleteProductionCycleCurves": true,
+      "all311FrozenAuthorityFilesUnchanged": true
+    },
+    "actualFirst300Tick": 1264004,
+    "same300ThroughActualHeldTick": 1485920,
+    "continuous300ActualTicks": 221916,
+    "fiveFormationStableFromTick": 1282000,
+    "actualStableWindowTicks": 203920,
+    "actualPeopleWithAtLeastTwoDistinctMeals": 300,
+    "humanDeaths": 0,
+    "physicalFoodLedgers": {
+      "wtBread": true,
+      "wtCuredMeat": true,
+      "wtSaltFish": true,
+      "wtWine": true
+    },
+    "actualNutritionWitness": {
+      "initialActualBodyCondition": 357586.0,
+      "actualRestorationEvents": 6802264.0,
+      "actualConditionConsumptionCounterDelta": 6790822,
+      "actualEndBodyCondition": 369028.0,
+      "expectedEndBodyCondition": 369028.0,
+      "conserved": true,
+      "foodStockNominalCivilianNutritionChange": -63720.0,
+      "militaryFoodUsesActualFullRestoreGainsNotCivilianFoodRatio": true
+    },
+    "legacyRunnerAdditionalConservativeProxies": {
+      "actualProductionCoversConsumption": false,
+      "actualEndingStockAtLeastStartingStock": false
+    },
+    "perFoodNonnegativeStockIsNotAnAddedMigrationGate": true,
+    "stockDeclineRetained": {
+      "wholeStableWindow": {
+        "wtBread": -7,
+        "wtCuredMeat": -61,
+        "wtSaltFish": 3,
+        "wtWine": -2
+      },
+      "actualSnapshotCycleWindow": {
+        "wtBread": {
+          "startPhysicalStock": 266,
+          "produced": 5326,
+          "consumed": 5323,
+          "endPhysicalStock": 269,
+          "netChange": 3,
+          "ledgerConserved": true
+        },
+        "wtCuredMeat": {
+          "startPhysicalStock": 57,
+          "produced": 289,
+          "consumed": 341,
+          "endPhysicalStock": 5,
+          "netChange": -52,
+          "ledgerConserved": true
+        },
+        "wtSaltFish": {
+          "startPhysicalStock": 0,
+          "produced": 58,
+          "consumed": 55,
+          "endPhysicalStock": 3,
+          "netChange": 3,
+          "ledgerConserved": true
+        },
+        "wtWine": {
+          "startPhysicalStock": 2,
+          "produced": 398,
+          "consumed": 398,
+          "endPhysicalStock": 2,
+          "netChange": 0,
+          "ledgerConserved": true
+        }
+      }
+    },
+    "observedStability": "The documented300/zero-death/two-meal/conservation requirements are evidenced. Over the actual183820tick nutrition witness body condition increased11442 and raw grain changed only−5 items; bread was+3, wine flat, fish+3, cured meat−52. The last3 complete10000tick cycles were+1/+12/+6 portions. This is not a claim that every recipe can remain unchanged forever: finite fish and the low cured-meat reserve remain explicit planning inputs for continuing v7."
+  },
+  "evidence": [
+    "gameplay-formal300-v6-held-independent-audit.json",
+    "gameplay-formal300-v6-food-cycles.json",
+    "gameplay-formal300-v6-preservation.json",
+    "gameplay-formal300-v7-live-source-bundle-prefix.json"
+  ],
+  "migratedBundle": {
+    "status": "running",
+    "fromNativeNewTick0": true,
+    "latestActualTick": 1004000,
+    "heldWholeWorldActorsCargoRawByteComparison": null,
+    "strictFollowedPublicCommandResults": true,
+    "fullHeldClosurePassed": false
+  },
+  "storageSeparatedFromRules": {
+    "original64MiBFailure": "gameplay-formal300-native-save-capacity.json",
+    "bounded256MiBRealDataTwoGenerationProof": "gameplay-formal300-native-save-capacity-fix.json",
+    "modernMarkerAndLegacyCompatibilityProof": "gameplay-storage-compatibility-marker.json",
+    "noClaimOfNoRestoreDerivedDifferences": true,
+    "reference": "Original Game.Restore on the same data, including its own navigation invalidation; uninterrupted-VM revision-bearing cache differences remain recorded."
+  },
+  "M6Complete": false,
+  "scope": "CLI authoritative simulation evidence. Migrated bundle closure, storage adaptation and Unity/platform evidence remain separately identified; no demo300 save or historical checkpoint was used as formal starting input."
+}

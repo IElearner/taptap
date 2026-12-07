@@ -1,0 +1,14 @@
+{
+  "schema": "legacy-visual-numeric-check-1",
+  "sourceShaderSHA256": "2d9ba3bde057980730d2a5915b09e3781df5dd0d1a41f7b434605277548ef61f",
+  "adaptedShaderSHA256": "6ffa13b568a8b5589c63fba869b97e170a5e7940b02952b7d044268e5a7180b0",
+  "acesScalarCurve": {
+    "samples": 16385,
+    "maxError": 0,
+    "floatBitsEqual": true
+  },
+  "nativeFunction": "toAcesFilmic; same scalar coefficients/operations as toAcesFilmic_HalfSafe when hfloat=float",
+  "nativeInjectedHfloatPrecisionConfirmed": false,
+  "GPUOrShaderCompilerTest": false,
+  "passed": true
+}

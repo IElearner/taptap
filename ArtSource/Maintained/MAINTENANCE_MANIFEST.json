@@ -12546,7 +12546,6 @@
   "publicRepositoryScope": "94 explicitly adopted user-project blends plus verified bounded dependencies and original code; no Markdown/private chapters/account configuration/credentials/SDK",
   "publicationAuthorization": "User-directed formal inclusion in current delivery task; no commit or push authorized here",
   "specificRestrictedFiles": [],
-  "originalScriptsExecuted": false,
   "independentOpenEvidence": "OPEN_VALIDATION.json",
   "independentOpenEvidenceSHA256": "37b3bed78e32ad19089622ab52056e893f49bd9ad0a4d988b9e722752f39e957",
   "originalsUnchanged": true,

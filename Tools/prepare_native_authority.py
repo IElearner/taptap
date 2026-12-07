@@ -59,8 +59,11 @@ cache={
 -- Confirmed source capacity bug: the writer can emit >64 MiB, then reject its
 -- own readback. Use its public configuration field; frozen source stays intact.
 require('platform.Codec').maxPayloadBytes=256*1024*1024
-return 'Lua 5.4.8 authority bundle ready'
 ''')
+# Stamp only newly created modern warehouse actor rows. Original RestoreSlots
+# remains intact for old saves; its omitted marker otherwise destroys new paths.
+parts.append('local storageCompatibility=(function()\n' + (game / 'Tools/storage_compatibility.lua').read_text() + '\nend)();storageCompatibility.InstallWarehouseDoorMarker()\n')
+parts.append("return 'Lua 5.4.8 authority bundle ready'\n")
 resources = game / 'UnityProject/Assets/Game/Resources'
 resources.mkdir(exist_ok=True)
 bundle = resources / 'LegacyAuthority.lua.txt'

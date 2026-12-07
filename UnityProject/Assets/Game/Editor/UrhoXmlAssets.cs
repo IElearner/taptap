@@ -214,8 +214,8 @@ namespace MerchantKnights.Editor
             importer.sRGBTexture = (string)source.Element("srgb")?.Attribute("enable") == "true";
             importer.mipmapEnabled = (string)source.Element("mipmap")?.Attribute("enable") != "false";
             string filter = (string)source.Element("filter")?.Attribute("mode");
-            importer.filterMode = filter == "nearest" ? FilterMode.Point : filter == "trilinear" ? FilterMode.Trilinear : FilterMode.Bilinear;
-            importer.anisoLevel = filter == "anisotropic" ? 4 : 1;
+            importer.filterMode = filter == "nearest" ? FilterMode.Point : filter == "trilinear" || filter == "anisotropic" ? FilterMode.Trilinear : FilterMode.Bilinear;
+            importer.anisoLevel = filter == "anisotropic" ? (int?)source.Element("filter")?.Attribute("anisotropy") ?? 4 : 1;
             foreach (var address in source.Elements("address"))
             {
                 string mode = (string)address.Attribute("mode"), coord = (string)address.Attribute("coord");

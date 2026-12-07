@@ -1,0 +1,291 @@
+{
+  "schema": "legacy-visual-ibl-recovery-1",
+  "officialManifestVersion": "engine-res 1.36.12",
+  "officialManifestSHA256": "3a66d0c68dec863470239744535e3f9ff7fddcdf2f856002bb31702fd314e23a",
+  "originalSceneDeclaredResource": "Cube/Day/DaySpecularHDR.dds",
+  "runtimeRequestedResource": "Cube/Day/DaySpecularHDR_QualityLow.dds",
+  "nativeAutoloadPakContainsResource": false,
+  "nativeStandaloneLogsResourceMissing": true,
+  "resources": [
+    {
+      "resource": "Cube/Day/DaySpecularHDR_QualityLow.dds",
+      "platform": "default",
+      "publicOfficialURL": "https://tapcode-sce.spark.xd.com/src/engine-res/assets/FPvUaaCNLvNLkedNVoQ1sPhw-4df910e3.dds",
+      "manifestCRC32": "4df910e3",
+      "bytes": 16841,
+      "sha256": "c4c278ce51d5b1aec45e6a329ff98fb97ea4e21ee80585e698d776079f5c8472",
+      "container": "engine KTX1 with combined-face mip payloads",
+      "compression": "ASTC_6x6_UNorm",
+      "sRGB": false,
+      "faces": [
+        "+X",
+        "-X",
+        "+Y",
+        "-Y",
+        "+Z",
+        "-Z"
+      ],
+      "mips": [
+        {
+          "mip": 0,
+          "width": 64,
+          "height": 64,
+          "offset": 209,
+          "faceBytes": 1936,
+          "faceSHA256": [
+            "1c874e2c860ef25cb3028e4613ae348b9aebd1bb9c4a803f85f1e374220064be",
+            "9a8d45cd773ca92b90ccc8c8ac4946075d6a7817dcb1aef018be0610bf19dd1b",
+            "ce12effa332d279e47a67f2a86d95ed4a2b870ffc95eba8fd97bc736fad97cc4",
+            "64ba4ccd8b69967bcc3d20c537894a70cb0b6344cc3954f08ad70b3c945d9034",
+            "5de6a43c79a033a5540fb48949fe2936f40c589ac6438179c67d99442ed51737",
+            "91cd775720259c399e94cf55b752c3e3453e3892b1d6f98d6258ab01d48da351"
+          ]
+        },
+        {
+          "mip": 1,
+          "width": 32,
+          "height": 32,
+          "offset": 11829,
+          "faceBytes": 576,
+          "faceSHA256": [
+            "823f06bf5c9183a1681b1fd7312ab15b8892aadfa2a39b8ccd220996f2e73c91",
+            "00ab5da9f45d4adb21209cea028b75f2769cdc9b01e9c630bd72e01b891f8ca8",
+            "ce9c71a9eb45f34dfe3ca98cfb834c5e7de18241d14a7df4f76c900068bbec8a",
+            "67471f9f3cd1844c6270a37fad39f295077b23206cbb43b9a5487cd24e5cbe33",
+            "cdd042af9368c57c19fb6ed78c925db719b02308595655d87e695730f378a7c4",
+            "5787198b767fc008b320393e1fe929aef2999694cf20fad98d0afbc923fd00f0"
+          ]
+        },
+        {
+          "mip": 2,
+          "width": 16,
+          "height": 16,
+          "offset": 15289,
+          "faceBytes": 144,
+          "faceSHA256": [
+            "f52c0c25e9295a052e97f500b5791d2e3a16febaca982deed8aa32dbc2c19d57",
+            "59db0175506adbd8828c381030b328944e3051fd1904b4550ab290a506c406d3",
+            "f4e9f193f2d990de4d744607e6d8d0f3f9fc27e4349256d37ab09a9836fb7463",
+            "6136120c130b3f36ccb1adaf6bac7d201ab5d03c5447c7cc108904e01e085994",
+            "0f4b1e21d25769e8861e59e713047f270206ed13e3f23c4fe591c1acec218db1",
+            "831ec440d96ccee7e7060ecdbd70c159c11374c1040222b8e6ec16bec2040585"
+          ]
+        },
+        {
+          "mip": 3,
+          "width": 8,
+          "height": 8,
+          "offset": 16157,
+          "faceBytes": 64,
+          "faceSHA256": [
+            "7723cc090ce67c584d9ae3115abd1291c66067883e64d16fc1b46cb7056ce43d",
+            "2b0c46e73e8671af0443ffd323c07f2861d2cae0cb1c418edef56088198390ad",
+            "a9ba749db3da903fb21f485cb131797ead2aadd8fe539e858986f546fac0c820",
+            "4753e3e0d0af4ef1be4c9df0466d3125a1d194c0eb3b25bf80b057825d01b20b",
+            "f8a0962083b4033a07d0d91f966a554d6c77ce5d7a001659b1d9c6c343267e71",
+            "fc72fc854d14ad04901a20bf3c4659dd2f504d790ce1ed9dd7d29137e45a8e0e"
+          ]
+        },
+        {
+          "mip": 4,
+          "width": 4,
+          "height": 4,
+          "offset": 16545,
+          "faceBytes": 16,
+          "faceSHA256": [
+            "943c7e407a7685dfef25fd4624551f6b600665c6a081e8c10db7b9bab9665dee",
+            "f101e5f8df49b55243fa0831415bdcb3e35a312fff1184d90ce110910fb4e426",
+            "6019ba02b161b8b976d163c659bdff8207a6160a5f103e54f10e7a941d0c09c3",
+            "f60728d83d981735bc3fbc6c893611b2ee685fc2e3b1b4736aeb3d2906363daa",
+            "baa91373e6f76f87b121e2329cbf428d6d3348f8824fea8a9bbf03198bb2deba",
+            "a9f041d94614221f8d2390fb496576bc239a3b849a6767ff2973faa0b7e81cce"
+          ]
+        },
+        {
+          "mip": 5,
+          "width": 2,
+          "height": 2,
+          "offset": 16645,
+          "faceBytes": 16,
+          "faceSHA256": [
+            "85481e07ebaab9bbf096dd3b7ae1c1c7aec54d0546daf8523afcc224d5a87fda",
+            "ae42818f7061a81fdd7176429cc2fb9f9cfb59bed43799e6b5e309a21e7f8970",
+            "b92c4a96bce9fcfcda3832268d8cce7a6ffd24e9095bcd67b3d084389405a873",
+            "0e951eb4b146e124bea0144b64494cc8b8efafabb29a4eab12de1825b567963a",
+            "1530878f6aae48cc303c169df6305343f31a46b32f6692c1a83b4994e4d07204",
+            "6bd359d3a7925e750b2fcea349e1d60a519689364a9b2fdb3a981ce48ffb5730"
+          ]
+        },
+        {
+          "mip": 6,
+          "width": 1,
+          "height": 1,
+          "offset": 16745,
+          "faceBytes": 16,
+          "faceSHA256": [
+            "7a9ec342853afe786d846727f6faee003875f0557eef9211d32af109d46c5311",
+            "d32e562d08e003b12c29187f0e72fe2087879c8c2769c2f87d09be22d2a74bd8",
+            "cee24e9b9d02b85be686412aa970f5ea9f02afa339d5a1943fda986941d1fc35",
+            "68c065277f1df0d33edfa5f68087056a747992fb6d34fc5d7d51e719b19492d3",
+            "c611c7fa8912921b9401954ebe6fded31096c79d95f5618a90983c1da284e113",
+            "6c54921206382b1ea51ed6aadf8ec6ab7a13ec3a8a1c509c909f3b54e8f7a324"
+          ]
+        }
+      ],
+      "nativeMacCompatibilityTested": false
+    },
+    {
+      "resource": "Cube/Day/DaySpecularHDR_QualityLow.dds",
+      "platform": "windows",
+      "publicOfficialURL": "https://tapcode-sce.spark.xd.com/src/engine-res/assets/FPvUaaCNLvNLkedNVoQ1sPhw-64caabe5.dds",
+      "manifestCRC32": "64caabe5",
+      "bytes": 33161,
+      "sha256": "fc99f570b9a6c28cf9d91a367f6a69f4de898a119375a69d23740ec785266526",
+      "container": "engine KTX1 with combined-face mip payloads",
+      "compression": "BC7_UNorm",
+      "sRGB": false,
+      "faces": [
+        "+X",
+        "-X",
+        "+Y",
+        "-Y",
+        "+Z",
+        "-Z"
+      ],
+      "mips": [
+        {
+          "mip": 0,
+          "width": 64,
+          "height": 64,
+          "offset": 209,
+          "faceBytes": 4096,
+          "faceSHA256": [
+            "84a34bf1ed7005b49a2f57a11e064febdb1a47ad916b1a78439f312796d01491",
+            "dd9bd02d0c2b1909e89508ae3cb0c4d87c530427ffe0a25515ab88de8fd9684f",
+            "8d3deba62291fee3df94c4649467268b927ef1af7c81039054333e3747273aed",
+            "bc06553ea351ae51f4cfbcbcc3683e9fe23164a379c085f225f50e02de5fba9b",
+            "9b7aec71646934064503d46e64b7a842a463f04e43c9f04ebb55cbc930e1fab3",
+            "4eb35748b8dbecbda3403fff93a337626f0a55440f26b8ee0ffce3ab1067fc3d"
+          ]
+        },
+        {
+          "mip": 1,
+          "width": 32,
+          "height": 32,
+          "offset": 24789,
+          "faceBytes": 1024,
+          "faceSHA256": [
+            "3b3e59b0b3cfa0d3ab30310406e8f1c3bc5a4e29a2de141b69bfc047bf3f3510",
+            "cdd2cb8a71da22317f1912475a2aea4c8f30ac57a2c99886e5afd933995d501b",
+            "b5a2e13d72717d64c2568418c65275b667b5c24ecb65626c2fa15ced64ab2a10",
+            "2a76601a0c3f80fb0cb8bf3cd71ff9efd0ab9532f5f91f58346408215c243d0c",
+            "fa37dd574e5f52e491de90a5d959cf5094adc45d4d819a81fe213e45a3a22bbf",
+            "6dd737808100459387d34bd2bbbc3f7b80b1145e18fd9aa15e80f14aa81e04f5"
+          ]
+        },
+        {
+          "mip": 2,
+          "width": 16,
+          "height": 16,
+          "offset": 30937,
+          "faceBytes": 256,
+          "faceSHA256": [
+            "724f16f96e0fa0bcec38bef4ab1a4e83539180e0547eaec387e6025ae6b0d5ce",
+            "8469779ffa21b31cc058c13cf3b160ee9bcee1f20e524b9859eebf4d0cefcc36",
+            "07038b835899eba7e7737869ade8957933f181adc5c04c7d3fd7910029e6f878",
+            "3a0a8a994032e6100c32938346b580a2ea9be8240606fedf2c264eaa62c5dfd6",
+            "14697a3d9470ec3e3a28894acc5a5618307e5836f8f9e35e1338ddc9dbb2eb35",
+            "d9a2b3faf448f5df64fe4bcbba5ec500dfda5e9a3744cbef4a21a75a9002db20"
+          ]
+        },
+        {
+          "mip": 3,
+          "width": 8,
+          "height": 8,
+          "offset": 32477,
+          "faceBytes": 64,
+          "faceSHA256": [
+            "00442b0fc5016ee29ea18638d9535b61e3817816d103f7ab49aa1715c1495d18",
+            "85f71455ea12cf53460944d070385c9d8ef0a500deecee7c28f20a4c0defdf94",
+            "57182c41c04c99bfbf800035984596476385b729affe8d98481d8e8682c169f9",
+            "46bd1296b115dc06f3394c517d39780acc965d574a2b4824aee7908a18ea674c",
+            "85d179d876bf54f55ebcac35086d40db1c92656a42835995c216c2485519e58a",
+            "135e8b839ae221e0af969fbfe7e2735cc24c9e5ca2042ffcd3aba75d68175aa7"
+          ]
+        },
+        {
+          "mip": 4,
+          "width": 4,
+          "height": 4,
+          "offset": 32865,
+          "faceBytes": 16,
+          "faceSHA256": [
+            "a72bc727ea58f24ed4cdd8836ea75071f2c7b8861b5e53154d63c98608ed399e",
+            "b04c86378f90cbdffefc51ac4edc9b7c93ffa54b89b8cd04752486017575b6ff",
+            "ccd596349572e35a9a9b59cfc5e26614318ccb1f95b992fab5066468f767faba",
+            "29c8c5539a82e0628fb63303b21b9410f282342c854489e939f64fa533513378",
+            "a2fdd0e0a701de60320bcde3323a4ab09563111da3f47e6fc9e50b25d57e179f",
+            "2159a3ab11f10ffdd994f8633ec762bd535b372e4184b28051dc55a9eb609dfc"
+          ]
+        },
+        {
+          "mip": 5,
+          "width": 2,
+          "height": 2,
+          "offset": 32965,
+          "faceBytes": 16,
+          "faceSHA256": [
+            "d96124e5c5cee0abc34d5304a42561d891f990f22dea762cf0e75e451c26dba0",
+            "861ad6efab896b96881735f61665bb325b55d4cef841730fdfeeadac3ab4bfa3",
+            "d0324a5ff11ea97ff4b9faa2221794765edaaf8c555cdc1d8b7788246bcd2c93",
+            "a027cd46ad97a68056ab5b250f48955c10566e34d3cfc4fc2d54cd5c13c6610b",
+            "ec25cfc393ad48195b5507c1e947a302bfd71a5682cb81b0d3b1a28ac7645056",
+            "d37019e1234ff3620a9dd1bb866ed7eaf34393955f13e4b3e122a25ed5cec332"
+          ]
+        },
+        {
+          "mip": 6,
+          "width": 1,
+          "height": 1,
+          "offset": 33065,
+          "faceBytes": 16,
+          "faceSHA256": [
+            "90baa25a22fec7790e3b723f3492dc6decd319f2736c3bc1b6c8cf95740d4cea",
+            "09f80456fcefdf5c67eaf4313a1ac49694e82783a76690fbe30ac1a1c0a98525",
+            "5478202bd7c8737a1ad17131b6b470b2f2f40b2b9b09f1bc404ae0e26d8ffb4a",
+            "994e9fa1c1e69daddfe630f2843a73e83e3e1efdbb1c55a5f0e7f0980b67ac7d",
+            "aff61e252cdd1b08fc9a6f4d3d1dea5860aac18cf07a164e33a06e68ae41215b",
+            "c9b13ffef3225d5356b6b72fc412cfaf41fe18345d1749be8d169dd690459193"
+          ]
+        }
+      ],
+      "nativeMacCompatibilityTested": false
+    }
+  ],
+  "originalParameters": {
+    "diffuseIntensityInherited": 0.3,
+    "specularIntensityOverride": 0.45,
+    "cubeAngleInherited": 290,
+    "followAngleInherited": 63.9666,
+    "followAngleSource": "fixed Daytime.xml serialized field; original gameplay Lua has no writes; native Batch reads sum, not camera direction",
+    "ambientRGB": [
+      0.13,
+      0.16,
+      0.19
+    ]
+  },
+  "samplingContracts": {
+    "rotation": "Batch::Prepare uploads angle+followAngle for V5 ambientSource2; GI.sh rotates reflection.zx about Y, no axis swap",
+    "mobileDecode": "sample.rgb * sample.a * 6.0 * specIntensity + ambient",
+    "desktopDecode": "sample.rgb * specIntensity + ambient",
+    "diffuse": "V5 AMBIENT_COLOR=2: native Batch zeros SH and supplies raw ambient; inherited .3 intensity is inactive"
+  },
+  "confirmedUnityDestination": "Assets/Game/Imported/Resources/VisualEnvironment/DaySpecularHDR.asset",
+  "confirmedUnityResourceName": "VisualEnvironment/DaySpecularHDR",
+  "runtimeBindingRequiresConfirmedNativePlatform": true,
+  "rawAssetsRedistributionAuthorized": false,
+  "rawResourcesLocation": "ignored local staging only",
+  "nativeMacCompatibilityTested": false,
+  "unityImportVerified": false,
+  "noGPU": true
+}

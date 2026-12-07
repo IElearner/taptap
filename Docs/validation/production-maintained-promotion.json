@@ -1,0 +1,19 @@
+{
+  "schema": "production-source-promotion-1",
+  "destination": "ArtSource/Maintained/Production",
+  "sources": 6,
+  "linkedProductionClips": 23,
+  "files": 65,
+  "bytes": 21298460,
+  "parentDiningSources": 94,
+  "parentDiningManifestUnchanged": true,
+  "parentDiningManifestSHA256": "d5f9baed3485ca273222ce77536bddba883d30d68356d658b9171e60176076ce",
+  "manifestSHA256": "4e4afd7ff983e5498853bb906189a51f38b65ded11924b5eac8adb594ecdcb7f",
+  "independentOpenVerified": true,
+  "relativeTextureClosureVerified": true,
+  "representativeNativeConversionsVerified": 6,
+  "wholeGameSourceComplete": false,
+  "runtimeChanged": false,
+  "gpuLaunched": false,
+  "pushed": false
+}

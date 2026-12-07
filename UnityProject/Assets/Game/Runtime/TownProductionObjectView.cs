@@ -91,7 +91,7 @@ namespace MerchantKnights.Runtime
      {
       var lightRow=(LuaTable)lights[(long)i];if(!node.Lights.TryGetValue(i,out var light)){var holder=new GameObject("OriginalLight-"+i);holder.transform.SetParent(transform,false);light=holder.AddComponent<Light>();node.Lights.Add(i,light);}
       int type=(int)(long)lightRow.Get("type");light.type=type==0?LightType.Directional:type==1?LightType.Spot:LightType.Point;
-      var color=lightRow.Table("color");light.color=new Color(TownValues.Number(color[1L]),TownValues.Number(color[2L]),TownValues.Number(color[3L]));light.range=TownValues.Number(lightRow.Get("range"));light.intensity=TownValues.Number(lightRow.Get("brightness"));light.shadows=lightRow.Get("castShadows")is bool castLight&&castLight?LightShadows.Soft:LightShadows.None;light.enabled=!(lightRow.Get("enabled")is bool showLight)||showLight;
+      var color=lightRow.Table("color");light.color=new Color(TownValues.Number(color[1L]),TownValues.Number(color[2L]),TownValues.Number(color[3L])).gamma;light.range=TownValues.Number(lightRow.Get("range"));light.intensity=TownValues.Number(lightRow.Get("brightness"));light.shadows=lightRow.Get("castShadows")is bool castLight&&castLight?LightShadows.Soft:LightShadows.None;light.enabled=!(lightRow.Get("enabled")is bool showLight)||showLight;
      }
      foreach(int i in node.Lights.Keys.Where(i=>i>lights.Count).ToArray()){Delete(node.Lights[i].gameObject);node.Lights.Remove(i);}
     }

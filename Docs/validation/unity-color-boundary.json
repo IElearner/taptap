@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "actualGPU": "Metal",
+  "sourceNativeUpload": "Batch/Graphics Color overload uploads raw components; reviewed binary audit in delivery-visual-native audit",
+  "unityProbe": "../../Reports/unity-color-contract-v2.json",
+  "failedFirstProbe": "../../Reports/unity-color-contract.failed-undrawn-v1.json",
+  "repair": "lightsUseLinearIntensity=true; public Light.color, ambient/fog values are encoded with Color.gamma at Unity boundary; Shader.SetGlobalVector retains raw source ambient. No source color values changed.",
+  "scope": "actual raw GPU uniforms, no tone mapping; full scene retest pending"
+}

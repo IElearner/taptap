@@ -13,6 +13,7 @@ namespace MerchantKnights.Runtime
         [Serializable]private sealed class Descriptor{public string path,technique;public bool vertexColor;public Parameters parameters;}
         private readonly Dictionary<string,GameObject> chunks=new Dictionary<string,GameObject>();
         private readonly Dictionary<string,Material> materials=new Dictionary<string,Material>();
+        private readonly Dictionary<Material,string> materialPaths=new Dictionary<Material,string>();
         private TownAssetCatalog catalog;private TownAssetStore store;
         public bool RemoveDisabledChunks;
         public int ChunkCount=>chunks.Count;
@@ -28,7 +29,7 @@ namespace MerchantKnights.Runtime
             if(d.parameters?.MatDiffColor!=null)result.SetVector("_MatDiffColor",V(d.parameters.MatDiffColor));
             if(d.parameters?.MatSpecColor!=null){result.SetVector("_MatSpecColor",V(d.parameters.MatSpecColor));result.SetVector("_SpecColor",V(d.parameters.MatSpecColor));}
             if(d.parameters?.MatEmissiveColor!=null)result.SetVector("_MatEmissiveColor",V(d.parameters.MatEmissiveColor));
-            materials.Add(json,result);return result;
+            materials.Add(json,result);materialPaths[result]=d.path;return result;
         }
         public void Apply(byte[] stream)
         {
@@ -81,6 +82,25 @@ namespace MerchantKnights.Runtime
             {
                 if(material.HasProperty("_RiverTime")){material.SetFloat("_RiverTime",time);material.SetVector("_WaterLight",light);material.SetFloat("_CloudCover",cloud);}
                 if(material.HasProperty("_RoadLight"))material.SetVector("_RoadLight",light);
+            }
+        }
+        public void ApplySourceParameters(LuaTable descriptors)
+        {
+            foreach(var pair in materialPaths)
+            {
+                if(pair.Value==null||!(descriptors.Get(pair.Value)is LuaTable descriptor)||!(descriptor.Get("parameters")is LuaTable parameters))continue;
+                foreach(var entry in parameters)
+                {
+                    string key=(string)entry.Key;
+                    string property=key=="river_time"?"_RiverTime":key=="water_light"?"_WaterLight":key=="cloud_cover"?"_CloudCover":key=="road_light"?"_RoadLight":"_"+key;
+                    if(!pair.Key.HasProperty(property))continue;
+                    if(entry.Value is LuaTable vector)
+                    {
+                        float n(long index)=>vector.TryGetValue(index,out var value)?TownValues.Number(value):0;
+                        pair.Key.SetVector(property,new Vector4(n(1),n(2),n(3),n(4)));
+                    }
+                    else pair.Key.SetFloat(property,TownValues.Number(entry.Value));
+                }
             }
         }
         private void OnDestroy()

@@ -70,7 +70,14 @@ function Geometry:BeginGeometry(index,primitive)assert(primitive==0);self.active
 function Geometry:DefineVertex(p)local a={p.x,p.y,p.z,0,1,0,1,1,1,1,0,0,1,0,0,-1};self.active.vertices[#self.active.vertices+1]=a;self.vertex=a end
 function Geometry:DefineNormal(p)self.vertex[4],self.vertex[5],self.vertex[6]=p.x,p.y,p.z end
 function Geometry:DefineTexCoord(p)self.vertex[11],self.vertex[12]=p.x,p.y end
-function Geometry:DefineColor(p)self.vertex[7],self.vertex[8],self.vertex[9],self.vertex[10]=p.r,p.g,p.b,p.a end
+local function vertexColor(channel)
+ -- Original CustomGeometry::DefineColor -> Color::ToUInt -> UBYTE4_NORM.
+ -- Both the incoming channel and the product use native float32 precision.
+ local value=string.unpack('<f',string.pack('<f',channel));value=string.unpack('<f',string.pack('<f',value*255))
+ local byte=math.max(0,math.min(255,math.floor(value)))
+ return(string.unpack('<f',string.pack('<f',byte/255)))
+end
+function Geometry:DefineColor(p)self.vertex[7],self.vertex[8],self.vertex[9],self.vertex[10]=vertexColor(p.r),vertexColor(p.g),vertexColor(p.b),vertexColor(p.a)end
 function Geometry:DefineTangent(p)self.vertex[13],self.vertex[14],self.vertex[15],self.vertex[16]=p.x,p.y,p.z,p.w end
 function Geometry:Clear()self.groups={}end
 function Geometry:SetNumGeometries()end

@@ -1,0 +1,20 @@
+{
+  "tag": "1.7.1",
+  "license": "MIT; see ../LICENSE",
+  "files": [
+    {
+      "name": "Color.cpp",
+      "path": "Source/Urho3D/Math/Color.cpp",
+      "gitBlobSha": "e5afdd16de4a821abca5e4670703b849148355f9",
+      "url": "https://github.com/urho3d/urho3d/blob/1.7.1/Source/Urho3D/Math/Color.cpp",
+      "sha256": "1385240babddaddac0f8b39bdd4030d0123b00ff79691ee853bb5a39308c1dfc"
+    },
+    {
+      "name": "CustomGeometry.cpp",
+      "path": "Source/Urho3D/Graphics/CustomGeometry.cpp",
+      "gitBlobSha": "58e07a6581c5c0d3539bd69594ed6bd177c3aec0",
+      "url": "https://github.com/urho3d/urho3d/blob/1.7.1/Source/Urho3D/Graphics/CustomGeometry.cpp",
+      "sha256": "cd168c60d32a1ffb2c7d7ae942e82c1d2a18defc5f79d78bfa4fd7b5c2709289"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "actualNativeGPUStarted": true,
+  "scope": "Actual V5 Quality.Create, real default/desktop original cubemap loading; no PNG accepted",
+  "probes": [
+    {
+      "sandbox": ".local-evidence/legacy-reference-v5-default-2ex82iag",
+      "cubeDecoderVerified": true,
+      "pngVerified": false,
+      "adapterFirstAttemptFailed": "AddResourceDir second argument rejected; corrected to actual one-argument binding before rerun",
+      "renderReadback": "Image width/height remained zero"
+    },
+    {
+      "sandbox": ".local-evidence/legacy-reference-v5-windows-ysvp54kl",
+      "cubeDecoderVerified": true,
+      "pngVerified": false,
+      "adapterFirstAttemptFailed": "AddResourceDir second argument rejected; corrected to actual one-argument binding before rerun",
+      "renderReadback": "Image width/height remained zero"
+    }
+  ]
+}

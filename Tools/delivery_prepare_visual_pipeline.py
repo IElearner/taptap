@@ -1,0 +1,29 @@
+#!/usr/bin/env python3
+"""Validate installed native rendering sources and stage independent Unity helper.
+No Unity/GPU, existing Assets writes, downloads, credentials or remote mutations.
+Raw SDK shaders stay in ignored evidence. This verifies the observed forward
+bloom graph, not native screenshots or unavailable platform-specific IBL.
+"""
+import argparse,hashlib,json,shutil,subprocess
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+PAK_SHA='8ab8806cc098b797b64c151cd91ba4f7edfcac38aa5e252dfcac9777432d623d'
+PINNED={'LightGroup/Daytime.xml':'2ae2d730aab0873f14266b83809406daf94070debb447d9cf2dd31ffe2d7e8de','Shaders/BLGL/FXAA2.glsl':'333a22e3bb5c18319e9603112a1c6ad1118e3e8cb6089e27d72e211af6d847d7','Shaders/BLGL/samplers.sh':'59910442d9bc7c638314188d3f5f27b6b6184e841158697eb75c604a49d92254','Shaders/BLGL/post_process.sh':'377bc7e3a91bd88f8572ac09a13a5366b9213a78246e341cb356f64bc6d0070d','Shaders/BLGL/BloomHDR.glsl':'be6d53f95aa04f5171e1379ee82d12895f03d46b0ab2024f76e8c86db4f3ba31','Shaders/BLGL/Common/shaderlib.sh':'2d9ba3bde057980730d2a5915b09e3781df5dd0d1a41f7b434605277548ef61f','EngineRes/RenderPaths/CEMap.xml':'cf5fba9769d3e6a9370580c73013559512ab98400093c40aeb1a0ba199418056','EngineRes/PostProcess/GamePostProcess.xml':'7b16850dc20cbfaf72a8d1a7947b2d0f53c3fa5fbafc40ffcf1afcc3517a7f59','EngineRes/PostProcess/GameBloomHDR.xml':'90c270d49f395d308df5937f5b9109b2b4a091bf44a877f424a37a559344c4f1','EngineRes/PostProcess/FXAA2.xml':'9f926552d22cf2646030c704812f4c2c000ed771fed2483b80e4ef8f4673b639'}
+PINNED.update({'Shaders/BLGL/PBR/ZoneSkyIrradiance.sh': '23f26b8220daa3473a6be8aa6644b07cdad84e7d23d59bded5ef3b77a109a879', 'Shaders/BLGL/PBR/PBRCommon.glsl': '4596ce43bef7741df77ac57bf11cc18543666caea3da343c184894147589687d', 'Shaders/BLGL/PBR/DisneyBRDF.glsl': '3a198551ba022d9b32a31550dbca0d09cff05794be5be2d606b1a7e0efd3e815', 'Shaders/BLGL/PBR/GI.sh': '6849007a6d19581ce1cf0d0f7823e3d2f42f9267fae1dafa615712cc3a8d6ccc'})
+def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def main():
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--pak',type=Path,default=Path.home()/'.taptap-maker/runtime/runtime-86a0ccb4-9484-40dc-981f-28218dd82eee/Autoload/Res.pak');p.add_argument('--sources',type=Path,default=ROOT/'.local-evidence/legacy-render-source/Res');p.add_argument('--staging',type=Path,default=ROOT/'.local-evidence/visual-pipeline-staging');a=p.parse_args()
+ assert a.pak.is_file()and digest(a.pak)==PAK_SHA,'Missing/different original engine-res 1.36 package'
+ if not a.sources.exists():subprocess.run(['node',str(ROOT/'Tools/delivery_render_pak_extract.mjs'),str(a.pak),str(a.sources)],check=True)
+ for name,h in PINNED.items():assert(a.sources/name).is_file()and digest(a.sources/name)==h,'Missing/different rendering source: '+name
+ source=ROOT.parent/'LegacyPrivate/LegacyPublish/scripts/scheme1/VisualQuality.lua';frozen=json.loads((ROOT.parent/'LegacyPrivate/BackupBundle/TRANSFER_MANIFEST.json').read_text())['files'];assert digest(source)==frozen['LegacyPublish/scripts/scheme1/VisualQuality.lua']['sha256']
+ mappings={'delivery_visual_postprocess.cs':'Runtime/LegacyVisualPostProcess.cs','delivery_visual_postprocess.shader':'Shaders/LegacyVisualPostProcess.shader','delivery_visual_postprocess_editor.cs':'Editor/PrepareLegacyVisualPostProcess.cs'}
+ staged=[]
+ for src,dest in mappings.items():
+  path=a.staging/dest;path.parent.mkdir(parents=True,exist_ok=True);original=ROOT/'Tools'/src
+  if path.exists():assert digest(path)==digest(original),'Staging changed; choose a new directory: '+dest
+  else:shutil.copyfile(original,path)
+  staged.append({'source':'Tools/'+src,'destination':dest,'sha256':digest(path)})
+ graph={'schema':'legacy-visual-pipeline-1','sourcePackageSHA256':PAK_SHA,'sourceHashes':PINNED,'visualQualitySHA256':digest(source),'nativeLogPipeline':'forward / Metal / engine 4dc7f1758 / engine-res 1.36','observedLogsToneMapping':'disabled only in controlled reference; V5 source enables ACES','order':['FXAA2 HDR-linear','Bright2 4x2','Bright4 4x4','Bright8 8x8','Bright16 16x16','Bright32 32x32','Combine32 to Blur16','Combine16 to Blur8','Combine8 to Blur4','Combine2 original HDR + bloomWeight*Blur4 then source ACES','linear SceneSurface','one presentation display encoding'],'settings':{'fxaa':[.4,.5,.75],'threshold':2.5,'bloomWeight':.035,'acesCoefficients':[2.51,.03,2.43,.59,.14],'saturationAndMultiply':False,'vignette':False,'autoExposure':False},'ibl':{'declared':'Cube/Day/DaySpecularHDR.dds','runtimeRequested':'Cube/Day/DaySpecularHDR_QualityLow.dds','inNativePak':False,'status':'exact default ASTC6x6 and windows BC7 originals recoverable by delivery_prepare_visual_ibl; ignored until asset rights cleared'},'boundaries':['No native PNG readback/pixel comparison','No Unity import/shader compilation or GPU executed here','Native injected hfloat precision not yet confirmed; Unity helper uses float intermediate','V5 complete live RenderPath condition resolution not captured; source graph and controlled forward logs agree on legacy bloom family','Final presenter hardware sRGB differs from original shader gamma approximation in very dark values; no second gamma added','IBL/SH/GI shading is not implemented by this postprocess helper'],'nativeMacRgbm':False,'nativeMacBranchEvidence':'delivery-visual-native-binary.json; fixed engine runtime binary audit required before activation','staged':staged,'actualAssetsWritten':False}
+ (a.staging/'contract.json').write_text(json.dumps(graph,ensure_ascii=False,indent=2)+'\n');(ROOT/'Docs/validation/delivery-visual-pipeline.json').write_text(json.dumps(graph,ensure_ascii=False,indent=2)+'\n');print(json.dumps({'passed':True,'staged':len(staged),'assetsWritten':False,'gpu':False,'staging':str(a.staging)}))
+if __name__=='__main__':main()

@@ -1,0 +1,14 @@
+{
+  "schema": "original-meadow-cpu-compile-1",
+  "passed": true,
+  "UnityEditorLaunched": false,
+  "GPU": false,
+  "UnityShaderCompile": false,
+  "requiresPreviouslyCompiledProjectReferences": true,
+  "files": {
+    "delivery_meadow_catalog.cs": "ed6a4ac1ceb36fffaf5eb6996182f8641244f341ddd250905b34d09591d5a9aa",
+    "delivery_meadow_view.cs": "4c696fc04d2a93705b06f4ca0da7394e5e94b94c73008cd5a79025fea17df5a7",
+    "delivery_meadow_editor.cs": "571a2d10a8f6b7769a9b06eb286ff74d7a7d066a157af998c6b29b64b67e2943",
+    "delivery_meadow_tests.cs": "01ca8bbe5b9fe6baa71fd631732bf3d5f906867903f772344319a15da6d76bed"
+  }
+}

@@ -53,5 +53,45 @@ local tip=A.V(e.holeBuilding)+Vector3(0,.01,0);tool=frame(xyz(tip-A.V(e.tip)));t
 finals={['4']={root=finalRoot,attachments={tool1=tool},bones={}}};F.AfterBones(state,{[4]=a},finals,.4)
 state.time=4.02;a.clipTime=(e.phase+.005)*duration;local threaded=F.AfterBones(state,{[4]=a},finals,.4);local _,prod=F.States();assert(prod.threads and prod.threads[1].scale.y>0)
 state.time=4.04;a.clipTime=(e.releasePhase+.01)*duration;F.AfterBones(state,{[4]=a},finals,.4);assert(prod.threads[1].scale.y==0)
+F.Reset();state.time=5;state.poses={};state.lastDetailActors={}
+-- Actors.Update's independent woodcutter effect is active for the adopted v3
+-- clip too. Use its real definition/contact time; guards stay in WoodImpact.
+d=definition('utWoodcutter','htWoodcutters');clip=assert(d.clips.fell_tree)
+assert(clip.file:find('woodcutter-chop-v3',1,true),'Must exercise actual adopted v3, not an obsolete replacement')
+local contact=clip.contact or clip.duration*.65
+a=actor(d,'fell_tree',contact+.04);a.role='utWoodcutter'
+local pose={mode='work',visible=true,inView=true,actorPixels=80,position={2,0,3},contact={2.6,.8,3.4},outdoorPlan={action='chop'},workElapsed=clip.duration*2+.04,time=5}
+state.poses[5]=pose
+local yaw=Quaternion(41,Vector3.UP);local root=frame({2,0,3},{yaw.x,yaw.y,yaw.z,yaw.w})
+finals={['5']={root=root,attachments={},bones={}}}
+local burst=F.AfterBones(state,{[5]=a},finals,.4);assert(burst.woodImpact.active==6 and burst.woodImpact.pooled==6)
+local wa=assert(F.WoodActors()[5]);local pool=wa.woodImpact;local firstKey=pool.chips[1].key
+local age=.04;local spread=math.sin(2.31+2*.73);local shift=Vector3(spread*.8,.79,-.93)*age+Vector3(0,-2.5*age*age,-.015)
+local expected=A.V(pose.contact)+yaw*shift
+assert((pool.chips[1].worldPosition-expected).length<1e-6,'Wood chips must use original contact, cycle and actor world rotation')
+local exported=false;for key,row in pairs(burst.graph)do if key==firstKey then exported=true;assert(row.models or row.parts or row.draws or row.components)end end
+assert(exported,'Actor-local chips must actually reach exported effect graph')
+local frozenWood=Codec.Encode(burst.graph,1);world.paused=true
+assert(Codec.Encode(F.AfterBones(state,{[5]=a},finals,.4).graph,1)==frozenWood,'Paused repeated finalization must keep source clip age')
+world.paused=false
+local function hidden(change,restore)
+ change();assert(F.AfterBones(state,{[5]=a},finals,.4).woodImpact.active==0)
+ restore();assert(F.AfterBones(state,{[5]=a},finals,.4).woodImpact.active==6)
+ assert(F.WoodActors()[5].woodImpact.chips[1].key==firstKey,'Original six-fragment pool must be reused')
+end
+hidden(function()pose.actorPixels=79.999 end,function()pose.actorPixels=80 end)
+hidden(function()pose.inView=false end,function()pose.inView=true end)
+hidden(function()pose.visible=false end,function()pose.visible=true end)
+hidden(function()a.visible=false end,function()a.visible=true end)
+hidden(function()pose.outdoorPlan.action='plant' end,function()pose.outdoorPlan.action='chop' end)
+hidden(function()pose.mode='walk' end,function()pose.mode='work' end)
+hidden(function()pose.contact=nil end,function()pose.contact={2.6,.8,3.4} end)
+hidden(function()a.role='utFarmer' end,function()a.role='utWoodcutter' end)
+hidden(function()a.clip='idle' end,function()a.clip='fell_tree' end)
+hidden(function()a.clipTime=contact-.001 end,function()a.clipTime=contact+.04 end)
+hidden(function()a.clipTime=contact+.24 end,function()a.clipTime=contact+.04 end)
+assert(F.AfterBones(state,{[5]=a},{},.4).woodImpact.active==0,'Uncaptured/offscreen actor must hide its fragments')
+assert(F.AfterBones(state,{[5]=a},finals,.4).woodImpact.active==6)
+assert(F.AfterBones(state,{}, {},.4).woodImpact.pooled==0,'Removed actor must release private effect roots')
 assert(before==Codec.Encode({world=Game.Snapshot(n.authority),actors=n.actors,cargo=n.cargo},1),'Cosmetic source effects changed simulation or inventory')
-print('Original source effects PASS: source paid spark contact/emission/expiry/pause, 18-drop nursery nozzle/soil guard, scatter-seed release, linen pierced-hole interval; authority exact; isolated final frames, live visual pending')
+print('Original source effects PASS: paid spark, nursery, seed, linen; actual v3 WoodImpact source contact/yaw/cycle/80px guards/six-chip pool/pause/hide/export/lifetime; authority exact; isolated final frames, live visual pending')

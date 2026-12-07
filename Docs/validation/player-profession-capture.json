@@ -1,0 +1,15 @@
+{
+  "scope": "Real development Mac player, ordinary skin refresh, 62 continuously sampled original review cases; viewport captures only, not full UI/device acceptance; this build predates night/money/postprocess integration.",
+  "passed": true,
+  "renderCapturePassed": true,
+  "sourceStateExact": true,
+  "auditedStorageCompatibilityActive": true,
+  "cases": 62,
+  "frames": 5580,
+  "initialTick": 577000,
+  "finalTick": 578860,
+  "output": "../../Captures/PlayerProfessions",
+  "buildLog": "../../Reports/mac-complete-animation-build.log",
+  "visualAcceptance": "in-progress; frame sequences require source-contact review",
+  "fullMigrationAccepted": false
+}

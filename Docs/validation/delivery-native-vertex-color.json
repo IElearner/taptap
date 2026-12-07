@@ -1,0 +1,13 @@
+{
+  "schema": "delivery-native-vertex-color-1",
+  "fixedSourceTag": "Urho3D 1.7.1",
+  "sourceGitBlob": "e5afdd16de4a821abca5e4670703b849148355f9",
+  "cases": 10,
+  "channels": 40,
+  "exactNativeMethodBodyCompiled": true,
+  "float32NormalizedBitsIdentical": true,
+  "onlyCustomGeometryVertexColorChanged": true,
+  "materialUniformsUnchanged": true,
+  "assetsModified": false,
+  "passed": true
+}

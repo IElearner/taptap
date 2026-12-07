@@ -1,0 +1,197 @@
+{
+  "schema": "production-source-editable-workspace-1",
+  "relocatedOutsideProject": true,
+  "requiresLegacyPrivate": false,
+  "profiles": [
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v4/htSawmill/work.blend",
+      "sourceUnchanged": true,
+      "editableCopyReopened": true,
+      "geometryRigActionSHA256": "49e35c49c9cefb9df7a9a320318ff236010ea8932e0213bafeccb7adfc241a2f",
+      "relativeImagesVerified": true
+    },
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/htWeaponWorkshop/work.blend",
+      "sourceUnchanged": true,
+      "editableCopyReopened": true,
+      "geometryRigActionSHA256": "8155b3827869ab63f10eab3d8d17a27a880fcebca569d7711945f26f13f12a23",
+      "relativeImagesVerified": true
+    },
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/htArmorWorkshop/work.blend",
+      "sourceUnchanged": true,
+      "editableCopyReopened": true,
+      "geometryRigActionSHA256": "1f4a2cc5f34ffa8fc48d6dec8d7df9811e741be3e951e7db565cb7cb2bdb8016",
+      "relativeImagesVerified": true
+    },
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/htWeaponWorkshop/stages/work.blend",
+      "sourceUnchanged": true,
+      "editableCopyReopened": true,
+      "geometryRigActionSHA256": "dec1939957f56d9d8082a6e6df1209ab42700dff9d1efc5fb5e744a3a66c5edc",
+      "relativeImagesVerified": true
+    },
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/htArmorWorkshop/stages/work.blend",
+      "sourceUnchanged": true,
+      "editableCopyReopened": true,
+      "geometryRigActionSHA256": "89966c01c8023d796f37781d5ab1d03a167956f1740d939bdbbe063b3157fcc3",
+      "relativeImagesVerified": true
+    },
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/stone-station-v4/cargo.blend",
+      "sourceUnchanged": true,
+      "editableCopyReopened": true,
+      "geometryRigActionSHA256": "e89b3cbcb27a5b01facb9141e69fc5eab29809870e4782dbf7b0d587e7892ad4",
+      "relativeImagesVerified": true
+    }
+  ],
+  "relocatedEditableReopen": {
+    "schema": "production-editable-relocation-1",
+    "workspaces": [
+      {
+        "sourceWorkspace": "0",
+        "editableSHA256": "351d0d613b86d38f671e7e17a16c0a90306c949680941d548a565b6a5c76412b",
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/utCarpenter/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "0-diffuse.jpg.001",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/saw/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "0-diffuse.jpg.002",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          }
+        ],
+        "linkedLibraries": 0,
+        "originalUnchanged": true
+      },
+      {
+        "sourceWorkspace": "1",
+        "editableSHA256": "4fff45d79d70e30fc4afb23a6e60e683e1a6b0b0135e68e9b87d936b926de822",
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopColor.png",
+            "relativePath": "//../Archive/LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          }
+        ],
+        "linkedLibraries": 0,
+        "originalUnchanged": true
+      },
+      {
+        "sourceWorkspace": "2",
+        "editableSHA256": "c7785f7b5add00fdd6e4ea7410c5a70bc1a6ce50096e96b152377c8fa23d5ea5",
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopColor.png",
+            "relativePath": "//../Archive/LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          }
+        ],
+        "linkedLibraries": 0,
+        "originalUnchanged": true
+      },
+      {
+        "sourceWorkspace": "3",
+        "editableSHA256": "83037459642bcf33ebc8107d0ca4b51fe0dddb00ae6c423ce906338d8857c478",
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopColor.png",
+            "relativePath": "//../Archive/LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          }
+        ],
+        "linkedLibraries": 0,
+        "originalUnchanged": true
+      },
+      {
+        "sourceWorkspace": "4",
+        "editableSHA256": "5310191fb3fa673b82c5dbf085126753b2facc6f1d5b63e25039394701dfecbe",
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopColor.png",
+            "relativePath": "//../Archive/LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          }
+        ],
+        "linkedLibraries": 0,
+        "originalUnchanged": true
+      },
+      {
+        "sourceWorkspace": "5",
+        "editableSHA256": "1fecc3cc189a364f9c303a9aadcf4c12737d13ceb9e78f64a44b896ea3b36e53",
+        "images": [
+          {
+            "name": "0-diffuse.jpg",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "0-diffuse.jpg.001",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-props-models-v1/rawStone/c683064bf9bf-lod1/rawStone/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "0-diffuse.jpg.002",
+            "relativePath": "//../Archive/LegacySource/assets/runtime-textures-v1/tripo-props-models-v1/stone/3a14c3404f85-lod1/stone/0-diffuse.jpg",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          },
+          {
+            "name": "WorkshopColor.png",
+            "relativePath": "//../Archive/LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+            "insideRelocatedWorkspace": true,
+            "exists": true
+          }
+        ],
+        "linkedLibraries": 0,
+        "originalUnchanged": true
+      }
+    ],
+    "sceneCount": 6,
+    "allImagesRelativeAndInternal": true,
+    "rendered": false,
+    "saved": false
+  },
+  "rendered": false
+}

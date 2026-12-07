@@ -1,6 +1,6 @@
 # 原生 UrhoX 参考抓图诊断
 
-本轮限时诊断未取得实际 PNG，不能宣称原GPU视觉参考已通过。两次原生进程都已自动退出，不再占用GPU。
+本轮限时诊断未取得实际 PNG，不能宣称原GPU视觉参考已通过。已执行的原生进程均已退出，不再占用GPU。
 
 ## 已确认
 
@@ -29,3 +29,11 @@ python3 Tools/legacy_reference_capture.py --sample butcher --run
 可准备 `butcher`、`farmer`、`dine` 三个实际已采用rig/clip参考。每次新建隔离目录，校验选中源SHA，不改源素材。程序运行最多10秒，读回若成功必须有真实PNG，工具会解码PNG滤波与像素、拒绝空文件和纯色文件。即便capture文件通过，完整原游戏场景、色彩空间、水色、坐姿/握点仍需逐项对照和实际图像检查。
 
 本轮实际原始日志、命令与validate JSON在 `.local-evidence/legacy-reference-probe/`；修正后准备入口在独立 `legacy-reference-butcher-*` 目录。证据摘要见 `validation/legacy-reference-diagnosis.json`。未启动Unity、未读认证文件内容、未发布或上传。
+
+## 后续离线资源追回
+
+主线后续持久Image复验仍报告0宽，未取得PNG，不能把初始化或宽高日志当GPU视觉通过。本轮仅做CPU准备，没有再运行原生GPU。
+
+已从官方engine-res1.36.12精确manifest追回 `DaySpecularHDR_QualityLow` 默认ASTC6x6与Windows BC7原件；扩展名.dds的实际原容器为KTX1，6面7mip，所有平台CRC/大小/SHA固定，未造缺图。原三个Autoload包仍无此资源，真实cache/public URL补齐位于ignored staging，不改原包。
+
+`python3 Tools/legacy_reference_visual_sandbox.py --variant default`（或windows）仅准备直接复用原VisualQuality.Create的隔离参考场景，与固定白光/tonemap-none的旧探针分开。它不会启动runtime。须协调主线GPU窗口，再确认本Mac原引擎能解码所选原件、实际URHO3D_MOBILE分支、原ACES与末端编码，最后必须得到实际PNG及像素。详见 `LEGACY_VISUAL_PIPELINE.md`。

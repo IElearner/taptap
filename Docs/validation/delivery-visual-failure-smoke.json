@@ -1,0 +1,22 @@
+{
+  "schema": "legacy-visual-negative-contract-1",
+  "cases": [
+    {
+      "case": "different-native-bloom-source",
+      "rejected": true
+    },
+    {
+      "case": "different-original-ibl-byte",
+      "rejected": true
+    },
+    {
+      "case": "different-native-runtime",
+      "rejected": true
+    }
+  ],
+  "passed": true,
+  "realAssetsModified": false,
+  "sourcePackagesModified": false,
+  "GPU": false,
+  "Unity": false
+}

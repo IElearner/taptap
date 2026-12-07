@@ -30,7 +30,7 @@ local pose=upvalue(Scene.Update,'pose')
 local snapshot=upvalue(Scene.Update,'snapshotPositions')
 local state
 local skeletons,animationActors,recordAttachments
-local production,catalogData,productionObjects,rooms,mounted,distantActors,readiness,transitions
+local production,catalogData,productionObjects,rooms,mounted,distantActors,readiness,transitions,night,money,meadow
 local fields={'position','mode','direction','nativeYaw','visible','time','distance','walkPhase','stairDirection',
  'carry','military','buildingKind','cargoSourceKind','cargoSourceRecipe','dineProgress','workElapsed',
  'workProgress','workCount','workTotal','timer','fieldAction','nativeMode'}
@@ -40,6 +40,9 @@ function api.ProductionObjects(recorder)productionObjects=recorder end
 function api.Rooms(recorder)rooms=recorder end
 function api.Mounted(recorder)mounted=recorder end
 function api.DistantActors(recorder) distantActors=recorder end
+function api.Night(recorder)night=recorder end
+function api.MoneyHouse(recorder)money=recorder end
+function api.Meadow(recorder)meadow=recorder end
 function api.Readiness(recorder)readiness=recorder end
 function api.Transitions(recorder)transitions=recorder end
 function api.Camera(camera)assert(state).cameraInput=camera end
@@ -169,6 +172,9 @@ function api.Frame(alpha,paused,engineDelta,frameToken)
  if production then production.Prepare(s)end
  if productionObjects then productionObjects.Prepare(s)end
  if rooms then rooms.BeforeActors(s)end
+ if meadow and s.cameraFrame then frame.meadow=meadow.Frame(s,__mk_graphics.Environment(s.world),__mk_graphics.FoliageEnvironment(s.world),__mk_graphics)end
+ if night and rooms then frame.night=night.Update(s,rooms.Views(),meadow and meadow.State()or __mk_graphics and __mk_graphics.Environment(s.world))end
+ if money and rooms then money.Update(s,rooms.Views())end
  if mounted then mounted.BeginFrame()end
  if distantActors then distantActors.Begin(s)end
  if readiness then readiness.Begin(s)end
@@ -224,6 +230,7 @@ function api.Frame(alpha,paused,engineDelta,frameToken)
  end
  if productionObjects then frame.productionObjects=productionObjects.Frame(s)end
  if rooms then frame.rooms=rooms.Frame(s,animationActors)end
+ if money then frame.moneyHouse=money.Frame()end
  frame.visualSelection=s.visualSelection
  return Codec.Encode(frame,1)
 end

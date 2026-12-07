@@ -1,0 +1,752 @@
+{
+  "schema": "merchant-knights-production-maintained-1",
+  "files": [
+    {
+      "target": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v4/htSawmill/work.blend",
+      "sha256": "8a230a7afd0e1b04bb3e01f49dd967522361cd570c8ba3d4a43c93c063b54ae5",
+      "bytes": 950778,
+      "kind": "exact adopted editable source"
+    },
+    {
+      "target": "LegacySource/assets/tripo-sawmill-v2/utCarpenter/utCarpenter.mdl",
+      "sha256": "38a61119a680b8cfeaac95f9e3af2b9e081ec7138ef4b942b15d7dff0869293d",
+      "bytes": 734457,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htSawmill/wood-v4/work.ani",
+      "sha256": "1a78616f0865c97df02756f53d8f0c323f68ad633496d59291ed133578c1a40e",
+      "bytes": 104938,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v4/author.py",
+      "sha256": "c7a1080106f53346623c66fed172eaf318b51bfbb2da17f408c38b95e7f4e71d",
+      "bytes": 12158,
+      "kind": "original author provenance; old rebuild dependencies not asserted complete"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-v3/candidates/htSawmill/close-v10/root-review-manifest.json",
+      "sha256": "c26b0cc4fb6e517d78ec857cd58f09576b574cd7eb56ebce3de94d7f11145bfd",
+      "bytes": 67836,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/htWeaponWorkshop/work.blend",
+      "sha256": "8090ea1274e18f635d1bf189db5c9ed191425c62ea49f20081f715ee24b40639",
+      "bytes": 995961,
+      "kind": "exact adopted editable source"
+    },
+    {
+      "target": "LegacySource/assets/tripo-cast-v1/utCarpenter/utCarpenter.mdl",
+      "sha256": "44e1bc2ea7c20abfd853e4b5a1018ae09027e8948938de2f661b86101b690697",
+      "bytes": 734844,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htWeaponWorkshop/wood-v5/plane_haft.ani",
+      "sha256": "8aaa2d43a4bcacdabec896a72c72c9678e7e668fa3b7a9bc446d55156f6b894f",
+      "bytes": 112643,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htWeaponWorkshop/wood-v5/plane_shaft.ani",
+      "sha256": "1ffcfbc2611ca190b5e4aa5c8b50fa12702597ccf5acd8b126bf9d69139a4602",
+      "bytes": 139524,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htWeaponWorkshop/wood-v5/plane_stave.ani",
+      "sha256": "05dd680b31e3e63803dc39eff677195b2b49233466b2a06dbcd822d030f8f4db",
+      "bytes": 126980,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/author.py",
+      "sha256": "a2f08843032ab5c06de99bf1abe3d4644f14d1fec5c76836913d4866946768c6",
+      "bytes": 12163,
+      "kind": "original author provenance; old rebuild dependencies not asserted complete"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-v3/candidates/htWeaponWorkshop/close-v10/root-review-manifest.json",
+      "sha256": "1c29f1c44d75eecf63a06361bfeb0eabb5a19a52c006e304f46326c43dc158fe",
+      "bytes": 1344019,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/htArmorWorkshop/work.blend",
+      "sha256": "0549514c29ea047e12b8727ab2b8007149da551cce37a6329ed5175daf07a5d8",
+      "bytes": 998750,
+      "kind": "exact adopted editable source"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htArmorWorkshop/wood-v5/stitch_leather.ani",
+      "sha256": "cc60389df3a29e1dd6a9e38c3898e9f44a6196a8dcf793e4b8b618cfb0a3e9cd",
+      "bytes": 211207,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htArmorWorkshop/wood-v5/bind_shield.ani",
+      "sha256": "1eb8d27b40cfe24755cf6fce7001d87287aa1822d99be3b31430476d7b2c75f2",
+      "bytes": 230916,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-v3/candidates/htArmorWorkshop/close-v10/root-review-manifest.json",
+      "sha256": "3a1389a82bc14228386f50c74573831779e1f87d478e1f9fc589e02fc26d9fbe",
+      "bytes": 1058855,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/htWeaponWorkshop/stages/work.blend",
+      "sha256": "443d0a187446180f82a986a1b6e228dfb7b1a8b283e3e82cb92840def3bad3ad",
+      "bytes": 997747,
+      "kind": "exact adopted editable source"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htWeaponWorkshop/wood-v5/plane_haft_roughHaft.ani",
+      "sha256": "c096ca81379647eb3a75780fc6949b71cf14485e0bd00744e2ed4f4a443b0cdc",
+      "bytes": 112653,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htWeaponWorkshop/wood-v5/plane_shaft_roughHaft.ani",
+      "sha256": "9b89ead0fc202cb8e0a7eb58f8b38cd98b5521e87eace3da03d3b270599227ec",
+      "bytes": 139534,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htWeaponWorkshop/wood-v5/plane_stave_greenStave.ani",
+      "sha256": "a0c6cb7fae52e8a2f785e504ee708067dc194a5fbfcbd69b3f6fe39eff92ced0",
+      "bytes": 126991,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/variants.py",
+      "sha256": "d72f2790f965f7faf615c932cceb9fd37ab390e8d5ffb77477c04df977a10b06",
+      "bytes": 4037,
+      "kind": "original author provenance; old rebuild dependencies not asserted complete"
+    },
+    {
+      "target": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/htArmorWorkshop/stages/work.blend",
+      "sha256": "917b2a9dba148a4e895fee53a4a4b1bf29699b083a7e14f3236433520805fd2d",
+      "bytes": 1238812,
+      "kind": "exact adopted editable source"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htArmorWorkshop/wood-v5/stitch_leather_stitchedFront.ani",
+      "sha256": "f3f72c1e6ef6513191c356cae42fd1ab2247fecb6160456cb6ca37c0c58eb1da",
+      "bytes": 211221,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htArmorWorkshop/wood-v5/stitch_leather_leatherArmor.ani",
+      "sha256": "02e6bce262c985dc62b307acc67f212157dfe4b31d5fb147aa994da05e9ddf31",
+      "bytes": 211220,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htArmorWorkshop/wood-v5/bind_shield_sawnBlank.ani",
+      "sha256": "d2780a3c1e2e2ab76e9770f7a3894987b434f0bfeba8dc695ce6d61e9940d4c1",
+      "bytes": 230926,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htArmorWorkshop/wood-v5/bind_shield_woodenShield.ani",
+      "sha256": "f90a8644906ee3f6fb9db69cae76841c83f68f41377339e2c7883a272959a86c",
+      "bytes": 230929,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/docs/recovery/production-motion-v3/stone-station-v4/cargo.blend",
+      "sha256": "a03272093299c4a2c2dd7f9ca9c9248acc289d018e8812a8e25474d5fdee54c2",
+      "bytes": 1972396,
+      "kind": "exact adopted editable source"
+    },
+    {
+      "target": "LegacySource/assets/tripo-cast-v1/utStonecutter/utStonecutter.mdl",
+      "sha256": "26413067af4e8f768f250e1a593e6d2a11ae680ceea5b08b1513094b5f503e05",
+      "bytes": 732779,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htStoneWorks/v4/stone_input_1.ani",
+      "sha256": "9c321e89beb3075b1314da313b0cfbbdb2fbc0a98513ac5f6fbea96787de2440",
+      "bytes": 161687,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htStoneWorks/v4/stone_input_2.ani",
+      "sha256": "a9e4aef5859b0479aaec96f853425fbacf06cefe0a90adfadcd9121d855e9ee6",
+      "bytes": 161687,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htStoneWorks/v4/stone_output_1.ani",
+      "sha256": "c0e019307bc9104f87468d236a86c51bd7b082d0ed8b5a8b136412b8cd7c1ea3",
+      "bytes": 161688,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htStoneWorks/v4/stone_output_2.ani",
+      "sha256": "efac0190c22667fd76d3575facaade171b9d5ff435ae553e571d8c87e4356cd8",
+      "bytes": 161688,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htStoneWorks/v4/stone_output_3.ani",
+      "sha256": "6a376312537e0ebdeaa410c91fbe970eaf6b59870fd7f6eb9855589b3b4a6fdc",
+      "bytes": 161688,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htStoneWorks/v4/stone_output_4.ani",
+      "sha256": "a0350b4fc7723ee4f6bd5964b25d8a57ce2838e307c143051f113edfc87c5292",
+      "bytes": 161688,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htStoneWorks/v4/stone_place_raw.ani",
+      "sha256": "ccc1f81453966008911ff0bc6c171f49b18912d4344eb1ce4d4206efd4dcd193",
+      "bytes": 161689,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htStoneWorks/v4/stone_collect_finished.ani",
+      "sha256": "7a1d0d8e60e629f82435235906d667c88ed1ec77ac63127c1f28500816bbb0f4",
+      "bytes": 161696,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htStoneWorks/v4/stone_carry_rawStone.ani",
+      "sha256": "c049fd4b9ff7119e73e9e0c93d63fcce085561c480514f577384d334780de031",
+      "bytes": 108894,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-amplitude-v1/htStoneWorks/v4/stone_carry_stone.ani",
+      "sha256": "33e4c7dccc1c0fb2481b8be24370749522285bb4a14609166f153069d9cd4380",
+      "bytes": 108891,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/docs/recovery/production-motion-v3/stone-station-v4/author.py",
+      "sha256": "307a006deb2398a39e7ddaaf975265a66339b8da3655b74d7f2b49b675322887",
+      "bytes": 12203,
+      "kind": "original author provenance; old rebuild dependencies not asserted complete"
+    },
+    {
+      "target": "LegacySource/assets/production-motion-v3/candidates/htStoneWorks/v4/root-review-manifest.json",
+      "sha256": "f2be259b23c372bef56428dd5c9fcdcb4abc8fdb7fa2a03d7ceed86c362491d4",
+      "bytes": 258862,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/utCarpenter/0-diffuse.jpg",
+      "sha256": "f81d5e2507a27acea3b9f0f5d75806e2a165787a7ada8d5417678ad9c7df8ffd",
+      "bytes": 78329,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/saw/0-diffuse.jpg",
+      "sha256": "102d4c3c9f399e89c85eede9d07910bf5e1f3b2bedd4806ef92ac7d2f864dfe0",
+      "bytes": 121455,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-sawmill-v2/log/0-diffuse.jpg",
+      "sha256": "6a7eaefca2448e04da51857037b5f186941f470be29b80fa11b276bb5e581fa3",
+      "bytes": 132020,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utCarpenter/0-diffuse.jpg",
+      "sha256": "f81d5e2507a27acea3b9f0f5d75806e2a165787a7ada8d5417678ad9c7df8ffd",
+      "bytes": 78329,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/scheme1-v4-tools/Textures/WorkshopColor.png",
+      "sha256": "5917e290c2d0afac3fbd3b47c846230b588f9edb0b2c36a4e035400835dd19e8",
+      "bytes": 3044860,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-cast-v1/utStonecutter/0-diffuse.jpg",
+      "sha256": "dc0c7f0b3e5214fe1bbd80e3ad2b9e54b1dbe45b6c0bdaf3666a5cc36d171ed9",
+      "bytes": 86560,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-props-models-v1/rawStone/c683064bf9bf-lod1/rawStone/0-diffuse.jpg",
+      "sha256": "dcf459a0cd8bb8b3e5113d6656f64a15e1fdafc0da8f3ebcbe29235a6659c5d5",
+      "bytes": 29873,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/assets/runtime-textures-v1/tripo-props-models-v1/stone/3a14c3404f85-lod1/stone/0-diffuse.jpg",
+      "sha256": "4aa533d38abc1b46e79f4181383f02cba0ba3102f535276e85b914d201966345",
+      "bytes": 22839,
+      "kind": "runtime-reference; not editable-source replacement"
+    },
+    {
+      "target": "LegacySource/docs/recovery/early-playtest-v1/actor-motion/native_rig.py",
+      "sha256": "ea4ae585ca43f66ab5fc7a35af977c24083691680b2d05a293ee4f48c63e3e8b",
+      "bytes": 4673,
+      "kind": "original converter/author provenance"
+    },
+    {
+      "target": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/package.py",
+      "sha256": "bec4bd13141e1bc520d152540fc5b60c90aea11fa3585940a16962510d17f948",
+      "bytes": 5236,
+      "kind": "original converter/author provenance"
+    },
+    {
+      "target": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v4/package.py",
+      "sha256": "11b3d2bfd7dc117237e166e60544bdb894e84e8f1b1932b44b60d02ddc42b2fe",
+      "bytes": 5236,
+      "kind": "original converter/author provenance"
+    },
+    {
+      "target": "LegacySource/docs/recovery/production-motion-v3/wood-close-v10/identity.py",
+      "sha256": "4cc72d1c73c7eff28229f54759ba4fc41fc9a4f407707ad63fdaa155474eb211",
+      "bytes": 2269,
+      "kind": "original converter/author provenance"
+    },
+    {
+      "target": "LegacySource/docs/recovery/production-motion-v3/stone-station-v4/package.py",
+      "sha256": "4aa9a5de01842c90a120fbb3c2c9ebd185a9485228076572dbe9412c6d701e36",
+      "bytes": 1956,
+      "kind": "original converter/author provenance"
+    },
+    {
+      "target": "LegacySource/docs/recovery/production-motion-v3/woodcraft/author.py",
+      "sha256": "332774f71deaa6843964344c558f7c3faea9535a4023671732ac5e1f5a078b42",
+      "bytes": 18483,
+      "kind": "original converter/author provenance"
+    },
+    {
+      "target": "maintenance-tools/maintain.py",
+      "sha256": "c83196be73dedbb601edfbdee722541200ec7febc0c8a787b1de0edd365d12a4",
+      "bytes": 2950,
+      "kind": "maintenance tool"
+    },
+    {
+      "target": "maintenance-tools/convert_native.py",
+      "sha256": "5181d67281f14c36fc452e64d42bdab7292fd75685d1039b4e09ab85192a2a8e",
+      "bytes": 2179,
+      "kind": "maintenance tool"
+    },
+    {
+      "target": "maintenance-tools/production_open.py",
+      "sha256": "d8f8eedfd3e1ebf3be6e708169c3cd0f833737f3023ab595e8e01c466efc3d54",
+      "bytes": 6455,
+      "kind": "maintenance tool"
+    },
+    {
+      "target": "LICENSE.original-project",
+      "sha256": "282751b8c98ee9e445346eb57a992c9ecbe25ed8dd554df046777313e19b10f9",
+      "bytes": 35181,
+      "kind": "original project license"
+    },
+    {
+      "target": "export-profiles.json",
+      "sha256": "94c941dbadfde68e8e60d18633d918972ee8c2ac70b73865a9ab43bd419962e5",
+      "bytes": 2740,
+      "kind": "deterministic relative maintenance metadata"
+    },
+    {
+      "target": "relative-image-map.json",
+      "sha256": "9101bfaef878c81f9a04359c7bb433af10077c3d8208198295a65cd51486262f",
+      "bytes": 2180,
+      "kind": "deterministic relative maintenance metadata"
+    },
+    {
+      "target": "OPEN_VALIDATION.json",
+      "sha256": "a0f0f23b03960e48b5eded441d286a77024b91b5f1a4a4b1d86bef44e4f3d16c",
+      "bytes": 11174,
+      "kind": "independent validation evidence"
+    },
+    {
+      "target": "CONVERSION_VALIDATION.json",
+      "sha256": "83e63b26eaea4ec8e888e40fca9c418b358af8654681d0059e9ad4d7dc520ad5",
+      "bytes": 4156,
+      "kind": "independent validation evidence"
+    },
+    {
+      "target": "EDITABLE_VALIDATION.json",
+      "sha256": "a742713d59feebd22f8ae8ec7ec7e4296f5940a5d734a0cb3061f82d56e7c6e2",
+      "bytes": 7664,
+      "kind": "independent validation evidence"
+    },
+    {
+      "target": "SOURCE_MAP.json",
+      "sha256": "8beab7db551a1fc032315b9cc782609a15bc063f28e773ff31b51a1a054aeabf",
+      "bytes": 1761024,
+      "kind": "exact adopted-output/source map; whole-game gaps explicit"
+    },
+    {
+      "target": "README.md",
+      "sha256": "2773d325fd58044877c7471543461d1ba1783aabcc3984fd1f8ffa9b79908aaf",
+      "bytes": 3004,
+      "kind": "maintenance instructions and precise remaining gaps"
+    }
+  ],
+  "sources": [
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v4/htSawmill/work.blend",
+      "sha256": "8a230a7afd0e1b04bb3e01f49dd967522361cd570c8ba3d4a43c93c063b54ae5",
+      "category": "production-body-animation",
+      "building": "htSawmill",
+      "adoptionEvidence": [
+        {
+          "building": "htSawmill",
+          "manifest": "production-motion-v3/candidates/htSawmill/close-v10/root-review-manifest.json",
+          "manifestSHA256": "c26b0cc4fb6e517d78ec857cd58f09576b574cd7eb56ebce3de94d7f11145bfd",
+          "pointer": "/authoringSourceSHA256",
+          "sha256": "8a230a7afd0e1b04bb3e01f49dd967522361cd570c8ba3d4a43c93c063b54ae5"
+        }
+      ],
+      "clips": [
+        {
+          "name": "work",
+          "file": "production-motion-amplitude-v1/htSawmill/wood-v4/work.ani",
+          "sha256": "1a78616f0865c97df02756f53d8f0c323f68ad633496d59291ed133578c1a40e",
+          "duration": 1.0
+        }
+      ],
+      "model": "tripo-sawmill-v2/utCarpenter/utCarpenter.mdl",
+      "modelSHA256": "38a61119a680b8cfeaac95f9e3af2b9e081ec7138ef4b942b15d7dff0869293d",
+      "writer": {
+        "path": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v4/author.py",
+        "sha256": "c7a1080106f53346623c66fed172eaf318b51bfbb2da17f408c38b95e7f4e71d"
+      },
+      "conversion": "Original native_rig basis and UANI writer; select original named action at 24 fps; independent numeric comparison required",
+      "sourceRebuilt": false,
+      "independentOpen": "verified with exact relative textures after archive relocation outside project; embedded execution disabled",
+      "numericReexport": {
+        "representativeClip": "work",
+        "passed": true,
+        "maxJointPositionMM": 0.0004407666446664859,
+        "maxJointAngleDegrees": 0.00012131263290802424,
+        "allSourceClipsReexported": false
+      }
+    },
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/htWeaponWorkshop/work.blend",
+      "sha256": "8090ea1274e18f635d1bf189db5c9ed191425c62ea49f20081f715ee24b40639",
+      "category": "production-body-animation",
+      "building": "htWeaponWorkshop",
+      "adoptionEvidence": [
+        {
+          "building": "htWeaponWorkshop",
+          "manifest": "production-motion-v3/candidates/htWeaponWorkshop/close-v10/root-review-manifest.json",
+          "manifestSHA256": "1c29f1c44d75eecf63a06361bfeb0eabb5a19a52c006e304f46326c43dc158fe",
+          "pointer": "/authoringSourceSHA256",
+          "sha256": "8090ea1274e18f635d1bf189db5c9ed191425c62ea49f20081f715ee24b40639"
+        }
+      ],
+      "clips": [
+        {
+          "name": "plane_haft",
+          "file": "production-motion-amplitude-v1/htWeaponWorkshop/wood-v5/plane_haft.ani",
+          "sha256": "8aaa2d43a4bcacdabec896a72c72c9678e7e668fa3b7a9bc446d55156f6b894f",
+          "duration": 1.0
+        },
+        {
+          "name": "plane_shaft",
+          "file": "production-motion-amplitude-v1/htWeaponWorkshop/wood-v5/plane_shaft.ani",
+          "sha256": "1ffcfbc2611ca190b5e4aa5c8b50fa12702597ccf5acd8b126bf9d69139a4602",
+          "duration": 1.25
+        },
+        {
+          "name": "plane_stave",
+          "file": "production-motion-amplitude-v1/htWeaponWorkshop/wood-v5/plane_stave.ani",
+          "sha256": "05dd680b31e3e63803dc39eff677195b2b49233466b2a06dbcd822d030f8f4db",
+          "duration": 1.125
+        }
+      ],
+      "model": "tripo-cast-v1/utCarpenter/utCarpenter.mdl",
+      "modelSHA256": "44e1bc2ea7c20abfd853e4b5a1018ae09027e8948938de2f661b86101b690697",
+      "writer": {
+        "path": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/author.py",
+        "sha256": "a2f08843032ab5c06de99bf1abe3d4644f14d1fec5c76836913d4866946768c6"
+      },
+      "conversion": "Original native_rig basis and UANI writer; select original named action at 24 fps; independent numeric comparison required",
+      "sourceRebuilt": false,
+      "independentOpen": "verified with exact relative textures after archive relocation outside project; embedded execution disabled",
+      "numericReexport": {
+        "representativeClip": "plane_haft",
+        "passed": true,
+        "maxJointPositionMM": 0.00036760954197031967,
+        "maxJointAngleDegrees": 0.00010052865964347072,
+        "allSourceClipsReexported": false
+      }
+    },
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/htArmorWorkshop/work.blend",
+      "sha256": "0549514c29ea047e12b8727ab2b8007149da551cce37a6329ed5175daf07a5d8",
+      "category": "production-body-animation",
+      "building": "htArmorWorkshop",
+      "adoptionEvidence": [
+        {
+          "building": "htArmorWorkshop",
+          "manifest": "production-motion-v3/candidates/htArmorWorkshop/close-v10/root-review-manifest.json",
+          "manifestSHA256": "3a1389a82bc14228386f50c74573831779e1f87d478e1f9fc589e02fc26d9fbe",
+          "pointer": "/authoringSourceSHA256",
+          "sha256": "0549514c29ea047e12b8727ab2b8007149da551cce37a6329ed5175daf07a5d8"
+        }
+      ],
+      "clips": [
+        {
+          "name": "stitch_leather",
+          "file": "production-motion-amplitude-v1/htArmorWorkshop/wood-v5/stitch_leather.ani",
+          "sha256": "cc60389df3a29e1dd6a9e38c3898e9f44a6196a8dcf793e4b8b618cfb0a3e9cd",
+          "duration": 1.9166666666666667
+        },
+        {
+          "name": "bind_shield",
+          "file": "production-motion-amplitude-v1/htArmorWorkshop/wood-v5/bind_shield.ani",
+          "sha256": "1eb8d27b40cfe24755cf6fce7001d87287aa1822d99be3b31430476d7b2c75f2",
+          "duration": 2.0833333333333335
+        }
+      ],
+      "model": "tripo-cast-v1/utCarpenter/utCarpenter.mdl",
+      "modelSHA256": "44e1bc2ea7c20abfd853e4b5a1018ae09027e8948938de2f661b86101b690697",
+      "writer": {
+        "path": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/author.py",
+        "sha256": "a2f08843032ab5c06de99bf1abe3d4644f14d1fec5c76836913d4866946768c6"
+      },
+      "conversion": "Original native_rig basis and UANI writer; select original named action at 24 fps; independent numeric comparison required",
+      "sourceRebuilt": false,
+      "independentOpen": "verified with exact relative textures after archive relocation outside project; embedded execution disabled",
+      "numericReexport": {
+        "representativeClip": "stitch_leather",
+        "passed": true,
+        "maxJointPositionMM": 0.0007674773048709973,
+        "maxJointAngleDegrees": 0.00019692944723046632,
+        "allSourceClipsReexported": false
+      }
+    },
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/htWeaponWorkshop/stages/work.blend",
+      "sha256": "443d0a187446180f82a986a1b6e228dfb7b1a8b283e3e82cb92840def3bad3ad",
+      "category": "production-body-animation",
+      "building": "htWeaponWorkshop",
+      "adoptionEvidence": [
+        {
+          "building": "htWeaponWorkshop",
+          "manifest": "production-motion-v3/candidates/htWeaponWorkshop/close-v10/root-review-manifest.json",
+          "manifestSHA256": "1c29f1c44d75eecf63a06361bfeb0eabb5a19a52c006e304f46326c43dc158fe",
+          "pointer": "/stageSourceSHA256",
+          "sha256": "443d0a187446180f82a986a1b6e228dfb7b1a8b283e3e82cb92840def3bad3ad"
+        }
+      ],
+      "clips": [
+        {
+          "name": "plane_haft_roughHaft",
+          "file": "production-motion-amplitude-v1/htWeaponWorkshop/wood-v5/plane_haft_roughHaft.ani",
+          "sha256": "c096ca81379647eb3a75780fc6949b71cf14485e0bd00744e2ed4f4a443b0cdc",
+          "duration": 1.0
+        },
+        {
+          "name": "plane_shaft_roughHaft",
+          "file": "production-motion-amplitude-v1/htWeaponWorkshop/wood-v5/plane_shaft_roughHaft.ani",
+          "sha256": "9b89ead0fc202cb8e0a7eb58f8b38cd98b5521e87eace3da03d3b270599227ec",
+          "duration": 1.25
+        },
+        {
+          "name": "plane_stave_greenStave",
+          "file": "production-motion-amplitude-v1/htWeaponWorkshop/wood-v5/plane_stave_greenStave.ani",
+          "sha256": "a0c6cb7fae52e8a2f785e504ee708067dc194a5fbfcbd69b3f6fe39eff92ced0",
+          "duration": 1.125
+        }
+      ],
+      "model": "tripo-cast-v1/utCarpenter/utCarpenter.mdl",
+      "modelSHA256": "44e1bc2ea7c20abfd853e4b5a1018ae09027e8948938de2f661b86101b690697",
+      "writer": {
+        "path": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/variants.py",
+        "sha256": "d72f2790f965f7faf615c932cceb9fd37ab390e8d5ffb77477c04df977a10b06"
+      },
+      "conversion": "Original native_rig basis and UANI writer; select original named action at 24 fps; independent numeric comparison required",
+      "sourceRebuilt": false,
+      "independentOpen": "verified with exact relative textures after archive relocation outside project; embedded execution disabled",
+      "numericReexport": {
+        "representativeClip": "plane_haft_roughHaft",
+        "passed": true,
+        "maxJointPositionMM": 0.0006136719400520917,
+        "maxJointAngleDegrees": 0.00010693333672382386,
+        "allSourceClipsReexported": false
+      }
+    },
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/htArmorWorkshop/stages/work.blend",
+      "sha256": "917b2a9dba148a4e895fee53a4a4b1bf29699b083a7e14f3236433520805fd2d",
+      "category": "production-body-animation",
+      "building": "htArmorWorkshop",
+      "adoptionEvidence": [
+        {
+          "building": "htArmorWorkshop",
+          "manifest": "production-motion-v3/candidates/htArmorWorkshop/close-v10/root-review-manifest.json",
+          "manifestSHA256": "3a1389a82bc14228386f50c74573831779e1f87d478e1f9fc589e02fc26d9fbe",
+          "pointer": "/stageSourceSHA256",
+          "sha256": "917b2a9dba148a4e895fee53a4a4b1bf29699b083a7e14f3236433520805fd2d"
+        }
+      ],
+      "clips": [
+        {
+          "name": "stitch_leather_stitchedFront",
+          "file": "production-motion-amplitude-v1/htArmorWorkshop/wood-v5/stitch_leather_stitchedFront.ani",
+          "sha256": "f3f72c1e6ef6513191c356cae42fd1ab2247fecb6160456cb6ca37c0c58eb1da",
+          "duration": 1.9166666666666667
+        },
+        {
+          "name": "stitch_leather_leatherArmor",
+          "file": "production-motion-amplitude-v1/htArmorWorkshop/wood-v5/stitch_leather_leatherArmor.ani",
+          "sha256": "02e6bce262c985dc62b307acc67f212157dfe4b31d5fb147aa994da05e9ddf31",
+          "duration": 1.9166666666666667
+        },
+        {
+          "name": "bind_shield_sawnBlank",
+          "file": "production-motion-amplitude-v1/htArmorWorkshop/wood-v5/bind_shield_sawnBlank.ani",
+          "sha256": "d2780a3c1e2e2ab76e9770f7a3894987b434f0bfeba8dc695ce6d61e9940d4c1",
+          "duration": 2.0833333333333335
+        },
+        {
+          "name": "bind_shield_woodenShield",
+          "file": "production-motion-amplitude-v1/htArmorWorkshop/wood-v5/bind_shield_woodenShield.ani",
+          "sha256": "f90a8644906ee3f6fb9db69cae76841c83f68f41377339e2c7883a272959a86c",
+          "duration": 2.0833333333333335
+        }
+      ],
+      "model": "tripo-cast-v1/utCarpenter/utCarpenter.mdl",
+      "modelSHA256": "44e1bc2ea7c20abfd853e4b5a1018ae09027e8948938de2f661b86101b690697",
+      "writer": {
+        "path": "LegacySource/docs/recovery/production-motion-v3/wood-actions-v5/variants.py",
+        "sha256": "d72f2790f965f7faf615c932cceb9fd37ab390e8d5ffb77477c04df977a10b06"
+      },
+      "conversion": "Original native_rig basis and UANI writer; select original named action at 24 fps; independent numeric comparison required",
+      "sourceRebuilt": false,
+      "independentOpen": "verified with exact relative textures after archive relocation outside project; embedded execution disabled",
+      "numericReexport": {
+        "representativeClip": "stitch_leather_stitchedFront",
+        "passed": true,
+        "maxJointPositionMM": 0.0008642606867367738,
+        "maxJointAngleDegrees": 0.00023822007347579615,
+        "allSourceClipsReexported": false
+      }
+    },
+    {
+      "source": "LegacySource/docs/recovery/production-motion-v3/stone-station-v4/cargo.blend",
+      "sha256": "a03272093299c4a2c2dd7f9ca9c9248acc289d018e8812a8e25474d5fdee54c2",
+      "category": "production-body-animation",
+      "building": "htStoneWorks",
+      "adoptionEvidence": [
+        {
+          "building": "htStoneWorks",
+          "manifest": "production-motion-v3/candidates/htStoneWorks/v4/root-review-manifest.json",
+          "manifestSHA256": "f2be259b23c372bef56428dd5c9fcdcb4abc8fdb7fa2a03d7ceed86c362491d4",
+          "pointer": "/cargoSourceSHA256",
+          "sha256": "a03272093299c4a2c2dd7f9ca9c9248acc289d018e8812a8e25474d5fdee54c2"
+        }
+      ],
+      "clips": [
+        {
+          "name": "stone_input_1",
+          "file": "production-motion-amplitude-v1/htStoneWorks/v4/stone_input_1.ani",
+          "sha256": "9c321e89beb3075b1314da313b0cfbbdb2fbc0a98513ac5f6fbea96787de2440",
+          "duration": 1.5
+        },
+        {
+          "name": "stone_input_2",
+          "file": "production-motion-amplitude-v1/htStoneWorks/v4/stone_input_2.ani",
+          "sha256": "a9e4aef5859b0479aaec96f853425fbacf06cefe0a90adfadcd9121d855e9ee6",
+          "duration": 1.5
+        },
+        {
+          "name": "stone_output_1",
+          "file": "production-motion-amplitude-v1/htStoneWorks/v4/stone_output_1.ani",
+          "sha256": "c0e019307bc9104f87468d236a86c51bd7b082d0ed8b5a8b136412b8cd7c1ea3",
+          "duration": 1.5
+        },
+        {
+          "name": "stone_output_2",
+          "file": "production-motion-amplitude-v1/htStoneWorks/v4/stone_output_2.ani",
+          "sha256": "efac0190c22667fd76d3575facaade171b9d5ff435ae553e571d8c87e4356cd8",
+          "duration": 1.5
+        },
+        {
+          "name": "stone_output_3",
+          "file": "production-motion-amplitude-v1/htStoneWorks/v4/stone_output_3.ani",
+          "sha256": "6a376312537e0ebdeaa410c91fbe970eaf6b59870fd7f6eb9855589b3b4a6fdc",
+          "duration": 1.5
+        },
+        {
+          "name": "stone_output_4",
+          "file": "production-motion-amplitude-v1/htStoneWorks/v4/stone_output_4.ani",
+          "sha256": "a0350b4fc7723ee4f6bd5964b25d8a57ce2838e307c143051f113edfc87c5292",
+          "duration": 1.5
+        },
+        {
+          "name": "stone_place_raw",
+          "file": "production-motion-amplitude-v1/htStoneWorks/v4/stone_place_raw.ani",
+          "sha256": "ccc1f81453966008911ff0bc6c171f49b18912d4344eb1ce4d4206efd4dcd193",
+          "duration": 1.5
+        },
+        {
+          "name": "stone_collect_finished",
+          "file": "production-motion-amplitude-v1/htStoneWorks/v4/stone_collect_finished.ani",
+          "sha256": "7a1d0d8e60e629f82435235906d667c88ed1ec77ac63127c1f28500816bbb0f4",
+          "duration": 1.5
+        },
+        {
+          "name": "stone_carry_rawStone",
+          "file": "production-motion-amplitude-v1/htStoneWorks/v4/stone_carry_rawStone.ani",
+          "sha256": "c049fd4b9ff7119e73e9e0c93d63fcce085561c480514f577384d334780de031",
+          "duration": 1.0
+        },
+        {
+          "name": "stone_carry_stone",
+          "file": "production-motion-amplitude-v1/htStoneWorks/v4/stone_carry_stone.ani",
+          "sha256": "33e4c7dccc1c0fb2481b8be24370749522285bb4a14609166f153069d9cd4380",
+          "duration": 1.0
+        }
+      ],
+      "model": "tripo-cast-v1/utStonecutter/utStonecutter.mdl",
+      "modelSHA256": "26413067af4e8f768f250e1a593e6d2a11ae680ceea5b08b1513094b5f503e05",
+      "writer": {
+        "path": "LegacySource/docs/recovery/production-motion-v3/stone-station-v4/author.py",
+        "sha256": "307a006deb2398a39e7ddaaf975265a66339b8da3655b74d7f2b49b675322887"
+      },
+      "conversion": "Original native_rig basis and UANI writer; select original named action at 24 fps; independent numeric comparison required",
+      "sourceRebuilt": false,
+      "independentOpen": "verified with exact relative textures after archive relocation outside project; embedded execution disabled",
+      "numericReexport": {
+        "representativeClip": "stone_input_1",
+        "passed": true,
+        "maxJointPositionMM": 0.0004489449901397335,
+        "maxJointAngleDegrees": 0.00011513498262323525,
+        "allSourceClipsReexported": false
+      }
+    }
+  ],
+  "wholeGameComplete": false,
+  "oldAuthorWorkspaceRebuilt": false,
+  "runtimeReplaced": false,
+  "independentOpenVerified": true,
+  "missingAuthorDependencies": [
+    {
+      "path": "docs/recovery/woodcutter-blender-v1/author.py",
+      "status": "original author dependency absent at expected source/publish/maintained path; full author rebuild not available"
+    }
+  ],
+  "imageEvidenceSHA256": "64ffc6480157a4279e895b7ccd04527a610113463cb6ea5abd8a80a52d9dd6e6",
+  "relativeTextureClosureVerified": true,
+  "representativeNativeConversionsVerified": 6,
+  "all23ClipsReexported": false,
+  "editableCopyVerified": true,
+  "parentDiningManifestSHA256": "d5f9baed3485ca273222ce77536bddba883d30d68356d658b9171e60176076ce",
+  "parentDiningSourceCount": 94,
+  "sourcePackageRelocationEvidenceSHA256": "080b857873e09846560f94184c8fa41bf793ff927ae845bfaf250f6383d732e3",
+  "publication": "local adopted-source maintenance only; no push performed"
+}

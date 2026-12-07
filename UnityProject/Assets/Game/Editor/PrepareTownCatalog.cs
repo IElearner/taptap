@@ -27,6 +27,10 @@ namespace MerchantKnights.Editor
             PrepareProductionObjectCatalog.Run();
             PrepareMountedCatalog.Run();PrepareDistantActorCatalog.Run();
             PrepareSourceEffectsCatalog.Run();
+            PrepareNightCatalog.Run();
+            PrepareMoneyHouseCatalog.Run();PrepareLegacyVisualPostProcess.Run();
+            PrepareLegacyVisualIbl.Run();
+            PrepareMeadowCatalog.Run();
             var data=JObject.Parse(File.ReadAllText(file));
             Directory.CreateDirectory(ResourcesRoot);
             var converter=new UrhoXmlAssets(UrhoXmlAssets.TownRoot,ResourcesRoot+"/Converted");

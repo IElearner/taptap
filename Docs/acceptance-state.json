@@ -3,7 +3,7 @@
   "status": "in-progress",
   "baseline": "v1.2.29 · 20261206.02",
   "baselineBuildPublished": false,
-  "localUnityCommit": "2fd34f7 (earlier checkpoint; current integration remains under validation)",
+  "localUnityCommit": "9c1ea12 (local checkpoint; further changes under validation)",
   "remoteUnityCommit": null,
   "machineReport": "../../Reports/environment.json",
   "editorVersion": "2022.3.62f1c1",
@@ -45,7 +45,8 @@
         "validation/mounted-recording.json",
         "validation/pose-transitions.json",
         "validation/player-visual-first-attempt.json",
-        "validation/complete-animation-editor.json"
+        "validation/complete-animation-editor.json",
+        "validation/player-profession-capture.json"
       ]
     },
     "M4-ui-environment": {
@@ -97,9 +98,9 @@
       "adaptation": "Use the original public Codec.maxPayloadBytes=256MiB, matched by ExactSaveCodec.MaxPayloadBytes; original source files remain frozen. No history pruning or simulation changes."
     },
     {
-      "kind": "confirmed-original-bug-under-review",
+      "kind": "confirmed-original-bug-repaired-under-retest",
       "subject": "modern warehouse actor save restoration",
-      "detail": "New NativeInterior.row omits warehouseDoorVersion; original RestoreSlots mistakes modern rows for old layouts and clears their active path. No repair yet."
+      "detail": "New NativeInterior.Ready/Hydrate-created htStore rows now carry warehouseDoorVersion=1. Existing loaded rows and original RestoreSlots remain unchanged. Isolated modern two-generation save/read and 250 restored-reference ticks passed; old threshold fixture still migrates. Tick100 original golden is unchanged."
     },
     {
       "kind": "rendering-under-validation",
@@ -136,6 +137,9 @@
     "latestEditorSuiteStatus": "65/66 in full run; remaining actual async readiness test passed targeted retest after EditMode driver correction. All 66 cases passed across these runs, before night/money.",
     "sourceAnimationIntegration": "passed read-only Lua near/far queue handoff; completion mocked in CLI, actual Unity completion is separately tested",
     "wholeMigrationAccepted": false,
-    "remotePushAuthorizedAfterWholeAcceptance": true
+    "remotePushAuthorizedAfterWholeAcceptance": true,
+    "colorPipeline": "Changed Unity Gamma to Linear + HDR based on actual V5 VisualQuality.Create and final SceneSurface GammaCorrection; camera and actual player visual retest pending; source ACES/IBL/bloom still incomplete.",
+    "nextIntegration": "Original night, lamps, rain, money-house, HDR FXAA/bloom/ACES adapter code connected; C# Core/Runtime/Editor/Tests Roslyn preflight passed, actual Unity import/GPU run pending.",
+    "playerCapture": "62 completed cases/5580 actual player frames, normal exit; all world/actors/cargo exact against independent source for1860ticks with explicit audited storage compatibility. Build predates night/money/postprocess; visual review ongoing."
   }
 }

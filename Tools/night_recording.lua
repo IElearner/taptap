@@ -83,7 +83,7 @@ function M.Update(state,roomViews,terrainEnvironment)
   for _,m in ipairs(e.riverMaterials or{})do material(m)end
   local sun=s.sun;local zone=s.zone
   return{materials=targets,terrainMaterials=terrain,rain={nodeKey=scene.key,graph=SDK.ExportGraph({scene}),parameters=s.atmosphere and s.atmosphere.rainMaterial and s.atmosphere.rainMaterial.parameters or{}},
-   lighting={sunDirection=xyz(sun.node.direction),sunColor=rgb(sun.color),sunBrightness=sun.brightness,
+   lighting={colorContract='original public Color properties, not precomputed shader-linear uniforms',sunDirection=xyz(sun.node.direction),sunColor=rgb(sun.color),sunBrightness=sun.brightness,
     ambient=rgb(zone.ambientColor),fog=rgb(zone.fogColor),fogEnabled=zone.depthFogEnable,fogStart=zone.depthFogStart,fogEnd=zone.depthFogEnd,
     hour=s.hour,daylight=s.daylight,lampLevel=Atmosphere.LampLevel(s),selectedLamps=s.buildingAtmosphere and#s.buildingAtmosphere.selected or 0},
    pipeline={renderer=s.rendererSettings,tonemapMode=zone.tonemapMode,bloomWeight=zone.bloomWeight,bloomThreshold=zone.bloomThreshold,fxaa=zone.fxaaEnabled,

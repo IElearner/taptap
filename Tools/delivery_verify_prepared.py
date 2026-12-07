@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""Verify generated non-Unity inputs; no engine, credential or network access."""
+import json
+from pathlib import Path
+import re
+import subprocess
+import sys
+from delivery_audit import ROOT,sha,verify_hashes
+from delivery_inputs import RESOURCE_NAMES,FORMAL_CASES,UNITY_GENERATORS
+
+def main():
+ failures=[];required={}
+ def need(name):
+  path=ROOT/name
+  if not path.is_file() or path.stat().st_size==0:failures.append({'file':name,'type':'missing-or-empty'});return None
+  required[name]=sha(path);return path
+ for name in RESOURCE_NAMES:need('UnityProject/Assets/Game/Resources/'+name)
+ fixed=['.local-fixtures/oracle-cases.json','.local-fixtures/assets/expectations.json',
+ '.local-fixtures/formal-terrain-seed17.mkg','.local-fixtures/formal-native-peace-seed17-restored-tick200.exact2.json',
+ '.local-fixtures/formal-deposits-seed17.exact2.json','.local-fixtures/formal-deposits-seed17.mkg',
+ '.local-fixtures/review-deposits.exact2.json','.local-fixtures/review-deposits.mkg',
+ '.local-fixtures/bridge-roadwork.exact2.json','.local-fixtures/bridge-roadwork.mkg',
+ 'UnityProject/Assets/Game/Imported/town-assets.json','UnityProject/Assets/Game/Imported/deposit-assets.json',
+ 'UnityProject/Assets/Game/Imported/Resources/OriginalUI/catalog.json','UnityProject/Assets/Game/Imported/Resources/Reviews/peace300.json',
+ 'UnityProject/Assets/Game/Plugins/macOS/libmk_lua54.dylib']
+ for name in fixed:need(name)
+ oracle=ROOT/'.local-fixtures/oracle-cases.json'
+ if oracle.is_file():
+  for row in json.loads(oracle.read_text())['cases']:
+   for key in ('compactPath','legacyPath'):
+    if row.get(key):need('.local-fixtures/'+row[key])
+ probes=ROOT/'.local-fixtures/assets/expectations.json'
+ if probes.is_file():
+  data=json.loads(probes.read_text())
+  for row in data['models']+[data['animation']]:
+   need('.local-fixtures/assets/'+row['file']);need('UnityProject/Assets/Game/Calibration/'+row['file'])
+ # Check every statically named TextAsset read by runtime and Editor tests.
+ static_reads=set()
+ for directory in ('Runtime','Tests/Editor'):
+  for path in (ROOT/'UnityProject/Assets/Game'/directory).glob('*.cs'):
+   static_reads.update(re.findall(r'Resources\.Load<TextAsset>\("([^"\n]+)"\)',path.read_text()))
+ unresolved=[]
+ for name in sorted(static_reads):
+  candidates=[ROOT/'UnityProject/Assets/Game/Resources'/(name+ext) for ext in ('.txt','.json')]
+  candidates += [ROOT/'UnityProject/Assets/Game/Imported/Resources'/(name+ext) for ext in ('.txt','.json')]
+  found=next((p for p in candidates if p.is_file()),None)
+  if found:need(found.relative_to(ROOT).as_posix())
+  else:unresolved.append(name);failures.append({'file':name,'type':'missing-statically-referenced-textasset'})
+ for case in FORMAL_CASES:
+  for checkpoint in ('tick0','tick25','continued-exact1','continued-exact2'):
+   names=[f'.local-fixtures/gameplay-regression/{case}/{backend}/{checkpoint}.json' for backend in ('source','bundle')]
+   paths=[need(n) for n in names]
+   if all(paths) and sha(paths[0])!=sha(paths[1]):failures.append({'file':names[0],'type':'source-bundle-checkpoint-differs'})
+ def staged(manifest_path,rows):
+  records={name:row for name,row in rows};mapped={};originals={}
+  for name,row in records.items():
+   target=row.get('stagedPath',name)
+   if name.endswith('.shader')and target==name:failures.append({'file':name,'type':'missing-safe-original-shader-mapping'});continue
+   if target!=name and(not name.endswith('.shader')or target!=name+'.source.txt'):
+    failures.append({'file':name,'type':'invalid-explicit-staged-source-path'});continue
+   if target!=name and(ROOT/'UnityProject/Assets/Game/Imported/Legacy'/name).exists():failures.append({'file':name,'type':'unsafe-original-shader-extension'})
+   mapped[target]=row;originals[target]=name
+  check=verify_hashes(ROOT/'UnityProject/Assets/Game/Imported/Legacy',mapped)
+  for n in check['missing']:failures.append({'file':originals[n],'type':'missing-staged-original'})
+  for n in check['different']:failures.append({'file':originals[n],'type':'different-staged-original'})
+  return {'manifest':manifest_path,'manifestSHA256':sha(ROOT/manifest_path),'files':len(records),'passed':check['passed']}
+ staged_checks=[];construction={}
+ town_path=ROOT/'UnityProject/Assets/Game/Imported/town-assets.json'
+ catalog_path=ROOT/'.local-fixtures/runtime-catalog.json'
+ if town_path.is_file() and catalog_path.is_file():
+  town=json.loads(town_path.read_text());catalog=json.loads(catalog_path.read_text())
+  staged_checks.append(staged(town_path.relative_to(ROOT).as_posix(),((r['legacyPath'],r) for r in town['files'])))
+  expected={}
+  for profile in catalog['construction'].values():
+   for label in ('near','boundNear'):
+    variant=profile.get('variants',{}).get(label)
+    if variant:expected[variant['prefab']]=variant
+  actual=town.get('construction',{})
+  mismatch=[name for name,row in expected.items() if actual.get(name)!=row]
+  if mismatch:failures.extend({'file':n,'type':'missing-or-different-near-construction-profile'} for n in mismatch)
+  construction={'activeNearOrBoundNearProfiles':len(expected),'preparedProfiles':len(actual),'mismatch':mismatch,
+                'inactiveFarVariantsNotRequired':True,'nodeTransformMetadataPresent':bool(town.get('nodeTransforms'))}
+  if not construction['nodeTransformMetadataPresent']:failures.append({'file':str(town_path.relative_to(ROOT)),'type':'missing-building-node-transform-metadata'})
+  environment=catalog.get('environmentLOD');props={row['key']:row for row in town.get('props',[])}
+  if not isinstance(environment,dict)or not environment:failures.append({'file':'.local-fixtures/runtime-catalog.json','type':'missing-original-environment-lod-precedence'})
+  else:
+   for kind,definition in environment.items():
+    key='@far:'+kind;row=props.get(key);expected_materials=definition.get('materials')or[definition.get('material')]
+    if not row or row.get('model')!=definition.get('model')or row.get('materials')!=expected_materials:failures.append({'file':key,'type':'missing-or-different-original-environment-far-prop'})
+   construction['environmentFarProfiles']=len(environment)
+
+ dep_path=ROOT/'UnityProject/Assets/Game/Imported/deposit-assets.json'
+ if dep_path.is_file():
+  dep=json.loads(dep_path.read_text());staged_checks.append(staged(dep_path.relative_to(ROOT).as_posix(),dep['files'].items()))
+  original_data=ROOT/'.local-fixtures/deposit-recording-data.json';staged_data=ROOT/'UnityProject/Assets/Game/Resources/LegacyDepositsData.json'
+  if not original_data.is_file() or sha(original_data)!=sha(staged_data):failures.append({'file':str(staged_data.relative_to(ROOT)),'type':'deposit-xml-data-differs'})
+ # Selected production/room/mount/line/distant sources must be exact staged inputs.
+ for stem in ('production-object','distant-actor','source-effects','night','money-house','meadow'):
+  path=need('UnityProject/Assets/Game/Imported/'+stem+'-assets.json')
+  if path:
+   value=json.loads(path.read_text());staged_checks.append(staged(path.relative_to(ROOT).as_posix(),value['files'].items()))
+   for row in value.get('unresolvedEngineResources',[]):failures.append({'file':row['path'],'type':'unresolved-required-original-engine-resource'})
+  original=need('.local-fixtures/'+stem+'-data.json')
+  generated=need('UnityProject/Assets/Game/Resources/'+({'production-object':'LegacyProductionObjectsData.json','distant-actor':'LegacyDistantActorsData.json','source-effects':'LegacySourceEffectsData.json','night':'LegacyNightData.json','money-house':'LegacyMoneyHouseData.json','meadow':'LegacyMeadowData.json'}[stem]))
+  if original and generated and sha(original)!=sha(generated):failures.append({'file':generated.relative_to(ROOT).as_posix(),'type':'stale-selected-resource-metadata'})
+ mounted=need('UnityProject/Assets/Game/Imported/mounted-animations.json')
+ if mounted:
+  value=json.loads(mounted.read_text());staged_checks.append(staged(mounted.relative_to(ROOT).as_posix(),value['animations'].items()))
+ for source,target in (('production_object_recording','LegacyProductionObjects'),('room_recording','LegacyRooms'),('mounted_recording','LegacyMounted'),('actor_line_recording','LegacyActorLines'),('distant_actor_recording','LegacyDistantActors'),('actor_readiness_recording','LegacyActorReadiness'),('source_effect_recording','LegacySourceEffects'),('original_pose_transition','LegacyPoseTransitions'),('night_model_recording','LegacyNightModels'),('night_quality_recording','LegacyNightQuality'),('night_recording','LegacyNight'),('money_house_recording','LegacyMoneyHouse'),('meadow_recording','LegacyMeadow')):
+  source_path=need('Tools/'+source+'.lua');target_path=need('UnityProject/Assets/Game/Resources/'+target+'.lua.txt')
+  if source_path and target_path and sha(source_path)!=sha(target_path):failures.append({'file':target_path.relative_to(ROOT).as_posix(),'type':'stale-render-recording-adapter'})
+ adapter=ROOT/'Tools/deposit_recording.lua';bundle=ROOT/'UnityProject/Assets/Game/Resources/LegacyDeposits.lua.txt'
+ if bundle.is_file() and sha(adapter)!=sha(bundle):failures.append({'file':str(bundle.relative_to(ROOT)),'type':'stale-deposit-adapter'})
+ high_source=need('.local-fixtures/actor-readiness-data.json');high_stage=need('UnityProject/Assets/Game/Resources/LegacyActorReadinessData.json')
+ if high_source and high_stage and sha(high_source)!=sha(high_stage):failures.append({'file':'LegacyActorReadinessData.json','type':'stale-selected-actor-readiness-metadata'})
+ # The SDK primitive is a separately proven original engine input, not a missing
+ # transfer-manifest asset or a synthesized cube. Validate archive + converter.
+ try:
+  from delivery_engine_builtin import prepare_box
+  engine_box,engine_record=prepare_box()
+  need(engine_record['sourceArchive']);need('ArtSource/EngineBuiltins/Urho3D-1.7.1/LICENSE');need('ArtSource/EngineBuiltins/provenance.json')
+  actual=ROOT/'UnityProject/Assets/Game/Imported/Legacy/Models/Box.mdl'
+  if not actual.is_file()or sha(actual)!=engine_record['sha256']:failures.append({'file':'Models/Box.mdl','type':'missing-or-different-adopted-engine-builtin'})
+ except (AssertionError,OSError,ValueError,KeyError):failures.append({'file':'ArtSource/EngineBuiltins','type':'invalid-original-engine-builtin-archive'})
+ # Compile every generated Lua bundle without executing it, using pinned Lua.
+ bundles=[ROOT/'UnityProject/Assets/Game/Resources'/n for n in RESOURCE_NAMES if n.endswith('.lua.txt') and (ROOT/'UnityProject/Assets/Game/Resources'/n).is_file()]
+ syntax=subprocess.run([str(ROOT.parent/'Toolchain/bin/lua'),'-e',"for p in io.lines()do assert(loadfile(p))end"],input='\n'.join(map(str,bundles))+'\n',text=True,capture_output=True)
+ if syntax.returncode:failures.append({'file':'generated-lua-bundles','type':'syntax-check-failed'})
+ report={'schema':'merchant-knights-delivery-ready-inputs-2','passed':not failures,'failures':failures,
+         'construction':construction,'stagedOriginalChecks':staged_checks,'requiredInputHashes':required,
+         'staticTextAssetReads':sorted(static_reads),'unresolvedTextAssets':unresolved,'syntaxCheckedLuaBundles':len(bundles),
+         'formalEditorCases':list(FORMAL_CASES),'unityGeneratorsStillRequired':list(UNITY_GENERATORS),
+         'unityLaunched':False,'blenderLaunched':False,'scope':'All current non-Unity Editor test inputs. Unity-generated catalogs/prefabs and the Editor suite must run separately.'}
+ (ROOT/'Docs/validation/delivery-ready-inputs.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+ print(json.dumps({'passed':not failures,'failures':failures,'construction':construction,'syntaxCheckedLuaBundles':len(bundles)},ensure_ascii=False))
+ return 0 if not failures else 1
+if __name__=='__main__':sys.exit(main())

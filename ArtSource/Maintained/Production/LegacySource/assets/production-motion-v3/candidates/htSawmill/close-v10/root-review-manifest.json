@@ -1,0 +1,2812 @@
+{
+  "buildingKind": "htSawmill",
+  "model": "tripo-sawmill-v2/utCarpenter/utCarpenter.mdl",
+  "modelSHA256": "38a61119a680b8cfeaac95f9e3af2b9e081ec7138ef4b942b15d7dff0869293d",
+  "clips": {
+    "work": {
+      "file": "production-motion-amplitude-v1/htSawmill/wood-v4/work.ani",
+      "duration": 1.0,
+      "fullBody": true,
+      "mode": "work",
+      "frames": [
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/wood-v4/work-00.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.15,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/wood-v4/work-04.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.14472,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/wood-v4/work-09.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.116669,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/wood-v4/work-13.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.060748,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/wood-v4/work-17.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.004418,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/wood-v4/work-21.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.058673,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/wood-v4/work-26.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.123944,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/wood-v4/work-30.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.15,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/wood-v4/work-34.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.143168,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/wood-v4/work-39.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.093909,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/wood-v4/work-43.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.033907,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/wood-v4/work-47.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.022644,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/wood-v4/work-51.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.084001,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/wood-v4/work-56.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.138612,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/wood-v4/work-60.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.15,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.06666666666666667,
+        0.15,
+        0.21666666666666667,
+        0.2833333333333333,
+        0.35,
+        0.43333333333333335,
+        0.5,
+        0.5666666666666667,
+        0.65,
+        0.7166666666666667,
+        0.7833333333333333,
+        0.85,
+        0.9333333333333333,
+        1.0
+      ],
+      "events": {
+        "contact": 0.3333333333333333
+      }
+    },
+    "carry": {
+      "file": "production-motion-amplitude-v1/htSawmill/full-v6/carry.ani",
+      "duration": 1.0,
+      "mode": "walk",
+      "fullBody": true,
+      "frames": [
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry-00.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry-05.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry-10.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry-15.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry-20.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry-25.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry-30.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry-35.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry-40.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry-45.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry-50.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry-55.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry-60.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.08333333333333333,
+        0.16666666666666666,
+        0.25,
+        0.3333333333333333,
+        0.4166666666666667,
+        0.5,
+        0.5833333333333334,
+        0.6666666666666666,
+        0.75,
+        0.8333333333333334,
+        0.9166666666666666,
+        1.0
+      ]
+    },
+    "carry_idle": {
+      "file": "production-motion-amplitude-v1/htSawmill/full-v6/carry_idle.ani",
+      "duration": 1,
+      "mode": "idle",
+      "fullBody": true,
+      "frames": [
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry_idle-00.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry_idle-05.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry_idle-10.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry_idle-15.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry_idle-20.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry_idle-25.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry_idle-30.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry_idle-35.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry_idle-40.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry_idle-45.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry_idle-50.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry_idle-55.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/carry_idle-60.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.08333333333333333,
+        0.16666666666666666,
+        0.25,
+        0.3333333333333333,
+        0.4166666666666667,
+        0.5,
+        0.5833333333333334,
+        0.6666666666666666,
+        0.75,
+        0.8333333333333334,
+        0.9166666666666666,
+        1.0
+      ]
+    },
+    "take": {
+      "file": "production-motion-amplitude-v1/htSawmill/full-v6/take.ani",
+      "duration": 2.0,
+      "mode": "transfer",
+      "fullBody": true,
+      "frames": [
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/take-00.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.09,
+                1.075,
+                0.4
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/take-10.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.09,
+                1.075,
+                0.4
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/take-20.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.09,
+                1.075,
+                0.4
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/take-30.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.09,
+                1.075,
+                0.4
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/take-40.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.09,
+                1.075,
+                0.4
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/take-50.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.09,
+                1.075,
+                0.4
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/take-60.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.09,
+                1.075,
+                0.4
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/take-70.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.083333,
+                1.069536,
+                0.397037
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/take-80.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.066667,
+                1.051487,
+                0.38963
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/take-90.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.045,
+                1.0075,
+                0.38
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/take-100.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.023333,
+                0.933524,
+                0.37037
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/take-110.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.006667,
+                0.860832,
+                0.362963
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/take-120.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.08333333333333333,
+        0.16666666666666666,
+        0.25,
+        0.3333333333333333,
+        0.4166666666666667,
+        0.5,
+        0.5833333333333334,
+        0.6666666666666666,
+        0.75,
+        0.8333333333333334,
+        0.9166666666666666,
+        1.0
+      ],
+      "oneShot": true,
+      "contact": 1.0,
+      "events": {
+        "attach": 1.0
+      }
+    },
+    "return": {
+      "file": "production-motion-amplitude-v1/htSawmill/full-v6/return.ani",
+      "duration": 2.0,
+      "mode": "transfer",
+      "fullBody": true,
+      "frames": [
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/return-00.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/return-10.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.006667,
+                0.860832,
+                0.362963
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/return-20.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.023333,
+                0.933524,
+                0.37037
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/return-30.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.045,
+                1.0075,
+                0.38
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/return-40.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.066667,
+                1.051487,
+                0.38963
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/return-50.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.083333,
+                1.069536,
+                0.397037
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/return-60.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.09,
+                1.075,
+                0.4
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/return-70.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.09,
+                1.075,
+                0.4
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/return-80.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.09,
+                1.075,
+                0.4
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/return-90.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.09,
+                1.075,
+                0.4
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/return-100.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.09,
+                1.075,
+                0.4
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/return-110.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.09,
+                1.075,
+                0.4
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/return-120.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.09,
+                1.075,
+                0.4
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.08333333333333333,
+        0.16666666666666666,
+        0.25,
+        0.3333333333333333,
+        0.4166666666666667,
+        0.5,
+        0.5833333333333334,
+        0.6666666666666666,
+        0.75,
+        0.8333333333333334,
+        0.9166666666666666,
+        1.0
+      ],
+      "oneShot": true,
+      "contact": 1.0,
+      "events": {
+        "detach": 1.0
+      }
+    },
+    "work_enter": {
+      "file": "production-motion-amplitude-v1/htSawmill/full-v6/work_enter.ani",
+      "duration": 0.5,
+      "mode": "transition",
+      "fullBody": true,
+      "frames": [
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_enter-00.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_enter-02.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.002735,
+                0.831143,
+                0.360906
+              ],
+              "rotationXYZW": [
+                -0.707104,
+                -0.000765,
+                -7.8e-05,
+                0.707109
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_enter-05.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.012793,
+                0.835511,
+                0.364215
+              ],
+              "rotationXYZW": [
+                0.707115,
+                0.003406,
+                0.000309,
+                -0.707091
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_enter-08.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.030143,
+                0.84379,
+                0.369828
+              ],
+              "rotationXYZW": [
+                0.707206,
+                0.007161,
+                0.000496,
+                -0.706971
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_enter-10.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.043793,
+                0.850809,
+                0.37418
+              ],
+              "rotationXYZW": [
+                0.707317,
+                0.009569,
+                0.000522,
+                -0.706832
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_enter-12.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.058808,
+                0.859398,
+                0.378862
+              ],
+              "rotationXYZW": [
+                0.707476,
+                0.01127,
+                0.000402,
+                -0.706647
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_enter-15.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.081697,
+                0.87378,
+                0.385848
+              ],
+              "rotationXYZW": [
+                0.707721,
+                0.012443,
+                9.5e-05,
+                -0.706382
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_enter-18.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.103298,
+                0.889446,
+                0.39219
+              ],
+              "rotationXYZW": [
+                0.707857,
+                0.011214,
+                -0.00023,
+                -0.706267
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_enter-20.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.116475,
+                0.899865,
+                0.395952
+              ],
+              "rotationXYZW": [
+                0.707857,
+                0.00949,
+                -0.000377,
+                -0.706292
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_enter-22.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.127538,
+                0.90945,
+                0.399002
+              ],
+              "rotationXYZW": [
+                0.707736,
+                0.007084,
+                -0.000387,
+                -0.706441
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_enter-25.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.140858,
+                0.921706,
+                0.402575
+              ],
+              "rotationXYZW": [
+                0.707454,
+                0.003356,
+                -0.000257,
+                -0.706752
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_enter-28.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.148085,
+                0.928851,
+                0.404442
+              ],
+              "rotationXYZW": [
+                0.70719,
+                0.000752,
+                -6.6e-05,
+                -0.707023
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_enter-30.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.15,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.06666666666666667,
+        0.16666666666666666,
+        0.26666666666666666,
+        0.3333333333333333,
+        0.4,
+        0.5,
+        0.6,
+        0.6666666666666666,
+        0.7333333333333333,
+        0.8333333333333334,
+        0.9333333333333333,
+        1.0
+      ],
+      "oneShot": true,
+      "events": {}
+    },
+    "work_exit": {
+      "file": "production-motion-amplitude-v1/htSawmill/full-v6/work_exit.ani",
+      "duration": 0.5,
+      "mode": "transition",
+      "fullBody": true,
+      "frames": [
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_exit-00.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.15,
+                0.930797,
+                0.404929
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_exit-02.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.148085,
+                0.928851,
+                0.404442
+              ],
+              "rotationXYZW": [
+                0.70719,
+                0.000752,
+                -6.6e-05,
+                -0.707023
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_exit-05.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.140858,
+                0.921706,
+                0.402575
+              ],
+              "rotationXYZW": [
+                0.707454,
+                0.003356,
+                -0.000257,
+                -0.706752
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_exit-08.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.127538,
+                0.90945,
+                0.399002
+              ],
+              "rotationXYZW": [
+                0.707736,
+                0.007084,
+                -0.000387,
+                -0.706441
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_exit-10.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.116475,
+                0.899865,
+                0.395952
+              ],
+              "rotationXYZW": [
+                0.707857,
+                0.00949,
+                -0.000377,
+                -0.706292
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_exit-12.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.103298,
+                0.889446,
+                0.39219
+              ],
+              "rotationXYZW": [
+                0.707857,
+                0.011214,
+                -0.00023,
+                -0.706267
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_exit-15.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.081697,
+                0.87378,
+                0.385848
+              ],
+              "rotationXYZW": [
+                0.707721,
+                0.012443,
+                9.5e-05,
+                -0.706382
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_exit-18.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.058808,
+                0.859398,
+                0.378862
+              ],
+              "rotationXYZW": [
+                0.707476,
+                0.01127,
+                0.000402,
+                -0.706647
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_exit-20.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.043793,
+                0.850809,
+                0.37418
+              ],
+              "rotationXYZW": [
+                0.707317,
+                0.009569,
+                0.000522,
+                -0.706832
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_exit-22.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.030143,
+                0.84379,
+                0.369828
+              ],
+              "rotationXYZW": [
+                0.707206,
+                0.007161,
+                0.000496,
+                -0.706971
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_exit-25.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.012793,
+                0.835511,
+                0.364215
+              ],
+              "rotationXYZW": [
+                0.707115,
+                0.003406,
+                0.000309,
+                -0.707091
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_exit-28.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                -0.002735,
+                0.831143,
+                0.360906
+              ],
+              "rotationXYZW": [
+                -0.707104,
+                -0.000765,
+                -7.8e-05,
+                0.707109
+              ]
+            }
+          }
+        },
+        {
+          "model": "production-motion-amplitude-v1/htSawmill/full-v6/work_exit-30.mdl",
+          "sockets": {
+            "SawSocket": {
+              "position": [
+                0.0,
+                0.83,
+                0.36
+              ],
+              "rotationXYZW": [
+                -0.707107,
+                0.0,
+                -0.0,
+                0.707107
+              ]
+            }
+          }
+        }
+      ],
+      "phases": [
+        0.0,
+        0.06666666666666667,
+        0.16666666666666666,
+        0.26666666666666666,
+        0.3333333333333333,
+        0.4,
+        0.5,
+        0.6,
+        0.6666666666666666,
+        0.7333333333333333,
+        0.8333333333333334,
+        0.9333333333333333,
+        1.0
+      ],
+      "oneShot": true,
+      "events": {}
+    }
+  },
+  "effects": [
+    {
+      "clip": "work",
+      "kind": "wood_chip",
+      "phase": 0.3333333333333333,
+      "anchor": "workTarget",
+      "socket": "SawSocket",
+      "tip": [
+        -0.0772108107851031,
+        -0.024633113460446387,
+        0.013159408569336062
+      ],
+      "expectedActor": [
+        -0.03234021186828597,
+        0.9061637401580811,
+        0.4180884085693357
+      ],
+      "stationLocalPosition": [
+        -3.376840591430664,
+        0.981163740158081,
+        3.112340211868286
+      ]
+    }
+  ],
+  "processContacts": [],
+  "stationBindings": {
+    "wtTimber": {
+      "feet": [
+        -3.7949289999999998,
+        0.075,
+        3.08
+      ],
+      "yawDeg": 90
+    }
+  },
+  "sourceSHA256": "5a0ad480cc2c6f041b9f7b91b2c2be8a496c9a1fd690b2417a2e312156aa5b98",
+  "stationRepairs": {
+    "wtTimber": {
+      "feet": [
+        -3.7949289999999998,
+        0.075,
+        3.08
+      ],
+      "yawDeg": 90,
+      "phaseStates": {
+        "byStage": {
+          "haWork1": [
+            {
+              "parts": [
+                {
+                  "original": true
+                }
+              ],
+              "from": 0
+            }
+          ],
+          "haWork2": [
+            {
+              "parts": [
+                {
+                  "scale": [
+                    1,
+                    0.955,
+                    0.99
+                  ],
+                  "origin": [
+                    -2.7,
+                    0.75,
+                    3.072526
+                  ],
+                  "prop": "sawnLog",
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "scale": 0.81,
+                  "origin": [
+                    -3.347551,
+                    0.075,
+                    3.079266
+                  ],
+                  "prop": "shavings",
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "from": 0.5
+            },
+            {
+              "parts": [
+                {
+                  "original": true
+                }
+              ],
+              "from": 0
+            }
+          ],
+          "haWork5": [
+            {
+              "parts": [
+                {
+                  "scale": [
+                    1,
+                    0.955,
+                    0.99
+                  ],
+                  "origin": [
+                    -2.7,
+                    0.75,
+                    3.072526
+                  ],
+                  "prop": "sawnLog",
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "scale": [
+                    1.52,
+                    1,
+                    1
+                  ],
+                  "origin": [
+                    -2.7,
+                    0.7725,
+                    2.868
+                  ],
+                  "prop": "tripoPlank",
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "scale": 0.81,
+                  "origin": [
+                    -3.347551,
+                    0.075,
+                    3.079266
+                  ],
+                  "prop": "shavings",
+                  "rotation": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ],
+              "from": 0
+            }
+          ]
+        },
+        "start": [
+          {
+            "origin": [
+              -2.7,
+              0.874064,
+              3.08
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1.46,
+              1.057528,
+              1.057528
+            ],
+            "prop": "tripoLog",
+            "sourceWare": "wtTrunk",
+            "sourceOrdinal": 1
+          }
+        ],
+        "finished": [
+          {
+            "origin": [
+              -2.7,
+              0.7725,
+              2.98
+            ],
+            "ordinal": 1,
+            "outputWare": "wtTimber",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "prop": "tripoPlank",
+            "scale": [
+              1.52,
+              1,
+              1
+            ]
+          },
+          {
+            "origin": [
+              -2.7,
+              0.7725,
+              3.18
+            ],
+            "ordinal": 2,
+            "outputWare": "wtTimber",
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "prop": "tripoPlank",
+            "scale": [
+              1.52,
+              1,
+              1
+            ]
+          }
+        ],
+        "phases": {
+          "haWork2@0.5": [
+            {
+              "scale": [
+                1,
+                0.955,
+                0.99
+              ],
+              "origin": [
+                -2.7,
+                0.75,
+                3.072526
+              ],
+              "prop": "sawnLog",
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "scale": 0.81,
+              "origin": [
+                -3.347551,
+                0.075,
+                3.079266
+              ],
+              "prop": "shavings",
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          ],
+          "haWork1": [
+            {
+              "original": true
+            }
+          ],
+          "haWork2": [
+            {
+              "original": true
+            }
+          ],
+          "haWork5": [
+            {
+              "scale": [
+                1,
+                0.955,
+                0.99
+              ],
+              "origin": [
+                -2.7,
+                0.75,
+                3.072526
+              ],
+              "prop": "sawnLog",
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "scale": [
+                1.52,
+                1,
+                1
+              ],
+              "origin": [
+                -2.7,
+                0.7725,
+                2.868
+              ],
+              "prop": "tripoPlank",
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "scale": 0.81,
+              "origin": [
+                -3.347551,
+                0.075,
+                3.079266
+              ],
+              "prop": "shavings",
+              "rotation": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "workerSlotTransfers": {
+        "input": {
+          "1": {
+            "feet": [
+              -6.095,
+              0.075,
+              1.918476
+            ],
+            "yawDeg": 0,
+            "handL": [
+              -6.379939949810505,
+              0.5049747373504639,
+              2.3192856192588804
+            ],
+            "handR": [
+              -6.179646796286106,
+              0.5414099838180543,
+              2.3184100866317747
+            ]
+          },
+          "2": {
+            "feet": [
+              -5.7999999960604,
+              0.075,
+              4.1964999651909
+            ],
+            "yawDeg": 180,
+            "handL": [
+              -5.771666231453419,
+              0.4809013750000001,
+              3.7815568923950194
+            ],
+            "handR": [
+              -5.973778451681137,
+              0.48662103671264656,
+              3.781502830982208
+            ]
+          },
+          "3": {
+            "feet": [
+              -5.461705,
+              0.075,
+              2.038476
+            ],
+            "yawDeg": 0,
+            "handL": [
+              -5.559939949810505,
+              0.5049747373504639,
+              2.3192856192588804
+            ],
+            "handR": [
+              -5.359646796286106,
+              0.5414099838180543,
+              2.3184100866317747
+            ]
+          },
+          "4": {
+            "feet": [
+              -6.076705,
+              0.075,
+              2.038476
+            ],
+            "yawDeg": 0,
+            "handL": [
+              -6.174939949810505,
+              0.6226747373504639,
+              2.3192856192588804
+            ],
+            "handR": [
+              -5.974646796286106,
+              0.6591099838180542,
+              2.3184100866317747
+            ]
+          },
+          "5": {
+            "feet": [
+              -5.5949999960604,
+              0.075,
+              4.1964999651909
+            ],
+            "yawDeg": 180,
+            "handL": [
+              -5.566666231453419,
+              0.598601375,
+              3.7815568923950194
+            ],
+            "handR": [
+              -5.768778451681137,
+              0.6043210367126465,
+              3.781502830982208
+            ]
+          },
+          "6": {
+            "feet": [
+              -5.7999999960604,
+              0.075,
+              4.1964999651909
+            ],
+            "yawDeg": 180,
+            "handL": [
+              -5.771666231453419,
+              0.7293103750000001,
+              3.7815568923950194
+            ],
+            "handR": [
+              -5.973778451681137,
+              0.7350300367126466,
+              3.781502830982208
+            ]
+          }
+        },
+        "output": {
+          "1": {
+            "feet": [
+              0.03,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.027065491676330572,
+              0.4202353281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.18515486121177674,
+              0.41758292144775394,
+              3.3820134816169736
+            ]
+          },
+          "2": {
+            "feet": [
+              0.31,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.30706549167633057,
+              0.4202353281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.46515486121177674,
+              0.41758292144775394,
+              3.3820134816169736
+            ]
+          },
+          "3": {
+            "feet": [
+              0.59,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.5870654916763306,
+              0.4453323281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.7451548612117768,
+              0.4426799214477539,
+              3.3820134816169736
+            ]
+          },
+          "4": {
+            "feet": [
+              0.03,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.027065491676330572,
+              0.4588323281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.18515486121177674,
+              0.45617992144775393,
+              3.3820134816169736
+            ]
+          },
+          "5": {
+            "feet": [
+              0.31,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.30706549167633057,
+              0.4588323281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.46515486121177674,
+              0.45617992144775393,
+              3.3820134816169736
+            ]
+          },
+          "6": {
+            "feet": [
+              0.59,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.5870654916763306,
+              0.4839293281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.7451548612117768,
+              0.4812769214477539,
+              3.3820134816169736
+            ]
+          },
+          "7": {
+            "feet": [
+              0.03,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.027065491676330572,
+              0.4974293281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.18515486121177674,
+              0.4947769214477539,
+              3.3820134816169736
+            ]
+          },
+          "8": {
+            "feet": [
+              0.31,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.30706549167633057,
+              0.4974293281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.46515486121177674,
+              0.4947769214477539,
+              3.3820134816169736
+            ]
+          },
+          "9": {
+            "feet": [
+              0.59,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.5870654916763306,
+              0.5225263281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.7451548612117768,
+              0.5198739214477539,
+              3.3820134816169736
+            ]
+          },
+          "10": {
+            "feet": [
+              0.03,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.027065491676330572,
+              0.5360263281402589,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.18515486121177674,
+              0.533373921447754,
+              3.3820134816169736
+            ]
+          },
+          "11": {
+            "feet": [
+              0.31,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.30706549167633057,
+              0.5360263281402589,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.46515486121177674,
+              0.533373921447754,
+              3.3820134816169736
+            ]
+          },
+          "12": {
+            "feet": [
+              0.59,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.5870654916763306,
+              0.7422653281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.7451548612117768,
+              0.7396129214477539,
+              3.3820134816169736
+            ]
+          },
+          "13": {
+            "feet": [
+              0.03,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.027065491676330572,
+              0.5746233281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.18515486121177674,
+              0.571970921447754,
+              3.3820134816169736
+            ]
+          },
+          "14": {
+            "feet": [
+              0.31,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.30706549167633057,
+              0.5746233281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.46515486121177674,
+              0.571970921447754,
+              3.3820134816169736
+            ]
+          },
+          "15": {
+            "feet": [
+              0.59,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.5870654916763306,
+              0.8179083281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.7451548612117768,
+              0.8152559214477539,
+              3.3820134816169736
+            ]
+          },
+          "16": {
+            "feet": [
+              0.03,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.027065491676330572,
+              0.6132203281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.18515486121177674,
+              0.610567921447754,
+              3.3820134816169736
+            ]
+          },
+          "17": {
+            "feet": [
+              0.31,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.30706549167633057,
+              0.6132203281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.46515486121177674,
+              0.610567921447754,
+              3.3820134816169736
+            ]
+          },
+          "18": {
+            "feet": [
+              0.59,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.5870654916763306,
+              0.8565053281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.7451548612117768,
+              0.8538529214477539,
+              3.3820134816169736
+            ]
+          },
+          "19": {
+            "feet": [
+              0.03,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.027065491676330572,
+              0.6518173281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.18515486121177674,
+              0.649164921447754,
+              3.3820134816169736
+            ]
+          },
+          "20": {
+            "feet": [
+              0.31,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.30706549167633057,
+              0.6518173281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.46515486121177674,
+              0.649164921447754,
+              3.3820134816169736
+            ]
+          },
+          "21": {
+            "feet": [
+              0.59,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.5870654916763306,
+              0.8951023281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.7451548612117768,
+              0.8924499214477539,
+              3.3820134816169736
+            ]
+          },
+          "22": {
+            "feet": [
+              0.03,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.027065491676330572,
+              0.6904143281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.18515486121177674,
+              0.6877619214477539,
+              3.3820134816169736
+            ]
+          },
+          "23": {
+            "feet": [
+              0.31,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.30706549167633057,
+              0.6904143281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.46515486121177674,
+              0.6877619214477539,
+              3.3820134816169736
+            ]
+          },
+          "24": {
+            "feet": [
+              0.59,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.5870654916763306,
+              0.9336993281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.7451548612117768,
+              0.9310469214477539,
+              3.3820134816169736
+            ]
+          },
+          "25": {
+            "feet": [
+              0.03,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.027065491676330572,
+              0.7290113281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.18515486121177674,
+              0.7263589214477539,
+              3.3820134816169736
+            ]
+          },
+          "26": {
+            "feet": [
+              0.31,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.30706549167633057,
+              0.7290113281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.46515486121177674,
+              0.7263589214477539,
+              3.3820134816169736
+            ]
+          },
+          "27": {
+            "feet": [
+              0.59,
+              0.075,
+              2.9670000634193
+            ],
+            "yawDeg": 0,
+            "handL": [
+              0.5870654916763306,
+              0.9722963281402588,
+              3.3820184884071347
+            ],
+            "handR": [
+              0.7451548612117768,
+              0.9696439214477539,
+              3.3820134816169736
+            ]
+          }
+        }
+      },
+      "tools": {
+        "saw": {
+          "feet": [
+            -4.25,
+            0.075,
+            0.9500000000000001
+          ],
+          "yawDeg": 180
+        }
+      }
+    }
+  },
+  "bindings": {
+    "wtTimber": {
+      "work": "work"
+    }
+  },
+  "workBoundaries": {
+    "work": {
+      "seconds": 0.5,
+      "enter": "work_enter",
+      "exit": "work_exit"
+    }
+  },
+  "interactionBank": "production-motion-v3/candidates/htSawmill/close-v9/interaction.json",
+  "effectivePropSourceSHA256": "74f2aa8fdb3bb4e1c7e9aa090d0bd42c3f1a5a6ca6c893496a559ac8b6e8ce89",
+  "authoringSourceSHA256": "8a230a7afd0e1b04bb3e01f49dd967522361cd570c8ba3d4a43c93c063b54ae5"
+}

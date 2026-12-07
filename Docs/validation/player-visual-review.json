@@ -1,0 +1,37 @@
+{
+  "scope": "Sol static contact-sheet visual review and sampled actual player states; this is not complete 33-role/all-action acceptance",
+  "cases": 62,
+  "actualRoles": [
+    "utAnimalBreeder",
+    "utBaker",
+    "utBrewer",
+    "utBuilder",
+    "utButcher",
+    "utCarpenter",
+    "utFarmer",
+    "utFisher",
+    "utForester",
+    "utMilitia",
+    "utMiner",
+    "utSaltWorker",
+    "utSerf",
+    "utStonecutter",
+    "utStonemason",
+    "utWoodcutter"
+  ],
+  "actualRoleCount": 16,
+  "actualClipCount": 43,
+  "reviewedContactSheets": [
+    "../../Captures/PlayerProfessions/contact-01.png",
+    "../../Captures/PlayerProfessions/contact-02.png",
+    "../../Captures/PlayerProfessions/contact-03.png"
+  ],
+  "findings": [
+    "Farmer dining is visibly seated with table, plate/food and hand utensil. Dedicated three-second clip retained.",
+    "Fisher cot, carpenter bench, trough/washing/ore rest and vineyard/sheaf states are represented; close views still need multi-angle contact and complete phase review.",
+    "Several initial case labels evolve to different real states during continuous simulation; index actual samples are authoritative, not original labels.",
+    "Only sixteen actual role types occurred. Military battle/mounted and missing production occupations require separate evidence.",
+    "These captures predate final night/meadow/postprocess/cube corrections. Lighting/color acceptance remains pending."
+  ],
+  "fullMigrationAccepted": false
+}

@@ -1,0 +1,71 @@
+{
+  "schema": "delivery-current-contract-smoke-1",
+  "checks": [
+    {
+      "case": "baseline-with-next-generated-adapters",
+      "passed": true,
+      "failureTypes": []
+    },
+    {
+      "case": "missing-original-pose-transition-resource",
+      "passed": true,
+      "failureTypes": [
+        "missing-or-empty",
+        "missing-statically-referenced-textasset"
+      ]
+    },
+    {
+      "case": "tampered-source-effect-manifest",
+      "passed": true,
+      "failureTypes": [
+        "different-staged-original"
+      ]
+    },
+    {
+      "case": "different-original-environment-far-profile",
+      "passed": true,
+      "failureTypes": [
+        "missing-or-different-original-environment-far-prop"
+      ]
+    },
+    {
+      "case": "missing-night-quality-resource",
+      "passed": true,
+      "failureTypes": [
+        "missing-or-empty",
+        "missing-statically-referenced-textasset"
+      ]
+    },
+    {
+      "case": "tampered-money-house-adapter",
+      "passed": true,
+      "failureTypes": [
+        "stale-render-recording-adapter"
+      ]
+    },
+    {
+      "case": "invalid-original-shader-safe-path",
+      "passed": true,
+      "failureTypes": [
+        "invalid-explicit-staged-source-path"
+      ]
+    },
+    {
+      "case": "missing-original-shader-safe-path",
+      "passed": true,
+      "failureTypes": [
+        "missing-safe-original-shader-mapping"
+      ]
+    },
+    {
+      "case": "restored-baseline",
+      "passed": true,
+      "failureTypes": []
+    }
+  ],
+  "realAssetsModified": false,
+  "unityLaunched": false,
+  "gpuLaunched": false,
+  "baselineScope": "disposable prepared-input view; latest Lua adapters copied only into view; current frozen Assets were not staged",
+  "passed": true
+}

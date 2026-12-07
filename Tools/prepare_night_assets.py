@@ -37,6 +37,7 @@ while pending:
  name=pending.pop()
  if name in records:continue
  expected=freeze['LegacyPublish/assets/'+name];assert sha(source/name)==expected['sha256'];records[name]=dict(expected)
+ if name.endswith('.shader'):records[name]['stagedPath']=name+'.source.txt'
  if name.endswith('.xml'):
   xml=ET.parse(source/name).getroot();records[name]['xmlTag']=xml.tag
   if xml.tag=='material':materials[name]=True
@@ -53,10 +54,13 @@ preset={'xml':presetFile.read_text(),'zone':{x.get('name'):x.get('value')for x i
 
 (fixture/'night-data.json').write_text(json.dumps({'inn':inn,'materials':materials,'preset':preset,'exteriors':exteriors},separators=(',',':'))+'\n')
 variant=json.loads(subprocess.check_output([str(ROOT.parent/'Toolchain/bin/lua'),str(ROOT/'Tools/export_night_variant.lua')],cwd=ROOT,text=True));inn['recordedVariant']=variant
+(fixture/'night-data.json').write_text(json.dumps({'inn':inn,'materials':materials,'preset':preset,'exteriors':exteriors},separators=(',',':'))+'\n')
 (fixture/'night-assets.json').write_text(json.dumps({'schema':'merchant-knights-source-night-1','files':records,'inn':inn},indent=2)+'\n')
 if a.stage:
  for name,row in records.items():
-  dest=ROOT/'UnityProject/Assets/Game/Imported/Legacy'/name;dest.parent.mkdir(parents=True,exist_ok=True)
+  stagedName=row.get('stagedPath',name)
+  if stagedName!=name:assert not(ROOT/'UnityProject/Assets/Game/Imported/Legacy'/name).exists(),'Unsafe original shader still has Unity shader extension; move to '+stagedName
+  dest=ROOT/'UnityProject/Assets/Game/Imported/Legacy'/stagedName;dest.parent.mkdir(parents=True,exist_ok=True)
   if dest.exists():assert sha(dest)==row['sha256']
   else:shutil.copyfile(source/name,dest)
  shutil.copyfile(fixture/'night-assets.json',ROOT/'UnityProject/Assets/Game/Imported/night-assets.json')

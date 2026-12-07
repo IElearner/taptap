@@ -9,6 +9,22 @@ namespace MerchantKnights.Tests
  {
   private static string Quote(string s){string eq="=";while(s.Contains("]"+eq+"]"))eq+="=";return "["+eq+"[\n"+s+"]"+eq+"]";}
   private static string Source(string path){var value=Resources.Load<TextAsset>(path);Assert.That(value,Is.Not.Null,path);return value.text;}
+  [Test]public void OriginalV3WoodImpactExportsSixActualActorLocalChipMeshesAndHidesOutsideView()
+  {
+   using var vm=new NativeLuaState();vm.Execute(Source("LegacyAuthority.lua"));
+   vm.Execute("(function()\n"+Source("LegacySpatial.lua")+"\nend)();__sdk=(function()\n"+Source("LegacyProductionObjects.lua")+"\nend)();__sdk.Configure(cjson.decode("+Quote(Source("LegacyProductionObjectsData"))+"));__fx=(function()\n"+Source("LegacySourceEffects.lua")+"\nend)();__fx.Configure(__sdk,cjson.decode("+Quote(Source("LegacySourceEffectsData"))+"));local n=require('scheme1.NativeSession').New{mode='peace',difficulty='normal',seed=17};local d=assert(require('scheme1.SkinnedActors').Definition('utWoodcutter','htWoodcutters'));local c=d.clips.fell_tree;assert(c.file:find('woodcutter-chop-v3',1,true));__actor={role='utWoodcutter',definition=d,clip='fell_tree',clipTime=(c.contact or c.duration*.65)+.04,visible=true,objectAttachmentNodes={}};__s={world=n.view,time=1,poses={[1]={mode='work',visible=true,inView=true,actorPixels=80,position={0,0,0},contact={.4,1,.8},outdoorPlan={action='chop'},workElapsed=.04}},buildings={}};__frames={['1']={root={position={0,0,0},rotationXYZW={0,0,0,1},scale={1,1,1}},attachments={},bones={}}};return ''");
+   LuaTable Frame()=>(LuaTable)ExactSaveCodec.Decode(vm.Execute("return require('platform.Codec').Encode(__fx.AfterBones(__s,{[1]=__actor},__frames,.4),1)")).Data;
+   var frame=Frame();Assert.That(TownValues.Number(frame.Table("woodImpact").Get("active")),Is.EqualTo(6));
+   var root=new GameObject("IsolatedOriginalWoodImpact");
+   try
+   {
+    var view=root.AddComponent<TownSourceEffects>();view.Bind(Resources.Load<TownProductionObjectCatalog>("SourceEffects/catalog"),new TownAssetStore());view.Apply(frame);
+    Assert.That(root.GetComponentsInChildren<MeshRenderer>(false).Length,Is.EqualTo(6),"Original actor-local pooled chips must reach the runtime renderer.");
+    vm.Execute("__s.poses[1].inView=false;return ''");view.Apply(Frame());
+    Assert.That(root.GetComponentsInChildren<MeshRenderer>(false).Length,Is.EqualTo(0),"Original inView guard must hide all six fragments.");
+   }
+   finally{UnityEngine.Object.DestroyImmediate(root);}
+  }
   [Test]public void OriginalPaidSparkContactProducesVisibleOriginalFragmentMeshes()
   {
    using var vm=new NativeLuaState();vm.Execute(Source("LegacyAuthority.lua"));

@@ -1,0 +1,100 @@
+{
+  "schema": "legacy-visual-native-binary-audit-1",
+  "runtimeSHA256": "470e7e6b9e1c9d0afc42f3509195e54ccfec2be9be8131e36a42cd1718cf5e31",
+  "engineCommit": "4dc7f17581cef61568fa35b0c4733f16fb2a3d18",
+  "architecture": "arm64",
+  "LC_BUILD_VERSION_platform": 1,
+  "platformMeaning": "macOS",
+  "sourceSpans": {
+    "ShaderVariation.Create.runtimeCompileTarget": {
+      "virtualAddress": "0x1003092a0",
+      "bytes": 40,
+      "sha256": "3180462dbf1cd3369509c5e23378363e2423511a4f7f7febd0f8463dfbef944d"
+    },
+    "ShaderCompileTask.Compile.platformDefines": {
+      "virtualAddress": "0x1002f9910",
+      "bytes": 1400,
+      "sha256": "e4ba40fda106d053f8a3016120f2154a2ec5998db53583bd81a07d23a536f400"
+    },
+    "Batch.Prepare.AmbientColor": {
+      "virtualAddress": "0x1002d4b3c",
+      "bytes": 48,
+      "sha256": "2f544d3013b6b9ad125066706adb931d90e72326b5b6d3b06ad00eaf56357b9a"
+    },
+    "Batch.Prepare.environmentAngle": {
+      "virtualAddress": "0x1002d5094",
+      "bytes": 88,
+      "sha256": "35004ae7b159723a43a87ff3785c83dcb5c59bb41bdb531b237e25e935560818"
+    },
+    "Batch.Prepare.AmbientColorZerosSH": {
+      "virtualAddress": "0x1002d6210",
+      "bytes": 148,
+      "sha256": "33e3be5b1f4e96a5d4c5f18ad1d91ad9454d4782fdad75019fc17bb218251e88"
+    },
+    "Graphics.SetShaderParameter.Color": {
+      "virtualAddress": "0x1002e7158",
+      "bytes": 92,
+      "sha256": "1a3a61c88fbc6327612e8833df2584dbd0316a888b3126c82beb7e1466270c69"
+    },
+    "View.ApplyBloomHDRParameters": {
+      "virtualAddress": "0x100729eac",
+      "bytes": 244,
+      "sha256": "63deb1e80388ed81e27e4746994f828f811a4e080f2c3786b1f8e71f5381db3e"
+    }
+  },
+  "facts": {
+    "runtimeCompileTargetPlatform": 1,
+    "mobileDefineOnlyPlatformValues": [
+      2,
+      3
+    ],
+    "desktopCascadeDefinePlatformValues": [
+      1,
+      5
+    ],
+    "nativeMacURHO3D_MOBILE": false,
+    "nativeMacRgbmMultiplyAlpha6": false,
+    "V5_AMBIENT_COLOR_enum": 2,
+    "V5AmbientGpuUpload": "raw Zone Color floats -> bgfx setUniform, no gamma conversion",
+    "V5SHConstants": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "V5InheritedEnvDiffIntensityActive": false,
+    "environmentRotation": "sin/cos(Zone.envCubeAngle + Zone.envCubeFollowAngle) replicated xy/zw",
+    "followAngle": "Daytime.xml fixed serialized value; gameplay Lua no writes; native upload does not read camera",
+    "bloomMix": "(1,Zone.bloomWeight)",
+    "bloomThreshold": "Zone.bloomThreshold"
+  },
+  "engineExecuted": false,
+  "GPUExecuted": false,
+  "nativePixelReadbackVerified": false,
+  "hfloatInjectedPrecisionConfirmed": false,
+  "passed": true
+}

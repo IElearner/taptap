@@ -14,8 +14,10 @@ local mount=source('LegacyMounted.lua.txt');mount.Configure(sdk);p.Mounted(mount
 local far=source('LegacyDistantActors.lua.txt');far.Configure(sdk,jsonfile(resources..'LegacyDistantActorsData.json'),{readyResources={}});p.DistantActors(far)
 local near=source('LegacyActorReadiness.lua.txt');near.Configure(sdk,jsonfile(resources..'LegacyActorReadinessData.json'),{stream=far});p.Readiness(near)
 local fade=source('LegacyPoseTransitions.lua.txt');fade.Configure(sdk);p.Transitions(fade)
+local night=source('LegacyNight.lua.txt');night.Configure(sdk,jsonfile(resources..'LegacyNightData.json'),source('LegacyNightModels.lua.txt'),source('LegacyNightQuality.lua.txt'));p.Night(night)
+local money=source('LegacyMoneyHouse.lua.txt');money.Configure(sdk,jsonfile(resources..'LegacyMoneyHouseData.json'));p.MoneyHouse(money)
 local file=assert(io.open('../LegacyPrivate/LegacyPublish/assets/saves/peace-population-300.json','rb'));__mk_files['saves/peace-population-300.json']=file:read('*a');file:close()
-local session=assert(require('game.Persistence').ReadPeace300Review());p.Attach(session);__mk_frontend.StartTown(p.State(),1280,720,1)
+local session=assert(require('game.Persistence').ReadPeace300Review());__mk_graphics.Terrain(session.view);p.Attach(session);__mk_frontend.StartTown(p.State(),1280,720,1)
 p.Camera{focusX=100,focusY=.7,focusZ=100,span=36,yaw=30,pitch=40,cameraMoving=false}
 local Codec=require('platform.Codec')
 local function snapshot()return Codec.Encode({world=require('sim.Game').Snapshot(session.authority),actors=session.actors,cargo=session.cargo},1)end

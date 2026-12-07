@@ -28,8 +28,10 @@ Shader "MerchantKnights/LegacyPbrAlpha"
         Cull [_Cull]
         CGPROGRAM
         #pragma target 3.0
-        #pragma surface surf StandardSpecular fullforwardshadows alpha:fade
+        #pragma surface surf LegacySource fullforwardshadows exclude_path:deferred alpha:fade
+        #include "UnityPBSLighting.cginc"
         #include "LegacyPbrSurface.cginc"
+        #include "LegacyVisualIbl.cginc"
         ENDCG
     }
     Fallback Off

@@ -1,0 +1,20 @@
+{
+  "schema": "legacy-visual-cpu-compile-1",
+  "editorVersion": "2022.3.62f1c1",
+  "compiler": "bundled Mono/Roslyn csc.exe against real editor managed assemblies; no Editor process",
+  "files": [
+    "delivery_visual_postprocess.cs",
+    "delivery_visual_postprocess_editor.cs",
+    "delivery_visual_ibl_importer.cs",
+    "delivery_visual_ibl_binding.cs"
+  ],
+  "sourceSHA256": {
+    "delivery_visual_postprocess.cs": "1f67b931f41cd75d7af0d06a50b9866f4ffe229b3ecf29dbf9c7ff21dfb821cd",
+    "delivery_visual_postprocess_editor.cs": "b65bb4b88d72542d20f932f12ccbe95fa468c2cfecac032248c8e55ade77ac91",
+    "delivery_visual_ibl_importer.cs": "487b4fe2dcf064f40ae28e3b430b9b779854b73fef62fef3ee7f94c6708c0cdc",
+    "delivery_visual_ibl_binding.cs": "9a31f94d009907ba4bc4b0dbe11213ad9a1dd44df94a040cc2ba7fe52744b708"
+  },
+  "passed": true,
+  "shaderCompiled": false,
+  "gpuLaunched": false
+}

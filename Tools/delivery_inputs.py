@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""The non-Unity preparation contract for every current Editor test input."""
+from pathlib import Path
+
+ROOT=Path(__file__).resolve().parents[1]
+FORMAL_CASES=('peace-normal','conquest-novice','conquest-normal','conquest-master','tutorial-novice','invasion-normal','invasion-master')
+RESOURCE_NAMES=('LegacyAuthority.lua.txt','LegacyPresentation.lua.txt','LegacyGraphics.lua.txt',
+ 'LegacyFrontend.lua.txt','LegacyInterface.lua.txt','LegacyAttachments.lua.txt','LegacyProduction.lua.txt',
+ 'LegacySpatial.lua.txt','LegacyBuildingMotion.lua.txt','LegacyDeposits.lua.txt','LegacyDepositsData.json',
+ 'AuthorityProbeExpected.json','LegacyAuthorityDataHashes.json',
+ 'LegacyProductionObjects.lua.txt','LegacyProductionObjectsData.json','LegacyRooms.lua.txt',
+ 'LegacyMounted.lua.txt','LegacyActorLines.lua.txt','LegacyDistantActors.lua.txt','LegacyDistantActorsData.json','LegacyActorReadiness.lua.txt','LegacyActorReadinessData.json','LegacySourceEffects.lua.txt','LegacySourceEffectsData.json','LegacyPoseTransitions.lua.txt','LegacyNightData.json','LegacyNightModels.lua.txt','LegacyNightQuality.lua.txt','LegacyNight.lua.txt','LegacyMoneyHouseData.json','LegacyMoneyHouse.lua.txt','LegacyMeadow.lua.txt','LegacyMeadowData.json')
+ADAPTERS=('Tools/attachment_recording_prefix.lua','Tools/presentation_adapter.lua','Tools/production_adapter.lua',
+ 'Tools/spatial_math.lua','Tools/interface_adapter.lua','Tools/frontend_adapter.lua','Tools/graphics_recording.lua','Tools/deposit_recording.lua','Tools/production_object_recording.lua','Tools/room_recording.lua',
+ 'Tools/mounted_recording.lua','Tools/actor_line_recording.lua','Tools/distant_actor_recording.lua','Tools/actor_readiness_recording.lua','Tools/source_effect_recording.lua','Tools/original_pose_transition.lua','Tools/night_model_recording.lua','Tools/night_quality_recording.lua','Tools/night_recording.lua','Tools/money_house_recording.lua','Tools/meadow_recording.lua','Tools/gameplay_probe.lua','Tools/save_oracle.lua')
+UNITY_GENERATORS=('MerchantKnights.Editor.PrepareTownCatalog.Run','MerchantKnights.Editor.PrepareOriginalUi.Run',
+ 'MerchantKnights.Editor.PrepareDepositCatalog.Run','MerchantKnights.Editor.PrepareProductionObjectCatalog.Run',
+ 'MerchantKnights.Editor.PrepareMountedCatalog.Run','MerchantKnights.Editor.PrepareDistantActorCatalog.Run',
+ 'MerchantKnights.Editor.UrhoXmlAssets.PrepareCalibration','MerchantKnights.Editor.PrepareLegacyVisualPostProcess.Run','MerchantKnights.Editor.PrepareMeadowCatalog.Run')
+
+def commands(python,lua,legacy,adapter):
+ return [
+ [python,'Tools/prepare_baseline.py'],[python,'Tools/prepare_native_authority.py'],
+ [python,'Tools/prepare_asset_probes.py'],[python,'Tools/prepare_calibration.py'],
+ [python,'Tools/prepare_visual_calibration.py'],
+ [str(lua),'Tools/export_legacy_catalog.lua',str(legacy),str(adapter),'.local-fixtures/runtime-catalog.json'],
+ [python,'Tools/audit_runtime_catalog.py'],[python,'Tools/prepare_town_assets.py'],
+ [python,'Tools/prepare_ui_assets.py'],[python,'Tools/prepare_review_save.py'],
+ [python,'Tools/convert_road_shader.py'],[str(lua),'Tools/prepare_geometry_oracle.lua'],
+ [str(lua),'Tools/prepare_restore_oracle.lua'],[str(lua),'Tools/prepare_walk_probes.lua'],
+ [python,'Tools/prepare_deposit_recording.py','--stage'],[str(lua),'Tools/check_deposit_recording.lua'],
+ [python,'Tools/prepare_production_object_assets.py','--stage'],[python,'Tools/prepare_mounted_assets.py','--stage'],
+ [python,'Tools/prepare_distant_actor_assets.py','--stage'],[python,'Tools/prepare_actor_readiness_assets.py','--stage'],
+ [python,'Tools/prepare_source_effect_assets.py','--stage'],[python,'Tools/prepare_pose_transition_assets.py','--stage'],[python,'Tools/prepare_night_assets.py','--stage'],[python,'Tools/prepare_money_house_assets.py','--stage'],[python,'Tools/prepare_meadow_assets.py','--stage'],
+ [python,'Tools/delivery_prepare_visual_pipeline.py'],[python,'Tools/delivery_prepare_visual_ibl.py','--download'],
+ [str(lua),'Tools/check_production_object_recording.lua'],[str(lua),'Tools/check_room_recording.lua'],
+ [str(lua),'Tools/check_mounted_recording.lua'],[str(lua),'Tools/check_actor_line_recording.lua'],
+ [str(lua),'Tools/check_distant_actor_recording.lua'],[str(lua),'Tools/check_actor_readiness_recording.lua'],
+ [str(lua),'Tools/check_actor_readiness_live.lua'],[str(lua),'Tools/check_source_effect_recording.lua'],
+ [str(lua),'Tools/check_original_pose_transition.lua'],[str(lua),'Tools/check_night_recording.lua'],[str(lua),'Tools/check_money_house_recording.lua'],[str(lua),'Tools/check_meadow_recording.lua'],[str(lua),'Tools/check_meadow_shore_night.lua'],
+ [python,'Tools/gameplay_regression.py','--cases',*FORMAL_CASES,'--report','delivery-gameplay-preparation.json'],
+ ]
+
+def required_scripts():
+ return sorted(set(ADAPTERS)|{'Tools/delivery_prepare.py','Tools/delivery_audit.py','Tools/delivery_inputs.py','Tools/delivery_snapshot.py','Tools/delivery_verify_prepared.py','Tools/delivery_engine_builtin.py','Tools/delivery_render_pak_extract.mjs','Tools/delivery_visual_postprocess.cs','Tools/delivery_visual_postprocess.shader','Tools/delivery_visual_postprocess_editor.cs','Tools/delivery_visual_ibl_importer.cs','Tools/delivery_visual_ibl_hook.cginc','Tools/delivery_visual_ibl_binding.cs','Tools/night_engine_preset.mjs','Tools/export_night_variant.lua','Tools/delivery_meadow_catalog.cs','Tools/delivery_meadow_view.cs','Tools/delivery_meadow_editor.cs','Tools/delivery_meadow_tufts.shader','Tools/delivery_meadow_plants.shader','Tools/delivery_meadow_tests.cs'}|{c[1] for c in commands('python','lua','legacy','adapter')})
+
+def ignored_probes():
+ return ['LegacyPrivate/probe','.env','Captures/probe','.local-fixtures/probe','.local-evidence/probe',
+         'UnityProject/Assets/Game/Imported/probe','UnityProject/Assets/Game/Calibration/probe']+[
+          'UnityProject/Assets/Game/Resources/'+name for name in RESOURCE_NAMES]

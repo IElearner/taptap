@@ -1,0 +1,74 @@
+{
+  "schema": "formal300-independent-terminal-audit-1",
+  "runDirectory": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-hzfocfnp/source-run",
+  "actualState": "inspect-1485920.json",
+  "actualStateSha256": "b52dc6d9a536d99ed9567f7aab1e310c451f44b3e03d581788dbddd880e0399f",
+  "fromNativeNewTick0": true,
+  "snapshotLoadedAsInput": false,
+  "independentReadOnlyAudit": true,
+  "actualTick": 1485920,
+  "stableFromTick": 1282000,
+  "actualStableTicks": 203920,
+  "actualLivingPeople": 300,
+  "historicalHumans": 300,
+  "peopleWithTwoDistinctMeals": 300,
+  "produced": {
+    "wtCuredMeat": 322,
+    "wtWine": 441,
+    "wtBread": 5876,
+    "wtSaltFish": 58
+  },
+  "delivered": {
+    "wtBread": 5890,
+    "wtCuredMeat": 623,
+    "wtWine": 443,
+    "wtSaltFish": 74
+  },
+  "consumed": {
+    "wtBread": 5883,
+    "wtWine": 443,
+    "wtCuredMeat": 383,
+    "wtSaltFish": 55
+  },
+  "initialPhysicalFoodStock": {
+    "wtBread": 276,
+    "wtCuredMeat": 66,
+    "wtSaltFish": 0,
+    "wtWine": 4
+  },
+  "actualFinalPhysicalFoodStock": {
+    "wtBread": 269,
+    "wtCuredMeat": 5,
+    "wtSaltFish": 3,
+    "wtWine": 2
+  },
+  "foodStockLedger": {
+    "wtBread": true,
+    "wtCuredMeat": true,
+    "wtSaltFish": true,
+    "wtWine": true
+  },
+  "actualNutritionRestoredByRole": {
+    "military": 1529296,
+    "civilian": 5992025.0
+  },
+  "nutritionConservationWitness": null,
+  "checks": {
+    "formalPeaceNormalNew0": true,
+    "actual300With240CiviliansAnd60Militia": true,
+    "allHistoricalHumanDeathsZero": true,
+    "samePopulationAnd5FormationsAcrossRecordedStableSamples": true,
+    "stableAtLeast40000ActualTicks": true,
+    "everyActualPersonHasTwoDistinctRealMeals": true,
+    "fiveActualNative12Person4By3Formations": true,
+    "stableNoBirthDeathEquipmentReset": true,
+    "all4FoodsActuallyProducedDeliveredConsumed": true,
+    "actualProductionCoversConsumption": false,
+    "actualEndingStockAtLeastStartingStock": false,
+    "all4FoodStockLedgersConserved": true,
+    "noFoodOrIngredientImportOrdersOrPurchasesThroughoutWholeChallenge": true
+  },
+  "gameplayPassedIndependently": false,
+  "M6Complete": false,
+  "limitation": "Storage and migrated-bundle completion are separate requirements. This audit does not replace or relabel an original NativeSave failure or a missing original terminal report."
+}

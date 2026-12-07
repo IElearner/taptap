@@ -772,5 +772,11 @@
     "publicConfigurationOnly": true,
     "originalDefaultFailureRetained": true
   },
-  "startedAt": "2026-12-07T18:27:06Z"
+  "startedAt": "2026-12-07T18:27:06Z",
+  "bundleSha256": "394f8c2f5a7017f59dee836c1cc8c60ba83bce2ecf64dbf96405dac8b97a1045",
+  "bundleHashRecordedAfterStartWithUnchangedMtimeProof": {
+    "bundleModificationUnixSeconds": 1796667158.6084871,
+    "followStartedUnixSeconds": 1796668026.0,
+    "bundleLastModifiedBeforeFollowStarted": true
+  }
 }

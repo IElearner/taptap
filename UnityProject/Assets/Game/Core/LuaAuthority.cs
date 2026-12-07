@@ -139,10 +139,14 @@ namespace MerchantKnights.Core
         public void ActorResourcesReady(LuaTable keys)=>vm.Execute("__mk_near.ResourcesReady(require('platform.Codec').Decode("+Quote(ExactSaveCodec.Encode(keys))+"));return ''");
         public string FinalizeActorLines(LuaTable finalFrames)=>vm.Execute("return require('platform.Codec').Encode(__mk_lines.Frame(__mk_presentation.AnimationActors(),require('platform.Codec').Decode("+Quote(ExactSaveCodec.Encode(finalFrames))+"),__mk_graphics.WaterY(__mk_session.view)),1)");
         public void EnableSourceEffects(string adapter,string data)=>vm.Execute("__mk_effects=(function()\n"+adapter+"\nend)();__mk_effects.Configure(__mk_objects,cjson.decode("+Quote(data)+"));return ''");
-        public string FinalizeActorPresentation(LuaTable lines,LuaTable effects)
+        public void EnableNight(string adapter,string data,string models,string quality)=>vm.Execute("__mk_night=(function()\n"+adapter+"\nend)();__mk_night.Configure(__mk_objects,cjson.decode("+Quote(data)+"),(function()\n"+models+"\nend)(),(function()\n"+quality+"\nend)());__mk_presentation.Night(__mk_night);return ''");
+        public void EnableMoneyHouse(string adapter,string data)=>vm.Execute("__mk_money=(function()\n"+adapter+"\nend)();__mk_money.Configure(__mk_objects,cjson.decode("+Quote(data)+"));__mk_presentation.MoneyHouse(__mk_money);return ''");
+        public void EnableMeadow(string adapter,string data)=>vm.Execute("__mk_meadow=(function()\n"+adapter+"\nend)();__mk_meadow.Configure(cjson.decode("+Quote(data)+"));__mk_presentation.Meadow(__mk_meadow);return ''");
+        public byte[] MeadowGeometry()=>vm.ExecuteBytes("return __mk_meadow.Geometry()");
+        public string FinalizeActorPresentation(LuaTable lines,LuaTable effects,LuaTable money)
         {
-            var input=new LuaTable{{"lines",lines},{"effects",effects}};
-            return vm.Execute("local input=require('platform.Codec').Decode("+Quote(ExactSaveCodec.Encode(input))+");local actors=__mk_presentation.AnimationActors();local state=__mk_presentation.State();local water=__mk_graphics.WaterY(state.world);local lines=__mk_lines.Frame(actors,input.lines,water);local effects=__mk_effects.AfterBones(state,actors,input.effects,water);return require('platform.Codec').Encode({lines=lines,effects=effects},1)");
+            var input=new LuaTable{{"lines",lines},{"effects",effects},{"money",money}};
+            return vm.Execute("local input=require('platform.Codec').Decode("+Quote(ExactSaveCodec.Encode(input))+");local actors=__mk_presentation.AnimationActors();local state=__mk_presentation.State();local water=__mk_graphics.WaterY(state.world);local lines=__mk_lines.Frame(actors,input.lines,water);local effects=__mk_effects.AfterBones(state,actors,input.effects,water);local money=__mk_money.AfterBones(input.money);return require('platform.Codec').Encode({lines=lines,effects=effects,moneyHouse=money},1)");
         }
         public void EnablePoseTransitions(string adapter)=>vm.Execute("local transitions=(function()\n"+adapter+"\nend)();transitions.Configure(__mk_objects);__mk_presentation.Transitions(transitions);return ''");
         public byte[] TerrainGeometry()

@@ -1,0 +1,74 @@
+{
+  "status": "independent source adapters and staging delivered; final Unity integration/visual/color parity pending",
+  "effects": {
+    "adapter": "Tools/source_effect_recording.lua",
+    "source": [
+      "CropEffects.Create/Update",
+      "ProductionEffects.Create/Update",
+      "WoodImpact.Prepare/Update/Hide (Actors.CreateTown/Update/SetVisible original chain)"
+    ],
+    "resources": "13 original MDLs,4 materials,25 frozen SHA dependencies",
+    "verification": "Tools/check_source_effect_recording.lua PASS: actual source paid spark contact/3 fragments/life/pause, nursery18-drop/nozzle/soil guard, source seed release and linen-hole interval, authority exact; isolated supplied final transforms",
+    "staging": ".local-evidence/source-effects-staging",
+    "pending": [
+      "SourceEffectRecordingTests and live hand/tool contact capture"
+    ],
+    "woodImpact": {
+      "status": "actual frozen module runs in same effect graph; Tools CLI passed; staging Editor test unrun",
+      "sourceModel": "tripo-cast-v1/woodcutter-chop-v2/woodchip.mdl",
+      "modelSHA256": "9348085734bd40013070105ab201ba826941e57bd0cb46730521384781374be9",
+      "sourceMaterial": "tripo-cast-v1/woodcutter-chop-v2/woodchip.xml",
+      "materialSHA256": "e08136b3e7516aa66e3127bbc12b1fff681ec8657647034b3ff2353387f9ec82",
+      "adoptedActorClip": "woodcutter-chop-v3/fell_tree; original revised() accepts versioned clip path",
+      "verified": "original contact/actor yaw/cycle coordinates; exact80px gate; inView/visible/role/mode/chop/contact/clip/age guards; six-node pool reuse; .24s expiry; pause repeated render stable; offscreen Hide; private nodes exported; authority unchanged",
+      "runtimeGlue": "No new Core or C# API. Existing AfterBones returns same graph with private actor effect nodes as scene children. Stage resources and rebuild SourceEffects catalog once.",
+      "liveGPUVerified": false
+    }
+  },
+  "night": {
+    "adapter": [
+      "Tools/night_recording.lua",
+      "Tools/night_quality_recording.lua",
+      "Tools/night_model_recording.lua"
+    ],
+    "source": [
+      "VisualQuality.Create",
+      "Atmosphere.Create/Update",
+      "Lighting.Create/BindView/Update",
+      "AtmosphereBuildings original methods including innLantern"
+    ],
+    "resources": "25 frozen dependencies + checksummed installed Res.pak LightGroup/Daytime.xml parameter data; no alternative IBL or ACES",
+    "verification": "Tools/check_night_recording.lua PASS real300room SDK objects: actual source 8/6 point budget, response/fog/rain, original inn180 reordered into120/60, far/cutaway, unchanged authority",
+    "staging": ".local-evidence/night-staging",
+    "colorContract": "Descriptor RGB values are original public Color property values, not proved precomputed shader-linear uniforms. Atmosphere.engineColor only constructs Color. Material Vector params remain direct source vectors. Unity raw-uniform GPU probe is staged separately; no test result claimed.",
+    "pipelinePending": [
+      "Original specular IBL cube and source angle/intensity binding",
+      "Confirmed actual ACES/HDR/bloom/FXAA ordering and implementation",
+      "Unity Light/ambient setter to shader color conversion contract",
+      "Far bound-deposit shell material mapping"
+    ],
+    "colorProbe": ".local-evidence/color-contract-staging; Root must run exclusively, never concurrent with captures"
+  },
+  "money": {
+    "adapter": "Tools/money_house_recording.lua",
+    "source": [
+      "MoneyHouseVisual.Create/Update/Attach/Dispose",
+      "SkinnedActors.Create for original independent cashier",
+      "Original Navigation.Route, custom shelf/counter/carry clips"
+    ],
+    "resources": "51 original models,5 clips,360 frozen SHA dependencies",
+    "verification": "Tools/check_money_house_recording.lua PASS actual legitimate funded purchase and original Native.Step resourceBought; isolated full visual route/phases with existing inventory and source CargoSocket Attach; no fabricated events/stock/costs, authority unchanged throughout visual sampling",
+    "staging": ".local-evidence/money-house-staging",
+    "ownership": "Private equal-world-transform source container avoids duplicate Room rendering. Original room stock SDK nodes remain shared for source mask/release. Cashier is original display actor, never an extra authoritative unit.",
+    "pending": [
+      "MoneyHouseRecordingTests",
+      "Actual Unity cashier/hand/tray contact movie"
+    ]
+  },
+  "sharedSdkColor": {
+    "owner": "reproducible_delivery",
+    "status": "Tools SDK DefineColor now uses original packed Color.ToUInt; native 40-channel float bits match; parent stages and revalidates prior geometry evidence",
+    "sources": "ArtSource/EngineBuiltins/Urho3D-1.7.1/VertexColorReference"
+  },
+  "constraints": "No shared presentation_adapter/production_adapter/TownSession/LuaAuthority/PlayerSettings changes; no Unity/native GPU launched by this task; no Assets staged by this checkpoint."
+}

@@ -87,7 +87,11 @@ function Geometry:DefineVertex(p)
  self.vertex={p.x,p.y,p.z,0,1,0,1,1,1,1,0,0,1,0,0,-1};g.vertices[g.count]=self.vertex
 end
 function Geometry:DefineNormal(n)local v=self.vertex;v[4],v[5],v[6]=n.x,n.y,n.z end
-function Geometry:DefineColor(c)local v=self.vertex;v[7],v[8],v[9],v[10]=c.r or c[1],c.g or c[2],c.b or c[3],c.a or c[4]or 1 end
+local function vertexColor(channel)
+ local value=string.unpack('<f',string.pack('<f',channel));value=string.unpack('<f',string.pack('<f',value*255))
+ return(string.unpack('<f',string.pack('<f',math.max(0,math.min(255,math.floor(value)))/255)))
+end
+function Geometry:DefineColor(c)local v=self.vertex;v[7],v[8],v[9],v[10]=vertexColor(c.r or c[1]),vertexColor(c.g or c[2]),vertexColor(c.b or c[3]),vertexColor(c.a or c[4]or 1)end
 function Geometry:DefineTexCoord(uv)local v=self.vertex;v[11],v[12]=uv.x,uv.y end
 function Geometry:DefineTangent(t)local v=self.vertex;v[13],v[14],v[15],v[16]=t.x,t.y,t.z,t.w end
 function Geometry:GenerateTangents()
@@ -174,6 +178,8 @@ function G.WaterY(world)
  assert(environment and (not world or environment.world==world),'Render source terrain before reading its water level')
  return assert(environment.waterY,'Original HeightView has no water level')
 end
+function G.Environment(world)return environment and environment.world==world and environment or nil end
+function G.FoliageEnvironment(world)return foliage and foliage.source==world and foliage.state or nil end
 local function text(value)return string.pack('<I4',#value)..value end
 function G.Export()
  local chunks={}

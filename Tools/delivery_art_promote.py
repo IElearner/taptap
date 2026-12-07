@@ -74,7 +74,7 @@ for source in sources:
   profiles[source['source']]={'model':'LegacySource/assets/'+model,'animation':'LegacySource/assets/'+animation,'animationSHA256':rows['LegacySource/assets/'+animation]['sha256'],'duration':duration,'sourceBasis':'original native_rig + verify_release basis; serialized Blender scene; no author.py reconstruction'};break
 
 missing=[{'source':s['path'],'adoptionEvidence':s['associations'],'status':'exact original absent in verified transfer; runtime mesh is not a substitute','relatedDifferentBlendCandidates':[r['path']for r in selection['otherBlendInventory']if (Path(s['path']).stem if'/architecture/'in s['path']else Path(s['path']).parts[-3])in r['path']][:20]}for s in selection['sources']if not s['available']]
-manifest={'schema':'merchant-knights-maintained-art-2','sourceSelectionSHA256':sha(selection_path),'files':[rows[k]for k in sorted(rows)],'sources':sources,'missingSources':missing,'wholeGameComplete':False,'existingEditableModified':False,'independentOpenVerified':False,'publicRepositoryScope':'94 explicitly adopted user-project blends plus verified bounded dependencies and original code; no Markdown/private chapters/account configuration/credentials/SDK','publicationAuthorization':'User-directed formal inclusion in current delivery task; no commit or push authorized here','specificRestrictedFiles':restricted,'originalScriptsExecuted':False}
+manifest={'schema':'merchant-knights-maintained-art-2','sourceSelectionSHA256':sha(selection_path),'files':[rows[k]for k in sorted(rows)],'sources':sources,'missingSources':missing,'wholeGameComplete':False,'existingEditableModified':False,'independentOpenVerified':False,'publicRepositoryScope':'94 explicitly adopted user-project blends plus verified bounded dependencies and original code; no Markdown/private chapters/account configuration/credentials/SDK','publicationAuthorization':'User-directed formal inclusion in current delivery task; no commit or push authorized here','specificRestrictedFiles':restricted,'authoringRebuildScriptsExecuted':False}
 plan={'schema':'delivery-art-formal-promotion-1','sources':94,'files':len(rows),'bytes':sum(r['bytes']for r in rows.values()),'missingSources':len(missing),'restrictedFiles':restricted,'unresolvedImages':image_gaps,'applied':a.apply,'wholeGameComplete':False}
 if a.apply:
  target.mkdir(parents=True,exist_ok=True)
@@ -95,7 +95,7 @@ if a.apply:
   if key in previous:manifest[key]=previous[key]
  (target/'MAINTENANCE_MANIFEST.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n');(target/'relative-image-map.json').write_text(json.dumps(image_map,ensure_ascii=False,indent=2)+'\n')
  (target/'export-profiles.json').write_text(json.dumps(profiles,indent=2)+'\n')
- (target/'.gitattributes').write_text('*.mdl filter=lfs diff=lfs merge=lfs -text\n*.ani filter=lfs diff=lfs merge=lfs -text\n')
+ (target/'.gitattributes').write_text('* -text\n*.mdl filter=lfs diff=lfs merge=lfs -text\n*.ani filter=lfs diff=lfs merge=lfs -text\n')
  # No source-specific rights are rewritten by this package metadata.
  shutil.copyfile(ROOT/'LICENSE',target/'LICENSE.original-project')
  binaries=['ArtSource/Maintained/'+r['target']for r in rows.values()if Path(r['target']).suffix in('.blend','.png','.jpg','.mdl','.ani')]

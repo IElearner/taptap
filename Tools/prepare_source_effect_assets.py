@@ -9,6 +9,7 @@ from delivery_audit import ROOT,sha
 p=argparse.ArgumentParser();p.add_argument('--stage',action='store_true');a=p.parse_args()
 source=ROOT.parent/'LegacyPrivate/LegacyPublish/assets';freeze=json.loads((ROOT.parent/'LegacyPrivate/BackupBundle/TRANSFER_MANIFEST.json').read_text())['files']
 crops=json.loads((source/'crop-care-v1/catalog.json').read_text());catalog=json.loads((ROOT/'.local-fixtures/runtime-catalog.json').read_text());pending=['crop-care-v1/Wheat.xml','production-feedback-v3/Fragments.xml'];records={};models={};materials={}
+pending.extend(['tripo-cast-v1/woodcutter-chop-v2/woodchip.mdl','tripo-cast-v1/woodcutter-chop-v2/woodchip.xml'])
 for row in crops['effects'].values():pending.append(row['model'])
 kinds=set();thread=False
 for bank in catalog['production'].values():

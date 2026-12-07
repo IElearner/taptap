@@ -1,0 +1,48 @@
+{
+  "schema": "formal300-live-follow-audit-1",
+  "capturedUnixSeconds": 1796669810.583433,
+  "sourceRun": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-6w38cqr0/source-run",
+  "bundleRun": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-7vb1sg0q/bundle-run",
+  "fromNativeNewTick0": true,
+  "throughActualNativeTick": 584000,
+  "sourceLatestSampleTick": 757000,
+  "bundleLatestSampleTick": 585000,
+  "sampledPopulation": 123,
+  "sampledHungerDeaths": 0,
+  "observedDeathOrHungerDeathEventCounts": {
+    "source": 0,
+    "bundle": 0
+  },
+  "noFirstDeathFailureFilesPresent": true,
+  "snapshotLoadedAsInput": false,
+  "streamingJournalAuditOnly": true,
+  "artifacts": {
+    "progress.jsonl": {
+      "sourceRows": 585,
+      "bundleRows": 585,
+      "sourcePrefixSha256": "55d7fa7c248d7e77f7b995a43d5f82fe5fba0f690d8b98752f8c7455cb529468",
+      "bundlePrefixSha256": "55d7fa7c248d7e77f7b995a43d5f82fe5fba0f690d8b98752f8c7455cb529468",
+      "firstDifferences": [],
+      "byteExact": true
+    },
+    "commands.jsonl": {
+      "sourceRows": 1171,
+      "bundleRows": 1171,
+      "sourcePrefixSha256": "b8957c58b1bca64d304710e3eb0ee734ba95cfdb94fa6c78717c0035074ea872",
+      "bundlePrefixSha256": "b8957c58b1bca64d304710e3eb0ee734ba95cfdb94fa6c78717c0035074ea872",
+      "firstDifferences": [],
+      "byteExact": true
+    },
+    "events.jsonl": {
+      "sourceRows": 81079,
+      "bundleRows": 81079,
+      "sourcePrefixSha256": "29c50e3ce16b7c5a66235b2a8f891a9457254762a5b119f974a6a61d81edd3b4",
+      "bundlePrefixSha256": "29c50e3ce16b7c5a66235b2a8f891a9457254762a5b119f974a6a61d81edd3b4",
+      "firstDifferences": [],
+      "byteExact": true
+    }
+  },
+  "prefixExact": true,
+  "M6Complete": false,
+  "limitation": "Exact common prefix of two still-running formal authorities. Does not claim a300-person food-balance window or completed save/UI/platform acceptance."
+}

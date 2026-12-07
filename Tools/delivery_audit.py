@@ -61,6 +61,12 @@ def audit():
                   createdAt=datetime.now(timezone.utc).isoformat(),
                   scope='worktree and current index; no remote or historical secret clearance',
                   head=context['head'] if context else git('rev-parse','HEAD').strip(),blockers=[])
+    # Night presets and the source postprocess graph depend on this licensed
+    # installed SDK package. Check it before copying any runtime assets.
+    engine_pak=Path.home()/'.taptap-maker/runtime/runtime-86a0ccb4-9484-40dc-981f-28218dd82eee/Autoload/Res.pak'
+    engine_expected='8ab8806cc098b797b64c151cd91ba4f7edfcac38aa5e252dfcac9777432d623d'
+    result['nativeEngineResources']={'resource':'official engine-res 1.36 Res.pak','available':engine_pak.is_file(),'passed':engine_pak.is_file()and sha(engine_pak)==engine_expected,'expectedSHA256':engine_expected,'credentialsRead':False,'rawPackageRedistributed':False}
+    if not result['nativeEngineResources']['passed']:result['blockers'].append('missing-or-different-official-native-engine-resources')
     result['requiredPreparationScripts']={'missing':[n for n in required_scripts() if not (ROOT/n).is_file()]}
     if result['requiredPreparationScripts']['missing']:result['blockers'].append('missing-preparation-input-script')
     result['frozenBaseline'] = verify_hashes(legacy, freeze)

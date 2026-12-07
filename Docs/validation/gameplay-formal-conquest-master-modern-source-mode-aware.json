@@ -1,0 +1,3564 @@
+{
+  "schema": "formal-current-conquest-profile5-1",
+  "status": "failed",
+  "backend": "source",
+  "mode": "conquest",
+  "difficulty": "master",
+  "fromNativeNewTick0": true,
+  "historicalCheckpointLoadedAsInput": false,
+  "rulesChanged": false,
+  "resourcesPeopleOrVictoryInjected": false,
+  "workDirectory": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-conquest-formal-465_d26n",
+  "runDirectory": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-conquest-formal-465_d26n/source-run",
+  "playerPolicy": "original tests/conquest-normal-v5/Player.lua without edits",
+  "acceptanceChecks": "Original Normal checks unchanged; other requested difficulties preserve every common criterion and validate their own frozen opening and defensive/offensive policy rather than Normal-only reactive policy.",
+  "authoritySourceHashes": {
+    "scripts/main.lua": "108ce7d34daa69407b2fdeb1570c9aba43fa72d809b25a8e04cb3d5a8d662f92",
+    "scripts/TapTapMain.lua": "14d167e951a31e99848b089d0f714c029564c2795e55d863093996ccfaea1544",
+    "scripts/ui/Hud.lua": "6d31f453d8db599b8799ccfde9c2c0fdc430d3b11b27540fa57da4dd20017368",
+    "scripts/ui/ResourceIcons.lua": "c38afef886dcb9a044ac7afa2bece07c046bf497972c4ec3e7af068943ae0c05",
+    "scripts/ui/Status.lua": "91ce0c6a4026621ee1f9e90dd380aad5800f83242fce4cad8a96e912d5e72eb7",
+    "scripts/ui/Mobile.lua": "331efd9e87544b9fdbd4790c0c6fee114193f2c344d96dad0a03af8f0de7d3c6",
+    "scripts/ui/Labels.lua": "c40b57b88bf4f447a126a3f65d55389c4045dc37bebdd4008d58b9830539e63e",
+    "scripts/scheme1/Hud.lua": "bf601bd7e401896e5ecf4ab7ac9120bac7ccaeacd5e47ad22dbc5fd5f2ab80ca",
+    "scripts/scheme1/World.lua": "b683f86aba848ec3bfbc594ef2a112b5a6e8631862a3d4ab34a3ea91bfaaca9d",
+    "scripts/scheme1/ProductionObjectMotion.lua": "13cddc77deb35c1460b57224e16575e2f1918d13c4a648a545170c3d9e4b5dfb",
+    "scripts/scheme1/AnimalModels.lua": "60f72a28af925f68b1726af5f72550d1803dba8a70dd6ce617f41b62a19274e2",
+    "scripts/scheme1/ProductionMotion.lua": "abddb2724628034d0decbc54d0be29cf229185808ec96c67225c6143b93e5d68",
+    "scripts/scheme1/ConstructionMotion.lua": "8639ed6ad62cda296f466a90caa58dbef72718e7bf890eec6b7198ee826fd61d",
+    "scripts/scheme1/OccupationAppearance.lua": "e719681cdb9f0e25a6ce2f5db33d1b392d5dc52fe9036b3ca0fbba8850c524b4",
+    "scripts/scheme1/RiverMeadowPlan.lua": "55f1819ead416a06eddf533b967998af7960abc4e7a845c3111d40092c2c131e",
+    "scripts/scheme1/InnCounter.lua": "73fa6c6209932a8d269dd9d36a6a3cddff200085dc01e244c3e1ca951db90f50",
+    "scripts/scheme1/ParcelClip.lua": "031df9befe593277024a41ef341b98668d24e55ef77ac6081da7f08dafc27bd3",
+    "scripts/scheme1/DiningPortions.lua": "cab9c3934859d9ba9b29e2656a634243ac3087b6dd30b71df2fc0adeb06f82c6",
+    "scripts/scheme1/Workflows.lua": "30abfd633cdb817963d9397a680c4e60757bde65e4c944224372bcb84945c40b",
+    "scripts/scheme1/LogisticsReview.lua": "6516f01ac6ae7808310ffbfb636770ade636df119ad31de0595d0cadf77d2b39",
+    "scripts/scheme1/CropGrowth.lua": "ae5a9532b3a2d52bed7af01a9940ed16c5686be8daf193312f62c5b6d17a49b5",
+    "scripts/scheme1/Orbit.lua": "01bc0d95f46dd665a3f8427953c47ebdbcc28c0658651b182c08c266ad798cbd",
+    "scripts/scheme1/WoodImpact.lua": "776cc8d283edb53d07ecebca1604db782c7ca7ab1996bba4e58ba507792ccded",
+    "scripts/scheme1/ShelfAccess.lua": "ed19ef63228a950586322f5983d62f7dd812d8e436aa87bebc4b171d67dc6266",
+    "scripts/scheme1/MeadowTufts.lua": "5a5b96e03dbfa801ec2b954bcfc59da23a534f47685d3bc05d28fa7677eee76f",
+    "scripts/scheme1/ViewResources.lua": "e6fc957d78dfbea0adb658ff53a77777277bf22648c561aa84a0f057bf8284c4",
+    "scripts/scheme1/WorkRepairs.lua": "c539a03352977cb2d65e73752fd3a2dab7c47221f8be92516e4ea03b9510cf44",
+    "scripts/scheme1/NativeSession.lua": "ebd1b3ac93229ab7908c194df81cb55f0d67d24cfd86db9e45267e21ddc062a0",
+    "scripts/scheme1/Atmosphere.lua": "032cdc816b8721c6bc234da6506c0fefdf647d3337de37c9c7df3936b1b09c4b",
+    "scripts/scheme1/StockTargets.lua": "a177c44a5f4c665f1d5116d954423ed6459c8d3231d821cb30b68f15d38f6836",
+    "scripts/scheme1/TreeWorkVisibility.lua": "92fde1b97d59d46f925180f0a59a799678f7bcb87c2244f00a3416d81fefaf42",
+    "scripts/scheme1/SkinnedActors.lua": "5d034a971c35ae66bf64817b9022472c2a113baf3dd715444eb66b9287c8ac19",
+    "scripts/scheme1/Buildings.lua": "b8e478f1771d204413d25c936a0ba0ebb914c30f4d9425ea8206481f9cb5c7d8",
+    "scripts/scheme1/RiverMeadow.lua": "1f59cb2ee75c8c6077e4fc322f72e6d3c4e522113201dadb4afd844a873c444f",
+    "scripts/scheme1/LeadingMotion.lua": "003204d4cc18c6860f9a69539f138c078b8d5c13cea37e999d73a00458342492",
+    "scripts/scheme1/NormalPlay.lua": "acbddcaaa2c04de14ca324d81186f1f5417944e6c872395eb43239ebe985458d",
+    "scripts/scheme1/CropEffects.lua": "6b570bdb6c632ee7367ae86ad6ecc49024ae8515bbbb0279d3d5f6767fd4d2d3",
+    "scripts/scheme1/RoadStroke.lua": "f70271e527473cb629f58c388fc28b75941efc79db9443a86a063f65f559d303",
+    "scripts/scheme1/Actors.lua": "8647c1fd51621f7437e1bd0648364b001a0aee27a29564c59eeb84b77ecd03b4",
+    "scripts/scheme1/NativeSave.lua": "73448beebc83c567eaa56e203577021cdb42ef5360db88858cac65fb56e9210d",
+    "scripts/scheme1/FarmerMotion.lua": "dcb0af2ca3b579f40559a78d9a213f1681716384302be8f4959934e2a216941a",
+    "scripts/scheme1/HudRenderCache.lua": "ded00fd204bf9bc93aa3bb6b1e5ba543f31d9ef6fb3b41b9cc58111ee270420b",
+    "scripts/scheme1/NativeInterior.lua": "818c9b308ae8809017759ad8669ab12435d0d0a3d67ea233d9680dba8ca3e64a",
+    "scripts/scheme1/ArmyOrders.lua": "32b52e7948d3500bc6d02527baa8698daf27dbe07194c27c8c21556d1f0e6ef3",
+    "scripts/scheme1/CarrierPresentation.lua": "ae6ad1dd037fea4d487c68dde19d59f8b5dbecd3adee936f2f3a5e87e53af357",
+    "scripts/scheme1/ProductionOverview.lua": "5e2ff241dfab32858fa9cf3e4ea48fc83f03488652e793d731a3164827a9300d",
+    "scripts/scheme1/AtmosphereBuildings.lua": "8f302ff4ce15101aa5af080db7bef4fa547ab0c4dbb4739f9091ddc660e684a2",
+    "scripts/scheme1/ProductionScenario.lua": "d7b27f0e058b783c71beea22e57e594129cc5389622891350f91b9f263aabd22",
+    "scripts/scheme1/ProductionWorkWindow.lua": "921750f6af19cc9615fa149d42d276b6b7ca32776ba461e87b8057ae8d63ebc6",
+    "scripts/scheme1/Library.lua": "117627205292738c616b2aaa4a8659cb52ecdd3178568cae0fd7a4f1c4000ae9",
+    "scripts/scheme1/NativeFlow.lua": "1bd69dcfd5766d9bd7139401acfb3a772aa2767af8e5e72d114d704a908369f6",
+    "scripts/scheme1/LogisticsReviewHud.lua": "c76f1cd4a3441b2ac6553945be3eb59ca944b15cc297274c63eb830f061a034b",
+    "scripts/scheme1/ConstructionView.lua": "2b98e79db25d37902ca356d8f09e3ec71b51b2234514b24e69de563b044d8fb7",
+    "scripts/scheme1/ProductionMotionRestore.lua": "8a25b8470810e4861dc770d1a8240f067980e79c57b8adf515342954f167bf70",
+    "scripts/scheme1/DepositView.lua": "01865d17d429a838b3b90cce676d84d51574a36727e52637e608c33ecd0f29b0",
+    "scripts/scheme1/HeightView.lua": "0822b4829f62b0ff0c3ad14fd99f2a938fd1a13f77dbbba1cc68aeb0289b69e9",
+    "scripts/scheme1/MountMotion.lua": "6a9afe80dbf07bde9a5f149772a338f344255addb184b3eb2d50bc7aeec7f076",
+    "scripts/scheme1/ProductionEffects.lua": "975585597102176137cb650dc7ed69a270c891d013fc21fe3638cdbd1cb2da9a",
+    "scripts/scheme1/DistantActors.lua": "9a26cce8be166157d506612769fa03bf2a08bae89acdafd114587a5839115c29",
+    "scripts/scheme1/CastStations.lua": "29af1b9d98a14211e365745a6215fb8aaf1e8799df4b7fa80957a2718fb2d58d",
+    "scripts/scheme1/PenAnimals.lua": "82688e296a53fdf035e2f3b8bfa4b6bf1e1ca5830f4b7a89833c9c6089067cbc",
+    "scripts/scheme1/CropFields.lua": "735fb78d1b70656d582f95c778ee52150368348de22044521cae154fac095b1a",
+    "scripts/scheme1/CastGarrison.lua": "186228be589734186c6bd94c5ccd91918d3e5eb5a23113b1f37cafedbbe90c6b",
+    "scripts/scheme1/NativeGeometry.lua": "bc563340c27da5c544ddcab0bf8c1538ae4a23d59b71b25d875653ef1653c71b",
+    "scripts/scheme1/TripoSawmillWorkflow.lua": "97554072b0654f844eec3efcfe237885b6d41f602af7d3f1002cb9b5e9c8bac4",
+    "scripts/scheme1/KamWorkTimeline.lua": "db6e1ecc995503a9e4a27d627326f0ed504efeb040ecca54334ade514f69802b",
+    "scripts/scheme1/ServiceStock.lua": "aebecb2dfa089795ba06e94bd71e8f9d52e2248b1d2dc5ebf8f326a02a9c7add",
+    "scripts/scheme1/PlacementAccess.lua": "52e90cabdcd9042d83b4804c85f448c59297ef79d6f4e32d20f86b40e6292fa5",
+    "scripts/scheme1/Lighting.lua": "68b7bec53284356d5ac325efaf8f2bf8a15ff68f371ff4912ea7af4a6cdda9d1",
+    "scripts/scheme1/ProductionMachineMotion.lua": "2758b03f48803fc78130a380ae3fb9040b4a269c830737395fee712b88db443e",
+    "scripts/scheme1/DepositOutcropGroups.lua": "6c4c176a1a64f01d8d1fac357997116c18a4effd7f8e85f970d2088a15664233",
+    "scripts/scheme1/KamStoneRoad.lua": "de799b6987d276dd74a82987d1a2bbc126139425c3752d97e3f2b82a26c2d73e",
+    "scripts/scheme1/OutdoorMotion.lua": "a8111f55eb73f5ab470f54b1aa6f3691b336c5de021fe31bf54d18c588ab2c99",
+    "scripts/scheme1/RestSlots.lua": "9170fcf096304d3a5ad876d34b1d8f2db64f76f640376ebb2d8821946d5de12e",
+    "scripts/scheme1/Performance.lua": "65d04093ce791af1e032ae1f4a063b9e3b5f42dba9727f29b6d4bc805531a98d",
+    "scripts/scheme1/SceneSurface.lua": "421a87211e97bbf97339da703b46ceaf2b9b9f54bd693a1102ed2e06d1e6cbdb",
+    "scripts/scheme1/CarrierMotion.lua": "57a944a73260e9ec3ed67b98e729c98947b99cd2e9940c61cfc35f7db204a572",
+    "scripts/scheme1/MotionPath.lua": "9e4dc9ec2633977c2a7761ea0601a087a50ba3b17b1785308a034bd524ad0268",
+    "scripts/scheme1/FishingLine.lua": "0d5bbb398caaaa870807a6d6b20e64054b071e73d043425cd586de17495a9542",
+    "scripts/scheme1/VisualQuality.lua": "0e87e53e868c4de7fc682dedf935704e140f72ad2bc37d092f8174ceca9ec0fb",
+    "scripts/scheme1/ProductionPortals.lua": "d796f101f11fb7696387816358985ebbb8fec222a88298036c6e9e5ef2ff7b3c",
+    "scripts/scheme1/ExteriorBatch.lua": "18cf20681b34c6901777f02abb268852d1b4ffe50d0a2b6c233b9ed0e4de4c00",
+    "scripts/scheme1/WorkPhases.lua": "8ab150cb78a9c04fd3f611206267d20e95408b2079e4a9f93a992fa07299824f",
+    "scripts/scheme1/ToolMotion.lua": "1698138418174c25af86cfb19c754daf0e6ed1c9f7d09d1b47a39bdbfe1f82af",
+    "scripts/scheme1/Scene.lua": "93f4099d3976a922ccf933b2a0ac6c7a9abfbde2ad5d0aed2bb3675d69e99fb2",
+    "scripts/scheme1/DiningRepairs.lua": "2578737d6156707ea0f67f656b2e0ca39853063564b2408aee68efb13b969f4a",
+    "scripts/scheme1/MoneyHouseVisual.lua": "4bf4e663cb4b1fcb8c1a3b8cd05669a5acafc150046bed8655ffdf2772d08d3f",
+    "scripts/scheme1/Navigation.lua": "2bc35e5d1a4b42fcf137078ee979a2ad242aee0ed57a7ea6a478b3dbe6f553b1",
+    "scripts/scheme1/ConstructionRanges.lua": "36a83a84b1f347d3ab448a26600dbef3e6a79155aeba5dd0dffbe3e2fdfd7755",
+    "scripts/scheme1/Environment.lua": "bd99be53226faef3fd91097b9ecec56dc3467bf1fa69a4a45ebef0f06a6767d3",
+    "scripts/scheme1/SaveSlots.lua": "0ac6a00f1ef526d75dc7afbf20612164dd9d6e9d3ff45ec81d7a664e2d5483c1",
+    "scripts/scheme1/OccupationActors.lua": "57cf3a3e7d75a9568e3c9fc8c3498d8e8640bf19ab79c720ee1a8985e5298fe0",
+    "scripts/scheme1/CoalOutcrop.lua": "17596616746f0e177ff54329b8292170e6f9abe07980d07be78d02fcb15f515c",
+    "scripts/scheme1/Assets.lua": "b97468310a22b816d863a33fb7f08b40486ce5f6e4a7090959d59c753705372e",
+    "scripts/art/MapAssetsV5.lua": "89d0df6dfbdc9b084ef2d562ded9887cba1187ea9ef009b21017ed26bd779ece",
+    "scripts/art/GrassTerrain.lua": "9d657d3e97a28e6e20d54880823687ce74874c8b35fe39433e70876aa657fd4c",
+    "scripts/art/WoodcuttersV23.lua": "10e13f5bebb150a01010b605914a932a3c6e45244b853d601c46ee716076ed78",
+    "scripts/art/DirectionalWalkV5.lua": "02d5a49f377bf7f59cebeacdc6b5d1679741734020be7a9b65fb0033587ad8dc",
+    "scripts/art/MapTheme.lua": "ed512f6629cbf15883efefc3ac2e138b530e943e6fa1ba31c48facdc312a7e3c",
+    "scripts/art/MapAssetsV4.lua": "aad6c94976ca0fd86bafb6bb52d055d25bc225a19a6c94692c404475d071a13c",
+    "scripts/art/MapAssetsV6.lua": "d7865d3870511bdc62797c43e74dd4816dc78b9631523494df513d822d503a6e",
+    "scripts/art/MapAssetsV7.lua": "402dfcc7e49cd8bcd1676b2beb5547a552c8106aaef487c63026cabaf088cdff",
+    "scripts/art/Terrain.lua": "0c8c71b1790afd823ca6a00269b18a8d35afb4564c9b24123617253d246b4388",
+    "scripts/art/PeopleClarity.lua": "2394449e71e387e2bc65c4545f3831d1af95a199a08005dc232afeb38c13b343",
+    "scripts/art/NativePeople.lua": "b4251552207591079bbc98856869e4bca2ed6833c74f97f22f9d84e37e01a949",
+    "scripts/art/MapAssetsV3.lua": "6b035374f4db7c85625b2df4f6e2b3381f1038df03ab1c9bde2febfbdb8f5fe3",
+    "scripts/art/BridgeArt.lua": "7308cc013fb605444ca52f9c166d9ed322a2d0c13c01df2e86d3375077e36f4a",
+    "scripts/art/RoadShape.lua": "bca780c230fcdcf2af4f9ea328140daac046e4b3da4e9a84ce360514a163b77a",
+    "scripts/art/WoodcuttersV18.lua": "90667f47279491c36064e4a0cf5b2f4dfdba905523d266a1645bfbdb85075a4d",
+    "scripts/art/WoodcutterAudio.lua": "5d79743639e3fcb45ff3d1a91b415028d6421ad4991b79e075b7a14f4789bc0b",
+    "scripts/art/FixedLandscapeV8.lua": "bdb306bea90505b8cac93040ced32d740d0a0648c1befaf508a265d82728c097",
+    "scripts/art/Renderer.lua": "1678c54888087b7a5720665d4808ae3c73dca446ddc065167982e60b8da875d3",
+    "scripts/art/MapAssetsV2.lua": "d942fe7f0c17c7e2d990bdda131e99f586e334e56fa6db511b6f6a98d26f7747",
+    "scripts/art/BuildingsV31.lua": "6c754c31ae7c9459b6b9f6d4e421d335e42d7a9c761794aa754713ed578b8ae9",
+    "scripts/art/GroundNoise.lua": "d31f639dbb87764e9ca2e72f302024fdb1b2a7f07123bd9c50b8e9f64cae1a1f",
+    "scripts/art/Actors.lua": "8743b5f0c8834d684415f8473daf675797363a7d655aeeda72d58be90f2c241a",
+    "scripts/art/BuildingInteractionsV34.lua": "d891bb1575c96de6526943db755587d7a29f50731bc9da5c3331c78e1b320f33",
+    "scripts/art/WoodcutterChop.lua": "54adaccbc3c6b87f46554024d03819fbe3763a0399bce7779138ec726117b75a",
+    "scripts/art/FloorFlora.lua": "47566ffd9ceb58e9681399afc94626a76189edf0da68070bcce0d15427a017ba",
+    "scripts/art/ReviewCamera.lua": "1879813e3361f227cd33653f523377b702ed87e91457d9d0e1849c046e73a3e3",
+    "scripts/art/Woodcutters.lua": "25012f245a5a99c615ad3fe0692cd8c0193df4cb9fffc87c74189da35ab80b02",
+    "scripts/art/KamRoadTiles.lua": "b777beffbd8e9149e4e0bb3e01cdd0397edb1e750d2bdf6379346965ef0ba2fb",
+    "scripts/art/LandContours.lua": "c7d9425362fb6a993949e585810e51dc379e7a23595d5ca131b9fa471a628f52",
+    "scripts/art/Draw.lua": "0a62f741f9d902b06e29c8c2832cfacf6c8e49139c11f1b6306818f0c4ee3701",
+    "scripts/art/WorkflowsV43.lua": "f6e99785eadda83117dfab5f6adc5763aaca4689106cb26d60aebceefa6e5367",
+    "scripts/art/StoneRoadSurface.lua": "5508ca9952df37a8d712e7e92c59d54587cc575a97bae206af0d96b1ae196bde",
+    "scripts/art/LandscapeV7.lua": "b1f861a32d2bc85145f16120e282603e3453077b336f72a4e8c47eb988f2bb2a",
+    "scripts/art/SawmillV30.lua": "054c67dbdeae111876c252b9af1d22227ab7a2ae193ed31679dbec13ffaba45d",
+    "scripts/art/Building.lua": "50efd49e6c2542b0e600c50669b47de2d17014f0c0b96311415f0bb16eaa0887",
+    "scripts/art/CharacterRoomV6.lua": "96236818efeb30bb6e28a568523a09b560ef341b5b7d08563b662d55c830aa88",
+    "scripts/art/LandscapeV5.lua": "b43359461ed6d417b83014ca9b898a6866eedaf6939e958f58c2ef2ac485a62d",
+    "scripts/art/SawmillAssetsV28.lua": "fca0d667e6c13ce1ca2aa29caecade065d1fc1a6fb512f9f1cb590b7fc48da43",
+    "scripts/art/Motion.lua": "3e76f00f82a505baa5272974518ed559efcd0ab5d1c1abd13f44e08a6383f346",
+    "scripts/art/FrontWalkV4Roster.lua": "f393ef0935b6beb911607664feaff2b2be87e5d19f9e8ec3fbc126e944462630",
+    "scripts/art/BuildingScenesV35.lua": "ade3122e9ea69d1d401768e139beed3fcd84f34f3ac7ecc3b8149b2a47308eea",
+    "scripts/art/CharacterRoomScene.lua": "464e8dec60051d774c4f163abe62a41c5dab7cdd5255a658bceb1fd13117705a",
+    "scripts/art/FrontWalkV4.lua": "514cc84cde88567edc41c91201a718b4fbdd18fc919ab352903abe9be62f6b21",
+    "scripts/art/AllWalkV6Roster.lua": "cf07a358a283addff492e5aaaea8d8d15a92d6b3b227cb8e9bd685d58ed102d9",
+    "scripts/art/SawmillV44.lua": "ed81259fda5ab2f4bf69e91469dbd263249e312ba5c430b1b20bb3de44a878ef",
+    "scripts/art/DirectionalWalkV5Roster.lua": "10d502a242795c2bdde103f8b58fc1dfa9ad143eb3b655374a9e57d4c3a7d0cf",
+    "scripts/art/Style.lua": "59832c8a493de0e73be12283d45c89306cedc4d2c5d3f644d9905201013653ec",
+    "scripts/art/AllWalkV6.lua": "8f8d5f12aace148538d2fd34bfadd22c7419e805e8f41046ea0cda84a7b8ff76",
+    "scripts/art/actor/Atlas.lua": "7a9b9d2922ac7a21bce1d011fc4c626a7ee968f09bc7def24405c5e5533bbb70",
+    "scripts/platform/Codec.lua": "0ed0803ddc037db047f38d6073303b49c08c27223251b42c5d2529a158d86f4f",
+    "scripts/game/ResourceInfo.lua": "a4b6ce473f98311935b81ddf2030137aa29f91eeea73425fe1f898e9787be377",
+    "scripts/game/Minimap.lua": "fc5ee93a200143abeeffd7ab6f39ee942562615cb6342908c7e62d66c5e2b115",
+    "scripts/game/Interface.lua": "4a4f1dab16a423dbd387554a70d371cd0b19ac8dd04c83126ef1e69c8e444a8a",
+    "scripts/game/PersonLines.lua": "b75decc25e6ff399d6afddbb472793b766bed6fe73fe9968f788018b2e248022",
+    "scripts/game/Recruitment.lua": "db29ced87ead65c6dd16b65ab742f5f067411b22d1362b9ac5b501d3a2403ac3",
+    "scripts/game/Help.lua": "8d28e18c98c17589ae1fdca93fc47057c23ca93ba50e007f22c5851604cb5149",
+    "scripts/game/Persistence.lua": "55cafe46da2497ecf196c26a4a92a25360ea35b94ab2e99ac7c0f0e2d3fe25ba",
+    "scripts/game/Storage.lua": "f5d7284762f10ac9f7b542d15725fc062802c14ed04f51758cd75da81796f578",
+    "scripts/game/Profile.lua": "546c9059bd88c931abb6a7ad660d05e7b1121c526552319ef41cbbc2e92141a8",
+    "scripts/game/Art.lua": "3db6a7a5c88f0f2b24cf6b6b0c9635909ab527cfb87d98effa2dae123ecf9502",
+    "scripts/game/ScenarioSetup.lua": "6d17cb1952e0b07afca0a85ca0b47478695e46c28c365fb544007b363041822b",
+    "scripts/game/Style.lua": "7ced10e7b7b17bfbbb0cdbbf1b7fe5cbb71481a6da04ca94c12469e2eea8d602",
+    "scripts/game/UnitThoughts.lua": "2434dd7fcdb83c694fdb60028fe5cb663f51cdf5660bcb40c4661eeed2f2206c",
+    "scripts/game/Frontend.lua": "0c865307d8587e15a8c8a1f88c7189e81c00b80c00602653ca25ebd3c9edeb65",
+    "scripts/reborn/Hud.lua": "af7848455ba598edf6a3b4b0ff15f289f411344566bbeeb121a87b7c696d9dde",
+    "scripts/reborn/JrpgTheme.lua": "63dca981d9cc85e3c03c553f3f45be67eda0c0e9a1c14956c00b14d437417df2",
+    "scripts/reborn/Work.lua": "7acf5e6185267b1da45ea4bcbd602db46ab350718133caca3db1ad6b287c20ae",
+    "scripts/reborn/Application.lua": "eb3d24639e3daa455cb44fc75e658a37e40f256ce6f2cbfa915cf761e179e1cc",
+    "scripts/reborn/Bridges.lua": "26cb844e284650e9a415071abded677250a13ca982bee5e4c88fdd22280108da",
+    "scripts/reborn/Catalog.lua": "22543a41ad1001afc3395f61e9ed2169bcea5daf74f42cf2202e85d7f2ddb4c8",
+    "scripts/reborn/BuildingAnimationReview.lua": "00f63e23e35ded223b0a2a93adf83fee74d5fc2efeeaf98713edd8e6aced07c9",
+    "scripts/reborn/School.lua": "eaf0f8c6bbd82a28e681e9f63c3d8b0432d05edc87df86efa55a9451792cf375",
+    "scripts/reborn/Game.lua": "18f0eae3a63c9d938071e320d895a7cd9da763eb66cd046845629edbdb0abec5",
+    "scripts/reborn/Space.lua": "ef2ad4b7bfe2dfa929d585dcf9e9147e798892e268555702863850613ad88c7f",
+    "scripts/reborn/Roadworks.lua": "258ab6d9c9c0381936c70e6754d3863e06ace14fac865c571e6ec305aa276869",
+    "scripts/reborn/StartMenu.lua": "5f62c2348cc603dd39f4e7c1bac5ef278b13fb0026bde56df307c37d570b267d",
+    "scripts/reborn/BuildingScene.lua": "a99d703a8f47f4261b6b110ba5d9115ea3f986c063e815b96317189d1e4940ca",
+    "scripts/reborn/ConstructionSite.lua": "8770fdb291ff3f45cd91bfb543ef4d07be6d31a31ef8f6b5a26b94641be2beb5",
+    "scripts/reborn/WorkflowLayout43.lua": "5c530e5933b357b99bfb9464be504b8e6a86c1ef9da1705910ad1fcf55cd9f8d",
+    "scripts/reborn/WoodcutterChop.lua": "d10431fbf3f28e9679827459c876e270481ee82723e2d82cb9d994e450b2d460",
+    "scripts/reborn/ScreenRouter.lua": "df8ab8cd2a4b2cad55a1947248383463a5d55ea3e128204f7e6ad87e47513926",
+    "scripts/reborn/FixedWorldV8.lua": "c0100ef1cc023ce53fa4b71acddf8069dfda6ca99e11a053a629f3ad69e7975d",
+    "scripts/reborn/RenderLayout.lua": "6184fa7a36ba9e06c2b0f82ded1f04aa1a27706fac83329fe09d8ba2f64e4aae",
+    "scripts/reborn/Movement.lua": "504cba821bf79349574d7452f3791642b7d2c369edff0f988f3f4727df4d27ea",
+    "scripts/reborn/FixedTerrainV8.lua": "3054734c81dde7fd8b77896cc5a8c7857913b7dd387a49a2b305f15388f6ba9f",
+    "scripts/reborn/RoadBrush.lua": "97d7f9ff8b0f3d06d266355f6b371f3b1f4a9b499a9e4ee5ab5eb693a8a66d87",
+    "scripts/reborn/StartConfig.lua": "39865147547c79847c716135568f8f7193f97dadeaf70d1458429067aaea0f63",
+    "scripts/reborn/RoadWalkReview.lua": "e698690ca62a262124d4cc6dd71736134dfdd32b6416c98c16b32ee5cdb0c61f",
+    "scripts/reborn/BuildingTownReview.lua": "bdfc19c4f5f202e694750f8fb1daa162936751c78c5f6440eef4103e9a396f3b",
+    "scripts/reborn/RetiredServices.lua": "1d394cdf57133afb5a3aebb9ac3e8e3319ce750050a06f42d7016192567e9ec5",
+    "scripts/reborn/TroopFood.lua": "abf6de361c292e9d98cbe9260837a01ef9829d4606a2227339409e60991a5a38",
+    "scripts/reborn/CarrierDoors.lua": "0054928d63b33d41aa0fe0fea04f9fbfc5333e764358044ab4cb1630065212e7",
+    "scripts/reborn/MapBuilder.lua": "b5d65bf4a8d53f2106aed3da86dea16af55cf9a059d2b029f6cbee19afe4be84",
+    "scripts/reborn/SawmillReview.lua": "4662a82c37a89a33e2aabe1ed471e112bd1e0c749ee8e43dc2be968379609a2b",
+    "scripts/reborn/MapBlueprintV6.lua": "0246f0d285b73464c05ab296663cef9bae5e581aa6fc64b47da273d1e3ce043c",
+    "scripts/reborn/WoodcutterRest.lua": "4824cd2ef173e84c15a8f7aa071e7afb8858d24135ca623cb200142a3068e3c5",
+    "scripts/reborn/Military.lua": "d7e868c7bacf38a1225429ccc64d5dc8997f2fafe3e0ea468cf0c8e5cb81a03e",
+    "scripts/reborn/InteractionReview.lua": "78fcc4fc476a1b7e5d3f5dc74d520709e2d56bce95c9c41bfe9a20e5ba2a86af",
+    "scripts/reborn/BuildingDesignReview.lua": "863e1bd80df51fc566a958060f4b77a026bdcdf569a63630c3614365a8b69c54",
+    "scripts/reborn/Geography.lua": "ee354479581df707f0ff040c979bacf25d1d202bf3624d4392a1c9169eba3b8a",
+    "scripts/reborn/WorkflowTown43.lua": "bf65c50f60a5f231f7f26b98abfd6e216f87ce7c5bd7b9c752db87497105f0eb",
+    "scripts/reborn/Resources.lua": "fceae50413f5164d4f7839054e23ec52735cd44bd4091e32a0998a839cceba15",
+    "scripts/reborn/HudLayout.lua": "e47f6ab3a05e1195581b821ad13ca2639709392ab3b45f097386b7823fb2f21c",
+    "scripts/reborn/CivilMeals.lua": "bb59965d7bd96e4d4f95796e48c15f95d409481a51f62837f7f7347fc273c1b4",
+    "scripts/reborn/BuildingInteractionState.lua": "4b9f1255e2bf1ef8dcf9e8ea78dd0ae7051425f037f17509eca07db3858d21e5",
+    "scripts/reborn/RoadLayoutV11.lua": "3165689f3d7e66cea2d28ab03cb1793b3e419354a32e677360533e85ecc18855",
+    "scripts/reborn/WoodcuttersReview.lua": "67edbb094c5bce563dec065ea1d12aa5f09ace5b4058ab57751c7b60cd0bdd8b",
+    "scripts/reborn/Construction.lua": "4ae59b6914087544874239614ed231c2b7bf4ed80916d8dd3f2a6c100661fdbe",
+    "scripts/reborn/FreightRecovery.lua": "ebc71e462f49e781f64f7bbeac0565e082f228cc35de6133445a0d6c3d2f0dde",
+    "scripts/reborn/StockBook.lua": "63bc975d2a7e4cdd532e3ae5c8714e8f44ee144c89372cf4ef830909dfc71ca3",
+    "scripts/reborn/MapLayout.lua": "4a7805657ed8e151673e99a52e10662bcff592f5f1b649dd2e1abcc48d824af5",
+    "scripts/reborn/RoadLayoutV16.lua": "d4cd0b33000e46a2c11a8407bb5437faa84173f7103b6d05e8e51c7592d1fe8e",
+    "scripts/reborn/Save.lua": "e39c43cf6baad041a76200e97cafdf0370d4db9ef0a1be5b21e5bb516a41bb28",
+    "scripts/reborn/TaskClock.lua": "668175d0405db014886202de259cc8ee1b4b9e8afdc749a634565840ddeb6114",
+    "scripts/reborn/Workflow43.lua": "b848324a914acd39498de7a842b152f2098ef0b5d0381d89c2d33268929c5008",
+    "scripts/pigsty/Seat.lua": "cc46b1cded6309338e22330f0fbab9393793461d94c93ad695c72285a53d3c38",
+    "scripts/pigsty/Renderer.lua": "99d68c591a0123c4c73b66456a2af654daf98d48708041a90d779535dd34889b",
+    "scripts/pigsty/Simulation.lua": "d864c927ef8c71122ba09bf16c2a998f40aadc64ccce8f4bb50c5b175813eb86",
+    "scripts/pigsty/Demo.lua": "9f9a9b7d1221348b8cc63d7d4d39c5a4e30ba434b72b70baad64f9bedc6c203b",
+    "scripts/pigsty/FeedAction.lua": "8b1a53a6bb756980d902f038b3e499cf32cb5299a98d3d2dc906e57f741b4452",
+    "scripts/pigsty/Assets.lua": "219676de48822523c473845a70d23212842d2549def36ad1c29cae2b9be5d57a",
+    "scripts/sim/World.lua": "aa3989b6f4beec9b0f0143d373ccc77e8c9ca0b624d64ae3fa02177856a8d141",
+    "scripts/sim/FactionWorld.lua": "b59da012bf24867075e1825b15317d973aee6a7c4d8ea896e2985f1dcdd8084d",
+    "scripts/sim/Exchange.lua": "97d5b47ed6d9b7454b95aadb4445ad0fcd964d06d8c914b9ad927ea1b9a284ad",
+    "scripts/sim/Terrain.lua": "46f553d9dda218c77973a11d46694b6b95e0ed7abe793a245bf9592f32ed9c80",
+    "scripts/sim/BuildingCombat.lua": "fe32b32c973846e2360cecb0ab94efdbf6c79660f84a5fd203de763c0cb8095e",
+    "scripts/sim/Campaign.lua": "e252b6b31563f5be8b9c911e59dcfd0c533623631f44c7a1f9b0b162c89c4df0",
+    "scripts/sim/Game.lua": "617b137653dd18d5a114ec97c7803cb85ed2fb5a532e3121f6d1e78735343155",
+    "scripts/sim/DepositGround.lua": "4881dcc8c31b83b0f39ef08f92a82e342363ef29afe384478e56eb0617d74de3",
+    "scripts/sim/Minerals.lua": "721fe58e2a853117954b6e13e6b6f6d72a13ae1364b7a1023f9aa1a37107354e",
+    "scripts/sim/Goals.lua": "c8630d5b2f239e7e6574089e7d9507aa666d87ab342520b9297d8d15d32799b5",
+    "scripts/sim/Logistics.lua": "26c2e79f0cc6599359ca2717f53d4c8abcadb70a4acfa7b9e0c675eba8393847",
+    "scripts/sim/Conquest.lua": "50b4aeb2af69161a109d9339e62dd11c867f7369dca26267ef61f5dfa2747c19",
+    "scripts/sim/Arrival.lua": "e269e9c805a0272eed7d287872d1b43f191900a9596c0e38ce520d141fa14497",
+    "scripts/sim/Idle.lua": "ca297d5f81a24daaffe6701c0c640fa93ef8176ce2e46a6c3e049faab58b1ce9",
+    "scripts/sim/Map.lua": "6d5e68d4a8c0d0c0ab7f3d8903129e93561a8cbc3a1bd37e4c997e18ad79101a",
+    "scripts/sim/Exploration.lua": "d193ae5000baf2c96556ee0c728083386996f78536a39269c69e86f50ca61534",
+    "scripts/sim/Combat.lua": "65763ff5d97c60b46d875d8d9a57f8a07ac81e703068e443dbc4fb1af50ee8be",
+    "scripts/sim/Upgrades.lua": "3b0a7826100518a9085fc97969cea1c58ca75295ec355e6750d8a1dca2a34aae",
+    "scripts/sim/EnemyBases.lua": "f27762b47f21093b54bff9c1efd7c758df0ddd9a7def9c1e4eefdbf13eb3f0f0",
+    "scripts/sim/Hunger.lua": "a633a7c8d4180f7779e212819a39673346cfdfacc0d0b2a3cc63e4ed8dff1923",
+    "scripts/sim/Commands.lua": "33b50530e078892f58f940a429fba0d401943a8aa3c401cd5b25f05801c3ee5f",
+    "scripts/sim/DepositBinding.lua": "7dc0db3348dbd3df185810a34ecde8bcdaee2d6dc3db49873ee75eef82f62915",
+    "scripts/sim/BuildingLifecycle.lua": "0287399c44e3b614c199a8b291ff89957867316854db5a0dbe5c59e794749e37",
+    "scripts/sim/Roads.lua": "c8c364b2caa86de9602390c11d020ac934ac252c7178fcfa98e8dc82da21f9c0",
+    "scripts/sim/Retraining.lua": "4ae832523aed5e6d68f93fc434ce266cbf9d538f6d625f87006473b8bfb3bce2",
+    "scripts/sim/Difficulty.lua": "a9638fabda488c19655a7d935c427b1da32a9cc4a584a46b85dcaddc9ea268d1",
+    "scripts/sim/Treasury.lua": "f91554ec4b9f6885c40fe4cbfc223184b13029fca90341581018af4205244e09",
+    "scripts/sim/Formation.lua": "725a46274efd95226994093383f9308909fce6a417fb1375bf15b218e4e7c979",
+    "scripts/sim/Construction.lua": "2318f4874590cd167fc52c41b160e293b7798e62d52e6d99af780ef84c6d2dd5",
+    "scripts/sim/WarehouseReserves.lua": "820581e875b63ab98f68aef735203f3e174888e7d20d796be8d7d7740c20ac0f",
+    "scripts/sim/UnitVisuals.lua": "53194a90ed291d91fc834ada5a5d3ff828d346810f05f3e085fe73ee59e6ee87",
+    "scripts/sim/StartingLayout.lua": "b6a658ba5291e7a2cf62fa5d5b70e278bff0188662ac49e78d14efa56bb81140",
+    "scripts/sim/Economy.lua": "5a1fa4af931816640d413e2ebe94cf59d2d175ac14b6743279470fd54f0f23db",
+    "scripts/sim/Migration.lua": "2979451bc1e57538d3f11c7af44e497d66902a0b6929602447cc5ddabd831d3a",
+    "scripts/sim/EnemyConstruction.lua": "ca84d2fe3984fb1c22acc34ce1479278dd4193fca6591e247fc5105dbbc3dbf2",
+    "scripts/sim/Navigation.lua": "8759de39a17edf2113da403a9add377690269f583f1c34d9caddf2dd82b0758b",
+    "scripts/sim/Settlements.lua": "f53da7b83f0776cacb7ed6703a03ce5fb959f2225fb67f3be802221d04ae91bb",
+    "scripts/sim/economy/Nursery.lua": "fec210347e4d862309fc6e2c5780bdeed7637fbf1f573c0d2474deef2eb9a087",
+    "scripts/sim/economy/Runtime.lua": "b3708b17ececfa83c444339b645bf608f1844e5027e0f052c3d3e9c759e58426",
+    "scripts/sim/economy/Pens.lua": "be508a3b05b41a07270fa1ad510d15e164a9e34b362bfe2c6913736513b18991",
+    "scripts/sim/economy/Production.lua": "5b9c6534777ccdf29423ec14e61c5623ad22cc0a3d15969f835494713e95dbef",
+    "scripts/sim/economy/Gather.lua": "63ba3628c2b38fe4ba70f7c3062361c2bc4b71be24f99f1b71434e02fa6fe0a1",
+    "scripts/sim/economy/People.lua": "e058425bba8c3d1de883229517aeba951e467dfcea8f7bc4e96cf4a5d288fec4",
+    "scripts/sim/combat/Projectiles.lua": "c989615365de9553d1d17f42ae0c3a620969b9db5361541469c28e63bab2985b",
+    "scripts/sim/logistics/Matcher.lua": "d5ab2c367923bd11d0d6e832ae5df6ac582daa874c29f1eaf2e1345c7915a1e2",
+    "scripts/sim/logistics/Bids.lua": "1c3ef002365f175ce116cf435844f97c78ca8aa3766f9c39078474074cb0e93d",
+    "scripts/data/InteriorsV1.lua": "3503a19311fb6be16a9e5c2e0b023aa9e890456b27ce0fb8932a69ed702f7b55",
+    "scripts/data/KamCatalog.lua": "e00d58ea8b9e1cc1b0c3b6af11c3fd19365d6e5b2b27744a6879bb59fccf61f5",
+    "scripts/data/DiningSpoonV3.lua": "157ab18fd41685dbf427d7e4afe0113f5c87030166b2588e38caf59bdc9861a1",
+    "scripts/data/MapStyleV23.lua": "14e0df165358dff09b45675deb2692d74d3aa5a9220e9bd237814a6c49527e35",
+    "scripts/data/BuildingsV31.lua": "a761c7c0342f818b1c599bde5caf2175031162b085b77de47c5fe105ff2d3520",
+    "scripts/data/GameModes.lua": "1376d9ce808c927fb4599f4d2ae946a95c3546f6d89736db518f19e08932a6c6",
+    "scripts/data/ChineseOverlay.lua": "234cca8abe2f454daeb6ee256396de102ea2f33673fc167654601164d452214a",
+    "scripts/data/WorkflowArtV43.lua": "895edfed937d937083c410dfb231145323cbda3c4dfc2ee527c887853625a86a",
+    "scripts/data/Scheme1BuildingsV4.lua": "2bfda803a6d513b4516d7c89a2a3841dc05ce0f3c66c045072e05e32e979b837",
+    "scripts/data/Scheme1BuildingsV5.lua": "b01de854e8f3424c7db3cccc1d74dd957e37197aeea6c1f9d4b31d7b828f6782",
+    "scripts/data/BuildingInteractionsV34.lua": "25022042fdb495801ad449895da15cca0ca29c507dad1dec15e8e8b300c77a02",
+    "scripts/data/BuildingRoofsConstructionV1.lua": "cda9491306bda1dbc84d1a574db11f946a9237911ccf9ff82b88d8ac956eeb20",
+    "scripts/data/Scheme1SelectionV5.lua": "897045f7159035b8b6dd8886eca8bed7f1f964c7f321ba103cc00dbdc7c8cc5c",
+    "scripts/data/Scheme1ToolsV4.lua": "8648050dea7b1500829521cf18afcbfae7ee5309269dc653a4499927449520e4",
+    "scripts/data/Scheme1NavigationV2.lua": "ed8026e46fba38bd234d88c844792821c2b0c6af76eeb9191249586be460e641",
+    "scripts/data/Scheme1NavigationV3.lua": "887c20bfab29bce812b5d55d158b1dcc56389cbc65299f0e9fbfddb2fb022e1e",
+    "scripts/data/WoodcuttersChopContacts.lua": "9be912d4370c20a149fe8c00a090ecbd469895a4246696600fc06f342115b4b2",
+    "scripts/data/Scheme1ToolsV5.lua": "b60d83637b03a3cd2b898792af74ca2a1f1b1448f7ebc219b2efa6a2d6a2d16d",
+    "scripts/data/BuildingRoofsV1.lua": "7c23b4435a7c665088bf268aa82c8718309403c3903cc29f3c1bb95025629756",
+    "scripts/data/ChineseRules.lua": "4805f5ccb4cab510249cb5a972d3193b77e82475aa7781f07a49523120fbb219",
+    "scripts/data/Scheme1BuildingsV2.lua": "322e4c432e420d2ec03b539bb238ed18f747323472fcd5910ba0bd0f125bdf3a",
+    "scripts/data/Scheme1BuildingsV3.lua": "05772203bd09dd1e9f948aec47da83ddde9cea9e072168dc945dfa5d5651e19d",
+    "scripts/data/TreeCanopyParts.lua": "1bedcdd34ff87a91bfa7ec6f659c928e6186d0971c180b697547a6a9d5c86c7f",
+    "scripts/data/BuildingExteriorsV3.lua": "384ad305cf9b8c59b9ab342b282d8d8a9c29f51249988344715afccaa69f72d5",
+    "scripts/data/TripoPropsV1.lua": "e88b33afb5d8f4cac44e55995b5778ccaf2d565f410aa99c4ca5dd07f368001e",
+    "scripts/data/WorkflowsV43.lua": "6bd49b406e9d7eff82f3539158a42a39e13bfe423d843b23f9fd525dd0d8aefd",
+    "scripts/data/Scheme1ToolsV2.lua": "1fafb1aba494b431ba9230f551c6ce84f7bf5ff4a4bfb7f0993336c0f1c67793",
+    "scripts/data/Scheme1NavigationV4.lua": "e86c1a4bc71c8e6da0e7759188f8a6cfe7984e1c31f293dd812e0354d122ded6",
+    "scripts/data/DepositsV1.lua": "0311292efb8005a592d593855ce3451cf78c95dd1e706ac7b49ca4f9a9bfcfe0",
+    "scripts/data/Scheme1NavigationV5.lua": "63c3a49dbdf31b7be2a52196cbedc0f10c9689cabb9e14c4b4e237e5f0eb9461",
+    "scripts/data/ConstructionReceiving.lua": "72991e61f166a9710b9f13bce3480cf1e74fd4c428a51eef3590a6de100d4050",
+    "scripts/data/Scheme1ToolsV3.lua": "5c08e79927915c7baa3dda3e5bb1afd30584ade85ea4d29698071c7f886f3945",
+    "scripts/data/Scheme1TerrainLOD.lua": "ed85788b5ea2d824175b730b56c3e0bf644f45474e558499d9ad61be3e6d8bfd",
+    "scripts/data/BuildingDescriptions.lua": "d6f2907af9007dc5bd1d809b114c12e97b455e30d307b757dc6ace99324e8df7",
+    "scripts/data/Scheme1AssetVersion.lua": "8aff71562fce5a06a17193d3f0a99954140d4dbf917ad8d6fad187bde5a9f48f",
+    "scripts/data/ConstructionV1.lua": "f3a10452703d4dc0e2d6e52431402b9ec4250621bb412165b222352e533db750",
+    "scripts/data/ConstructionV2.lua": "bd408e459aa1876b1a4f6ea192c3f67744a340ca31a41626ab2c1383e3cbe123",
+    "scripts/data/BuildingScenesV35.lua": "ed1ba9c27b0007a2842f03f5b940198f6d0cc4122e4ba03602e8ac56c1cc84ae",
+    "scripts/data/ConstructionRules.lua": "1b8ce2c727f76a87f7e95fbb49731d217ebe9f1a028f281289d8d50d24442df3",
+    "scripts/data/BuildingTownV32.lua": "1bcd43c5fa85605e8148188474d1eb551d18874757064d3655f5b740964c2901",
+    "scripts/data/Scheme1Buildings.lua": "cae5138ba79c57e21b2ddc6cb0c823f21a738ef18a5b94fdf6c916d2ccda30c7",
+    "scripts/data/DiningFoodV2.lua": "6f24d3548239e9dd3b3c48d383154ef5f0fb6e12d867d2c700836efb363104d5",
+    "scripts/data/WoodcuttersSkinV19.lua": "92c5e72f8e908b3c050045841cbb491af46de6c7901ddc2b133a09e643458f31",
+    "scripts/data/SawmillV44.lua": "b37c0766593a1f166b7fbe0b129741b4ff783bb6d2fe88a45213fb21b99c941f",
+    "scripts/data/AtmosphereV1.lua": "2d841c13f8a22ac71103951d8a70c23bf340a7079e8e90d7a7530d8f30c9d9f5",
+    "scripts/data/Scheme1Characters.lua": "25204cf99a3aa3c411eb55c9b80032f7b3779d36a523b468f71f584d4d3057c8",
+    "scripts/data/Definitions.lua": "9e7d88fa9e40d75e77af2e6aae8473d22f381a87dc9df04bc5877c43201e328b",
+    "scripts/data/WoodcuttersSkinV20.lua": "b590b72a92f95453a46e725ccb18af33bd99911649181ba8d7317bff6dcbc337",
+    "scripts/data/InteriorNavCorrectionsV3.lua": "c7349b594a689d7855a35cb98c20d2f6594dd05253f157038d756bbd868a82a7",
+    "scripts/data/DepositSites.lua": "7822c4f945d4a5ef1bdb32b7a5083cac19ae9ef6c8a74215f4191767faad9b78"
+  },
+  "unchangedPlayerAndCheckHashes": {
+    "tests/conquest-normal-v5/Run.lua": "558ca1b7c9aaf38155fa7c4f0f73b6931cee000d49bca169aa927a847ad64605",
+    "tests/conquest-normal-v5/Player.lua": "26a0af6623922ef08c9fbbc5bb5538725eb3c7aab5b7baf15e5cd6f152b9de3a",
+    "tests/conquest-normal-v5/Checks.lua": "f63069fcbeeffcff78a2c83c933d42be22a12ba1473795eab7abdda798cf50ed",
+    "tests/conquest-normal-v5/Roads.lua": "366aa85ee2aefa58764c30c8165debdaedf521967d99a082d967f625e793a395",
+    "tests/mode-difficulty-v1/PublicEconomy.lua": "fdbe5bf3f13474361d7b76b218a0536a18c1c5737d2980eaf85bdd3ec32fc908"
+  },
+  "recoveredPlayerHelpers": {
+    "docs/recovery/PaidArmyOrders.lua": {
+      "path": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-hzfocfnp/reference-source/docs/recovery/PaidArmyOrders.lua",
+      "sha256": "be42c4dc3be2b2a3661c0d0175af583c088560511917e856d698bec1d7509fdc",
+      "checksumVerifiedAgainstOriginalLaunchManifest": true
+    },
+    "docs/recovery/ConquestQueueEquipment12.lua": {
+      "path": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-hzfocfnp/reference-source/docs/recovery/ConquestQueueEquipment12.lua",
+      "sha256": "186bfce5c03055b3b5331bd6c3e77d74992ea34e8520d26eac0b314dfca9e60c",
+      "checksumVerifiedAgainstOriginalLaunchManifest": true
+    }
+  },
+  "generatedDriverSha256": "4729233b28d0bfdd72ec2e7a10e60eb9f70306c0bbd471792fd4ca42c3f9b13a",
+  "entrySha256": "8e1aa32cbbe548699648f23177d4808941d1492c01362adc832908d6bf2b04c6",
+  "bundleSha256": "2a3d9ef7a25e0df28b9994fe91c5e1dec6a5623f1d9c6eb229b22a400e6fb74e",
+  "bundleFrozenCopy": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-conquest-formal-465_d26n/authority.bundle.lua",
+  "codecCapacityRepair": {
+    "publicMaxPayloadBytes": 268435456,
+    "originalDefaultBytes": 67108864,
+    "frozenSourceChanged": false
+  },
+  "difficultyCheckParameterization": true,
+  "difficultyFixtureChanges": [
+    "Opening expected requested difficulty, exact enemy roster and original opening.army count from unchanged GameModes.Rules; master legitimately begins with20 soldiers.",
+    "Keep all common victory, paid recruitment, physical4x3/combat, conservation, local production/delivery, actualroad merge/cross delivery and80-person postwar checks.",
+    "Apply the actual frozen enemyPolicy: novice defensive requires no strategicraid/no reactivealert; master offensive requires original scheduled raids after its own preparation and realtravel/combat. No Normal-only second-capture reactive requirement is imposed on these distinct modes."
+  ],
+  "adaptedOpeningChecksSha256": "97cb4c88712b145ea5d8e58e8d4403da9c727a6fffae13ef6ef2b6a40eee4c0b",
+  "warehouseMarkerAdapterInstalled": false,
+  "experimentLimit": 6000000,
+  "wallBeganUnixSeconds": 1796670190.605663,
+  "exitCode": 0,
+  "wallSeconds": 341.152293125,
+  "report.json": {
+    "acceptedCommands": 145,
+    "captures": {},
+    "crossDeliveries": {},
+    "events": 18473,
+    "exactOpening": true,
+    "finalArmy": 0,
+    "finalBuildings": 3,
+    "finalCivilians": 0,
+    "finalPopulation": 0,
+    "fromTick": 0,
+    "initialEnemySoldiers": [
+      24,
+      36,
+      60,
+      100,
+      140
+    ],
+    "initialSoldiers": 20,
+    "issues": [
+      "official victory missing",
+      "five unique faction surrenders missing",
+      "paid and equipped player recruitment missing",
+      "same twelve-person four-column formation lacked physical assembly and subsequent combat",
+      "no intact, populated settlement taken while still disconnected",
+      "isolated conquest settlement did not produce and deliver locally",
+      "enemy soldiers fell more often to hunger than to combat",
+      "public road merge and a later cross-settlement delivery are missing",
+      "final town population below requested scale"
+    ],
+    "lastTick": 26445,
+    "nativeSteps": 26445,
+    "passed": false,
+    "rejectedCommands": 3,
+    "result": "defeat",
+    "roadMerges": {}
+  },
+  "progress.json": {
+    "army": {},
+    "buildings": [
+      {
+        "id": 1,
+        "inventory": {
+          "wtAxe": 0,
+          "wtBow": 0,
+          "wtBread": 0,
+          "wtCopper": 7,
+          "wtCuredMeat": 0,
+          "wtLeatherArmor": 0,
+          "wtStone": 0,
+          "wtTimber": 7,
+          "wtTrunk": 0
+        },
+        "orders": {},
+        "queue": {},
+        "state": "complete",
+        "type": "htStore",
+        "x": 8,
+        "y": 7
+      },
+      {
+        "id": 2,
+        "inventory": {
+          "wtCopper": 0
+        },
+        "orders": {},
+        "queue": {},
+        "state": "complete",
+        "type": "htSchool",
+        "x": 15,
+        "y": 7
+      },
+      {
+        "id": 3,
+        "inventory": {
+          "wtBread": 7,
+          "wtCuredMeat": 0
+        },
+        "orders": {},
+        "queue": {},
+        "state": "complete",
+        "type": "htInn",
+        "x": 21,
+        "y": 7
+      }
+    ],
+    "camps": [
+      {
+        "alliedCivilians": 0,
+        "civilians": 22,
+        "combatDeaths": 14,
+        "hungerDeaths": 0,
+        "id": 1,
+        "soldiers": 10,
+        "x": 75,
+        "y": 43
+      },
+      {
+        "alliedCivilians": 0,
+        "civilians": 25,
+        "combatDeaths": 11,
+        "hungerDeaths": 0,
+        "id": 2,
+        "soldiers": 25,
+        "x": 50,
+        "y": 89
+      },
+      {
+        "alliedCivilians": 0,
+        "civilians": 27,
+        "combatDeaths": 0,
+        "hungerDeaths": 0,
+        "id": 3,
+        "soldiers": 60,
+        "x": 103,
+        "y": 97
+      },
+      {
+        "alliedCivilians": 0,
+        "civilians": 31,
+        "combatDeaths": 0,
+        "hungerDeaths": 0,
+        "id": 4,
+        "soldiers": 100,
+        "x": 144,
+        "y": 46
+      },
+      {
+        "alliedCivilians": 0,
+        "civilians": 29,
+        "combatDeaths": 0,
+        "hungerDeaths": 3,
+        "id": 5,
+        "soldiers": 137,
+        "x": 146,
+        "y": 108
+      }
+    ],
+    "civilians": 0,
+    "copper": 7,
+    "enemies": [
+      {
+        "campId": 1,
+        "condition": 2041,
+        "id": 62,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 74,
+        "y": 42
+      },
+      {
+        "campId": 1,
+        "condition": 2063,
+        "id": 63,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 76,
+        "y": 42
+      },
+      {
+        "campId": 1,
+        "condition": 2114,
+        "id": 64,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 74,
+        "y": 44
+      },
+      {
+        "campId": 2,
+        "condition": 2133,
+        "id": 65,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 49,
+        "y": 88
+      },
+      {
+        "campId": 2,
+        "condition": 2149,
+        "id": 66,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 51,
+        "y": 88
+      },
+      {
+        "campId": 2,
+        "condition": 2196,
+        "id": 67,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 49,
+        "y": 90
+      },
+      {
+        "campId": 2,
+        "condition": 2217,
+        "id": 68,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 51,
+        "y": 90
+      },
+      {
+        "campId": 3,
+        "condition": 2167,
+        "id": 69,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 102,
+        "y": 96
+      },
+      {
+        "campId": 3,
+        "condition": 2189,
+        "id": 70,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 104,
+        "y": 96
+      },
+      {
+        "campId": 4,
+        "condition": 2298,
+        "id": 71,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 143,
+        "y": 45
+      },
+      {
+        "campId": 4,
+        "condition": 2294,
+        "id": 72,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 145,
+        "y": 45
+      },
+      {
+        "campId": 4,
+        "condition": 2380,
+        "id": 73,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 143,
+        "y": 47
+      },
+      {
+        "campId": 5,
+        "condition": 2445,
+        "id": 74,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 145,
+        "y": 107
+      },
+      {
+        "campId": 5,
+        "condition": 2344,
+        "id": 75,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 147,
+        "y": 107
+      },
+      {
+        "campId": 5,
+        "condition": 2454,
+        "id": 76,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 145,
+        "y": 109
+      },
+      {
+        "campId": 5,
+        "condition": 2515,
+        "id": 77,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 147,
+        "y": 109
+      },
+      {
+        "campId": 1,
+        "condition": 2136,
+        "id": 171,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 76,
+        "y": 44
+      },
+      {
+        "campId": 1,
+        "condition": 2057,
+        "id": 172,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 73,
+        "y": 42
+      },
+      {
+        "campId": 1,
+        "condition": 2075,
+        "id": 173,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 73,
+        "y": 44
+      },
+      {
+        "campId": 1,
+        "condition": 2175,
+        "id": 174,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 77,
+        "y": 44
+      },
+      {
+        "campId": 1,
+        "condition": 2177,
+        "id": 175,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 74,
+        "y": 45
+      },
+      {
+        "campId": 1,
+        "condition": 1953,
+        "id": 182,
+        "raidId": 1,
+        "state": "marching",
+        "type": "utBowman",
+        "x": 36.140748123937,
+        "y": 17.179555766987
+      },
+      {
+        "campId": 1,
+        "condition": 2348,
+        "id": 187,
+        "raidId": 1,
+        "state": "marching",
+        "type": "utBowman",
+        "x": 33.009527902527,
+        "y": 18.0
+      },
+      {
+        "campId": 2,
+        "condition": 2114,
+        "id": 192,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 48,
+        "y": 88
+      },
+      {
+        "campId": 2,
+        "condition": 2172,
+        "id": 193,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 48,
+        "y": 90
+      },
+      {
+        "campId": 2,
+        "condition": 2378,
+        "id": 194,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 52,
+        "y": 90
+      },
+      {
+        "campId": 2,
+        "condition": 2371,
+        "id": 195,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 49,
+        "y": 91
+      },
+      {
+        "campId": 2,
+        "condition": 2442,
+        "id": 197,
+        "raidId": 2,
+        "state": "fighting",
+        "type": "utBowman",
+        "x": 15.0,
+        "y": 27.998313932019
+      },
+      {
+        "campId": 2,
+        "condition": 1973,
+        "id": 202,
+        "raidId": 2,
+        "state": "fighting",
+        "type": "utBowman",
+        "x": 19.949749031083,
+        "y": 23.949749031083
+      },
+      {
+        "campId": 2,
+        "condition": 2495,
+        "id": 204,
+        "raidId": 2,
+        "state": "fighting",
+        "type": "utMilitia",
+        "x": 20.914802868085,
+        "y": 10.129366769899
+      },
+      {
+        "campId": 2,
+        "condition": 2470,
+        "id": 207,
+        "raidId": 2,
+        "state": "fighting",
+        "type": "utBowman",
+        "x": 15.0,
+        "y": 27.49959640022
+      },
+      {
+        "campId": 2,
+        "condition": 2234,
+        "id": 209,
+        "raidId": 2,
+        "state": "fighting",
+        "type": "utMilitia",
+        "x": 20.839153379041,
+        "y": 10.0
+      },
+      {
+        "campId": 2,
+        "condition": 1994,
+        "id": 212,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 53,
+        "y": 82
+      },
+      {
+        "campId": 2,
+        "condition": 2382,
+        "id": 213,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 48,
+        "y": 92
+      },
+      {
+        "campId": 2,
+        "condition": 2391,
+        "id": 214,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 49,
+        "y": 92
+      },
+      {
+        "campId": 2,
+        "condition": 2420,
+        "id": 215,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 50,
+        "y": 92
+      },
+      {
+        "campId": 2,
+        "condition": 2417,
+        "id": 216,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 51,
+        "y": 92
+      },
+      {
+        "campId": 2,
+        "condition": 2424,
+        "id": 217,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 52,
+        "y": 92
+      },
+      {
+        "campId": 2,
+        "condition": 2425,
+        "id": 218,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 53,
+        "y": 92
+      },
+      {
+        "campId": 2,
+        "condition": 2075,
+        "id": 219,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 49,
+        "y": 85
+      },
+      {
+        "campId": 2,
+        "condition": 1927,
+        "id": 220,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 48,
+        "y": 78
+      },
+      {
+        "campId": 2,
+        "condition": 1943,
+        "id": 221,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 54,
+        "y": 78
+      },
+      {
+        "campId": 2,
+        "condition": 2004,
+        "id": 222,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 48,
+        "y": 79
+      },
+      {
+        "campId": 2,
+        "condition": 1914,
+        "id": 223,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 54,
+        "y": 79
+      },
+      {
+        "campId": 3,
+        "condition": 2351,
+        "id": 224,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 102,
+        "y": 98
+      },
+      {
+        "campId": 3,
+        "condition": 2378,
+        "id": 225,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 104,
+        "y": 98
+      },
+      {
+        "campId": 3,
+        "condition": 2159,
+        "id": 226,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 101,
+        "y": 96
+      },
+      {
+        "campId": 3,
+        "condition": 2334,
+        "id": 227,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 101,
+        "y": 98
+      },
+      {
+        "campId": 3,
+        "condition": 2407,
+        "id": 228,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 105,
+        "y": 98
+      },
+      {
+        "campId": 3,
+        "condition": 2389,
+        "id": 229,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 102,
+        "y": 99
+      },
+      {
+        "campId": 3,
+        "condition": 2406,
+        "id": 230,
+        "raidId": 3,
+        "state": "fighting",
+        "type": "utMilitia",
+        "x": 13.0,
+        "y": 16.756
+      },
+      {
+        "campId": 3,
+        "condition": 2048,
+        "id": 231,
+        "raidId": 3,
+        "state": "fighting",
+        "type": "utBowman",
+        "x": 15.5,
+        "y": 27.354509963861
+      },
+      {
+        "campId": 3,
+        "condition": 2573,
+        "id": 232,
+        "raidId": 3,
+        "state": "fighting",
+        "type": "utMilitia",
+        "x": 13.138963380499,
+        "y": 17.424227216758
+      },
+      {
+        "campId": 3,
+        "condition": 2009,
+        "id": 233,
+        "raidId": 3,
+        "state": "fighting",
+        "type": "utLanceCarrier",
+        "x": 18,
+        "y": 10
+      },
+      {
+        "campId": 3,
+        "condition": 2115,
+        "id": 234,
+        "raidId": 3,
+        "state": "fighting",
+        "type": "utMilitia",
+        "x": 10.060764597755,
+        "y": 19.247304614182
+      },
+      {
+        "campId": 3,
+        "condition": 2147,
+        "id": 235,
+        "raidId": 3,
+        "state": "marching",
+        "type": "utMilitia",
+        "x": 12.62539602756,
+        "y": 17.786481309484
+      },
+      {
+        "campId": 3,
+        "condition": 2020,
+        "id": 236,
+        "raidId": 3,
+        "state": "fighting",
+        "type": "utBowman",
+        "x": 19.458529402864,
+        "y": 24.458529402864
+      },
+      {
+        "campId": 3,
+        "condition": 2186,
+        "id": 237,
+        "raidId": 3,
+        "state": "fighting",
+        "type": "utLanceCarrier",
+        "x": 10.749393757359,
+        "y": 19.250606242641
+      },
+      {
+        "campId": 3,
+        "condition": 2539,
+        "id": 238,
+        "raidId": 3,
+        "state": "marching",
+        "type": "utMilitia",
+        "x": 9.6574874624242,
+        "y": 19.123261991942
+      },
+      {
+        "campId": 3,
+        "condition": 2354,
+        "id": 239,
+        "raidId": 3,
+        "state": "fighting",
+        "type": "utMilitia",
+        "x": 20,
+        "y": 10
+      },
+      {
+        "campId": 3,
+        "condition": 2046,
+        "id": 240,
+        "raidId": 3,
+        "state": "fighting",
+        "type": "utMilitia",
+        "x": 20.690578260041,
+        "y": 10.309421739959
+      },
+      {
+        "campId": 3,
+        "condition": 2562,
+        "id": 241,
+        "raidId": 3,
+        "state": "marching",
+        "type": "utBowman",
+        "x": 15.0,
+        "y": 30.086804787452
+      },
+      {
+        "campId": 3,
+        "condition": 2056,
+        "id": 242,
+        "raidId": 3,
+        "state": "marching",
+        "type": "utMilitia",
+        "x": 12.291901484562,
+        "y": 15.870671295489
+      },
+      {
+        "campId": 3,
+        "condition": 2400,
+        "id": 243,
+        "raidId": 3,
+        "state": "marching",
+        "type": "utMilitia",
+        "x": 15.0,
+        "y": 29.088267095702
+      },
+      {
+        "campId": 3,
+        "condition": 2083,
+        "id": 244,
+        "raidId": 3,
+        "state": "fighting",
+        "type": "utMilitia",
+        "x": 22.0,
+        "y": 10.353908949066
+      },
+      {
+        "campId": 3,
+        "condition": 2097,
+        "id": 245,
+        "raidId": 3,
+        "state": "marching",
+        "type": "utLanceCarrier",
+        "x": 13.11141731775,
+        "y": 16.52781121596
+      },
+      {
+        "campId": 3,
+        "condition": 2094,
+        "id": 246,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 106,
+        "y": 90
+      },
+      {
+        "campId": 3,
+        "condition": 2411,
+        "id": 247,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 101,
+        "y": 100
+      },
+      {
+        "campId": 3,
+        "condition": 2444,
+        "id": 248,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 102,
+        "y": 100
+      },
+      {
+        "campId": 3,
+        "condition": 2483,
+        "id": 249,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 103,
+        "y": 100
+      },
+      {
+        "campId": 3,
+        "condition": 2504,
+        "id": 250,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 104,
+        "y": 100
+      },
+      {
+        "campId": 3,
+        "condition": 2538,
+        "id": 251,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 105,
+        "y": 100
+      },
+      {
+        "campId": 3,
+        "condition": 2570,
+        "id": 252,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 106,
+        "y": 100
+      },
+      {
+        "campId": 3,
+        "condition": 2112,
+        "id": 253,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 102,
+        "y": 93
+      },
+      {
+        "campId": 3,
+        "condition": 2000,
+        "id": 254,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 101,
+        "y": 86
+      },
+      {
+        "campId": 3,
+        "condition": 2017,
+        "id": 255,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 107,
+        "y": 86
+      },
+      {
+        "campId": 3,
+        "condition": 2029,
+        "id": 256,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 101,
+        "y": 87
+      },
+      {
+        "campId": 3,
+        "condition": 2023,
+        "id": 257,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 107,
+        "y": 87
+      },
+      {
+        "campId": 3,
+        "condition": 2119,
+        "id": 258,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 107,
+        "y": 93
+      },
+      {
+        "campId": 3,
+        "condition": 2084,
+        "id": 259,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 107,
+        "y": 88
+      },
+      {
+        "campId": 3,
+        "condition": 2028,
+        "id": 260,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 101,
+        "y": 89
+      },
+      {
+        "campId": 3,
+        "condition": 2124,
+        "id": 261,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 99,
+        "y": 96
+      },
+      {
+        "campId": 3,
+        "condition": 2031,
+        "id": 262,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 101,
+        "y": 90
+      },
+      {
+        "campId": 3,
+        "condition": 2079,
+        "id": 263,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 107,
+        "y": 90
+      },
+      {
+        "campId": 3,
+        "condition": 2170,
+        "id": 264,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 99,
+        "y": 98
+      },
+      {
+        "campId": 3,
+        "condition": 2457,
+        "id": 265,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 107,
+        "y": 98
+      },
+      {
+        "campId": 3,
+        "condition": 2334,
+        "id": 266,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 99,
+        "y": 99
+      },
+      {
+        "campId": 3,
+        "condition": 2368,
+        "id": 267,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 99,
+        "y": 100
+      },
+      {
+        "campId": 3,
+        "condition": 2582,
+        "id": 268,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 107,
+        "y": 100
+      },
+      {
+        "campId": 3,
+        "condition": 2426,
+        "id": 269,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 99,
+        "y": 101
+      },
+      {
+        "campId": 3,
+        "condition": 2465,
+        "id": 270,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 100,
+        "y": 101
+      },
+      {
+        "campId": 3,
+        "condition": 1971,
+        "id": 271,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 100,
+        "y": 84
+      },
+      {
+        "campId": 3,
+        "condition": 1977,
+        "id": 272,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 101,
+        "y": 84
+      },
+      {
+        "campId": 3,
+        "condition": 1995,
+        "id": 273,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 102,
+        "y": 84
+      },
+      {
+        "campId": 3,
+        "condition": 2492,
+        "id": 274,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 101,
+        "y": 101
+      },
+      {
+        "campId": 3,
+        "condition": 1982,
+        "id": 275,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 104,
+        "y": 84
+      },
+      {
+        "campId": 3,
+        "condition": 1948,
+        "id": 276,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 105,
+        "y": 84
+      },
+      {
+        "campId": 3,
+        "condition": 1938,
+        "id": 277,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 106,
+        "y": 84
+      },
+      {
+        "campId": 3,
+        "condition": 1961,
+        "id": 278,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 107,
+        "y": 84
+      },
+      {
+        "campId": 3,
+        "condition": 1972,
+        "id": 279,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 108,
+        "y": 84
+      },
+      {
+        "campId": 3,
+        "condition": 2524,
+        "id": 280,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 102,
+        "y": 101
+      },
+      {
+        "campId": 3,
+        "condition": 2545,
+        "id": 281,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 103,
+        "y": 101
+      },
+      {
+        "campId": 4,
+        "condition": 2364,
+        "id": 282,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 145,
+        "y": 47
+      },
+      {
+        "campId": 4,
+        "condition": 2326,
+        "id": 283,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 142,
+        "y": 45
+      },
+      {
+        "campId": 4,
+        "condition": 2393,
+        "id": 284,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 142,
+        "y": 47
+      },
+      {
+        "campId": 4,
+        "condition": 2330,
+        "id": 285,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 146,
+        "y": 47
+      },
+      {
+        "campId": 4,
+        "condition": 2417,
+        "id": 286,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 143,
+        "y": 48
+      },
+      {
+        "campId": 4,
+        "condition": 2436,
+        "id": 287,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 144,
+        "y": 48
+      },
+      {
+        "campId": 4,
+        "condition": 2475,
+        "id": 288,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 146,
+        "y": 48
+      },
+      {
+        "campId": 4,
+        "condition": 2043,
+        "id": 289,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 145,
+        "y": 38
+      },
+      {
+        "campId": 4,
+        "condition": 2184,
+        "id": 290,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 143,
+        "y": 43
+      },
+      {
+        "campId": 4,
+        "condition": 2004,
+        "id": 291,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 143,
+        "y": 35
+      },
+      {
+        "campId": 4,
+        "condition": 2320,
+        "id": 292,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 141,
+        "y": 45
+      },
+      {
+        "campId": 4,
+        "condition": 1997,
+        "id": 293,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 143,
+        "y": 36
+      },
+      {
+        "campId": 4,
+        "condition": 2363,
+        "id": 294,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 141,
+        "y": 47
+      },
+      {
+        "campId": 4,
+        "condition": 2337,
+        "id": 295,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 147,
+        "y": 47
+      },
+      {
+        "campId": 4,
+        "condition": 2407,
+        "id": 296,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 141,
+        "y": 48
+      },
+      {
+        "campId": 4,
+        "condition": 2015,
+        "id": 297,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 143,
+        "y": 38
+      },
+      {
+        "campId": 4,
+        "condition": 2377,
+        "id": 298,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 147,
+        "y": 48
+      },
+      {
+        "campId": 4,
+        "condition": 2070,
+        "id": 299,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 143,
+        "y": 39
+      },
+      {
+        "campId": 4,
+        "condition": 2425,
+        "id": 300,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 141,
+        "y": 49
+      },
+      {
+        "campId": 4,
+        "condition": 2093,
+        "id": 301,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 145,
+        "y": 39
+      },
+      {
+        "campId": 4,
+        "condition": 2154,
+        "id": 302,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 146,
+        "y": 39
+      },
+      {
+        "campId": 4,
+        "condition": 2027,
+        "id": 303,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 147,
+        "y": 39
+      },
+      {
+        "campId": 4,
+        "condition": 2463,
+        "id": 304,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 142,
+        "y": 49
+      },
+      {
+        "campId": 4,
+        "condition": 2453,
+        "id": 305,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 143,
+        "y": 49
+      },
+      {
+        "campId": 4,
+        "condition": 2475,
+        "id": 306,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 144,
+        "y": 49
+      },
+      {
+        "campId": 4,
+        "condition": 2497,
+        "id": 307,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 145,
+        "y": 49
+      },
+      {
+        "campId": 4,
+        "condition": 2518,
+        "id": 308,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 146,
+        "y": 49
+      },
+      {
+        "campId": 4,
+        "condition": 2567,
+        "id": 309,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 147,
+        "y": 49
+      },
+      {
+        "campId": 4,
+        "condition": 2157,
+        "id": 310,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 143,
+        "y": 42
+      },
+      {
+        "campId": 4,
+        "condition": 1994,
+        "id": 311,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 142,
+        "y": 35
+      },
+      {
+        "campId": 4,
+        "condition": 1943,
+        "id": 312,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 148,
+        "y": 35
+      },
+      {
+        "campId": 4,
+        "condition": 2028,
+        "id": 313,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 142,
+        "y": 36
+      },
+      {
+        "campId": 4,
+        "condition": 1941,
+        "id": 314,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 148,
+        "y": 36
+      },
+      {
+        "campId": 4,
+        "condition": 2068,
+        "id": 315,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 148,
+        "y": 42
+      },
+      {
+        "campId": 4,
+        "condition": 1985,
+        "id": 316,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 148,
+        "y": 37
+      },
+      {
+        "campId": 4,
+        "condition": 2043,
+        "id": 317,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 142,
+        "y": 38
+      },
+      {
+        "campId": 4,
+        "condition": 2307,
+        "id": 318,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 140,
+        "y": 45
+      },
+      {
+        "campId": 4,
+        "condition": 2055,
+        "id": 319,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 142,
+        "y": 39
+      },
+      {
+        "campId": 4,
+        "condition": 2022,
+        "id": 320,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 148,
+        "y": 39
+      },
+      {
+        "campId": 4,
+        "condition": 2327,
+        "id": 321,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 140,
+        "y": 47
+      },
+      {
+        "campId": 4,
+        "condition": 2327,
+        "id": 322,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 148,
+        "y": 47
+      },
+      {
+        "campId": 4,
+        "condition": 2383,
+        "id": 323,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 140,
+        "y": 48
+      },
+      {
+        "campId": 4,
+        "condition": 2408,
+        "id": 324,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 140,
+        "y": 49
+      },
+      {
+        "campId": 4,
+        "condition": 2621,
+        "id": 325,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 148,
+        "y": 49
+      },
+      {
+        "campId": 4,
+        "condition": 2439,
+        "id": 326,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 140,
+        "y": 50
+      },
+      {
+        "campId": 4,
+        "condition": 2461,
+        "id": 327,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 141,
+        "y": 50
+      },
+      {
+        "campId": 4,
+        "condition": 1988,
+        "id": 328,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 141,
+        "y": 33
+      },
+      {
+        "campId": 4,
+        "condition": 1975,
+        "id": 329,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 142,
+        "y": 33
+      },
+      {
+        "campId": 4,
+        "condition": 1961,
+        "id": 330,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 143,
+        "y": 33
+      },
+      {
+        "campId": 4,
+        "condition": 2483,
+        "id": 331,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 142,
+        "y": 50
+      },
+      {
+        "campId": 4,
+        "condition": 1937,
+        "id": 332,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 145,
+        "y": 33
+      },
+      {
+        "campId": 4,
+        "condition": 1899,
+        "id": 333,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 146,
+        "y": 33
+      },
+      {
+        "campId": 4,
+        "condition": 1886,
+        "id": 334,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 147,
+        "y": 33
+      },
+      {
+        "campId": 4,
+        "condition": 1895,
+        "id": 335,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 148,
+        "y": 33
+      },
+      {
+        "campId": 4,
+        "condition": 1903,
+        "id": 336,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 149,
+        "y": 33
+      },
+      {
+        "campId": 4,
+        "condition": 2519,
+        "id": 337,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 143,
+        "y": 50
+      },
+      {
+        "campId": 4,
+        "condition": 2536,
+        "id": 338,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 144,
+        "y": 50
+      },
+      {
+        "campId": 4,
+        "condition": 2579,
+        "id": 339,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 145,
+        "y": 50
+      },
+      {
+        "campId": 4,
+        "condition": 1915,
+        "id": 340,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 149,
+        "y": 35
+      },
+      {
+        "campId": 4,
+        "condition": 2599,
+        "id": 341,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 146,
+        "y": 50
+      },
+      {
+        "campId": 4,
+        "condition": 1935,
+        "id": 342,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 149,
+        "y": 36
+      },
+      {
+        "campId": 4,
+        "condition": 2639,
+        "id": 343,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 147,
+        "y": 50
+      },
+      {
+        "campId": 4,
+        "condition": 1965,
+        "id": 344,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 149,
+        "y": 37
+      },
+      {
+        "campId": 4,
+        "condition": 2030,
+        "id": 345,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 141,
+        "y": 38
+      },
+      {
+        "campId": 4,
+        "condition": 2613,
+        "id": 346,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 148,
+        "y": 50
+      },
+      {
+        "campId": 4,
+        "condition": 2048,
+        "id": 347,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 141,
+        "y": 39
+      },
+      {
+        "campId": 4,
+        "condition": 1938,
+        "id": 348,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 149,
+        "y": 39
+      },
+      {
+        "campId": 4,
+        "condition": 2085,
+        "id": 349,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 142,
+        "y": 41
+      },
+      {
+        "campId": 4,
+        "condition": 2087,
+        "id": 350,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 143,
+        "y": 41
+      },
+      {
+        "campId": 4,
+        "condition": 2060,
+        "id": 351,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 148,
+        "y": 41
+      },
+      {
+        "campId": 4,
+        "condition": 1998,
+        "id": 352,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 149,
+        "y": 41
+      },
+      {
+        "campId": 4,
+        "condition": 2011,
+        "id": 353,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 149,
+        "y": 42
+      },
+      {
+        "campId": 4,
+        "condition": 2037,
+        "id": 354,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 149,
+        "y": 43
+      },
+      {
+        "campId": 4,
+        "condition": 2171,
+        "id": 355,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 139,
+        "y": 44
+      },
+      {
+        "campId": 4,
+        "condition": 2139,
+        "id": 356,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 149,
+        "y": 44
+      },
+      {
+        "campId": 4,
+        "condition": 2183,
+        "id": 357,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 139,
+        "y": 45
+      },
+      {
+        "campId": 4,
+        "condition": 2315,
+        "id": 358,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 139,
+        "y": 47
+      },
+      {
+        "campId": 4,
+        "condition": 2145,
+        "id": 359,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 149,
+        "y": 47
+      },
+      {
+        "campId": 4,
+        "condition": 2342,
+        "id": 360,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 149,
+        "y": 48
+      },
+      {
+        "campId": 4,
+        "condition": 2395,
+        "id": 361,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 139,
+        "y": 49
+      },
+      {
+        "campId": 4,
+        "condition": 2631,
+        "id": 362,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 149,
+        "y": 49
+      },
+      {
+        "campId": 4,
+        "condition": 2399,
+        "id": 363,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 139,
+        "y": 50
+      },
+      {
+        "campId": 4,
+        "condition": 2670,
+        "id": 364,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 149,
+        "y": 50
+      },
+      {
+        "campId": 4,
+        "condition": 1907,
+        "id": 365,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 145,
+        "y": 32
+      },
+      {
+        "campId": 4,
+        "condition": 1893,
+        "id": 366,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 146,
+        "y": 32
+      },
+      {
+        "campId": 4,
+        "condition": 2468,
+        "id": 367,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 139,
+        "y": 51
+      },
+      {
+        "campId": 4,
+        "condition": 2479,
+        "id": 368,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 140,
+        "y": 51
+      },
+      {
+        "campId": 4,
+        "condition": 2503,
+        "id": 369,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 141,
+        "y": 51
+      },
+      {
+        "campId": 4,
+        "condition": 2541,
+        "id": 370,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 142,
+        "y": 51
+      },
+      {
+        "campId": 4,
+        "condition": 1973,
+        "id": 371,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 140,
+        "y": 33
+      },
+      {
+        "campId": 4,
+        "condition": 2582,
+        "id": 372,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 143,
+        "y": 51
+      },
+      {
+        "campId": 4,
+        "condition": 2621,
+        "id": 373,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 144,
+        "y": 51
+      },
+      {
+        "campId": 4,
+        "condition": 2638,
+        "id": 374,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 145,
+        "y": 51
+      },
+      {
+        "campId": 4,
+        "condition": 2620,
+        "id": 375,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 146,
+        "y": 51
+      },
+      {
+        "campId": 4,
+        "condition": 2666,
+        "id": 376,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 147,
+        "y": 51
+      },
+      {
+        "campId": 4,
+        "condition": 2692,
+        "id": 377,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 148,
+        "y": 51
+      },
+      {
+        "campId": 4,
+        "condition": 1375,
+        "id": 378,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 149,
+        "y": 51
+      },
+      {
+        "campId": 5,
+        "condition": 2438,
+        "id": 379,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 144,
+        "y": 107
+      },
+      {
+        "campId": 5,
+        "condition": 2464,
+        "id": 380,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 144,
+        "y": 109
+      },
+      {
+        "campId": 5,
+        "condition": 2534,
+        "id": 381,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 148,
+        "y": 109
+      },
+      {
+        "campId": 5,
+        "condition": 2522,
+        "id": 382,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 145,
+        "y": 110
+      },
+      {
+        "campId": 5,
+        "condition": 2536,
+        "id": 383,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 146,
+        "y": 110
+      },
+      {
+        "campId": 5,
+        "condition": 2598,
+        "id": 384,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 148,
+        "y": 110
+      },
+      {
+        "campId": 5,
+        "condition": 2312,
+        "id": 385,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 145,
+        "y": 105
+      },
+      {
+        "campId": 5,
+        "condition": 2045,
+        "id": 386,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 147,
+        "y": 100
+      },
+      {
+        "campId": 5,
+        "condition": 2439,
+        "id": 387,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 143,
+        "y": 107
+      },
+      {
+        "campId": 5,
+        "condition": 2023,
+        "id": 388,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 145,
+        "y": 97
+      },
+      {
+        "campId": 5,
+        "condition": 2043,
+        "id": 389,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 145,
+        "y": 98
+      },
+      {
+        "campId": 5,
+        "condition": 2448,
+        "id": 390,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 143,
+        "y": 109
+      },
+      {
+        "campId": 5,
+        "condition": 2559,
+        "id": 391,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 149,
+        "y": 109
+      },
+      {
+        "campId": 5,
+        "condition": 2515,
+        "id": 392,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 143,
+        "y": 110
+      },
+      {
+        "campId": 5,
+        "condition": 2082,
+        "id": 393,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 145,
+        "y": 100
+      },
+      {
+        "campId": 5,
+        "condition": 2618,
+        "id": 394,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 149,
+        "y": 110
+      },
+      {
+        "campId": 5,
+        "condition": 2154,
+        "id": 395,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 145,
+        "y": 101
+      },
+      {
+        "campId": 5,
+        "condition": 2521,
+        "id": 396,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 143,
+        "y": 111
+      },
+      {
+        "campId": 5,
+        "condition": 2153,
+        "id": 397,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 147,
+        "y": 101
+      },
+      {
+        "campId": 5,
+        "condition": 2085,
+        "id": 398,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 148,
+        "y": 101
+      },
+      {
+        "campId": 5,
+        "condition": 2061,
+        "id": 399,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 149,
+        "y": 101
+      },
+      {
+        "campId": 5,
+        "condition": 2538,
+        "id": 400,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 144,
+        "y": 111
+      },
+      {
+        "campId": 5,
+        "condition": 2591,
+        "id": 401,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 145,
+        "y": 111
+      },
+      {
+        "campId": 5,
+        "condition": 2608,
+        "id": 402,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 146,
+        "y": 111
+      },
+      {
+        "campId": 5,
+        "condition": 2641,
+        "id": 403,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 147,
+        "y": 111
+      },
+      {
+        "campId": 5,
+        "condition": 2676,
+        "id": 404,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 148,
+        "y": 111
+      },
+      {
+        "campId": 5,
+        "condition": 1332,
+        "id": 405,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 149,
+        "y": 111
+      },
+      {
+        "campId": 5,
+        "condition": 2310,
+        "id": 406,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 145,
+        "y": 104
+      },
+      {
+        "campId": 5,
+        "condition": 2003,
+        "id": 407,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 144,
+        "y": 97
+      },
+      {
+        "campId": 5,
+        "condition": 1939,
+        "id": 408,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 150,
+        "y": 97
+      },
+      {
+        "campId": 5,
+        "condition": 2048,
+        "id": 409,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 144,
+        "y": 98
+      },
+      {
+        "campId": 5,
+        "condition": 1993,
+        "id": 410,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 150,
+        "y": 98
+      },
+      {
+        "campId": 5,
+        "condition": 2303,
+        "id": 411,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 150,
+        "y": 104
+      },
+      {
+        "campId": 5,
+        "condition": 2018,
+        "id": 412,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 150,
+        "y": 99
+      },
+      {
+        "campId": 5,
+        "condition": 2093,
+        "id": 413,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 144,
+        "y": 100
+      },
+      {
+        "campId": 5,
+        "condition": 2418,
+        "id": 414,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 142,
+        "y": 107
+      },
+      {
+        "campId": 5,
+        "condition": 2138,
+        "id": 415,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 144,
+        "y": 101
+      },
+      {
+        "campId": 5,
+        "condition": 2097,
+        "id": 416,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 150,
+        "y": 101
+      },
+      {
+        "campId": 5,
+        "condition": 2461,
+        "id": 417,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 142,
+        "y": 109
+      },
+      {
+        "campId": 5,
+        "condition": 2594,
+        "id": 418,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 150,
+        "y": 109
+      },
+      {
+        "campId": 5,
+        "condition": 2463,
+        "id": 419,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 142,
+        "y": 110
+      },
+      {
+        "campId": 5,
+        "condition": 2515,
+        "id": 420,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 142,
+        "y": 111
+      },
+      {
+        "campId": 5,
+        "condition": 1372,
+        "id": 421,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 150,
+        "y": 111
+      },
+      {
+        "campId": 5,
+        "condition": 2577,
+        "id": 422,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 142,
+        "y": 112
+      },
+      {
+        "campId": 5,
+        "condition": 2586,
+        "id": 423,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 143,
+        "y": 112
+      },
+      {
+        "campId": 5,
+        "condition": 1986,
+        "id": 424,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 143,
+        "y": 95
+      },
+      {
+        "campId": 5,
+        "condition": 1990,
+        "id": 425,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 144,
+        "y": 95
+      },
+      {
+        "campId": 5,
+        "condition": 1989,
+        "id": 426,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 145,
+        "y": 95
+      },
+      {
+        "campId": 5,
+        "condition": 2621,
+        "id": 427,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 144,
+        "y": 112
+      },
+      {
+        "campId": 5,
+        "condition": 1936,
+        "id": 428,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 147,
+        "y": 95
+      },
+      {
+        "campId": 5,
+        "condition": 1936,
+        "id": 429,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 148,
+        "y": 95
+      },
+      {
+        "campId": 5,
+        "condition": 1876,
+        "id": 430,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 149,
+        "y": 95
+      },
+      {
+        "campId": 5,
+        "condition": 1889,
+        "id": 431,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 150,
+        "y": 95
+      },
+      {
+        "campId": 5,
+        "condition": 1912,
+        "id": 432,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 151,
+        "y": 95
+      },
+      {
+        "campId": 5,
+        "condition": 2661,
+        "id": 433,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 145,
+        "y": 112
+      },
+      {
+        "campId": 5,
+        "condition": 2684,
+        "id": 434,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 146,
+        "y": 112
+      },
+      {
+        "campId": 5,
+        "condition": 1341,
+        "id": 435,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 147,
+        "y": 112
+      },
+      {
+        "campId": 5,
+        "condition": 1955,
+        "id": 436,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 151,
+        "y": 97
+      },
+      {
+        "campId": 5,
+        "condition": 1390,
+        "id": 437,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 148,
+        "y": 112
+      },
+      {
+        "campId": 5,
+        "condition": 1945,
+        "id": 438,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 151,
+        "y": 98
+      },
+      {
+        "campId": 5,
+        "condition": 1416,
+        "id": 439,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 149,
+        "y": 112
+      },
+      {
+        "campId": 5,
+        "condition": 2013,
+        "id": 440,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 151,
+        "y": 99
+      },
+      {
+        "campId": 5,
+        "condition": 2077,
+        "id": 441,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 143,
+        "y": 100
+      },
+      {
+        "campId": 5,
+        "condition": 1453,
+        "id": 442,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 150,
+        "y": 112
+      },
+      {
+        "campId": 5,
+        "condition": 2123,
+        "id": 443,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 143,
+        "y": 101
+      },
+      {
+        "campId": 5,
+        "condition": 2024,
+        "id": 444,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 151,
+        "y": 101
+      },
+      {
+        "campId": 5,
+        "condition": 2292,
+        "id": 445,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 144,
+        "y": 103
+      },
+      {
+        "campId": 5,
+        "condition": 2299,
+        "id": 446,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 145,
+        "y": 103
+      },
+      {
+        "campId": 5,
+        "condition": 2297,
+        "id": 447,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 150,
+        "y": 103
+      },
+      {
+        "campId": 5,
+        "condition": 2057,
+        "id": 448,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 151,
+        "y": 103
+      },
+      {
+        "campId": 5,
+        "condition": 2103,
+        "id": 449,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 151,
+        "y": 104
+      },
+      {
+        "campId": 5,
+        "condition": 2208,
+        "id": 450,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 151,
+        "y": 105
+      },
+      {
+        "campId": 5,
+        "condition": 2392,
+        "id": 451,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 141,
+        "y": 106
+      },
+      {
+        "campId": 5,
+        "condition": 2348,
+        "id": 452,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 151,
+        "y": 106
+      },
+      {
+        "campId": 5,
+        "condition": 2338,
+        "id": 453,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 141,
+        "y": 107
+      },
+      {
+        "campId": 5,
+        "condition": 2443,
+        "id": 454,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 141,
+        "y": 109
+      },
+      {
+        "campId": 5,
+        "condition": 2432,
+        "id": 455,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 151,
+        "y": 109
+      },
+      {
+        "campId": 5,
+        "condition": 2687,
+        "id": 456,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 151,
+        "y": 110
+      },
+      {
+        "campId": 5,
+        "condition": 2515,
+        "id": 457,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 141,
+        "y": 111
+      },
+      {
+        "campId": 5,
+        "condition": 1400,
+        "id": 458,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 151,
+        "y": 111
+      },
+      {
+        "campId": 5,
+        "condition": 2525,
+        "id": 459,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 141,
+        "y": 112
+      },
+      {
+        "campId": 5,
+        "condition": 1467,
+        "id": 460,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 151,
+        "y": 112
+      },
+      {
+        "campId": 5,
+        "condition": 1941,
+        "id": 461,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 147,
+        "y": 94
+      },
+      {
+        "campId": 5,
+        "condition": 1933,
+        "id": 462,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 148,
+        "y": 94
+      },
+      {
+        "campId": 5,
+        "condition": 2606,
+        "id": 463,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 141,
+        "y": 113
+      },
+      {
+        "campId": 5,
+        "condition": 2609,
+        "id": 464,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 142,
+        "y": 113
+      },
+      {
+        "campId": 5,
+        "condition": 2662,
+        "id": 465,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 143,
+        "y": 113
+      },
+      {
+        "campId": 5,
+        "condition": 2690,
+        "id": 466,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 144,
+        "y": 113
+      },
+      {
+        "campId": 5,
+        "condition": 1990,
+        "id": 467,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 142,
+        "y": 95
+      },
+      {
+        "campId": 5,
+        "condition": 1356,
+        "id": 468,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 145,
+        "y": 113
+      },
+      {
+        "campId": 5,
+        "condition": 1381,
+        "id": 469,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 146,
+        "y": 113
+      },
+      {
+        "campId": 5,
+        "condition": 1411,
+        "id": 470,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 147,
+        "y": 113
+      },
+      {
+        "campId": 5,
+        "condition": 1450,
+        "id": 471,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 148,
+        "y": 113
+      },
+      {
+        "campId": 5,
+        "condition": 1471,
+        "id": 472,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 149,
+        "y": 113
+      },
+      {
+        "campId": 5,
+        "condition": 1505,
+        "id": 473,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 150,
+        "y": 113
+      },
+      {
+        "campId": 5,
+        "condition": 1511,
+        "id": 474,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 151,
+        "y": 113
+      },
+      {
+        "campId": 5,
+        "condition": 2445,
+        "id": 475,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 140,
+        "y": 110
+      },
+      {
+        "campId": 5,
+        "condition": 1357,
+        "id": 476,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 152,
+        "y": 110
+      },
+      {
+        "campId": 5,
+        "condition": 2075,
+        "id": 477,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 142,
+        "y": 100
+      },
+      {
+        "campId": 5,
+        "condition": 2488,
+        "id": 478,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 140,
+        "y": 111
+      },
+      {
+        "campId": 5,
+        "condition": 2122,
+        "id": 479,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 142,
+        "y": 101
+      },
+      {
+        "campId": 5,
+        "condition": 1421,
+        "id": 480,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 152,
+        "y": 111
+      },
+      {
+        "campId": 5,
+        "condition": 2508,
+        "id": 481,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 140,
+        "y": 112
+      },
+      {
+        "campId": 5,
+        "condition": 1499,
+        "id": 482,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 152,
+        "y": 112
+      },
+      {
+        "campId": 5,
+        "condition": 2582,
+        "id": 483,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 140,
+        "y": 113
+      },
+      {
+        "campId": 5,
+        "condition": 1521,
+        "id": 484,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 152,
+        "y": 113
+      },
+      {
+        "campId": 5,
+        "condition": 2649,
+        "id": 485,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 140,
+        "y": 114
+      },
+      {
+        "campId": 5,
+        "condition": 2674,
+        "id": 486,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 141,
+        "y": 114
+      },
+      {
+        "campId": 5,
+        "condition": 2682,
+        "id": 487,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 142,
+        "y": 114
+      },
+      {
+        "campId": 5,
+        "condition": 1368,
+        "id": 488,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 143,
+        "y": 114
+      },
+      {
+        "campId": 5,
+        "condition": 1418,
+        "id": 489,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 144,
+        "y": 114
+      },
+      {
+        "campId": 5,
+        "condition": 1426,
+        "id": 490,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 145,
+        "y": 114
+      },
+      {
+        "campId": 5,
+        "condition": 1451,
+        "id": 491,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 146,
+        "y": 114
+      },
+      {
+        "campId": 5,
+        "condition": 1478,
+        "id": 492,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 147,
+        "y": 114
+      },
+      {
+        "campId": 5,
+        "condition": 1505,
+        "id": 493,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 148,
+        "y": 114
+      },
+      {
+        "campId": 5,
+        "condition": 1521,
+        "id": 494,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 149,
+        "y": 114
+      },
+      {
+        "campId": 5,
+        "condition": 1546,
+        "id": 495,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 150,
+        "y": 114
+      },
+      {
+        "campId": 5,
+        "condition": 1546,
+        "id": 496,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 151,
+        "y": 114
+      },
+      {
+        "campId": 5,
+        "condition": 1553,
+        "id": 497,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 152,
+        "y": 114
+      },
+      {
+        "campId": 5,
+        "condition": 2037,
+        "id": 498,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 139,
+        "y": 101
+      },
+      {
+        "campId": 5,
+        "condition": 2096,
+        "id": 499,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 141,
+        "y": 101
+      },
+      {
+        "campId": 5,
+        "condition": 1980,
+        "id": 500,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 145,
+        "y": 93
+      },
+      {
+        "campId": 5,
+        "condition": 2008,
+        "id": 501,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 153,
+        "y": 101
+      },
+      {
+        "campId": 5,
+        "condition": 2131,
+        "id": 502,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 139,
+        "y": 103
+      },
+      {
+        "campId": 5,
+        "condition": 2164,
+        "id": 504,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 139,
+        "y": 104
+      },
+      {
+        "campId": 5,
+        "condition": 1935,
+        "id": 506,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 151,
+        "y": 93
+      },
+      {
+        "campId": 5,
+        "condition": 2295,
+        "id": 507,
+        "state": "idle",
+        "type": "utAxeFighter",
+        "x": 139,
+        "y": 105
+      },
+      {
+        "campId": 5,
+        "condition": 1944,
+        "id": 508,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 153,
+        "y": 93
+      },
+      {
+        "campId": 5,
+        "condition": 1971,
+        "id": 509,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 141,
+        "y": 94
+      },
+      {
+        "campId": 5,
+        "condition": 1921,
+        "id": 510,
+        "state": "idle",
+        "type": "utLanceCarrier",
+        "x": 153,
+        "y": 94
+      },
+      {
+        "campId": 5,
+        "condition": 1957,
+        "id": 511,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 141,
+        "y": 95
+      },
+      {
+        "campId": 5,
+        "condition": 1950,
+        "id": 512,
+        "state": "idle",
+        "type": "utMilitia",
+        "x": 153,
+        "y": 95
+      },
+      {
+        "campId": 5,
+        "condition": 2302,
+        "id": 514,
+        "state": "idle",
+        "type": "utBowman",
+        "x": 139,
+        "y": 106
+      }
+    ],
+    "food": 7,
+    "objectives": [
+      {
+        "done": false,
+        "id": "forts",
+        "name": "征服边境",
+        "page": "army",
+        "target": 5,
+        "text": "消灭各势力军队并接管领地",
+        "value": 0
+      },
+      {
+        "building": "htInn",
+        "done": true,
+        "id": "supply",
+        "name": "军民有粮",
+        "optional": true,
+        "page": "inspect",
+        "target": 3,
+        "text": "累计完成用餐",
+        "value": 66
+      }
+    ],
+    "population": 0,
+    "result": "defeat",
+    "tick": 26445
+  },
+  "cpu.json": {
+    "cpuSeconds": 340.467145
+  },
+  "sourceUnchangedDuringRun": true,
+  "outputHashes": {
+    "report.json": "b060dc1b4377975c5c050c76c923606d8ea31ac2682290f8eb80c87b834719f2",
+    "console.log": "ae314d2f18f1e1bc0fa701c300c692a4155b2398ae55ccdb41a49b25afef242a",
+    "commands.jsonl": "8824818bcbd3e3a653ffeb65a73dd748518f73917161a440d414f51287f8c8ee",
+    "steering.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "events.jsonl": "82cc3d880bb9a22e8d50025075688e58aa50ccb2c47e01c62bf7ed7214b03221",
+    "cpu.json": "a98d03ccfc0da6cc2cbd049463d39be48fbc16cfce745057241469f902766337",
+    "samples.jsonl": "75f94429935b5b07d5923a4ba8044c26c7da3d30d9dbd7cb00401d4ab311e9af",
+    "progress.json": "ec8f9fac4bbd7499f662e6f77e048e87bb00c3fc8238d328e13c15ea6a70eae5",
+    "final.json": "7924b379d92a68807f4b78622cec624cf6e761454e2c2baa6ee8168ce07757bd",
+    "initial.json": "5329b06eacf3cfc58490895d8135ecf0e1b094d8acd74fb0d3011cc290460ce3"
+  }
+}
