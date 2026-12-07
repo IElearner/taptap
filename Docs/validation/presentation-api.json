@@ -1,0 +1,18 @@
+{
+  "schema": "merchant-knights-presentation-api-1",
+  "editorTests": {
+    "passed": 22,
+    "failed": 0,
+    "report": "../../Reports/presentation-frame-tests.xml",
+    "sha256": "010ad79eb1d744819c6deda87366ded9f1468f6ae2d2c7ec3b223cd348421507"
+  },
+  "scope": "Frozen Scene pure unit poses and minimal building projection; formal seed17 tick0/100 only, not complete game presentation",
+  "authorityMutationOnRead": "none detected after normal/interpolated/paused pose queries",
+  "macPlayerRuntime": "PASS",
+  "macPlayerLog": "../../Reports/mac-presentation-player.log",
+  "webglIL2CPPBuild": "PASS",
+  "webglBuildLog": "../../Reports/build-webgl-presentation-probe.log",
+  "actualWebGLBrowserRuntime": "pending: Mac locked; desktop tool could not operate browser",
+  "wholeGameAnd300People": "pending",
+  "adapterSHA256": "efce3b102ef2bc0dc413899126567e8536841e38fdacf33a195d0f2e04afab55"
+}

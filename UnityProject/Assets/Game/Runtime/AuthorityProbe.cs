@@ -24,13 +24,20 @@ namespace MerchantKnights.Runtime
                 var source = Resources.Load<TextAsset>("LegacyAuthority.lua");
                 var expected = JsonUtility.FromJson<Expected>(Resources.Load<TextAsset>("AuthorityProbeExpected").text);
                 using var authority = new LuaAuthority(source.text, true);
+                authority.EnablePresentation(Resources.Load<TextAsset>("LegacyPresentation.lua").text);
                 authority.NewGame("peace", "normal", 17);
                 authority.Step(100); authority.Check();
+                var frame = (LuaTable)ExactSaveCodec.Decode(authority.PresentationFrame(0)).Data;
+                var unit = (LuaTable)frame.Table("units")[5L];
+                var point = unit.Table("position");
+                bool posePassed = frame.Integer("tick") == 100 && frame.Table("units").Count == 9
+                    && Math.Abs(Convert.ToDouble(point[1L]) - 24.0352) < 1e-8
+                    && Math.Abs(Convert.ToDouble(point[3L]) - 28.20608) < 1e-8;
                 string snapshot = authority.Snapshot();
                 using var hash = SHA256.Create();
                 string sha = BitConverter.ToString(hash.ComputeHash(Encoding.UTF8.GetBytes(snapshot))).Replace("-", "").ToLowerInvariant();
-                bool passed = sha == expected.sha256;
-                result = (passed ? "PASS" : "FAIL") + " | original NativeSession Lua 5.4.8 | seed 17 | 100 real simulation ticks | SHA256 " + sha;
+                bool passed = sha == expected.sha256 && posePassed;
+                result = (passed ? "PASS" : "FAIL") + " | original NativeSession Lua 5.4.8 | original Scene poses " + (posePassed ? "PASS" : "FAIL") + " | seed 17 | 100 real simulation ticks | SHA256 " + sha;
                 if (!passed) Debug.LogError(result); else Debug.Log(result);
             }
             catch (Exception error) { result = "FAIL | " + error; Debug.LogException(error); }

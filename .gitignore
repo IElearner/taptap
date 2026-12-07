@@ -43,6 +43,7 @@ Captures/
 .local-evidence/
 UnityProject/Assets/Game/Plugins/macOS/*.dylib
 UnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt
+UnityProject/Assets/Game/Resources/LegacyPresentation.lua.txt
 UnityProject/Assets/Game/Resources/AuthorityProbeExpected.json
 UnityProject/Assets/Game/Resources/LegacyAuthorityDataHashes.json
 

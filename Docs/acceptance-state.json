@@ -29,12 +29,16 @@
     "M2-art-import": {
       "status": "in-progress",
       "evidence": [
-        "validation/import-calibration.json"
+        "validation/import-calibration.json",
+        "validation/catalog-dependencies.json",
+        "../ArtSource/source-integrity.json"
       ]
     },
     "M3-professions-navigation": {
-      "status": "not-started",
-      "evidence": []
+      "status": "in-progress",
+      "evidence": [
+        "validation/presentation-api.json"
+      ]
     },
     "M4-ui-environment": {
       "status": "not-started",
@@ -76,5 +80,5 @@
     "release": "first migrated Unity version; do not tag or publish partial stages",
     "userInstructionDate": "2026-12-07"
   },
-  "ruleBackendDecision": "Preserve original Lua 5.4.8 NativeSession behind a narrow C# API; seed17 100-tick world/actors/cargo parity demonstrated in Editor, Mac player and actual WebGL/IL2CPP browser. Wider regression and presentation migration remain."
+  "ruleBackendDecision": "Preserve original Lua 5.4.8 NativeSession behind a narrow C# API; seed17 100-tick world/actors/cargo parity demonstrated in Editor, Mac player and actual WebGL/IL2CPP browser. Wider regression and presentation migration remain. Pure original Scene pose queries now pass Editor and Mac player without changing authority; new WebGL browser runtime check awaits unlocked desktop."
 }

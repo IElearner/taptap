@@ -62,6 +62,7 @@ resources = game / 'UnityProject/Assets/Game/Resources'
 resources.mkdir(exist_ok=True)
 bundle = resources / 'LegacyAuthority.lua.txt'
 bundle.write_text(''.join(parts))
+(resources / 'LegacyPresentation.lua.txt').write_text((game / 'Tools/presentation_adapter.lua').read_text())
 checkpoint = game / '.local-fixtures/formal-native-peace-seed17-tick100.exact2.json'
 (resources / 'AuthorityProbeExpected.json').write_text(json.dumps({
     'sha256': hashlib.sha256(checkpoint.read_bytes()).hexdigest(),

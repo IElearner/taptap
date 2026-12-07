@@ -1,0 +1,59 @@
+{
+  "schema": "merchant-knights-runtime-asset-closure-1",
+  "status": "catalog-closure-resolved",
+  "scope": "Evaluated architectural/actor/workstation/production/roof/exterior/deposit catalogs and transitive XML. UI, terrain, weather and additional dynamic presentation roots still pending.",
+  "catalogSha256": "618a631a69b6da840b92fc92823e1653da9abe6a2e0417875744c78ada805122",
+  "counts": {
+    "buildings": 35,
+    "mobileActors": 33,
+    "buildingActors": 35,
+    "productionBanks": 24,
+    "files": 17667,
+    "bytes": 2165387505,
+    "kinds": {
+      "xml:node": 377,
+      "xml:material": 196,
+      ".png": 272,
+      "xml:texture": 395,
+      ".mdl:UMD2": 14217,
+      ".jpg": 123,
+      "xml:technique": 1,
+      "xml:scene": 36,
+      ".ani": 2019,
+      ".json": 31
+    }
+  },
+  "missing": {},
+  "externalEngineResources": {
+    "Techniques/PBR/PBRDiffNormal.xml": [
+      "xml:scheme1-v4-tools/Materials/WorkshopAlloy.xml"
+    ],
+    "Techniques/PBR/PBRMetallicRoughDiffNormalSpec.xml": [
+      "xml:tripo-sawmill-v2/saw/material.xml"
+    ],
+    "Techniques/PBR/PBRDiffNormalEmissiveAlpha.xml": [
+      "xml:scheme1-v3/shared/Materials/AmberGlazing.xml"
+    ],
+    "Textures/DefaultNormal.tga": [
+      "xml:scheme1-v5/shared/Techniques/PBRDiffNormalVCol.xml"
+    ],
+    "Techniques/PBR/PBRDiffNormalAlpha.xml": [
+      "xml:scheme1-v4/shared/Materials/AmberGlazing.xml"
+    ],
+    "Techniques/PBR/PBRMetallicRoughDiffNormalSpecVCol.xml": [
+      "xml:building-exteriors-v3/Opaque.xml"
+    ],
+    "Techniques/NoTextureAlpha.xml": [
+      "xml:scheme1-v4-tools/Materials/CandleFlameOff.xml"
+    ],
+    "Techniques/PBR/PBRDiff.xml": [
+      "xml:dining-food-v2/Materials/ServedFood.xml"
+    ],
+    "Techniques/NoTexture.xml": [
+      "xml:deposits-v1/Materials/htQuarry.xml"
+    ]
+  },
+  "visualAcceptance": "pending",
+  "fullGameDependencyClosure": "pending",
+  "evidence": "../../Reports/runtime-asset-map.json"
+}
