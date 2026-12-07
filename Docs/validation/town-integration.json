@@ -1,0 +1,46 @@
+{
+  "schema": "merchant-knights-town-integration-1",
+  "status": "in-progress",
+  "adoptedCatalog": {
+    "buildings": 35,
+    "rigSelections": 68,
+    "animations": 2103,
+    "props": 160,
+    "referenceStyle": "resource addresses; no eager rig/texture references"
+  },
+  "liveTown": {
+    "mode": "peace",
+    "seed": 17,
+    "tick": 100,
+    "buildings": 4,
+    "actors": 9,
+    "terrainVertices": 517776,
+    "capture": "../../Captures/Town/formal-peace-seed17-tick100.png"
+  },
+  "editorTests": {
+    "casesValidated": 30,
+    "latestFullRun": {
+      "passed": 29,
+      "failed": 1,
+      "report": "../../Reports/town-and-persistence-tests.xml",
+      "sha256": "02b1b7167546726d052e02c4145f1ceaff4b9f735ac9c010f8f98bc426e6c4e0"
+    },
+    "targetedRestoreRetest": {
+      "passed": 1,
+      "failed": 0,
+      "report": "../../Reports/persistence-restore-oracle-tests.xml",
+      "sha256": "ad5aa5d2142338338ec57ae779ec553f431bf6245478381c8da5ec3b8ada7695"
+    }
+  },
+  "restorationDifference": "Unmodified original restore increments navigationRevision and corresponding path cache generation tokens. Full restored result is checked against original Persistence.Write/Read; continuous gameplay comparison normalizes only this revision in world and the two path-cache strings.",
+  "terrainComparison": "Independent CLI/embedded-Lua recordings preserve all triangle float bits and winding; chunk/triangle emission order is not guaranteed by original Lua table traversal. Math/GPU equivalence to original engine remains pending.",
+  "remaining": [
+    "complete frontend and input",
+    "full environment and production interactions",
+    "all modes and population300",
+    "streaming/fades/LOD performance",
+    "original engine visual comparison",
+    "platform acceptance"
+  ],
+  "remotePush": false
+}

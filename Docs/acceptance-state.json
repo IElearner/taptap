@@ -37,12 +37,16 @@
     "M3-professions-navigation": {
       "status": "in-progress",
       "evidence": [
-        "validation/presentation-api.json"
+        "validation/presentation-api.json",
+        "validation/town-integration.json"
       ]
     },
     "M4-ui-environment": {
-      "status": "not-started",
-      "evidence": []
+      "status": "in-progress",
+      "evidence": [
+        "validation/town-integration.json",
+        "validation/road-shader-conversion.json"
+      ]
     },
     "M5-formal-gameplay": {
       "status": "not-started",

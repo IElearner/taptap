@@ -10,6 +10,7 @@ namespace MerchantKnights.Core
         private readonly NativeLuaState vm;
         private readonly bool nativeSession;
         private bool presentationEnabled;
+        private bool geometryEnabled;
         public LuaAuthority(string verifiedSourceBundle, bool nativeSession = false)
         {
             this.nativeSession = nativeSession;
@@ -48,12 +49,45 @@ namespace MerchantKnights.Core
                 throw new ArgumentOutOfRangeException(nameof(interpolationFraction));
             return vm.Execute("return __mk_presentation.Frame(" + interpolationFraction.ToString("R", CultureInfo.InvariantCulture) + "," + (paused ? "true" : "false") + ")");
         }
+        public void ConfigurePresentation(string skeletonMetadata)
+        {
+            if(!presentationEnabled)throw new InvalidOperationException("Presentation is not enabled.");
+            vm.Execute("__mk_presentation.Configure(cjson.decode("+Quote(skeletonMetadata)+"));return ''");
+        }
+        public void SetDisplaySpeed(int speed)
+        {
+            if(speed!=1&&speed!=2)throw new ArgumentOutOfRangeException(nameof(speed));
+            vm.Execute("__mk_world.speed="+(speed*2).ToString(CultureInfo.InvariantCulture)+";return ''");
+        }
+        public void RestoreSnapshot(string payload)
+        {
+            if(!nativeSession)throw new InvalidOperationException("Full session restoration requires NativeSession.");
+            var data=ExactSaveCodec.Decode(payload).Data as LuaTable??throw new FormatException("Session save must be a table.");
+            data.Table("world");
+            if(data.Get("domain")is string domain&&domain!="original-sim-3d-normal-v1")throw new FormatException("Incompatible save domain.");
+            if(data.Get("version")!=null&&!(data.Get("version")is long version&&version==1))throw new FormatException("Incompatible save version.");
+            vm.Execute("local d=require('platform.Codec').Decode("+Quote(payload)+");local w,why=require('sim.Game').Restore(d.world);assert(w,why);"
+                +"local native=require('scheme1.NativeSession');local candidate=native.Attach(w,d.actors,d.cargo);local ok,errors=native.Check(candidate);"
+                +"if not ok then native.Close(candidate);error(table.concat(errors,'; '))end;"
+                +"if __mk_session then native.Close(__mk_session)end;__mk_session=candidate;__mk_world=candidate.authority;return ''");
+            if(presentationEnabled)vm.Execute("__mk_presentation.Attach(__mk_session);return ''");
+        }
         public void Step(int count = 1)
         {
             if (count < 0) throw new ArgumentOutOfRangeException(nameof(count));
             vm.Execute("for i=1," + count.ToString(CultureInfo.InvariantCulture) + " do "
                 + (presentationEnabled ? "__mk_presentation.BeforeStep();" : "") + "assert("
                 + (nativeSession ? "require('scheme1.NativeSession').Step(__mk_session)" : "require('sim.Game').Step(__mk_world)") + ") end;return ''");
+        }
+        public void EnableGeometryRecording(string verifiedRecorder)
+        {
+            if(!nativeSession)throw new InvalidOperationException("Terrain recording requires NativeSession.");
+            vm.Execute("__mk_graphics=(function()\n"+verifiedRecorder+"\nend)();return ''");geometryEnabled=true;
+        }
+        public byte[] TerrainGeometry()
+        {
+            if(!geometryEnabled)throw new InvalidOperationException("Geometry recording is not enabled.");
+            return vm.ExecuteBytes("return __mk_graphics.Terrain(__mk_session.view)");
         }
         public string Snapshot()
             => vm.Execute("return require('platform.Codec').Encode(" + (nativeSession

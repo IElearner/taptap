@@ -28,6 +28,9 @@ namespace MerchantKnights.Core
         }
 
         public string Execute(string source)
+            => Encoding.UTF8.GetString(ExecuteBytes(source));
+
+        public byte[] ExecuteBytes(string source)
         {
             if (state == IntPtr.Zero) throw new ObjectDisposedException(nameof(NativeLuaState));
             byte[] bytes = Encoding.UTF8.GetBytes(source);
@@ -36,9 +39,8 @@ namespace MerchantKnights.Core
             if (count > int.MaxValue) throw new InvalidOperationException("Lua output exceeds managed string limit.");
             byte[] result = new byte[(int)count];
             if (result.Length > 0) Marshal.Copy(output, result, 0, result.Length);
-            string text = Encoding.UTF8.GetString(result);
-            if (status != 0) throw new InvalidOperationException("Original Lua authority: " + text);
-            return text;
+            if (status != 0) throw new InvalidOperationException("Original Lua authority: " + Encoding.UTF8.GetString(result));
+            return result;
         }
 
         public void Dispose()

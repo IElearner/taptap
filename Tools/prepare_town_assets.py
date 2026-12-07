@@ -1,0 +1,145 @@
+#!/usr/bin/env python3
+"""Stage adopted architecture, rigs and animation clips; never select directory versions."""
+import hashlib
+import json
+import shutil
+import struct
+import xml.etree.ElementTree as ET
+from pathlib import Path, PurePosixPath
+
+game = Path(__file__).resolve().parents[1]
+assets = game.parent / 'LegacyPrivate/LegacyPublish/assets'
+catalog = json.loads((game / '.local-fixtures/runtime-catalog.json').read_text())
+audited = json.loads((game / '.local-fixtures/runtime-asset-map.json').read_text())['files']
+destination = game / 'UnityProject/Assets/Game/Imported/Legacy'
+pending, records = [], {}
+
+def resource(path):
+    if path:
+        pending.append(path)
+    return path
+
+def model_record(key, definition):
+    model = resource(definition['model'])
+    materials = definition.get('materials') or [definition['material']]
+    for material in materials:
+        resource(material)
+    return dict(key=key, model=model, materials=materials)
+
+buildings = []
+for kind, definition in catalog['buildings'].items():
+    exterior = catalog['exteriors'][kind]
+    record = model_record(kind, exterior)
+    record.update(prefab=resource(definition['prefab']), roofNodes=definition.get('roofNodes', []))
+    buildings.append(record)
+actors = []
+for kind, group in [('mobile', catalog['actors']['mobile']), ('byBuilding', catalog['actors']['byBuilding'])]:
+    for key, definition in group.items():
+        record = model_record(key if kind == 'mobile' else '@' + key, definition)
+        record['role'] = definition['role']
+        record['simulationRole'] = definition.get('simulationRole',definition['role'])
+        record['clips'] = []
+        for name, clip in definition['clips'].items():
+            path = clip.get('file') or definition.get('animationRoot', definition['model'].rsplit('/', 1)[0] + '/') + name + '.ani'
+            if (assets / path).is_file():
+                resource(path)
+                record['clips'].append(dict(name=name, path=path))
+        bank = definition.get('rackBank', {})
+        for key in ('animation', 'carryAnimation'):
+            resource(bank.get(key))
+        motion = 'sawmill' if 'SawSocket' in definition.get('sockets', {}) else definition['role']
+        for suffix in ('-arms.ani', '-gait.ani'):
+            path = 'tripo-cast-v1/body-motion/' + motion + suffix
+            if (assets / path).is_file():
+                resource(path)
+                record['clips'].append(dict(name=motion + suffix, path=path))
+        seated = definition.get('seatedModel')
+        if seated:
+            resource(seated['model'])
+        actors.append(record)
+props = []
+prop_definitions = dict(catalog['props'])
+prop_definitions.update(catalog['equipment'].get('environmentProps',{}))
+for key, definition in prop_definitions.items():
+    if definition.get('model'):
+        props.append(model_record(key, definition))
+    for field in ('prefab', 'scene'):
+        resource(definition.get(field))
+terrain = ['scheme1/environment/alluvium-v1/Soil.xml', 'scheme1/environment/cliff-v1/Bedrock.xml',
+           'scheme1/environment/kam-road/StoneSurface.xml',
+           'scheme1/environment/MeadowTurfMaterial.xml', 'scheme1-v5/shared/Materials/scheme1-v4-TimberAndStone.xml',
+           'environment-atmosphere-v1/ValleyTurf.xml', 'environment-atmosphere-v1/ValleyTufts.xml',
+           'environment-atmosphere-v1/ValleyWater.xml', 'river-meadow-v2/MeadowTurf.xml',
+           'river-meadow-v2/RiverWater.xml', 'river-meadow-v2/WetBankSurface.xml']
+for path in terrain:
+    resource(path)
+while pending:
+    relative = pending.pop()
+    if relative in records:
+        continue
+    path = PurePosixPath(relative)
+    if path.is_absolute() or '..' in path.parts or '\\' in relative:
+        raise ValueError(f'Unsafe resource path: {relative}')
+    raw = (assets / relative).read_bytes()
+    digest = hashlib.sha256(raw).hexdigest()
+    if relative in audited:
+        assert digest == audited[relative]['sha256'], relative
+    dependencies = []
+    if path.suffix == '.xml':
+        root = ET.fromstring(raw)
+        for element in root.iter():
+            if element.tag == 'texture' and element.get('name'):
+                ref = element.get('name')
+                if not ref.startswith('Textures/Default'):
+                    dependencies.append(ref)
+            if element.tag == 'surfacetexture' and element.get('texture'):
+                dependencies.append(element.get('texture'))
+            if element.tag == 'attribute' and element.get('name') in ('Model', 'Material'):
+                dependencies += [x for x in element.get('value', '').split(';')[1:] if x]
+    elif path.suffix.lower() in ('.png', '.jpg', '.jpeg', '.tga'):
+        sidecar = str(path.with_suffix('.xml'))
+        if (assets / sidecar).is_file():
+            dependencies.append(sidecar)
+    records[relative] = dict(legacyPath=relative, sha256=digest, bytes=len(raw), dependencies=sorted(set(dependencies)))
+    target = destination / relative
+    target.parent.mkdir(parents=True, exist_ok=True)
+    if target.exists() and hashlib.sha256(target.read_bytes()).hexdigest() != digest:
+        raise RuntimeError(f'Staged asset changed; refusing overwrite: {relative}')
+    if not target.exists():
+        shutil.copyfile(assets / relative, target)
+    pending.extend(dependencies)
+
+# Preserve original skeleton names for the source animation-layer masks.
+def bones(path):
+    raw = (assets / path).read_bytes()
+    assert raw[:4] == b'UMD2', path
+    offset = 4
+    def take(fmt):
+        nonlocal offset
+        result = struct.unpack_from('<' + fmt, raw, offset)
+        offset += struct.calcsize('<' + fmt)
+        return result[0] if len(result) == 1 else result
+    for _ in range(take('I')):
+        count, elements = take('2I')
+        stride = sum((4, 4, 8, 12, 16, 4, 4)[take('I') & 255] for _ in range(elements))
+        take('2I'); offset += count * stride
+    for _ in range(take('I')):
+        count, width = take('2I'); offset += count * width
+    for _ in range(take('I')):
+        mapping = take('I'); offset += mapping * 4
+        lods = take('I'); offset += lods * 24
+    assert take('I') == 0, 'Morph conversion requires explicit support: ' + path
+    names = []
+    for _ in range(take('I')):
+        end = raw.index(0, offset); names.append(raw[offset:end].decode()); offset = end + 1
+        take('I'); take('22f'); mask = take('B')
+        offset += (4 if mask & 1 else 0) + (24 if mask & 2 else 0)
+    return names
+
+models = sorted({row['model'] for row in actors})
+data = dict(schema='merchant-knights-town-assets-1', buildings=buildings, actors=actors, props=props,
+            terrainMaterials=terrain, files=[records[key] for key in sorted(records)],
+            skeletons=[dict(model=path, bones=bones(path)) for path in models],
+            fullGameAcceptance=False, frameMeshesDeferred='Distant baked-frame meshes remain in the audited archive; no deletion or full LOD acceptance asserted.')
+(destination.parent / 'town-assets.json').write_text(json.dumps(data, indent=2) + '\n')
+print(f'Staged {len(records)} adopted source files, {sum(x["bytes"] for x in records.values())} bytes; {len(buildings)} buildings and {len(actors)} rig selections.')

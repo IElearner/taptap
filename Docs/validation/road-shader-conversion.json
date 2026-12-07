@@ -1,0 +1,12 @@
+{
+  "legacyPath": "Shaders/BLGL/StoneBrickRoad.shader",
+  "sourceSHA256": "4f292c1e197709c2d9c1b2ccc871783059f26d0f9740d92208010be6fdb4659d",
+  "converter": "Tools/convert_road_shader.py",
+  "changes": [
+    "Surface language wrapper to ShaderLab/HLSL",
+    "Vertex position passed as world varying",
+    "Texture V sampling adapted to Unity PNG convention"
+  ],
+  "equationsRedesigned": false,
+  "visualAcceptance": "pending"
+}

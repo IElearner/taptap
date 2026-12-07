@@ -18,6 +18,7 @@ namespace MerchantKnights.Editor
     {
         public const string CalibrationRoot = "Assets/Game/Calibration/LegacyAssets";
         public const string CalibrationOutput = "Assets/Game/Calibration/Converted";
+        public const string TownRoot = "Assets/Game/Imported/Legacy";
         private readonly string input, output;
         private readonly Dictionary<string, Material> materials = new Dictionary<string, Material>();
         public UrhoXmlAssets(string inputRoot, string outputRoot) { input = inputRoot.TrimEnd('/'); output = outputRoot.TrimEnd('/'); }
@@ -45,14 +46,43 @@ namespace MerchantKnights.Editor
             if (materials.TryGetValue(relative, out var existing)) return existing;
             var source = Read(Source(relative));
             if (source.Name != "material") throw new FormatException("Not a legacy material: " + relative);
+            if(source.Element("surfaceshader")!=null)
+            {
+                string surface=(string)source.Element("surfaceshader").Attribute("name");
+                bool road=surface=="Shaders/BLGL/StoneBrickRoad.shader";
+                if(surface!="river-meadow-v2/RiverWater.shader"&&!road)throw new NotSupportedException("Surface shader needs an explicit port: "+surface);
+                string customPath=Destination(relative,".mat");
+                var custom=AssetDatabase.LoadAssetAtPath<Material>(customPath);
+                var customShader=Shader.Find(road?"MerchantKnights/StoneRoad":"MerchantKnights/RiverWater");
+                if(!customShader)throw new InvalidOperationException("River water shader missing.");
+                if(!custom){custom=new Material(customShader);AssetDatabase.CreateAsset(custom,customPath);}else custom.shader=customShader;
+                foreach(var texture in source.Elements("surfacetexture"))
+                {
+                    if((string)texture.Attribute("name")!="weathered_setts")throw new NotSupportedException("Unmapped road texture.");
+                    custom.SetTexture("_WeatheredSetts",AssetDatabase.LoadAssetAtPath<Texture2D>(Source((string)texture.Attribute("texture"))));
+                }
+                foreach(var parameter in source.Elements("parameter"))
+                {
+                    var values=Floats((string)parameter.Attribute("value"));
+                    switch((string)parameter.Attribute("name"))
+                    {
+                        case "river_time":custom.SetFloat("_RiverTime",values[0]);break;
+                        case "cloud_cover":custom.SetFloat("_CloudCover",values[0]);break;
+                        case "water_light":custom.SetVector("_WaterLight",new Vector4(values[0],values[1],values[2],0));break;
+                        default:throw new NotSupportedException("River parameter changed.");
+                    }
+                }
+                EditorUtility.SetDirty(custom);materials.Add(relative,custom);return custom;
+            }
             string technique = (string)source.Elements("technique").First().Attribute("name");
             string name = Path.GetFileNameWithoutExtension(technique);
             bool pbr = name.StartsWith("PBR", StringComparison.Ordinal);
-            if (!pbr) throw new NotSupportedException("Technique needs an explicit shader mapping: " + technique);
+            if (!pbr && name != "NoTexture" && name != "NoTextureAlpha" && name != "Diff" && name != "DiffAlpha" && name != "DiffVCol")
+                throw new NotSupportedException("Technique needs an explicit shader mapping: " + technique);
             bool alpha = name.EndsWith("Alpha", StringComparison.Ordinal);
             if (name.Contains("Mask")) throw new NotSupportedException("Alpha-mask mapping is not calibrated yet: " + technique);
             string path = Destination(relative, ".mat");
-            var shader = Shader.Find(alpha ? "MerchantKnights/LegacyPbrAlpha" : "MerchantKnights/LegacyPbr");
+            var shader = Shader.Find("MerchantKnights/Legacy" + (pbr ? "Pbr" : "Lit") + (alpha ? "Alpha" : ""));
             if (!shader) throw new InvalidOperationException("Legacy PBR shader missing.");
             var result = AssetDatabase.LoadAssetAtPath<Material>(path);
             if (!result) { result = new Material(shader); AssetDatabase.CreateAsset(result, path); }
@@ -64,6 +94,8 @@ namespace MerchantKnights.Editor
             result.SetFloat("_Roughness", .5f); result.SetFloat("_Metallic", 0);
             result.SetFloat("_TextureRoughnessFactor", 1); result.SetFloat("_TextureMetallicFactor", 1);
             result.SetFloat("_UseVertexColor", name.Contains("VCol") ? 1 : 0);
+            var defines = source.Element("shader");
+            if (((string)defines?.Attribute("vsdefines") ?? "").Contains("VERTEXCOLOR")) result.SetFloat("_UseVertexColor", 1);
             result.SetFloat("_UsePacked", name.Contains("MetallicRough") ? 1 : 0);
             result.SetFloat("_UseNormal", name.Contains("Normal") ? 1 : 0);
             var textureUnits = new Dictionary<string,string> { ["diffuse"]="_MainTex", ["normal"]="_NormalMap", ["specular"]="_PackedMap", ["ao"]="_AOMap", ["emissive"]="_EmissiveMap" };
@@ -88,7 +120,9 @@ namespace MerchantKnights.Editor
                 else throw new FormatException("Unsupported material parameter size: " + key);
             }
             string cull = (string)source.Element("cull")?.Attribute("value") ?? "ccw";
+            if (!pbr) result.SetVector("_SpecColor", result.GetVector("_MatSpecColor"));
             result.SetFloat("_Cull", cull == "none" ? 0 : cull == "cw" ? 1 : cull == "ccw" ? 2 : throw new NotSupportedException("Cull mode: " + cull));
+            if(alpha)result.renderQueue=3000+int.Parse((string)source.Element("renderorder")?.Attribute("value")??"0",CultureInfo.InvariantCulture);
             EditorUtility.SetDirty(result); materials.Add(relative, result); return result;
         }
         public void AssignMaterials(GameObject model, string[] relativePaths, bool castShadows = true)
@@ -161,7 +195,8 @@ namespace MerchantKnights.Editor
     {
         private void OnPreprocessTexture()
         {
-            if (!assetPath.StartsWith(UrhoXmlAssets.CalibrationRoot + "/", StringComparison.Ordinal)) return;
+            if (!assetPath.StartsWith(UrhoXmlAssets.CalibrationRoot + "/", StringComparison.Ordinal)
+                && !assetPath.StartsWith(UrhoXmlAssets.TownRoot + "/", StringComparison.Ordinal)) return;
             var importer = (TextureImporter)assetImporter;
             importer.textureType = TextureImporterType.Default; // preserve RGB normals, no DXT5nm/normal-Z reconstruction
             importer.sRGBTexture = false; importer.mipmapEnabled = true;

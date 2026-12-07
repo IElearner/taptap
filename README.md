@@ -25,6 +25,10 @@ python3 Tools/prepare_native_authority.py
 python3 Tools/prepare_asset_probes.py
 python3 Tools/prepare_calibration.py
 python3 Tools/prepare_visual_calibration.py
+python3 Tools/prepare_town_assets.py
+python3 Tools/convert_road_shader.py
+lua Tools/prepare_geometry_oracle.lua
+lua Tools/prepare_restore_oracle.lua
 "$UNITY_EDITOR" -batchmode -nographics -projectPath "$PWD/UnityProject" \
   -runTests -testPlatform EditMode -testResults "$PWD/.local-evidence/core-tests.xml" \
   -logFile "$PWD/.local-evidence/core-tests.log"
@@ -43,7 +47,11 @@ python3 Tools/prepare_baseline.py --verify-csharp
 
 原权威规则阶段性采用原生 Lua 5.4.8 后端。原 sim.Game 和完整 NativeSession 的世界/角色/货物均已在 Unity Editor、实际 Mac 程序与实际浏览器的 WebGL/IL2CPP 构建验证 seed17 的 100 tick 状态；全模式、长期经营及 300 人游戏回归仍在进行。解释器为 MIT，原游戏规则继续遵循 AGPL。原生库和规则资源由上述准备脚本从固定来源生成，生成物不提交。
 
-当前 Editor 检测 22 项通过，包括原版人物位置/朝向计算的读取接口、读取插值/暂停帧不改变权威状态，以及此前存档、时钟、模型、蒙皮、动画、材质和建筑节点检查。实际 Unity 模型标定截图位于项目外 `Captures/Calibration`，画面一致性尚未验收；内部兼容性场景不是完整游戏。
+当前 30 项 Editor 检测已分轮通过，包含实时城镇100 tick的状态对照、二进制地形传输、按需目录、双代存档损坏恢复及原版保存/读档后继续推进对照。最近整轮29/30，定位到原版读档会递增寻路缓存版本后，改用原版 Persistence.Write/Read 做完整恢复基线，针对性复验通过。原寻路缓存版本与缓存键的差异不等于资源、路径坐标或人物状态差异，不修改原版恢复规则来消除它。
+
+`Assets/Game/Scenes/Town.unity` 已接入正式开局的4建筑、9人物、原版地形和动作选择逻辑，100 tick集成离屏截图位于项目外 `Captures/Town`。锁屏不影响代码开发、批处理检查和这些程序内的离屏渲染。界面、完整环境/职业表现、旧引擎视觉对照及最终验收仍未完成，不能把这个场景当成完整交付。
+
+正式采用目录已转换35类建筑、68种角色配置、2103段动作。目录只保存资源地址，按当前场景请求具体模型/纹理/动作；原版远景烘焙帧仍完整保留在归档中，未宣称LOD已经验收。地形执行原 HeightView 和 KamStoneRoad 逻辑，并通过有版本的二进制流交给C#显示；原引擎浮点与GPU画面对照仍须继续。
 
 `Tools/export_legacy_catalog.lua` 运行冻结的正式选择逻辑，`Tools/audit_runtime_catalog.py` 追踪其 XML 依赖，结果在 `.local-fixtures/runtime-asset-map.json`，摘要在 `Docs/validation/catalog-dependencies.json`。当前覆盖建筑/人物/生产/屋顶/外观/矿点目录，UI、地形及其余动态入口仍需继续补齐，不能称为全游戏资源闭包已经完成。
 

@@ -1,0 +1,77 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+using System;
+using System.Collections.Generic;
+using MerchantKnights.Core;
+using UnityEngine;
+using UnityEngine.Rendering;
+
+namespace MerchantKnights.Runtime
+{
+    public sealed class TownTerrainView:MonoBehaviour
+    {
+        [Serializable]private sealed class Parameters{public float[] MatDiffColor,MatSpecColor,MatEmissiveColor;}
+        [Serializable]private sealed class Descriptor{public string path,technique;public bool vertexColor;public Parameters parameters;}
+        private readonly Dictionary<string,GameObject> chunks=new Dictionary<string,GameObject>();
+        private readonly Dictionary<string,Material> materials=new Dictionary<string,Material>();
+        private TownAssetCatalog catalog;private TownAssetStore store;
+        public int ChunkCount=>chunks.Count;
+        public int VertexCount{get;private set;}
+        public void Bind(TownAssetCatalog source,TownAssetStore assets){catalog=source;store=assets;}
+        private static Vector4 V(float[] a)=>new Vector4(a[0],a[1],a[2],a.Length>3?a[3]:0);
+        private Material Material(string json)
+        {
+            if(materials.TryGetValue(json,out var existing))return existing;
+            var d=JsonUtility.FromJson<Descriptor>(json);Material result;
+            result=new Material(store.Load<Material>(catalog.Material(d.path??"")));
+            if(d.vertexColor)result.SetFloat("_UseVertexColor",1);
+            if(d.parameters?.MatDiffColor!=null)result.SetVector("_MatDiffColor",V(d.parameters.MatDiffColor));
+            if(d.parameters?.MatSpecColor!=null){result.SetVector("_MatSpecColor",V(d.parameters.MatSpecColor));result.SetVector("_SpecColor",V(d.parameters.MatSpecColor));}
+            if(d.parameters?.MatEmissiveColor!=null)result.SetVector("_MatEmissiveColor",V(d.parameters.MatEmissiveColor));
+            materials.Add(json,result);return result;
+        }
+        public void Apply(byte[] stream)
+        {
+            foreach(var chunk in RecordedGeometry.Decode(stream))
+            {
+                if(!chunks.TryGetValue(chunk.Name,out var root)){root=new GameObject(chunk.Name);root.transform.SetParent(transform,false);chunks.Add(chunk.Name,root);}
+                root.SetActive(chunk.Enabled);if(!chunk.Enabled)continue;
+                foreach(var old in root.GetComponentsInChildren<MeshFilter>(true))
+                {
+                    VertexCount-=old.sharedMesh.vertexCount;
+                    if(Application.isPlaying){Destroy(old.sharedMesh);Destroy(old.gameObject);}else{DestroyImmediate(old.sharedMesh);DestroyImmediate(old.gameObject);}
+                }
+                foreach(var group in chunk.Groups)
+                {
+                    if(group.Count==0)continue;
+                    var material=Material(group.MaterialJson);bool procedural=material.shader.name=="MerchantKnights/RiverWater"||material.shader.name=="MerchantKnights/StoneRoad";
+                    var points=new Vector3[group.Count];var normals=new Vector3[group.Count];var colors=new Color[group.Count];var uv=new Vector2[group.Count];var tangents=new Vector4[group.Count];var triangles=new int[group.Count];
+                    for(int i=0;i<group.Count;i++)
+                    {
+                        int a=i*16;var v=group.Vertices;
+                        points[i]=new Vector3(v[a],v[a+1],v[a+2]);normals[i]=new Vector3(v[a+3],v[a+4],v[a+5]);colors[i]=new Color(v[a+6],v[a+7],v[a+8],v[a+9]);
+                        uv[i]=new Vector2(v[a+10],procedural?v[a+11]:1-v[a+11]);tangents[i]=new Vector4(v[a+12],v[a+13],v[a+14],procedural?v[a+15]:-v[a+15]);triangles[i]=i;
+                    }
+                    var mesh=new Mesh{name=chunk.Name,indexFormat=group.Count>65535?IndexFormat.UInt32:IndexFormat.UInt16};
+                    mesh.vertices=points;mesh.normals=normals;mesh.colors=colors;mesh.uv=uv;mesh.tangents=tangents;mesh.triangles=triangles;mesh.RecalculateBounds();
+                    var node=new GameObject("Surface");node.transform.SetParent(root.transform,false);node.AddComponent<MeshFilter>().sharedMesh=mesh;
+                    var renderer=node.AddComponent<MeshRenderer>();renderer.sharedMaterial=material;
+                    renderer.shadowCastingMode=chunk.CastShadows&&!procedural?ShadowCastingMode.On:ShadowCastingMode.Off;
+                    VertexCount+=group.Count;
+                }
+            }
+        }
+        public void SetAtmosphere(float time,Vector3 light,float cloud)
+        {
+            foreach(var material in materials.Values)
+            {
+                if(material.HasProperty("_RiverTime")){material.SetFloat("_RiverTime",time);material.SetVector("_WaterLight",light);material.SetFloat("_CloudCover",cloud);}
+                if(material.HasProperty("_RoadLight"))material.SetVector("_RoadLight",light);
+            }
+        }
+        private void OnDestroy()
+        {
+            foreach(var mesh in GetComponentsInChildren<MeshFilter>(true))if(mesh.sharedMesh){if(Application.isPlaying)Destroy(mesh.sharedMesh);else DestroyImmediate(mesh.sharedMesh);}
+            foreach(var material in materials.Values){if(Application.isPlaying)Destroy(material);else DestroyImmediate(material);}
+        }
+    }
+}
