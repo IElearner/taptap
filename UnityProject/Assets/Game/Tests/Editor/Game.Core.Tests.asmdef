@@ -1,0 +1,17 @@
+{
+  "name": "MerchantKnights.Core.Tests",
+  "references": [
+    "MerchantKnights.Core"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll",
+    "Newtonsoft.Json.dll"
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "schema": "merchant-knights-user-requirements-1",
+  "purpose": "既有需求沿革与保真对照；不授权本轮新增动作、交互或功能",
+  "requirements": [
+    {
+      "id": "R01",
+      "category": "scope",
+      "requirement": "完整复现最新游戏而非相似原型；包含未成功上线改动",
+      "requiredEvidence": "同输入状态对照+同镜头视觉对照",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R02",
+      "category": "directory",
+      "requirement": "放在已有游戏开发文件夹下新建商人与骑士·新生，不覆盖别的项目",
+      "requiredEvidence": "本地路径、权限和目录截图/列表",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R03",
+      "category": "autonomy",
+      "requirement": "agent自行安装软件/查资料/迁移自测，用户只补账号与本地权限",
+      "requiredEvidence": "环境报告与阻塞清单",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R04",
+      "category": "refactor",
+      "requirement": "模拟/动线/动画/UI/存档/平台分层，保持规则",
+      "requiredEvidence": "模块图、旧新映射和回归",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R05",
+      "category": "versions",
+      "requirement": "不能按v1/v2文件名删实际使用文件",
+      "requiredEvidence": "动态与静态依赖图、资源索引检查",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R06",
+      "category": "baseline",
+      "requirement": "使用388文件冻结和本地最新素材，不用GitHub历史旧2D当基线",
+      "requiredEvidence": "SHA校验",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R07",
+      "category": "preservation",
+      "requirement": "原素材/制作源/V4索引保留，候选与采用稿明确",
+      "requiredEvidence": "源资产映射、保护哈希",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R08",
+      "category": "repository",
+      "requirement": "GitHub main清空后复用、旧恢复标签保留",
+      "requiredEvidence": "官方远端回执",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R09",
+      "category": "git",
+      "requirement": "本地Git+GitHub，及时提交推送，LFS+干净克隆可重建",
+      "requiredEvidence": "远端commit与fresh clone报告",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R10",
+      "category": "privacy",
+      "requirement": "不提交密钥、私密章节或未授权分发素材",
+      "requiredEvidence": "凭据/许可证/来源检查",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R11",
+      "category": "license",
+      "requirement": "旧AGPL/第三方许可审查，不自动改MIT或承诺闭源",
+      "requiredEvidence": "LICENSE/NOTICE/provenance",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R12",
+      "category": "modes",
+      "requirement": "和平无限经营+征服三档+教学，旧入侵/四档入口不复活",
+      "requiredEvidence": "各入口与教学流程实测",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R13",
+      "category": "peace",
+      "requirement": "和平可建军，无主动外敌，人口/财富成就",
+      "requiredEvidence": "正式开局流程",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R14",
+      "category": "conquest",
+      "requirement": "100/200/360初始敌军目标，独立阵营发展和补兵",
+      "requiredEvidence": "每档开局统计和长程审计",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R15",
+      "category": "hostility",
+      "requirement": "新手不主动攻击；普通接管两阵营后主动；大师开局主动",
+      "requiredEvidence": "三档触发/不触发测试",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R16",
+      "category": "annex",
+      "requirement": "全军消灭后原地接管剩余平民建筑物资，修路后才联物流",
+      "requiredEvidence": "含外出驻军塔兵的接管与断路测试",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R17",
+      "category": "war",
+      "requirement": "完整兵阵，允许战死/击杀平民/毁建筑，真实作战通关",
+      "requiredEvidence": "三档正式流程胜利证据",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R18",
+      "category": "starts",
+      "requirement": "场景开局物资和地图不同，发展空间足够，附近弱远处强",
+      "requiredEvidence": "固定seed与随机seed对照",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R19",
+      "category": "workers",
+      "requirement": "每栋生产建筑一个绑定工人，无升级增工、搬运不占工人休息位",
+      "requiredEvidence": "分配/招募/旧存档回归",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R20",
+      "category": "logistics",
+      "requirement": "真实库存预约、在途、取放货与损耗守恒",
+      "requiredEvidence": "全链分段和守恒检查",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R21",
+      "category": "feedback",
+      "requirement": "早期真实工作物流忙碌，排查库存上限、批次和无效等待",
+      "requiredEvidence": "早期任务/运输/待工时长统计",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R22",
+      "category": "tuition",
+      "requirement": "一人搬该批招募全部钱，单份可视货物",
+      "requiredEvidence": "招募运单/视觉测试",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "historical-or-future-reference-no-new-implementation-this-round"
+    },
+    {
+      "id": "R23",
+      "category": "construction",
+      "requirement": "合理支撑阶段，多工位平地，只有建筑工工作推进形态",
+      "requiredEvidence": "材料到场不增进度、多建筑工实录",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R24",
+      "category": "planning",
+      "requirement": "路和田预览点选取消/确认；修路确认后退模式",
+      "requiredEvidence": "鼠标触屏交互测试",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R25",
+      "category": "thoughts",
+      "requirement": "缺材料/准备吃饭显示对应想法图标，工地入口持续可见",
+      "requiredEvidence": "白天普通视角检查",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R26",
+      "category": "farming",
+      "requirement": "紧邻田块、批量工作、种浇收特效和清楚生长",
+      "requiredEvidence": "完整农作循环实录",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R27",
+      "category": "forestry",
+      "requirement": "苗圃库存产出/取走/生长真实，水壶朝前出水",
+      "requiredEvidence": "苗架计数与种植循环",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R28",
+      "category": "livestock",
+      "requirement": "猪走动进食，饲料槽随库存渐变",
+      "requiredEvidence": "投料/食用/库存守恒",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R29",
+      "category": "motion-workflow",
+      "requirement": "Astra6.2通过Blender制作，Sol6.2独立局内验证，实际型号如实",
+      "requiredEvidence": "制作源、导出、验证记录",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "historical-or-future-reference-no-new-implementation-this-round"
+    },
+    {
+      "id": "R30",
+      "category": "limbs",
+      "requirement": "无手臂手腕翻转、缝隙撕裂、穿头、反向/夹臂高抬手",
+      "requiredEvidence": "每职业各相位多角度",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R31",
+      "category": "tool-contact",
+      "requirement": "工具掌指接触正确、货在手上、无空手端物",
+      "requiredEvidence": "抓握/取放/持物/休息阶段",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R32",
+      "category": "amplitude",
+      "requirement": "沿用认可样板节奏幅度；正式默认速度下中景清楚",
+      "requiredEvidence": "默认1x局内视频",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R33",
+      "category": "dining",
+      "requirement": "所有职业自然吃饭/非活动手，勺握稳，面包肉鱼分块减少",
+      "requiredEvidence": "逐职业用餐/食物/切换实录",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R34",
+      "category": "portraits",
+      "requirement": "人物手绘立绘朝玩家且神态姿势不同，饥饿条和随机短句",
+      "requiredEvidence": "人物面板实测",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R35",
+      "category": "roofs",
+      "requirement": "四栋采用屋顶+施工/内部/动线全部迁入，旅店保留原连体吧台六座",
+      "requiredEvidence": "四栋单独建造与切内部",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R36",
+      "category": "doors",
+      "requirement": "不开门不穿过、不乱开、不撞门叶、不仓库侧跳",
+      "requiredEvidence": "进出/拥堵/不同开度",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R37",
+      "category": "paths",
+      "requirement": "不穿墙/对向穿人，少绕路，避免连续变道，楼梯真实",
+      "requiredEvidence": "路径记录与多角度实录",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R38",
+      "category": "rest",
+      "requirement": "独占座椅、自然休息，不面壁罚站",
+      "requiredEvidence": "多角色竞争休息点",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R39",
+      "category": "cutaway",
+      "requirement": "点击内部固定尺度，点外恢复原视角/缩放，中景模型完整",
+      "requiredEvidence": "相机恢复与LOD测试",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R40",
+      "category": "rotation",
+      "requirement": "任意角旋转+自动短接路是待完成扩展，不谎称已做",
+      "requiredEvidence": "独立需求/设计/测试状态",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "historical-or-future-reference-no-new-implementation-this-round"
+    },
+    {
+      "id": "R41",
+      "category": "environment",
+      "requirement": "水/岸坡/岩坡/草疏密/矿堆/植被、昼夜晴雨雾灯光渐变",
+      "requiredEvidence": "白天与过渡/暗天实录",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R42",
+      "category": "roads-art",
+      "requirement": "最终B风化小灰褐石路、细缝/变化/草描边、免费连接",
+      "requiredEvidence": "静止/拖拽/缩放近中远检查",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R43",
+      "category": "resources",
+      "requirement": "矿堆足够大且不排墙，初始必需矿随机分散，全图有矿，点击图标余量",
+      "requiredEvidence": "多seed地图与交互检查",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R44",
+      "category": "macro-effects",
+      "requirement": "普通外观可见锯屑炉烟火星等真实工作反馈",
+      "requiredEvidence": "生产/停工外观对照",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R45",
+      "category": "ui",
+      "requirement": "复现中世纪羊皮卷轴UI，紧凑覆盖文字，无AI填充文案",
+      "requiredEvidence": "全部界面和分辨率对照",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R46",
+      "category": "input",
+      "requirement": "PC/手机输入、面板隐藏、安全区、平滑拖缩、固定视角",
+      "requiredEvidence": "鼠标与真机触摸",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R47",
+      "category": "clock",
+      "requirement": "新1x=旧2x、新2x=旧4x，不开放4x或双加速动作",
+      "requiredEvidence": "计时单测+实录tick",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R48",
+      "category": "saves",
+      "requirement": "本地槽位/自动/继续/损坏恢复，精确保留旧数据与模式",
+      "requiredEvidence": "原存档迁移和磨坊继续冻结回归",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R49",
+      "category": "300-demo",
+      "requirement": "演示300人/118建筑含所有当前改造，历史44死亡不抹除",
+      "requiredEvidence": "稳定运行/存档/两分钟视频",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R50",
+      "category": "300-honor",
+      "requirement": "正式开局300人零死亡，全链真实供养，至少每人两餐稳定审计",
+      "requiredEvidence": "合法命令全程、曲线、零死与固定人员",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R51",
+      "category": "balance",
+      "requirement": "保留饥饿/产出挑战与不同食物营养，记录产消与职业建筑数量",
+      "requiredEvidence": "阶段曲线与原版差异",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R52",
+      "category": "performance",
+      "requirement": "先量模拟热点，不牺牲画质掩盖问题，敌方同步",
+      "requiredEvidence": "分段耗时、p95/p99、GC/内存/输入",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R53",
+      "category": "platforms",
+      "requirement": "TapTap手机PC点击即玩、Steam原生、微信小游戏分别验证",
+      "requiredEvidence": "独立构建/开发包/设备状态",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R54",
+      "category": "video",
+      "requirement": "最终默认速度2分钟6–7/十多房屋镜头，另职业近景",
+      "requiredEvidence": "实际游戏视频及版本哈希",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R55",
+      "category": "honesty",
+      "requirement": "制作/导入/局内/上传/构建上线分开，旧通过不算Unity通过",
+      "requiredEvidence": "最终逐项证据表",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R56",
+      "category": "pause",
+      "requirement": "旧Maker构建及五批/13批源归档任务保持暂停取消",
+      "requiredEvidence": "无旧控制器/自动任务重启",
+      "unityStatus": "not-started",
+      "evidence": [],
+      "scope": "preserve-existing-behavior-and-check-migration-regressions"
+    },
+    {
+      "id": "R57",
+      "category": "migration-only",
+      "requirement": "只迁移到Unity并优化代码；现有动作、美术、交互和玩法不变；制作源只供未来修改",
+      "requiredEvidence": "原版/Unity同指令同相位对照；只修移植退化",
+      "unityStatus": "not-started",
+      "scope": "highest-priority-current-scope",
+      "evidence": []
+    },
+    {
+      "id": "R58",
+      "category": "maker-first-recovery",
+      "requirement": "先从已有Maker工程仓库恢复运行资料并核388项；公网完整包备用，不重复下载、不构建Maker",
+      "requiredEvidence": "远端54d5c70提交、恢复文件SHA一致",
+      "unityStatus": "not-started",
+      "scope": "current-migration-preparation",
+      "evidence": []
+    }
+  ],
+  "currentScope": "Unity迁移与代码优化，已有动作/交互/美术/玩法不变",
+  "newActionsOrInteractionsAuthorized": false
+}

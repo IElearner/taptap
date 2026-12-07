@@ -1,0 +1,73 @@
+{
+  "schema": "merchant-knights-unity-migration-1",
+  "status": "in-progress",
+  "baseline": "v1.2.29 · 20261206.02",
+  "baselineBuildPublished": false,
+  "localUnityCommit": null,
+  "remoteUnityCommit": null,
+  "machineReport": "../../Reports/environment.json",
+  "editorVersion": "2022.3.62f1c1",
+  "assetMap": null,
+  "stages": {
+    "M0-files-environment": {
+      "status": "in-progress",
+      "evidence": [
+        "../../Reports/handoff-integrity.json",
+        "../../Reports/backup-bundle-integrity.json",
+        "../../Reports/unity-project-create.log"
+      ]
+    },
+    "M1-simulation-parity": {
+      "status": "in-progress",
+      "evidence": [
+        "validation/core-parity.json"
+      ]
+    },
+    "M2-art-import": {
+      "status": "not-started",
+      "evidence": []
+    },
+    "M3-professions-navigation": {
+      "status": "not-started",
+      "evidence": []
+    },
+    "M4-ui-environment": {
+      "status": "not-started",
+      "evidence": []
+    },
+    "M5-formal-gameplay": {
+      "status": "not-started",
+      "evidence": []
+    },
+    "M6-population-300": {
+      "status": "not-started",
+      "evidence": []
+    },
+    "M7-builds-devices": {
+      "status": "not-started",
+      "evidence": []
+    },
+    "M8-delivery": {
+      "status": "not-started",
+      "evidence": []
+    }
+  },
+  "blockers": [
+    {
+      "scope": "remote-git-sync",
+      "detail": "Local Git credentials unavailable; connector-based write capability will be checked after local validation."
+    }
+  ],
+  "differences": [],
+  "zeroDeathHonorGrantedByFixture": false,
+  "platforms": {
+    "mac-native": "not-tested",
+    "taptap-mobile": "not-tested",
+    "taptap-pc-click-to-play": "not-tested",
+    "wechat-minigame": "not-tested",
+    "steam-native": "not-tested"
+  },
+  "migrationOnly": true,
+  "newArtOrAnimationAuthorized": false,
+  "interactionChangesAuthorized": false
+}

@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-07T11:30:43.902390+08:00",
+  "editorVersion": "2022.3.62f1c1",
+  "baselineCommit": "54d5c70fcdb3df40ffdeb9ce256f3c482f2c58f2",
+  "frozenFiles": 388,
+  "testResult": "Passed",
+  "passed": 8,
+  "failed": 0,
+  "xmlSHA256": "b0f080e9387c7f676a01827ac014d1f326328208a3648571d5403e2b8a9548c1",
+  "luaCases": 6,
+  "clockFrameCheckpoints": 7200,
+  "reverseLuaReadback": "PASS: original Lua decoded all C# outputs and Codec.Exact matched types, keys and double bits",
+  "includesOriginal300Save": true,
+  "simulationRulesPorted": false,
+  "unity300GameplayVerified": false
+}
