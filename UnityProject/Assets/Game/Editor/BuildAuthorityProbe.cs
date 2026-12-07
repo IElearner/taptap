@@ -24,6 +24,13 @@ namespace MerchantKnights.Editor
             EditorSceneManager.SaveScene(created, scene);
             string root = Path.GetFullPath(Path.Combine(Application.dataPath, "../../../Builds"));
             Directory.CreateDirectory(root);
+            string previousCompany = PlayerSettings.companyName, previousProduct = PlayerSettings.productName;
+            string previousId = PlayerSettings.GetApplicationIdentifier(BuildTargetGroup.Standalone);
+            int previousArchitecture = PlayerSettings.GetArchitecture(BuildTargetGroup.Standalone);
+            var previousCompression = PlayerSettings.WebGL.compressionFormat;
+            var previousBackend = PlayerSettings.GetScriptingBackend(BuildTargetGroup.WebGL);
+            try
+            {
             PlayerSettings.companyName = "MerchantKnights";
             PlayerSettings.productName = "MerchantKnightsAuthorityProbe";
             PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Standalone, "com.merchantknights.authorityprobe");
@@ -40,6 +47,15 @@ namespace MerchantKnights.Editor
             if (report.summary.result != BuildResult.Succeeded)
                 throw new InvalidOperationException("Authority proof build failed: " + report.summary.result);
             Debug.Log("AUTHORITY_PROOF_BUILD_PASS " + target + " " + report.summary.outputPath);
+            }
+            finally
+            {
+                PlayerSettings.companyName = previousCompany; PlayerSettings.productName = previousProduct;
+                PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Standalone, previousId);
+                PlayerSettings.SetArchitecture(BuildTargetGroup.Standalone, previousArchitecture);
+                PlayerSettings.WebGL.compressionFormat = previousCompression;
+                PlayerSettings.SetScriptingBackend(BuildTargetGroup.WebGL, previousBackend);
+            }
         }
     }
 }

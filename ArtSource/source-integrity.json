@@ -1,0 +1,122 @@
+{
+  "schema": "merchant-knights-art-source-integrity-1",
+  "coverage": "in-progress; selected roof sources first, not the complete game art archive",
+  "files": {
+    "Original/docs/recovery/roof-redesign-v1/author/htBakery.blend": {
+      "legacyPath": "LegacySource/docs/recovery/roof-redesign-v1/author/htBakery.blend",
+      "sha256": "90140564e8df57858875b696deef67f21987e42bf7f796ab55cfc71385d562b6",
+      "bytes": 2824278
+    },
+    "Original/assets/building-roofs-v1/finished/htBakery/Prefab.xml": {
+      "legacyPath": "LegacyPublish/assets/building-roofs-v1/finished/htBakery/Prefab.xml",
+      "sha256": "5b459a97b98c6c48911337b82a9e381a1ae4b2caf4f1c26e7344aa6f63a36ec5",
+      "bytes": 11766
+    },
+    "Original/docs/recovery/roof-redesign-v1/author/htStables.blend": {
+      "legacyPath": "LegacySource/docs/recovery/roof-redesign-v1/author/htStables.blend",
+      "sha256": "29fbec868c440a3bef291adcba33d373a9c07ab6d91b1ece00f41dd80b143ccb",
+      "bytes": 3543407
+    },
+    "Original/assets/building-roofs-v1/finished/htStables/Prefab.xml": {
+      "legacyPath": "LegacyPublish/assets/building-roofs-v1/finished/htStables/Prefab.xml",
+      "sha256": "6440b6cd5b4b6e624e821256e70cc12f0df244b05ca18b1ef684eeb496a0d727",
+      "bytes": 13172
+    },
+    "Original/docs/recovery/roof-redesign-v1/author/htMill.blend": {
+      "legacyPath": "LegacySource/docs/recovery/roof-redesign-v1/author/htMill.blend",
+      "sha256": "194bce978557128a5a7aca90475fb2a675b09fa559ca064d1f35e91b962d3c96",
+      "bytes": 2338421
+    },
+    "Original/assets/building-roofs-v1/finished/htMill/Prefab.xml": {
+      "legacyPath": "LegacyPublish/assets/building-roofs-v1/finished/htMill/Prefab.xml",
+      "sha256": "5473daaa263b9c45a3c471254b2168b3bd99e2dc71c0363ae3abca59ee3c6a1f",
+      "bytes": 18912
+    },
+    "Original/docs/recovery/roof-redesign-v1/author/htWoodcutters.blend": {
+      "legacyPath": "LegacySource/docs/recovery/roof-redesign-v1/author/htWoodcutters.blend",
+      "sha256": "db1b2d974cc689e5cb480e1dd0a766fed236f03f6295d87b0c055ebb9e1ad73a",
+      "bytes": 2227656
+    },
+    "Original/assets/building-roofs-v1/finished/htWoodcutters/Prefab.xml": {
+      "legacyPath": "LegacyPublish/assets/building-roofs-v1/finished/htWoodcutters/Prefab.xml",
+      "sha256": "989124330d8816ff1b492a6bc1a051c7ff8b0331f47ab9cd3f799beb1a3cadb2",
+      "bytes": 8603
+    },
+    "Original/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png": {
+      "legacyPath": "LegacyPublish/assets/scheme1-v3/shared/Textures/TimberAndStone_D.png",
+      "sha256": "cc2690a93dacfb25f8eedb6949ac3740dca1957ab5ce1474f1cbfb2aa5198a68",
+      "bytes": 18957738
+    },
+    "Original/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png": {
+      "legacyPath": "LegacyPublish/assets/scheme1-v3/shared/Textures/TimberAndStone_N.png",
+      "sha256": "93f370e8464347c18f1da64b5c6397f33c5b85f7e6cf585728afb7fdc928f51c",
+      "bytes": 20092935
+    },
+    "Original/assets/scheme1-v4/shared/Textures/GuildSurfaces_D.png": {
+      "legacyPath": "LegacyPublish/assets/scheme1-v4/shared/Textures/GuildSurfaces_D.png",
+      "sha256": "7dfc6b51c872b2364779faaa10b144af2bf97b74fb65ac7b2ca1f1e1b1e5331e",
+      "bytes": 17814690
+    },
+    "Original/assets/scheme1-v4/shared/Textures/GuildSurfaces_N.png": {
+      "legacyPath": "LegacyPublish/assets/scheme1-v4/shared/Textures/GuildSurfaces_N.png",
+      "sha256": "605e41a0dd95ca2d361d62fb7653c41f6fdece1e438b4364ff7e40dfe22eed87",
+      "bytes": 30617804
+    },
+    "Original/assets/scheme1-v4/shared/Textures/TimberAndStone_D.png": {
+      "legacyPath": "LegacyPublish/assets/scheme1-v4/shared/Textures/TimberAndStone_D.png",
+      "sha256": "66e630e3a4868ab70e1b30a43d74ce15181a25ef836436255b3d4f773f167d4d",
+      "bytes": 19888628
+    },
+    "Original/assets/scheme1-v4/shared/Textures/TimberAndStone_N.png": {
+      "legacyPath": "LegacyPublish/assets/scheme1-v4/shared/Textures/TimberAndStone_N.png",
+      "sha256": "789e052ee56c58c52080b7d2f05439e18c57ce892c04cdf2f93cf4bd37d9d8ec",
+      "bytes": 20313242
+    }
+  },
+  "editable": [
+    {
+      "id": "htBakery-roof",
+      "status": "packed-and-reopened",
+      "geometryBindFingerprint": "6c08579b50234676978b576945c8f19c09967399baa8e0677044dfde29b170a3",
+      "objects": 30,
+      "meshes": 27,
+      "images": 2,
+      "packedPath": "Editable/htBakery-roof.blend",
+      "sha256": "f76a0db45bfad8c3b9b5e06204e08de5849cdf314d476a917be4a1ae00c53f40"
+    },
+    {
+      "id": "htStables-roof",
+      "status": "packed-and-reopened",
+      "geometryBindFingerprint": "23cbc0ae29a46db60a4e28b0e6bdc76797b78012670c74c56a5e7c20c415509b",
+      "objects": 26,
+      "meshes": 23,
+      "images": 6,
+      "packedPath": "Editable/htStables-roof.blend",
+      "sha256": "bae2897490c5e77962fbedaa14861d3f425dea174b6ee702019af1bdbc23777c"
+    },
+    {
+      "id": "htMill-roof",
+      "status": "packed-and-reopened",
+      "geometryBindFingerprint": "0d0a40e21184157ce31e2d78cdf87bbfaf394a87ecfaad4245737f3f35aa1286",
+      "objects": 37,
+      "meshes": 34,
+      "images": 6,
+      "packedPath": "Editable/htMill-roof.blend",
+      "sha256": "e959dcc44f17bc9c880b3ca5ae387fbb7a83511b719abac2d2f14b7e2f15f8ea"
+    },
+    {
+      "id": "htWoodcutters-roof",
+      "status": "packed-and-reopened",
+      "geometryBindFingerprint": "ea83b930f213aa344d68e055d274bf9c8436dc89a53b84032d44290daf811b6a",
+      "objects": 23,
+      "meshes": 20,
+      "images": 2,
+      "packedPath": "Editable/htWoodcutters-roof.blend",
+      "sha256": "f2b83d87c340e0cccb149f3668eaf519187066f53c19517e510f84b47e07236a"
+    }
+  ],
+  "sourceFilesUnmodified": true,
+  "packingChanges": "External image paths and embedded texture storage only; mesh and bind matrices checked after reopen.",
+  "exportReimportParity": "pending",
+  "wholeGameSourceCoverage": "pending"
+}

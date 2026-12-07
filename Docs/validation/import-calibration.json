@@ -8,6 +8,28 @@
   "modelFields": "all vertex bytes, indices, LOD draw ranges, skeleton hierarchy and bind transforms",
   "animation": "all original track/key float bits retained through ScriptableObject import; original bone names bind successfully",
   "unityMesh": "positions and index order retained; bind-pose skin error <0.002 model units",
-  "visualParity": "not verified yet; materials, hierarchy, indoor motion and multiple perspectives remain",
-  "fullMigrationVerified": false
+  "visualParity": "not-accepted; controlled Unity screenshots exist; original engine reference runtime reports missing bundled default environment and did not write its requested screenshot",
+  "fullMigrationVerified": false,
+  "latestXmlAndMaterialTests": {
+    "result": "PASS",
+    "passed": 20,
+    "failed": 0,
+    "report": "../../Reports/xml-calibration-tests-v2.xml",
+    "coverage": [
+      "Every mill prefab node local transform and material slot",
+      "UrhoX AO UV coordinates and tangent basis",
+      "Source color-space, RGB normals and texture address settings",
+      "Packed material and transparency factors",
+      "Prior native session, save codec, clock and binary import regressions"
+    ]
+  },
+  "renderedImages": "../../Captures/Calibration",
+  "maintenanceSources": {
+    "selectedScenes": 4,
+    "blender": "5.1.2",
+    "textureDependenciesPacked": true,
+    "geometryBindFingerprintAfterReopen": "PASS",
+    "fullGameCoverage": "pending",
+    "exportReimportParity": "pending"
+  }
 }

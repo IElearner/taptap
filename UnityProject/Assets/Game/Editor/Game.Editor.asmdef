@@ -1,0 +1,6 @@
+{
+  "name": "MerchantKnights.Editor",
+  "rootNamespace": "MerchantKnights.Editor",
+  "references": ["MerchantKnights.Core", "MerchantKnights.Runtime"],
+  "includePlatforms": ["Editor"]
+}

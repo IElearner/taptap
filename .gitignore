@@ -21,6 +21,8 @@ sysinfo.txt
 node_modules/
 __pycache__/
 *.pyc
+*.blend1
+*.blend2
 .env
 .env.*
 !.env.example

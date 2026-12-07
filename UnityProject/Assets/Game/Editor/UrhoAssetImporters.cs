@@ -39,7 +39,7 @@ namespace MerchantKnights.Editor
         }
     }
 
-    [ScriptedImporter(1, "mdl")]
+    [ScriptedImporter(2, "mdl")]
     public sealed class UrhoModelImporter : ScriptedImporter
     {
         // Urho textures use top-left UVs; Unity PNG sampling uses bottom-left UVs.
@@ -76,6 +76,11 @@ namespace MerchantKnights.Editor
                     var positions = new Vector3[buffer.Count];
                     var normals = buffer.AttributeOffset(1) >= 0 ? new Vector3[buffer.Count] : null;
                     var uv = buffer.AttributeOffset(4) >= 0 ? new Vector2[buffer.Count] : null;
+                    // The shipped UrhoX exporter writes AO coordinates as semantic 8.
+                    // Its native Metal vertex input reads this field as a_texcoord1.
+                    int aoSemantic = buffer.AttributeOffset(8) >= 0 ? 8 : 4;
+                    int aoIndex = aoSemantic == 8 ? 0 : 1;
+                    var aoUv = buffer.AttributeOffset(aoSemantic, aoIndex) >= 0 ? new Vector2[buffer.Count] : null;
                     var tangents = buffer.AttributeOffset(3) >= 0 ? new Vector4[buffer.Count] : null;
                     var colors = buffer.AttributeOffset(5) >= 0 ? new Color32[buffer.Count] : null;
                     for (int vertex = 0; vertex < buffer.Count; vertex++)
@@ -83,12 +88,14 @@ namespace MerchantKnights.Editor
                         positions[vertex] = V(buffer.FloatAttribute(vertex, 0, 3));
                         if (normals != null) normals[vertex] = V(buffer.FloatAttribute(vertex, 1, 3));
                         if (uv != null) { var t = buffer.FloatAttribute(vertex, 4, 2); uv[vertex] = new Vector2(t[0], FlipTextureV ? 1 - t[1] : t[1]); }
+                        if (aoUv != null) { var t = buffer.FloatAttribute(vertex, aoSemantic, 2, aoIndex); aoUv[vertex] = new Vector2(t[0], FlipTextureV ? 1 - t[1] : t[1]); }
                         if (tangents != null) { var t = buffer.FloatAttribute(vertex, 3, 4); tangents[vertex] = new Vector4(t[0], t[1], t[2], FlipTextureV ? -t[3] : t[3]); }
                         if (colors != null) { int at = vertex * buffer.Stride + buffer.AttributeOffset(5); colors[vertex] = new Color32(buffer.Data[at], buffer.Data[at+1], buffer.Data[at+2], buffer.Data[at+3]); }
                     }
                     mesh.vertices = positions;
                     if (normals != null) mesh.normals = normals;
                     if (uv != null) mesh.uv = uv;
+                    if (aoUv != null) mesh.uv2 = aoUv;
                     if (tangents != null) mesh.tangents = tangents;
                     if (colors != null) mesh.colors32 = colors;
                     var indices = new int[draw.IndexCount];

@@ -1,0 +1,14 @@
+{
+  "schema": "merchant-knights-maintained-art-1",
+  "coverage": "in-progress; selected roof sources first, not the complete game art archive",
+  "blenderVersion": "5.1.2",
+  "sources": [
+    {"id":"htBakery-roof","path":"docs/recovery/roof-redesign-v1/author/htBakery.blend","runtime":"building-roofs-v1/finished/htBakery/Prefab.xml","scope":"adopted roof authoring scene; retained base and other runtime layers still need their own source mapping"},
+    {"id":"htStables-roof","path":"docs/recovery/roof-redesign-v1/author/htStables.blend","runtime":"building-roofs-v1/finished/htStables/Prefab.xml","scope":"adopted roof authoring scene; retained base and other runtime layers still need their own source mapping"},
+    {"id":"htMill-roof","path":"docs/recovery/roof-redesign-v1/author/htMill.blend","runtime":"building-roofs-v1/finished/htMill/Prefab.xml","scope":"adopted roof authoring scene; retained base and other runtime layers still need their own source mapping"},
+    {"id":"htWoodcutters-roof","path":"docs/recovery/roof-redesign-v1/author/htWoodcutters.blend","runtime":"building-roofs-v1/finished/htWoodcutters/Prefab.xml","scope":"adopted roof authoring scene; retained base and other runtime layers still need their own source mapping"}
+  ],
+  "selectionEvidence": ["MIGRATION_HANDOFF.md#11-当前资产选择与-unity-转换", "frozen scripts/data/BuildingRoofsV1.lua", "roof-integration-review.json"],
+  "excluded": {"htInn-roof-candidate":"User rejected; preserve inn-counter-v1 instead"},
+  "reimportVerification": "pending; packed editable copies alone do not prove export parity"
+}

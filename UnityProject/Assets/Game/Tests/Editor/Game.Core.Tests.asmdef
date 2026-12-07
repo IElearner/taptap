@@ -2,7 +2,8 @@
   "name": "MerchantKnights.Core.Tests",
   "references": [
     "MerchantKnights.Core",
-    "MerchantKnights.Runtime"
+    "MerchantKnights.Runtime",
+    "MerchantKnights.Editor"
   ],
   "includePlatforms": [
     "Editor"
