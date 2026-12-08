@@ -52,6 +52,25 @@ def native_pbr_contract(root):
  if hook.is_file()and('#include "LegacyNativePbrDirect.cginc"'not in hook.read_text()or'LegacyNativeDirectBRDF('not in hook.read_text()):failures.append({'file':str(hook.relative_to(root)),'type':'missing-native-pbr-direct-canonical-hook'})
  return failures,hashes
 
+def swine_room_contract(root):
+ """Fast composed-room/source geometry contract; no imports of generators."""
+ from swine_room_bundle import compose,MODULES
+ failures=[];hashes={}
+ names=['Tools/swine_navigation_manifest.json','Tools/swine_room_bundle.py','Tools/room_recording.lua']+['Tools/'+name+'.lua'for name in MODULES]
+ for name in names:
+  path=root/name
+  if not path.is_file():failures.append({'file':name,'type':'missing-swine-room-input'})
+  else:hashes[name]=sha(path)
+ if failures:return failures,hashes
+ try:expected=compose(root)
+ except (ValueError,AssertionError,OSError,KeyError,TypeError)as error:
+  failures.append({'file':'Tools/swine_navigation_manifest.json','type':'invalid-swine-navigation-input','detail':str(error)});return failures,hashes
+ target='UnityProject/Assets/Game/Resources/LegacyRooms.lua.txt';path=root/target
+ if not path.is_file():failures.append({'file':target,'type':'missing-swine-room-resource'})
+ elif path.read_text()!=expected:failures.append({'file':target,'type':'stale-render-recording-adapter'})
+ else:hashes[target]=sha(path)
+ return failures,hashes
+
 def main():
  failures=[];required={}
  fixture_failures,fixture_hashes,fixture_refs=editor_fixture_contract(ROOT);failures.extend(fixture_failures);required.update(fixture_hashes)
@@ -175,10 +194,8 @@ def main():
   source_path=need('Tools/'+source+'.lua');target_path=need('UnityProject/Assets/Game/Resources/'+target+'.lua.txt')
   if source_path and target_path:
    if source=='room_recording':
-    from swine_room_bundle import compose
-    matches=target_path.read_text()==compose(ROOT)
-   else:matches=sha(source_path)==sha(target_path)
-   if not matches:failures.append({'file':target_path.relative_to(ROOT).as_posix(),'type':'stale-render-recording-adapter'})
+    swine_failures,swine_hashes=swine_room_contract(ROOT);failures.extend(swine_failures);required.update(swine_hashes)
+   elif sha(source_path)!=sha(target_path):failures.append({'file':target_path.relative_to(ROOT).as_posix(),'type':'stale-render-recording-adapter'})
  adapter=ROOT/'Tools/deposit_recording.lua';bundle=ROOT/'UnityProject/Assets/Game/Resources/LegacyDeposits.lua.txt'
  if bundle.is_file() and sha(adapter)!=sha(bundle):failures.append({'file':str(bundle.relative_to(ROOT)),'type':'stale-deposit-adapter'})
  high_source=need('.local-fixtures/actor-readiness-data.json');high_stage=need('UnityProject/Assets/Game/Resources/LegacyActorReadinessData.json')

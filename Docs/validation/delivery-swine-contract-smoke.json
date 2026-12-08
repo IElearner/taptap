@@ -1,0 +1,94 @@
+{
+  "schema": "swine-room-composer-contract-smoke-1",
+  "passed": true,
+  "checks": [
+    {
+      "case": "composed-baseline",
+      "passed": true,
+      "failureTypes": []
+    },
+    {
+      "case": "reject-old-single-room-resource",
+      "passed": true,
+      "failureTypes": [
+        "stale-render-recording-adapter"
+      ]
+    },
+    {
+      "case": "reject-stale-embedded-module",
+      "passed": true,
+      "failureTypes": [
+        "stale-render-recording-adapter"
+      ]
+    },
+    {
+      "case": "reject-navigation-data-bytes",
+      "passed": true,
+      "failureTypes": [
+        "invalid-swine-navigation-input"
+      ]
+    },
+    {
+      "case": "reject-source-geometry-bytes",
+      "passed": true,
+      "failureTypes": [
+        "invalid-swine-navigation-input"
+      ]
+    },
+    {
+      "case": "reject-wrong-data-sha",
+      "passed": true,
+      "failureTypes": [
+        "invalid-swine-navigation-input"
+      ]
+    },
+    {
+      "case": "reject-unpinned-far-model",
+      "passed": true,
+      "failureTypes": [
+        "invalid-swine-navigation-input"
+      ]
+    },
+    {
+      "case": "reject-independent-far-geometry-bytes",
+      "passed": true,
+      "failureTypes": [
+        "invalid-swine-navigation-input"
+      ]
+    },
+    {
+      "case": "reject-source-path-traversal-before-read",
+      "passed": true,
+      "failureTypes": [
+        "invalid-swine-navigation-input"
+      ]
+    },
+    {
+      "case": "restored-composed-baseline",
+      "passed": true,
+      "failureTypes": []
+    }
+  ],
+  "requiredInputsDeclared": [
+    "Tools/check_swine_contact.lua",
+    "Tools/delivery_swine_contract_smoke.py",
+    "Tools/delivery_swine_geometry.py",
+    "Tools/prepare_swine_navigation.py",
+    "Tools/room_recording.lua",
+    "Tools/swine_contact.lua",
+    "Tools/swine_navigation.lua",
+    "Tools/swine_navigation_data.lua",
+    "Tools/swine_navigation_manifest.json",
+    "Tools/swine_room_bundle.py"
+  ],
+  "sourceGeometryFilesPinned": 12,
+  "farModelSHA256": "bb66986e5733ae92543ba12c7ade485f7f530e7b859eea57ed12968d4ddcd58a",
+  "navigationDataSHA256": "ce423017b5be1da0859586ed9a719b3342e849b7e23841477d316a12c8517731",
+  "actualRoomResourceSHA256Unchanged": "37b1b416c3c016eb0b262e8fca4b003a2abf41d4cc4e25a915a152558210e618",
+  "sourceFilesModified": false,
+  "AssetsModified": false,
+  "UnityLaunched": false,
+  "GPUUsed": false,
+  "fullPreparationRun": false,
+  "scope": "Only composer and its validator in a temporary whitelist source view; no graph regeneration, algorithm changes or full delivery validator."
+}

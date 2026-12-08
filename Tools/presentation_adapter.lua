@@ -70,6 +70,8 @@ local phaseTime=upvalue(Skinned.Update,'phaseTime')
 local shelfPose=upvalue(Skinned.Update,'shelfPose')
 local groomWindow=upvalue(Skinned.Update,'groomWindow')
 local motionSet=upvalue(Skinned.WalkStride,'motionSet')
+local stairPose=upvalue(Skinned.Update,'stairPose')
+local bodyPose=upvalue(Skinned.Update,'bodyPose')
 local function animationActor(id,role,building)
  local definition=assert(Skinned.Definition(role,building),'Missing original actor definition '..role)
  local actor=animationActors[id]
@@ -131,8 +133,8 @@ local function animate(id,role,p)
  elseif groom then a.clipTime=groom.start+(p.workElapsed or p.time)%(groom['end']-groom.start)
  else a.clipTime=workTime or phaseTime(a,p,clip)end
  a.controller:SetSpeed(a.file,0);a.controller:SetTime(a.file,math.min(a.clipTime,clip.duration-.00001))
- upvalue(Skinned.Update,'stairPose')(a,p)
- upvalue(Skinned.Update,'bodyPose')(a,p)
+ stairPose(a,p)
+ bodyPose(a,p)
  local layers={};for _,layer in pairs(a.layers)do layers[#layers+1]=layer end
  table.sort(layers,function(x,y)return x.layer<y.layer end)
  local inn=p.mode=='dine'or p.dineProgress~=nil or p.dineInterior or p.buildingKind=='htInn'

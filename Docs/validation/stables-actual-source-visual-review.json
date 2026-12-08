@@ -1,0 +1,48 @@
+{
+  "schema": "stables-actual-source-visual-review-1",
+  "builtCommit": "bc95eb8",
+  "sourceSnapshots": "Actual native QA states; two legal public commands, no resource/horse/people injection",
+  "captures": [
+    {
+      "capture": "PlayerStablesOriginalLeading",
+      "initialTick": 609041,
+      "finalTick": 609161,
+      "renderCapturePassed": true,
+      "sourceStateExact": true,
+      "resultSHA256": "b4f129e3332c3b6a267e02e5e6cb4031417e4d977658fe1f69c81b996460c0a5"
+    },
+    {
+      "capture": "PlayerStablesOriginalGroom",
+      "initialTick": 600575,
+      "finalTick": 600655,
+      "renderCapturePassed": true,
+      "sourceStateExact": true,
+      "resultSHA256": "45a67291a8b635a906bda21afc7b13bd60209dda423a60c4ab130ebd4fba449c"
+    }
+  ],
+  "leading": {
+    "originalVisibleDoorCollisionsConfirmedBySourceGeometry": true,
+    "rightDoorTick": 609061,
+    "leftDoorTicks": [
+      609067,
+      609074
+    ],
+    "capturesViewed": [
+      "0030",
+      "0060",
+      "0090"
+    ],
+    "preservedOriginalMotion": true,
+    "fixAccepted": false
+  },
+  "groom": {
+    "viewed": [
+      "0000",
+      "0090",
+      "0180"
+    ],
+    "currentViewObscuredBySourceWall": true,
+    "needOppositeCameraForContactAcceptance": true
+  },
+  "fullMigrationAccepted": false
+}

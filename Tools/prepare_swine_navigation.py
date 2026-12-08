@@ -19,7 +19,10 @@ def extremes(a,b,lo,hi):
   if lo<=q<=hi:values.append(a*math.cos(q)+b*math.sin(q))
  return min(values),max(values)
 active=json.loads((ASSETS/'tripo-animals-v1/active.json').read_text())['pens']['pig']
+farSHA=hashlib.sha256((ASSETS/active['lodModel']).read_bytes()).hexdigest()
+if farSHA!=active['farModelSHA256']:raise ValueError('Active swine far model differs from authored hash')
 parts=[];hashes={path:hashlib.sha256((ASSETS/path).read_bytes()).hexdigest()for path in ['tripo-animals-v1/active.json',active['prefab'],'scheme1-v5/buildings/htSwine/Prefab.xml','interiors-v1/buildings/htSwine/Prefab.xml']}
+hashes[active['lodModel']]=farSHA
 for node in ET.parse(ASSETS/active['prefab']).getroot().findall('node'):
  a=attrs(node);name=a['Name'];path=attrs(node.find('component'))['Model'].split(';')[1];m=mdl(ASSETS/path);hashes[path]=m['sha256'];at=list(map(float,a['Position'].split()));points=[p for _,tri in m['triangles']for p in tri]
  amplitude=24 if name.startswith('Leg') else 4 if name=='Head' else 0
@@ -102,6 +105,7 @@ with (OUT/'swine_navigation_data.lua').open('w')as f:
  for k,v in valid.items():f.write('[%d]={%s},\n'%(k,','.join(map(str,v))))
  f.write('}}\n')
 meta={'schema':'swine-static-se2-nav-prototype-1','nodes':len(valid),'edges':sum(map(len,valid.values()))//2,'step':STEP,'yawBins':NY,'minimumContinuousStaticProxyClearanceM':MARGIN-.004,'proxyBoxes':boxes,'proxyContains':'All original body/head/legs vertex positions over age0..3; walking leg continuous pitch +/-24, head +/-4, root bob0..014; upright root only.','obstacles':obstacles,'sourceSHA256':hashes,'prestandSeed':decode(seed),'doesNotValidate':['inter-pig collisions','worker collisions','feeding/rearing pitch: external feeding hook owns this','native GPU view'], 'mainArea':'left aisle union south court; isolated L interior excluded; original initial pig2 explicitly remapped at initialization only'}
+meta['dataSHA256']=hashlib.sha256((OUT/'swine_navigation_data.lua').read_bytes()).hexdigest()
 (OUT/'navigation-manifest.json').write_text(json.dumps(meta,indent=2)+'\n')
 # Reusable CPU test helpers, no generated output outside staging.
 if __name__=='__main__':print('wrote',OUT,flush=True)

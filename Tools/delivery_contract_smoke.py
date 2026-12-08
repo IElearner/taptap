@@ -11,6 +11,8 @@ from delivery_inputs import RESOURCE_NAMES
 actual=ROOT;checks=[]
 with tempfile.TemporaryDirectory(prefix='delivery-contract-smoke-',dir=actual/'.local-evidence')as temp:
  parent=Path(temp);root=parent/'Game';root.mkdir();(parent/'Toolchain').symlink_to(actual.parent/'Toolchain',target_is_directory=True)
+ # Read-only source view follows the same sibling layout as clean prepare.
+ (parent/'LegacyPrivate').symlink_to(actual.parent/'LegacyPrivate',target_is_directory=True)
  (root/'Tools').symlink_to(actual/'Tools',target_is_directory=True);(root/'ArtSource').symlink_to(actual/'ArtSource',target_is_directory=True);(root/'Docs/validation').mkdir(parents=True)
  fixture=root/'.local-fixtures';fixture.mkdir()
  for child in(actual/'.local-fixtures').iterdir():
@@ -30,7 +32,10 @@ with tempfile.TemporaryDirectory(prefix='delivery-contract-smoke-',dir=actual/'.
  for resource,source in adapters.items():
   dest=resources/(resource+'.lua.txt')
   if dest.is_symlink():dest.unlink()
-  shutil.copyfile(actual/'Tools'/(source+'.lua'),dest)
+  if source=='room_recording':
+   from swine_room_bundle import compose
+   dest.write_text(compose(root))
+  else:shutil.copyfile(actual/'Tools'/(source+'.lua'),dest)
  imported=game/'Imported';imported.mkdir()
  for child in(actual/'UnityProject/Assets/Game/Imported').iterdir():
   dest=imported/child.name
