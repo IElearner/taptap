@@ -1,0 +1,62 @@
+{
+  "schema": "delivery-native-float32-canonical-contract-1",
+  "passed": true,
+  "adapters": [
+    {
+      "module": "spatial_math.lua",
+      "repeatIsByteIdentical": true,
+      "duplicateAndPartialRejected": true
+    },
+    {
+      "module": "deposit_recording.lua",
+      "repeatIsByteIdentical": true,
+      "duplicateAndPartialRejected": true
+    },
+    {
+      "module": "graphics_recording.lua",
+      "repeatIsByteIdentical": true,
+      "duplicateAndPartialRejected": true
+    },
+    {
+      "module": "money_house_recording.lua",
+      "repeatIsByteIdentical": true,
+      "duplicateAndPartialRejected": true
+    },
+    {
+      "module": "original_pose_transition.lua",
+      "repeatIsByteIdentical": true,
+      "duplicateAndPartialRejected": true
+    },
+    {
+      "module": "production_object_recording.lua",
+      "repeatIsByteIdentical": true,
+      "duplicateAndPartialRejected": true
+    }
+  ],
+  "canonicalChecks": [
+    "current-canonical-hashes-and-single-registration",
+    "stale-canonical-presentation-source",
+    "missing-or-duplicate-native-float32-registration",
+    "private-test-hashseed-in-production-source",
+    "stale-canonical-presentation-source"
+  ],
+  "canonicalSourceHashes": {
+    "Tools/delivery_float32_native.h": "6acc34744168b1abb8cbabe820a6ef296aee8d9f2bbb2a021179be08d05f7326",
+    "UnityProject/Assets/Game/Plugins/WebGL/mk_float32.h": "6acc34744168b1abb8cbabe820a6ef296aee8d9f2bbb2a021179be08d05f7326",
+    "Tools/delivery_presentation_binary_fast.cs": "34f08c253e0f0bfa392e6c4969c67e7e1a485f8d59b54232baa9e02989946638",
+    "UnityProject/Assets/Game/Core/PresentationBinaryCodec.cs": "34f08c253e0f0bfa392e6c4969c67e7e1a485f8d59b54232baa9e02989946638",
+    "Tools/delivery_presentation_binary_table.cs": "396a5ce1784c6beec8fb1e3c97c0363a09e1896c9c6843622cca8fee99160350",
+    "UnityProject/Assets/Game/Core/LuaTable.cs": "396a5ce1784c6beec8fb1e3c97c0363a09e1896c9c6843622cca8fee99160350",
+    "Tools/delivery_presentation_binary_pool.cs": "b06715c1e61b437765803e32393bd55b4352da40c1b06402ea5d9c6c0594ac67",
+    "UnityProject/Assets/Game/Core/PresentationBinaryStringPool.cs": "b06715c1e61b437765803e32393bd55b4352da40c1b06402ea5d9c6c0594ac67",
+    "UnityProject/Assets/Game/Plugins/WebGL/mk_lua54.c": "f97f93e9baffba9b006a0d4f3e30e466f654a0e2dccad8de6cf29dc614942153",
+    "Tools/prepare_native_authority.py": "85cf1cd69ede1021db84cd0259c0da1db1cc7fb1b2845f3f1e70ef10b7d95b28"
+  },
+  "requiredHeader": true,
+  "productionAssetsModified": false,
+  "nativeLibraryLoaded": false,
+  "unityLaunched": false,
+  "newBenchmarkExecuted": false,
+  "stageCliRuns": 2,
+  "stageCliOutputByteIdenticalToAdoptedSources": true
+}

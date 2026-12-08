@@ -1,0 +1,189 @@
+{
+  "schema": "delivery-mac-il2cpp-preflight-1",
+  "scope": "Pure CPU installed-toolchain preflight; no Unity/Player/GPU start, settings edits, downloads or full libil2cpp build.",
+  "projectEditorVersion": [
+    "m_EditorVersion: 2022.3.62f1c1",
+    "m_EditorVersionWithRevision: 2022.3.62f1c1 (b0109b07edb8)"
+  ],
+  "installedUnityContents": "~/Applications/Unity/Hub/Editor/2022.3.62f1c1/Unity.app/Contents",
+  "installedEvidence": {
+    "il2cpp/build/deploy/il2cpp": {
+      "exists": true,
+      "bytes": 147760,
+      "sha256": "4c57c87123794143696b2a9762b52a1a740d447e3ec211dd1f276d37050fa9a5"
+    },
+    "il2cpp/build/deploy/bee_backend/mac-arm64/bee_backend": {
+      "exists": true,
+      "bytes": 378904,
+      "sha256": "ec3ce7a1af79cc83e8013b07a19694fcf20a22ce3c365e48fd598bced2d5e8f2"
+    },
+    "il2cpp/build/deploy/Bee.Toolchain.Xcode.dll": {
+      "exists": true,
+      "bytes": 62464,
+      "sha256": "5f888e866d849d190aead7f17193693201f3052f9c07425f6aadcbfc8c006576"
+    },
+    "il2cpp/build/deploy/Bee.Toolchain.MacOS.dll": {
+      "exists": true,
+      "bytes": 13824,
+      "sha256": "ff9cf0f213236d40b86cee914ac910ffeeb868b47e215d1df376b44e5b94a7ea"
+    },
+    "il2cpp/build/deploy/Unity.IL2CPP.Building.dll": {
+      "exists": true,
+      "bytes": 385536,
+      "sha256": "f4dfef1f80b3d1dc5c2515f6706d05d36cfea2aa23c391b4e797947219c22a00"
+    },
+    "PlaybackEngines/MacStandaloneSupport/MacStandalonePlayerBuildProgram.exe": {
+      "exists": true,
+      "bytes": 46080,
+      "sha256": "fd3556553dff1524d440e6aa4c9eeaf5da25d62d8598e01f134eef668c41a8a9"
+    },
+    "PlaybackEngines/MacStandaloneSupport/Variations/macos_arm64_player_nondevelopment_il2cpp/UnityPlayer.app/Contents/MacOS/UnityPlayer": {
+      "exists": true,
+      "bytes": 68112,
+      "sha256": "89556b8ea7c54ffe895c13e083910c7e0990fd5fb718dc0d4e94c5713efa29f0"
+    },
+    "PlaybackEngines/MacStandaloneSupport/Variations/macos_arm64_player_nondevelopment_il2cpp/UnityPlayer.app/Contents/Frameworks/UnityPlayer.dylib": {
+      "exists": true,
+      "bytes": 26603488,
+      "sha256": "ce7ca8285c75c2091a30be83dc53f803aa9f0572fb4bdc793a5724d7fd00d71d"
+    }
+  },
+  "commands": [
+    {
+      "command": [
+        "xcode-select",
+        "-p"
+      ],
+      "exitCode": 0,
+      "stdout": "/Library/Developer/CommandLineTools",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "xcrun",
+        "--find",
+        "clang++"
+      ],
+      "exitCode": 0,
+      "stdout": "/Library/Developer/CommandLineTools/usr/bin/clang++",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "xcrun",
+        "--sdk",
+        "macosx",
+        "--show-sdk-path"
+      ],
+      "exitCode": 0,
+      "stdout": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "xcrun",
+        "--sdk",
+        "macosx",
+        "--show-sdk-version"
+      ],
+      "exitCode": 0,
+      "stdout": "27.2",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/usr/bin/clang++",
+        "--version"
+      ],
+      "exitCode": 0,
+      "stdout": "Apple clang version 21.0.0 (clang-2100.4.1.1)\nTarget: arm64-apple-darwin27.2.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "pkgutil",
+        "--pkg-info=com.apple.pkg.CLTools_Executables"
+      ],
+      "exitCode": 0,
+      "stdout": "package-id: com.apple.pkg.CLTools_Executables\nversion: 27.2.0.0.1792721180\nvolume: /\nlocation: /\ninstall-time: 1795580003",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "xcrun",
+        "xcodebuild",
+        "-version"
+      ],
+      "exitCode": 72,
+      "stdout": "",
+      "stderr": "xcrun: error: unable to find utility \"xcodebuild\", not a developer tool or in PATH"
+    }
+  ],
+  "help": {
+    "il2cpp": {
+      "exitCode": 0,
+      "bytes": 6387,
+      "sha256": "6daff0349b35605aea1e27c6a93cf5101c0e06000042ee5a538672c98956f14d"
+    },
+    "bee": {
+      "exitCode": 0,
+      "bytes": 2765,
+      "sha256": "497cfcf091fbf8f6c0a875970b47c1814fbae01819eaf144cbac27a66a621e01"
+    }
+  },
+  "minimalCompile": {
+    "command": [
+      "xcrun",
+      "--sdk",
+      "macosx",
+      "clang++",
+      "-arch",
+      "arm64",
+      "-std=c++17",
+      "-O2",
+      "-mmacosx-version-min=11.0",
+      "-isysroot",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-I/Users/juandanluo/Applications/Unity/Hub/Editor/2022.3.62f1c1/Unity.app/Contents/il2cpp/libil2cpp",
+      "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-evidence/il2cpp-preflight/probe.cpp",
+      "-framework",
+      "CoreFoundation",
+      "-o",
+      "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-evidence/il2cpp-preflight/probe"
+    ],
+    "compileSeconds": 1.99,
+    "compileExit": 0,
+    "runExit": 0,
+    "stdout": "ARM64_CPP_IL2CPP_HEADERS_SDK_PASS pointer=8\n",
+    "actualLibIl2CppLinked": false,
+    "UnityLaunched": false,
+    "GPUUsed": false
+  },
+  "actualIl2CppBuildingGetters": {
+    "assembly": "il2cpp/build/deploy/Unity.IL2CPP.Building.dll",
+    "runtime": "Unity NetCoreRuntime .NET6.0.21; reflection getter invocation",
+    "SupportedPath": "/Library/Developer/CommandLineTools",
+    "InstalledSdk": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+    "SDKPath": "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+    "PlatformSupportedPath": ".",
+    "platformPathWarning": "CLT xcrun does not expose SDK PlatformPath; this did not prevent real clang SDK compile."
+  },
+  "beeLocatorBoundary": {
+    "actualDeployAssembliesLoadedWithoutDependencyWarning": true,
+    "XcodeInstallationUserDefault": null,
+    "MacOSXPlatformUserDefault": null,
+    "MacSdkLocatorArm64UserDefault": null,
+    "LatestFallbackVerified": false,
+    "LatestProbeBoundary": "Standalone reflection cannot supply Bee backend and reports Unable to determine dotnet to run with; this is not a Unity build failure. No provider packages were downloaded.",
+    "fullXcodeInstalled": false,
+    "knownIl2CppBuildBlockerConfirmed": false,
+    "fullIl2CppPlayerBuildVerified": false
+  },
+  "diskFreeBytes": 238912163840,
+  "result": "Native arm64 C++/SDK/header prerequisites pass. Actual IL2CPP/Bee Player build remains required to decide CLT compatibility.",
+  "safeNextAction": "Run existing MerchantKnights.Editor.BuildTownPlayer.MacRelease once in Root serialized Unity window; retain complete Bee/IL2CPP log. No fake Xcode/version or Rosetta workaround. If actual build requires full Xcode, record exact blocker and use source-equivalent nondevelopment Mono release as independent fallback.",
+  "UnityLaunched": false,
+  "GPUUsed": false,
+  "productionFilesModified": false,
+  "extraBenchmarkRun": false
+}

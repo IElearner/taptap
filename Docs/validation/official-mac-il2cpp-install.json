@@ -1,0 +1,14 @@
+{
+  "schema": "official-mac-il2cpp-install-1",
+  "version": "2022.3.62f1c1",
+  "changeset": "b0109b07edb8",
+  "source": "https://download.unitychina.cn/download_unity/b0109b07edb8/MacEditorTargetInstaller/UnitySetup-Mac-IL2CPP-Support-for-Editor-2022.3.62f1c1.pkg",
+  "sha256": "5e9e372a3b64cf07b9174c31266c30738fe59114838893a404c94d91ddd7dde4",
+  "signedBy": "You San Di Technology (Shanghai) Co., Ltd (C6RTLM3J3M), Apple Developer ID Installer, trusted timestamp2025-07-22",
+  "signatureReport": "../../Reports/unity-mac-il2cpp-signature.txt",
+  "installMethod": "Expanded original signed payload merged into matching user-owned Unity module directory with executables preserved; prior whole module APFS backup retained; no system paths or license changes.",
+  "MonoPreserved": true,
+  "IL2CPPArm64Present": true,
+  "buildVerified": false,
+  "runtimeVerified": false
+}

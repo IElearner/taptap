@@ -53,7 +53,8 @@ namespace MerchantKnights.Editor
         }
         public static void Mac()=>BuildMac(false);
         public static void MacRelease()=>BuildMac(true);
-        private static void BuildMac(bool release)
+        public static void MacReleaseMono()=>BuildMac(true,false);
+        private static void BuildMac(bool release,bool il2cpp=true)
         {
             EnsureNativePluginImport();
             PlayerSettings.colorSpace=ColorSpace.Linear;
@@ -72,14 +73,14 @@ namespace MerchantKnights.Editor
             var entry=EditorSceneManager.NewScene(NewSceneSetup.EmptyScene,NewSceneMode.Single);
             var entryCamera=new GameObject("MenuCamera").AddComponent<Camera>();entryCamera.tag="MainCamera";entryCamera.clearFlags=CameraClearFlags.SolidColor;entryCamera.backgroundColor=Color.black;
             new GameObject("MerchantKnights").AddComponent<TownBoot>();EditorSceneManager.SaveScene(entry,boot);
-            string path=Path.GetFullPath(Path.Combine(Application.dataPath,release?"../../../Builds/MacTownRelease.app":"../../../Builds/MacTownIntegration.app"));
+            string path=Path.GetFullPath(Path.Combine(Application.dataPath,release?(il2cpp?"../../../Builds/MacTownRelease.app":"../../../Builds/MacTownReleaseMono.app"):"../../../Builds/MacTownIntegration.app"));
             int architecture=PlayerSettings.GetArchitecture(BuildTargetGroup.Standalone);
             var backend=PlayerSettings.GetScriptingBackend(BuildTargetGroup.Standalone);
             var compiler=PlayerSettings.GetIl2CppCompilerConfiguration(BuildTargetGroup.Standalone);
             try
             {
                 PlayerSettings.SetArchitecture(BuildTargetGroup.Standalone,1);
-                if(release){PlayerSettings.SetScriptingBackend(BuildTargetGroup.Standalone,ScriptingImplementation.IL2CPP);PlayerSettings.SetIl2CppCompilerConfiguration(BuildTargetGroup.Standalone,Il2CppCompilerConfiguration.Release);}
+                if(release){PlayerSettings.SetScriptingBackend(BuildTargetGroup.Standalone,il2cpp?ScriptingImplementation.IL2CPP:ScriptingImplementation.Mono2x);if(il2cpp)PlayerSettings.SetIl2CppCompilerConfiguration(BuildTargetGroup.Standalone,Il2CppCompilerConfiguration.Release);}
                 var result=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=new[]{boot,scene},locationPathName=path,target=BuildTarget.StandaloneOSX,options=BuildOptions.CompressWithLz4HC|(release?BuildOptions.None:BuildOptions.Development)});
                 if(result.summary.result!=BuildResult.Succeeded)throw new InvalidOperationException("Town integration build failed: "+result.summary.result);
                 VerifyNativePlugin(path);CopyLegal(path);Debug.Log((release?"TOWN_MAC_RELEASE_BUILD_PASS ":"TOWN_MAC_BUILD_PASS ")+path);

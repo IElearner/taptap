@@ -8,6 +8,30 @@ import sys
 from delivery_audit import ROOT,sha,verify_hashes
 from delivery_inputs import RESOURCE_NAMES,FORMAL_CASES,UNITY_GENERATORS
 
+def presentation_native_contract(root):
+ """Small source-only check; never loads a DLL or evaluates private test code."""
+ failures=[];hashes={}
+ pairs=[('Tools/delivery_float32_native.h','UnityProject/Assets/Game/Plugins/WebGL/mk_float32.h'),
+        ('Tools/delivery_presentation_binary_fast.cs','UnityProject/Assets/Game/Core/PresentationBinaryCodec.cs'),
+        ('Tools/delivery_presentation_binary_table.cs','UnityProject/Assets/Game/Core/LuaTable.cs'),
+        ('Tools/delivery_presentation_binary_pool.cs','UnityProject/Assets/Game/Core/PresentationBinaryStringPool.cs')]
+ for source,target in pairs:
+  a,b=root/source,root/target
+  if not a.is_file()or not b.is_file():failures.append({'file':target,'type':'missing-canonical-presentation-source'});continue
+  hashes[source]=sha(a);hashes[target]=sha(b)
+  if hashes[source]!=hashes[target]:failures.append({'file':target,'type':'stale-canonical-presentation-source'})
+ wrapper='UnityProject/Assets/Game/Plugins/WebGL/mk_lua54.c'
+ for name in (wrapper,'Tools/prepare_native_authority.py','Tools/delivery_float32_native.h','UnityProject/Assets/Game/Plugins/WebGL/mk_float32.h'):
+  path=root/name
+  if not path.is_file():failures.append({'file':name,'type':'missing-native-float32-source'});continue
+  text=path.read_text();hashes[name]=sha(path)
+  # Vendor Lua and isolated oracle tools intentionally remain outside this
+  # production-only test: Lua itself defines its ordinary randomized seed.
+  if re.search(r'luai_makeseed|LUA_HASHSEED',text):failures.append({'file':name,'type':'private-test-hashseed-in-production-source'})
+  if name==wrapper and(len(re.findall(r'^\s*#include\s+"mk_float32\.h"',text,re.M))!=1 or len(re.findall(r'\bmk_install_float32\s*\(\s*state\s*\)\s*;',text))!=1):
+   failures.append({'file':name,'type':'missing-or-duplicate-native-float32-registration'})
+ return failures,hashes
+
 def native_pbr_contract(root):
  failures=[];hashes={}
  for source,target in [('Tools/delivery_visual_ibl_hook.cginc','UnityProject/Assets/Game/Runtime/LegacyVisualIbl.cginc'),('Tools/native_pbr_direct_lighting.cginc','UnityProject/Assets/Game/Runtime/LegacyNativePbrDirect.cginc')]:
@@ -21,6 +45,7 @@ def native_pbr_contract(root):
 
 def main():
  failures=[];required={}
+ native_failures,native_hashes=presentation_native_contract(ROOT);failures.extend(native_failures);required.update(native_hashes)
  direct_failures,direct_hashes=native_pbr_contract(ROOT);failures.extend(direct_failures);required.update(direct_hashes)
  def need(name):
   path=ROOT/name

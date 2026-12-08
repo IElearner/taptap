@@ -1,0 +1,13 @@
+{
+  "schema": "actual-thoughts-native-input-1",
+  "editorPassed": 2,
+  "editorFailed": 0,
+  "editorSeconds": 99.2687534,
+  "editorMode": "Actual Unity EditMode -nographics pure Lua/Core UI logic, no rendered visual assertion",
+  "evidence": "editor-evidence/thoughts-native-bridge-editor.xml",
+  "preserved": "Complete actual300 UI snapshots, all input Int64 keys/double bits including -0/subnormal, live pose reachable fields, authority world/actors/cargo; original callback position and frame frequency unchanged.",
+  "oldApiPreserved": true,
+  "noFieldPruning": true,
+  "sourceOfPoses": "Current presentation Frame state; private3-field copy prevents original UI inView writes from mutating live poses.",
+  "standalonePerformanceMeasured": false
+}

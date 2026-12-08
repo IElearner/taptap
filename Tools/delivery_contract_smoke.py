@@ -18,7 +18,7 @@ with tempfile.TemporaryDirectory(prefix='delivery-contract-smoke-',dir=actual/'.
   if child.name=='runtime-catalog.json':shutil.copyfile(child,dest)
   elif child.name!='engine-builtins':dest.symlink_to(child,target_is_directory=child.is_dir())
  game=root/'UnityProject/Assets/Game';game.mkdir(parents=True)
- for name in('Tests','Calibration','Plugins'):
+ for name in('Tests','Calibration','Plugins','Core'):
   (game/name).symlink_to(actual/'UnityProject/Assets/Game'/name,target_is_directory=True)
  shutil.copytree(actual/'UnityProject/Assets/Game/Runtime',game/'Runtime')
  for source,target in [('delivery_visual_ibl_hook.cginc','LegacyVisualIbl.cginc'),('native_pbr_direct_lighting.cginc','LegacyNativePbrDirect.cginc')]:shutil.copyfile(actual/'Tools'/source,game/'Runtime'/target)

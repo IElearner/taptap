@@ -6,6 +6,26 @@ ROOT=Path(__file__).resolve().parents[1]
 MODULES=['spatial_math.lua','deposit_recording.lua','graphics_recording.lua','money_house_recording.lua','original_pose_transition.lua','production_object_recording.lua']
 def transformed(name,source):
  pre="local nativeFloat32=rawget(_G,'__mk_float32');if type(nativeFloat32)~='function'then nativeFloat32=nil end\n"
+ if name not in MODULES:raise ValueError('Unknown audited float32 module '+name)
+ if name in ['graphics_recording.lua','production_object_recording.lua']:
+  pre+="local colorFloat32=nativeFloat32 or function(n)return(string.unpack('<f',string.pack('<f',n)))end\n"
+ # Already adopted sources are valid inputs. Reverse just this audited edit and
+ # require an exact round trip before returning their bytes unchanged.
+ if 'local nativeFloat32' in source:
+  first=source.find('\n')+1
+  if source.count('local nativeFloat32')!=1 or source[first:first+len(pre)]!=pre:
+   raise ValueError('Duplicate or partial native float32 adapter '+name)
+  original=source[:first]+source[first+len(pre):]
+  for var in ['v','n']:
+   for default in [' or 0','']:
+    override='\nif nativeFloat32 then '+('f=function('+var+')return nativeFloat32('+var+default+')end'if default else'f=nativeFloat32')+' end'
+    original=original.replace(override,'')
+  original=original.replace('\nif nativeFloat32 then f32=function(v)return nativeFloat32(v or 0)end end','')
+  for value in ['channel','value*255','math.max(0,math.min(255,math.floor(value)))/255','byte/255']:
+   original=original.replace('colorFloat32('+value+')',"string.unpack('<f',string.pack('<f',"+value+"))")
+  if 'nativeFloat32' in original or transformed(name,original)!=source:
+   raise ValueError('Noncanonical native float32 adapter '+name)
+  return source
  s=source
  for var in ['v','n']:
   for default in [' or 0','']:
@@ -17,7 +37,6 @@ def transformed(name,source):
  if old in s:
   assert s.count(old)==1;s=s.replace(old,old+'\nif nativeFloat32 then f32=function(v)return nativeFloat32(v or 0)end end')
  if name in ['graphics_recording.lua','production_object_recording.lua']:
-  pre+="local colorFloat32=nativeFloat32 or function(n)return(string.unpack('<f',string.pack('<f',n)))end\n"
   for value in ['channel','value*255','math.max(0,math.min(255,math.floor(value)))/255','byte/255']:
    old="string.unpack('<f',string.pack('<f',"+value+"))"
    if old in s:s=s.replace(old,'colorFloat32('+value+')')
