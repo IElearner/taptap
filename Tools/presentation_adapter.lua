@@ -183,7 +183,11 @@ function api.Frame(alpha,paused,engineDelta,frameToken,binary)
   frame.buildings[id].bounds=definition.bounds
  end
  for id in pairs(s.buildings)do if not seen[id]then s.buildings[id]=nil end end
- if s.cameraInput and __mk_frontend and __mk_frontend.TownVisualSelection then __mk_frontend.TownVisualSelection(s.cameraInput)end
+ local sampledPoses
+ if s.cameraInput and __mk_frontend and __mk_frontend.TownVisualSelection then
+  sampledPoses={}
+  __mk_frontend.TownVisualSelection(s.cameraInput,nil,sampledPoses)
+ end
  if s.visualSelection then for id,row in pairs(frame.buildings)do row.visual=s.visualSelection.buildings[id]end end
  if production then production.Prepare(s)end
  if productionObjects then productionObjects.Prepare(s)end
@@ -196,7 +200,13 @@ function api.Frame(alpha,paused,engineDelta,frameToken,binary)
  if readiness then readiness.Begin(s)end
  for id,u in pairs(s.world.units)do
   if u.alive then
-   local p=pose(s,u)
+   local p=sampledPoses and sampledPoses[id]
+   local room=p and p.buildingView and p.buildingView.definition
+   -- Dining props, animal contact, and machine grips use the room transforms
+   -- updated between camera selection and actor projection.
+   if not p or u.meal or room and (room.machine or room.animalWork or room.kind=='htSaltWell') then
+    p=pose(s,u)
+   end
    local goldFloor=MineClearance.ApplyPose(s.world,u,p)
    if rooms then rooms.AttachPose(s,id,p)end
    if mounted then mounted.AttachPose(id,p)end

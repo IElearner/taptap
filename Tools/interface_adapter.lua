@@ -122,7 +122,7 @@ return function(host)
   sourceObstructions=upvalue(upvalue(Scene.Update,'updateView'),'inspectionObstructions')
   sourcePose=upvalue(Scene.Update,'pose')
  end
- function host.TownVisualSelection(camera,poses)
+ function host.TownVisualSelection(camera,poses,sampledPoses)
   local state=(__mk_presentation and __mk_presentation.State())or state
   assert(state,'Presentation must be attached before selecting visuals')
   local ui=state.hud or{side=280} -- Scene.cameraUpdate's actual pre-HUD fallback.
@@ -175,6 +175,7 @@ return function(host)
   local quality=Q.Profile(state);local projectedHeight=Q.ActorPixels(state)
   for id,u in pairs(state.world.units)do
    local p=given and given[id]or sourcePose(state,u)
+   if sampledPoses then sampledPoses[id]=p end
    local room=u.inBuildingId and state.buildings[u.inBuildingId]
    local inView=p.visible and not(room and room.hiddenByInspection)and Orbit.InView(p.position,state.cameraFrame,state.span,width/height,3.5)
    actorInView[id]=not not inView

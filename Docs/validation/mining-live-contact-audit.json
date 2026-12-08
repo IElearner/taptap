@@ -1,0 +1,103 @@
+{
+  "schema": "merchant-knights-mining-live-contact-audit-1",
+  "localBuildCommit": "218a6e0",
+  "player": "macOS ARM64 IL2CPP with Metal",
+  "publicSourceScenes": "Quarry and gold replayed from New0 public commands. Coal and iron were placed, connected, and staffed by public commands in the 300-person review.",
+  "sourceBoundShells": [
+    "htQuarry",
+    "htCoalMine",
+    "htIronMine",
+    "htGoldMine"
+  ],
+  "recordings": {
+    "quarry-collection": {
+      "playerEvidence": "PlayerQuarryFinalClearance",
+      "unit": 436,
+      "renderedFrames": 330,
+      "startNativeTick": 30504,
+      "endNativeTick": 30614,
+      "authorityActorsCargoExact": true
+    },
+    "coal-collection": {
+      "playerEvidence": "PlayerCoalMineFinalCollection",
+      "unit": 29254,
+      "renderedFrames": 120,
+      "startNativeTick": 580589,
+      "endNativeTick": 580629,
+      "authorityActorsCargoExact": true
+    },
+    "iron-collection": {
+      "playerEvidence": "PlayerIronMineFinalCollection",
+      "unit": 29233,
+      "renderedFrames": 120,
+      "startNativeTick": 579333,
+      "endNativeTick": 579373,
+      "authorityActorsCargoExact": true
+    },
+    "gold-collection": {
+      "playerEvidence": "PlayerGoldTerraceCollection",
+      "unit": 478,
+      "renderedFrames": 180,
+      "startNativeTick": 33942,
+      "endNativeTick": 34002,
+      "authorityActorsCargoExact": true
+    },
+    "gold-work": {
+      "playerEvidence": "PlayerGoldTerraceWork",
+      "unit": 478,
+      "renderedFrames": 240,
+      "startNativeTick": 33508,
+      "endNativeTick": 33588,
+      "authorityActorsCargoExact": true
+    }
+  },
+  "collectionMeshContact": {
+    "htQuarry": {
+      "nearSamples": 255,
+      "sourceNearHitSamples": 144,
+      "candidateNearHitSamples": 0,
+      "candidateFarSamples": 27,
+      "candidateFarHitSamples": 0,
+      "pickupOffsetMetres": 0.22
+    },
+    "htCoalMine": {
+      "nearSamples": 85,
+      "sourceNearHitSamples": 62,
+      "candidateNearHitSamples": 0,
+      "candidateFarSamples": 9,
+      "candidateFarHitSamples": 0,
+      "pickupOffsetMetres": 0.12
+    },
+    "htIronMine": {
+      "nearSamples": 85,
+      "sourceNearHitSamples": 35,
+      "candidateNearHitSamples": 0,
+      "candidateFarSamples": 9,
+      "candidateFarHitSamples": 0,
+      "pickupOffsetMetres": 0.12
+    },
+    "htGoldMine": {
+      "nearSamples": 85,
+      "candidateNearHitSamples": 0,
+      "candidateFarSamples": 9,
+      "candidateFarHitSamples": 0,
+      "sourceOreSupport": "The authored stock origin was inside the gold rock.",
+      "candidateOreSupport": "The miner picks up the same gold ore from the terrace floor using the original same-rig iron pickup."
+    }
+  },
+  "goldWork": {
+    "nearSamplesAgainstShellAndCore": 147,
+    "sourceNearHitSamples": 20,
+    "candidateNearHitSamples": 0,
+    "pickImpactCount": 2,
+    "maximumPickImpactDeviationMetres": 2.243e-06,
+    "sourceProceduralBankHitSamples": 69,
+    "candidateProceduralBankHitSamples": 0,
+    "candidateProceduralCollectionHitSamples": 0,
+    "sourceGroundAndHistoryExact": true
+  },
+  "limits": [
+    "Work and pickup are the measured mesh cases. Tool-rack contacts and every arbitrary approach are outside the mesh sweep.",
+    "The mine shots are a local visual and authority check. They do not authorize the overall migration release."
+  ]
+}
