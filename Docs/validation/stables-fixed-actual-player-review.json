@@ -1,0 +1,43 @@
+{
+  "schema": "stables-fixed-actual-player-review-1",
+  "buildCommit": "04e6e3a",
+  "actualSnapshotTick": 609041,
+  "finalTick": 609161,
+  "sourceStateExact": true,
+  "renderCapturePassed": true,
+  "frames": 360,
+  "reviewedOriginalResolutionFrames": [
+    "0030",
+    "0048",
+    "0060",
+    "0075",
+    "0084",
+    "0090",
+    "0099",
+    "0105",
+    "0120",
+    "0180"
+  ],
+  "camera": {
+    "yaw": 150,
+    "pitch": 35,
+    "span": 5,
+    "width": 1280,
+    "height": 720
+  },
+  "observations": [
+    "Adult horse retains full original size; courier and original other worker remain.",
+    "Horse crosses clear central channel, with visible alternating leg poses.",
+    "No recurrence of confirmed source left/right door penetration observed in the reviewed frames.",
+    "After the portal, original trailing path resumes; adult model visible next to courier."
+  ],
+  "video": "/Users/juandanluo/Project/\u6e38\u620f\u5f00\u53d1/\u5546\u4eba\u4e0e\u9a91\u58eb\u65b0\u751f/Captures/PlayerStablesFixedLeading/leading.mp4",
+  "videoSHA256": "273a62b98356663281ebf921f5366ea2f2a1df83972ecfc377331ac5c392dfba",
+  "videoTimeScope": "360 explicit1/30 simulation-frame captures =12 simulation seconds; not a realtime FPS benchmark.",
+  "limits": [
+    "10 of360 frames visually inspected; full original authority state is independently compared after120 original ticks.",
+    "CPU source near/far/low-frame/reentry geometry and state checks are separately recorded; this actual Player capture is normal near view.",
+    "No whole-game or performance acceptance inferred."
+  ],
+  "fullMigrationAccepted": false
+}
