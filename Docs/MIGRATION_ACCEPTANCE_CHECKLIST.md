@@ -1,6 +1,6 @@
 # Unity 迁移最终验收清单
 
-本清单保留历史检查及 2026-12-08 本地 checkpoint `7fccf48` 的追加证据。**整体验收未通过，不可据此发布或推送。** 后续构建结果必须用新报告补充；历史失败记录保留。这里没有启动 Unity、GPU 或新的性能基准。
+本清单保留历史检查及 2026-12-08 的本地运行证据。**整体验收未通过，不可据此发布或推送。** 后续构建结果必须用新报告补充；历史失败记录保留。这里没有启动 Unity、GPU 或新的性能基准。
 
 ## 已通过或已完成的有限范围
 
@@ -44,13 +44,13 @@
 - 最终仓库内容、许可证/外部SDK边界、一次性GitHub推送和初代发布仍待本地必需项收尾。
 
 
-## 最新局部复查（整体仍未通过）
+## 最新本地复查
 
-- 石路缺失已定位为迁移材质默认排序错误：精确冻结SDK默认128，原turf显式1。修正后实际石路可见；雨夜可见雨线、窗灯和门灯。石路/雨夜/雾天分别完成202/199/200原版tick的完整world、actors、cargo独立对照，均一致。[实际报告](validation/source-order-live-player-review.json)。雾天近景效果较弱，尚不宣称全天候视觉完全等价。
-- 猪栏原版成长体积与固定路线存在真实木栏/食槽相交，已加入显示路线和进食接触修正，保持原饲料、成长、领走和五头猪。不过追加检查发现新路线中猪之间存在严重重叠，正在修正，未验收。
-- 马厩已从真实合法原生流程取得驯养及牵马状态。实际原版牵马录像120ticks、驯养80ticks均完整状态独立一致；原版牵出时可见左右门叶与马身相交已几何确认，修正在覆盖完整门廊路线。[范围与问题](validation/stables-actual-source-visual-review.json)。静态栏内马尚未发现硬栏碰撞，不因此随意改动原站位。
-- 回收策略候选在同一实际IL2CPP运行版作30秒对照：默认incremental约23.2FPS/p9559.08ms，generational约22.4FPS/p9568.49ms；均完整状态独立一致。候选没有提速，默认仍incremental。这不是新的两分钟正式性能通过。[测量记录](validation/mac-gc-player-comparison.json)。
-- 组合LegacyRooms准备/校验已补齐，原近/远猪模型、结构及派生导航SHA钉扎；轻量负向检查10/10通过。完整45步和最终Editor套件仍须在最终修正后重新验证。
+- 编辑器完整回归 99/99 通过，覆盖到猪与猪的避让。之后合入的工位修正通过了房间专项回归、12,000 帧 CPU 检查和 Mac 实录。独立克隆在工位修正前跑完 45 步，更新后的资源校验还对照了新的八模块组合资源。[完整回归](validation/editmode-99-pre-worker-clearance.json) · [专项回归](validation/editmode-worker-clearance-focused.json) · [克隆准备](validation/stables-clean-clone-preparation-45.json)
+- 猪栏先对照原版几何确认了木栏相交，再修正路线。实际回放发现新增工位交叉后，避让覆盖了原喂食工作区和槽边动作。更新后的 600 帧录制抽查原问题帧，完整世界与原版推进 560 步一致。两份导航输出已从原模型独立重生。[运行证据](validation/swine-worker-fixed-actual-player.json) · [生成核对](validation/swine-worker-reproduction.json)
+- 马厩牵出路线的原版门板相交已在 Mac 复拍检查；120 步独立回放完整世界一致。栏内刷洗的是原年龄 0 的幼马，体型系数 0.5，外面牵出的成年马系数 1。原成年马的鼻口与牵引者后脑接触仍有单独记录。[过门实录](validation/stables-fixed-actual-player-review.json) · [体型](validation/stables-size-source-check.json) · [原接触](validation/stables-own-handler-head-contact-cpu.json)
+- 冻结 SDK 的材质默认排序为 128，修正迁移排序后 Mac 已看到石路、雨线、窗灯和门灯。雾天场景的完整状态对照已过，近景雾感的画面对照仍有限。[石路和环境](validation/source-order-live-player-review.json)
+- 300 人正常 HUD 的两分钟录像有 1,198 帧，涵盖 7 与 12 栋建筑两个镜头范围。完整世界与原版推进 1,602 步一致。独立无录制测量平均约 24 FPS，p95 为 58.33 毫秒，尚未达到 33.3 毫秒初始目标。随后的矿点、桥和施工道路显示缓存已通过二进制输出对照，正在重测 Mac 帧率。[Mac 基线](validation/mac-local-migration-review.json) · [缓存对照](validation/deposit-transform-exact-regression.json)
 
 ## 建议暂存与排除
 
