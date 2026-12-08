@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 using System;
 using System.Collections;
+using System.Collections.Generic;
+using System.Reflection;
 using MerchantKnights.Core;
 using MerchantKnights.Runtime;
 using NUnit.Framework;
@@ -13,6 +15,29 @@ namespace MerchantKnights.Tests
   private static string Source(string name){var text=Resources.Load<TextAsset>(name);Assert.That(text,Is.Not.Null,"Missing original readiness input "+name);return text.text;}
   private static string Quote(string text){string eq="======";while(text.Contains("]"+eq+"]"))eq+="=";return "["+eq+"["+text+"]"+eq+"]";}
   private static string Find(TownResource[] rows,string path){foreach(var row in rows??Array.Empty<TownResource>())if(row.LegacyPath==path)return row.Resource;return null;}
+  [UnityTest]public IEnumerator TimedOutResourceCanBeJoinedAgainWithoutStartingAnotherLoad()
+  {
+   const string path="LegacyActorReadinessData";
+   double seconds=10;
+   const BindingFlags flags=BindingFlags.Instance|BindingFlags.NonPublic;
+   var constructor=typeof(TownAssetStore).GetConstructor(flags,null,new[]{typeof(Func<double>)},null);
+   var store=(TownAssetStore)constructor.Invoke(new object[]{(Func<double>)(()=>seconds)});
+   var pending=(Dictionary<string,ResourceRequest>)typeof(TownAssetStore).GetField("pending",flags).GetValue(store);
+   var waiting=store.LoadAsync<TextAsset>(path);
+   Assert.That(waiting.MoveNext(),Is.True);
+   Assert.That(waiting.Current,Is.Null);
+   ResourceRequest request=pending[path];
+   seconds=70;
+   Assert.Throws<TimeoutException>(()=>waiting.MoveNext());
+   Assert.That(store.Get<TextAsset>(path),Is.Null);
+   Assert.That(pending[path],Is.SameAs(request));
+   var retry=store.LoadAsync<TextAsset>(path);
+   Assert.That(retry.MoveNext(),Is.True);
+   Assert.That(pending[path],Is.SameAs(request));
+   yield return AwaitActual(retry);
+   Assert.That(store.Get<TextAsset>(path),Is.Not.Null);
+   Assert.That(pending.ContainsKey(path),Is.False);
+  }
   // EditMode supports null frame yields, rather than yielding a ResourceRequest
   // directly. Drive the production coroutine and wait on the real operation.
   private static IEnumerator AwaitActual(IEnumerator operation)

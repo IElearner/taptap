@@ -3,6 +3,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using System.Reflection;
 using System.Text.RegularExpressions;
 using MerchantKnights.Core;
@@ -112,7 +113,8 @@ for i=1,20 do
  if name=='readyPaths'then assert(paths['Model:'..path]);paths['Model:'..path]=nil;return path end
 end
 error('Missing original resource readiness table')");
-                var request=new LuaTable{{"kind","Model"},{"path",path},{"key","Model:"+path}};
+                string key="Model:"+path;
+                var request=new LuaTable{{"kind","Model"},{"path",path},{"key",key}};
                 var resources=PrivateField<TownActorResources>(session,"actorResources");
                 Assert.That(resources.Begin(request),Is.True);
                 // Own the completion outside LoadSnapshot, exactly as a previous
@@ -145,7 +147,11 @@ error('Missing original resource readiness table')");
                         else
                         {
                             Assert.That(wait,Is.Null);
-                            waitingFrames++;yield return null;
+                            // Individual Unity loads can also yield a null frame.
+                            // Count only frames with the held source request outstanding.
+                            var requests=TownActorResources.Requests(session.PoseFrame).ToArray();
+                            waitingFrames=requests.Length==1&&(string)requests[0].Get("key")==key?waitingFrames+1:0;
+                            yield return null;
                         }
                     }
                     Assert.That(waitingFrames,Is.EqualTo(2));
