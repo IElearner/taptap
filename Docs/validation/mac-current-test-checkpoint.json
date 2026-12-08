@@ -1,0 +1,357 @@
+{
+  "schema": "release-build-test-checkpoint-1",
+  "fullEditModeNoGraphics": {
+    "testedCode": "7b7a3bf",
+    "xml": "/Users/juandanluo/Project/\u6e38\u620f\u5f00\u53d1/\u5546\u4eba\u4e0e\u9a91\u58eb\u65b0\u751f/CleanRebuild-latest-422tfe91/Reports/20-final-current-editmode.xml",
+    "sha256": "dc4f1f20e0895dc4f87e0ccd9123272f347d7b6c468214eb878ac12e99abebf3",
+    "result": "Failed(Child)",
+    "total": 99,
+    "passed": 98,
+    "failed": 1,
+    "skipped": 0,
+    "durationSeconds": 911.8139259,
+    "failedTest": "MerchantKnights.Tests.DistantActorRecordingTests.OriginalCarryWaitsForCompleteStaticPoseAndRendersWithoutSkeletons",
+    "graphicsDevice": "Null"
+  },
+  "metalFocusedEditMode": {
+    "testedCode": "b9d26fd",
+    "graphicsDevice": "Apple M6",
+    "xml": "/Users/juandanluo/Project/\u6e38\u620f\u5f00\u53d1/\u5546\u4eba\u4e0e\u9a91\u58eb\u65b0\u751f/Reports/21-editor-metal-regression.xml",
+    "sha256": "8281b1ae36a7b165a85ca97ba2ee15a34f789816dccf27ab883cf0d5453e5f52",
+    "result": "Passed",
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0,
+    "durationSeconds": 17.0385687
+  },
+  "cleanClonePreparation": {
+    "testedCode": "12b6747",
+    "stepsPassed": 45,
+    "sha256": "65542f68416bc3b4c4f99b7b2fbb290796e53f0f6d2888997e76d44fa65811e7"
+  },
+  "currentPreparedVerifier": {
+    "testedCode": "b9d26fd",
+    "syntaxCheckedLuaBundles": 27,
+    "passed": true
+  },
+  "liveProfessionReview": {
+    "testedCode": "7b7a3bf",
+    "resultArtifact": "/Users/juandanluo/Project/\u6e38\u620f\u5f00\u53d1/\u5546\u4eba\u4e0e\u9a91\u58eb\u65b0\u751f/Captures/PlayerLiveWorkAndRest/result.json",
+    "resultSHA256": "58ec15f984a09ebea3ba333f5f909c4fabaa3082464b276b6218464b54d0ff21",
+    "originalTicks": 240,
+    "completeSourceWorldActorsCargoExact": true,
+    "cases": [
+      {
+        "label": "profession-000",
+        "unit": 208,
+        "frames": 120,
+        "observedClips": [
+          "rest_bench"
+        ]
+      },
+      {
+        "label": "profession-001",
+        "unit": 303,
+        "frames": 120,
+        "observedClips": [
+          "rest_inspect_ore"
+        ]
+      },
+      {
+        "label": "profession-002",
+        "unit": 187,
+        "frames": 120,
+        "observedClips": [
+          "rest_recline"
+        ]
+      },
+      {
+        "label": "profession-003",
+        "unit": 12317,
+        "frames": 120,
+        "observedClips": [
+          "walk"
+        ]
+      },
+      {
+        "label": "profession-004",
+        "unit": 10669,
+        "frames": 120,
+        "observedClips": [
+          "carry_tool_htFarm_wtCorn"
+        ]
+      },
+      {
+        "label": "profession-005",
+        "unit": 9003,
+        "frames": 120,
+        "observedClips": [
+          "snip_grapes_v3"
+        ]
+      }
+    ],
+    "frozenRestPositions": [
+      {
+        "id": 208,
+        "tick": 577015,
+        "prefab": "interiors-v1/buildings/htSawmill/Prefab.xml",
+        "origin": [
+          50.4,
+          0.8,
+          37.8
+        ],
+        "localPoint": [
+          1.44,
+          0.075,
+          2.92
+        ],
+        "restSlot": "fixture"
+      },
+      {
+        "id": 303,
+        "tick": 577055,
+        "prefab": "interiors-v1/buildings/htGoldMine/Prefab.xml",
+        "origin": [
+          137.2,
+          4.16,
+          28.0
+        ],
+        "localPoint": [
+          0.78,
+          1.64,
+          0.09
+        ],
+        "restSlot": "fixture"
+      },
+      {
+        "id": 187,
+        "tick": 577095,
+        "prefab": "building-roofs-v1/finished/htWoodcutters/Prefab.xml",
+        "origin": [
+          30.8,
+          0.8,
+          47.6
+        ],
+        "localPoint": [
+          2.68,
+          0.1,
+          3.4275
+        ],
+        "restSlot": "fixture"
+      }
+    ],
+    "originalPrefabRayObstructions": [
+      {
+        "unit": 208,
+        "tick": 577015,
+        "prefab": "interiors-v1/buildings/htSawmill/Prefab.xml",
+        "prefabSHA256": "09d674cf20c300c5737d5e46c925915134b9c2243a19ca9f8fcb905d19b7857d",
+        "testedModelCount": 13,
+        "occludingOriginalMeshes": {
+          "mixamorig:LeftHand": [
+            {
+              "name": "Structure",
+              "sourceModel": "interiors-v1/buildings/htSawmill/Meshes/Structure.mdl",
+              "sourceSHA256": "a6954e94e0f46922b93bae15e4bb2be96c215f5b825d3227d2a4b71ce3775d61",
+              "fractions": [
+                0.92532966,
+                0.92618893
+              ],
+              "nearestPoint": [
+                52.41679368293199,
+                3.7778989876605813,
+                41.744898963929586
+              ],
+              "nearestDistanceBeforeActorMetres": 2.643244324858398
+            },
+            {
+              "name": "RoofWindowBay",
+              "sourceModel": "scheme1-v5/buildings/htSawmill/Meshes/RoofWindowBay.mdl",
+              "sourceSHA256": "9cd3f6ebc54d8ec53a4193eeb9e9659973bcfb8a2d4d3e965b8a07f619e3e718",
+              "fractions": [
+                0.91514853,
+                0.91613519,
+                0.91782372,
+                0.92114356
+              ],
+              "nearestPoint": [
+                52.522009283004046,
+                4.073965307324173,
+                41.921428845994456
+              ],
+              "nearestDistanceBeforeActorMetres": 3.0036446403403665
+            }
+          ],
+          "mixamorig:RightHand": [
+            {
+              "name": "Structure",
+              "sourceModel": "interiors-v1/buildings/htSawmill/Meshes/Structure.mdl",
+              "sourceSHA256": "a6954e94e0f46922b93bae15e4bb2be96c215f5b825d3227d2a4b71ce3775d61",
+              "fractions": [
+                0.92582839,
+                0.92911398,
+                0.93151723,
+                0.95324816
+              ],
+              "nearestPoint": [
+                52.77267334522976,
+                3.780326977959092,
+                41.723939854338184
+              ],
+              "nearestDistanceBeforeActorMetres": 2.6166593262765594
+            },
+            {
+              "name": "RoofWindowBay",
+              "sourceModel": "scheme1-v5/buildings/htSawmill/Meshes/RoofWindowBay.mdl",
+              "sourceSHA256": "9cd3f6ebc54d8ec53a4193eeb9e9659973bcfb8a2d4d3e965b8a07f619e3e718",
+              "fractions": [
+                0.91553743,
+                0.91663756,
+                0.91815058,
+                0.9214716
+              ],
+              "nearestPoint": [
+                52.87501093250912,
+                4.079398948766663,
+                41.90251092007333
+              ],
+              "nearestDistanceBeforeActorMetres": 2.9797084290308193
+            }
+          ],
+          "sourceRestFeet": [
+            {
+              "name": "Structure",
+              "sourceModel": "interiors-v1/buildings/htSawmill/Meshes/Structure.mdl",
+              "sourceSHA256": "a6954e94e0f46922b93bae15e4bb2be96c215f5b825d3227d2a4b71ce3775d61",
+              "fractions": [
+                0.92090981,
+                0.92164213,
+                0.92310675,
+                0.92383907,
+                0.92822867,
+                0.92852589,
+                0.9292371,
+                0.93394505,
+                0.93432585,
+                0.93490803,
+                0.93540967,
+                0.93789955
+              ],
+              "nearestPoint": [
+                52.641934665144234,
+                3.232789290166,
+                42.07000022074846
+              ],
+              "nearestDistanceBeforeActorMetres": 2.8328025240038155
+            },
+            {
+              "name": "RoofWindowBay",
+              "sourceModel": "scheme1-v5/buildings/htSawmill/Meshes/RoofWindowBay.mdl",
+              "sourceSHA256": "9cd3f6ebc54d8ec53a4193eeb9e9659973bcfb8a2d4d3e965b8a07f619e3e718",
+              "fractions": [
+                0.89961309,
+                0.89987052,
+                0.90070262,
+                0.90230858,
+                0.90406653,
+                0.90557229
+              ],
+              "nearestPoint": [
+                52.857872672397356,
+                3.867674328774001,
+                42.43351656457338
+              ],
+              "nearestDistanceBeforeActorMetres": 3.5955950039435236
+            }
+          ]
+        }
+      },
+      {
+        "unit": 303,
+        "tick": 577055,
+        "prefab": "interiors-v1/buildings/htGoldMine/Prefab.xml",
+        "prefabSHA256": "bcdd723b42623f3f17daa3cd336016c9e67696dfa69630e6938eb7473fa157d7",
+        "testedModelCount": 8,
+        "occludingOriginalMeshes": {
+          "mixamorig:LeftHand": [
+            {
+              "name": "WindingDrum",
+              "sourceModel": "scheme1-v5/buildings/htGoldMine/Meshes/WindingDrum.mdl",
+              "sourceSHA256": "19f408599874d40842b2512e9b2bc65ba39e63452817d2713c45a3c05085a8f4",
+              "fractions": [
+                0.98505744,
+                0.98510799,
+                0.9890989,
+                0.99039595,
+                0.99433137,
+                0.99438687
+              ],
+              "nearestPoint": [
+                138.24650655818257,
+                6.970238286042562,
+                28.639032032730707
+              ],
+              "nearestDistanceBeforeActorMetres": 0.5270596429659049
+            }
+          ],
+          "mixamorig:RightHand": [],
+          "sourceRestFeet": [
+            {
+              "name": "WindingDrum",
+              "sourceModel": "scheme1-v5/buildings/htGoldMine/Meshes/WindingDrum.mdl",
+              "sourceSHA256": "19f408599874d40842b2512e9b2bc65ba39e63452817d2713c45a3c05085a8f4",
+              "fractions": [
+                0.95936666,
+                0.96017735,
+                0.96202965,
+                0.96331177,
+                0.96725674,
+                0.96853885,
+                0.97248383,
+                0.97376595,
+                0.97464507,
+                0.97549479
+              ],
+              "nearestPoint": [
+                138.39200142586327,
+                7.011336752075998,
+                28.803607694664148
+              ],
+              "nearestDistanceBeforeActorMetres": 1.4650316869362547
+            }
+          ]
+        }
+      },
+      {
+        "unit": 187,
+        "tick": 577095,
+        "prefab": "building-roofs-v1/finished/htWoodcutters/Prefab.xml",
+        "prefabSHA256": "989124330d8816ff1b492a6bc1a051c7ff8b0331f47ab9cd3f799beb1a3cadb2",
+        "testedModelCount": 11,
+        "occludingOriginalMeshes": {
+          "mixamorig:LeftHand": [],
+          "mixamorig:RightHand": [
+            {
+              "name": "Structure",
+              "sourceModel": "interiors-v1/buildings/htWoodcutters/Meshes/Structure.mdl",
+              "sourceSHA256": "8ced5dc220fb34fa5094282c1a0d015d2bf0f714a93afd9bb18b666affc6be08",
+              "fractions": [
+                0.9521059,
+                0.95769153
+              ],
+              "nearestPoint": [
+                34.15140362427411,
+                2.8634307561810353,
+                51.50117830418334
+              ],
+              "nearestDistanceBeforeActorMetres": 1.6970605328637958
+            }
+          ],
+          "sourceRestFeet": []
+        }
+      }
+    ],
+    "openContactReview": "The sampled original walls or winding drum occlude the reported hand/foot rays. Opposite-angle review and skin/geometry penetration remain to verify."
+  }
+}

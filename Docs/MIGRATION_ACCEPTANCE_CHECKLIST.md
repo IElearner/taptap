@@ -46,7 +46,7 @@
 
 ## 2026-12-08 本地复查
 
-- 编辑器完整回归 99/99 通过，覆盖到猪与猪的避让。之后合入的工位修正通过了房间专项回归、12,000 帧 CPU 检查和 Mac 实录。独立克隆在工位修正后和显示缓存更新后重跑 45 步，已通过。新版完整 Editor 回归仍在进行。[完整回归](validation/editmode-99-pre-worker-clearance.json) · [专项回归](validation/editmode-worker-clearance-focused.json) · [旧版克隆准备](validation/stables-clean-clone-preparation-45.json) · [本轮克隆准备](validation/mac-deposit-cache-review.json)
+- 编辑器完整回归 99/99 通过，覆盖到猪与猪的避让。之后合入的工位修正通过了房间专项回归、12,000 帧 CPU 检查和 Mac 实录。独立克隆在工位修正后和显示缓存更新后重跑 45 步，已通过。更新后的无图形完整 Editor 回归有 98 项通过。需实际读像素的一项在启用 Metal 的回归中通过，同批含解码测试共 7 项通过。最新组合版本的完整图形回归仍待执行。[完整回归](validation/editmode-99-pre-worker-clearance.json) · [专项回归](validation/editmode-worker-clearance-focused.json) · [旧版克隆准备](validation/stables-clean-clone-preparation-45.json) · [本轮克隆准备与 Metal 回归](validation/mac-current-test-checkpoint.json)
 - 猪栏先对照原版几何确认了木栏相交，再修正路线。实际回放发现新增工位交叉后，避让覆盖了原喂食工作区和槽边动作。更新后的 600 帧录制抽查原问题帧，完整世界与原版推进 560 步一致。两份导航输出已从原模型独立重生。[运行证据](validation/swine-worker-fixed-actual-player.json) · [生成核对](validation/swine-worker-reproduction.json)
 - 马厩牵出路线的原版门板相交已在 Mac 复拍检查；120 步独立回放完整世界一致。栏内刷洗的是原年龄 0 的幼马，体型系数 0.5，外面牵出的成年马系数 1。原成年马的鼻口与牵引者后脑接触仍有单独记录。[过门实录](validation/stables-fixed-actual-player-review.json) · [体型](validation/stables-size-source-check.json) · [原接触](validation/stables-own-handler-head-contact-cpu.json)
 - 冻结 SDK 的材质默认排序为 128，修正迁移排序后 Mac 已看到石路、雨线、窗灯和门灯。雾天场景的完整状态对照已过，近景雾感的画面对照仍有限。[石路和环境](validation/source-order-live-player-review.json)
