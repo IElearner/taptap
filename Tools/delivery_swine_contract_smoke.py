@@ -39,7 +39,7 @@ def main():
   path=source/active['lodModel'];far=path.read_bytes();path.unlink();path.write_bytes(far[:-1]+bytes([far[-1]^1]));check('reject-independent-far-geometry-bytes','invalid-swine-navigation-input');path.unlink();path.symlink_to(assets/active['lodModel'])
   bad=json.loads(raw);bad['sourceSHA256']={'../out-of-assets.mdl':'0'*64};manifestPath.write_text(json.dumps(bad));check('reject-source-path-traversal-before-read','invalid-swine-navigation-input');manifestPath.write_bytes(raw)
   if manifest.get('moduleSHA256'):
-   for name in ['swine_cooperative_data.lua','swine_navigation_factory.lua']:
+   for name in ['swine_cooperative_data.lua','swine_navigation_factory.lua','swine_worker_contact_factory.lua']:
     f=tools/name;raw=f.read_bytes();f.write_bytes(raw+b'\n-- altered candidate\n');check('reject-'+name,'invalid-swine-navigation-input');f.write_bytes(raw)
    f=root/manifest['supportSurface']['classificationFile'];raw=f.read_bytes();f.unlink();d=json.loads(raw);d['component']=321;f.write_text(json.dumps(d));check('reject-altered-support-322-classification','invalid-swine-navigation-input');f.unlink();f.symlink_to(ROOT/manifest['supportSurface']['classificationFile'])
   check('restored-composed-baseline')

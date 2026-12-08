@@ -1,0 +1,537 @@
+{
+  "schema": "swine-contact-original-wood-bounded-matched-z-probes-1",
+  "sourceStructureSha256": "ff87c21c204b8d342c2431957351c9bf5933bed09e7c9b9562efb1d4855643c5",
+  "actualSdkInput": ".local-fixtures/gameplay-swine-worker-contact-long-tests/trajectory.jsonl",
+  "cases": [
+    {
+      "age": 0,
+      "time": 16.566666666667,
+      "stage": "headDown",
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "sourcePose": {
+        "front": 42,
+        "head": 0,
+        "hind": 12,
+        "pitch": -42,
+        "x": -1.9124066954003,
+        "y": 0.32406332806502
+      },
+      "hits": [
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "age": 0,
+      "time": 20.1,
+      "stage": "headUp",
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "sourcePose": {
+        "front": 42,
+        "head": 10,
+        "hind": 12,
+        "pitch": -42,
+        "x": -1.9124066954003,
+        "y": 0.32406332806502
+      },
+      "hits": [
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "age": 0,
+      "time": 16.933333333333,
+      "stage": "loop",
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "sourcePose": {
+        "front": 42,
+        "head": 10,
+        "hind": 12,
+        "pitch": -42,
+        "x": -1.9124066954003,
+        "y": 0.32406332806502
+      },
+      "hits": [
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "age": 1,
+      "time": 16.433333333333,
+      "stage": "headDown",
+      "actualSdkRoot": [
+        -1.8137348890305,
+        0.29121166467667,
+        -0.55000001192093
+      ],
+      "sourcePose": {
+        "front": 34,
+        "head": 0,
+        "hind": 34,
+        "pitch": -34,
+        "x": -1.8137348950313,
+        "y": 0.29121165145903
+      },
+      "hits": [
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "age": 1,
+      "time": 19.966666666667,
+      "stage": "headUp",
+      "actualSdkRoot": [
+        -1.8137348890305,
+        0.29121166467667,
+        -0.55000001192093
+      ],
+      "sourcePose": {
+        "front": 34,
+        "head": 0,
+        "hind": 34,
+        "pitch": -34,
+        "x": -1.8137348950313,
+        "y": 0.29121165145903
+      },
+      "hits": [
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "age": 1,
+      "time": 16.8,
+      "stage": "loop",
+      "actualSdkRoot": [
+        -1.8137348890305,
+        0.29121166467667,
+        -0.55000001192093
+      ],
+      "sourcePose": {
+        "front": 34,
+        "head": 0,
+        "hind": 34,
+        "pitch": -34,
+        "x": -1.8137348950313,
+        "y": 0.29121165145903
+      },
+      "hits": [
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "age": 2,
+      "time": 16.3,
+      "stage": "headDown",
+      "actualSdkRoot": [
+        -1.714543223381,
+        0.24244551360607,
+        -0.55000001192093
+      ],
+      "sourcePose": {
+        "front": 26,
+        "head": -15,
+        "hind": 26,
+        "pitch": -26,
+        "x": -1.7145432407823,
+        "y": 0.24244551781905
+      },
+      "hits": [
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "age": 2,
+      "time": 19.833333333333,
+      "stage": "headUp",
+      "actualSdkRoot": [
+        -1.714543223381,
+        0.24244551360607,
+        -0.55000001192093
+      ],
+      "sourcePose": {
+        "front": 26,
+        "head": -15,
+        "hind": 26,
+        "pitch": -26,
+        "x": -1.7145432407823,
+        "y": 0.24244551781905
+      },
+      "hits": [
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "age": 2,
+      "time": 16.666666666667,
+      "stage": "loop",
+      "actualSdkRoot": [
+        -1.714543223381,
+        0.24244551360607,
+        -0.55000001192093
+      ],
+      "sourcePose": {
+        "front": 26,
+        "head": -15,
+        "hind": 26,
+        "pitch": -26,
+        "x": -1.7145432407823,
+        "y": 0.24244551781905
+      },
+      "hits": [
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "age": 3,
+      "time": 16.1,
+      "stage": "headDown",
+      "actualSdkRoot": [
+        -1.5688178539276,
+        0.18787242472172,
+        -0.55000001192093
+      ],
+      "sourcePose": {
+        "front": 0,
+        "head": -35,
+        "hind": 18,
+        "pitch": -18,
+        "x": -1.5688178876992,
+        "y": 0.18787243179497
+      },
+      "hits": [
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "age": 3,
+      "time": 19.633333333333,
+      "stage": "headUp",
+      "actualSdkRoot": [
+        -1.5688178539276,
+        0.18787242472172,
+        -0.55000001192093
+      ],
+      "sourcePose": {
+        "front": 0,
+        "head": -15,
+        "hind": 18,
+        "pitch": -18,
+        "x": -1.5688178876992,
+        "y": 0.18787243179497
+      },
+      "hits": [
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        }
+      ]
+    },
+    {
+      "age": 3,
+      "time": 16.466666666667,
+      "stage": "loop",
+      "actualSdkRoot": [
+        -1.5688178539276,
+        0.18787242472172,
+        -0.55000001192093
+      ],
+      "sourcePose": {
+        "front": 0,
+        "head": -15,
+        "hind": 18,
+        "pitch": -18,
+        "x": -1.5688178876992,
+        "y": 0.18787243179497
+      },
+      "hits": [
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 328,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "shiftedActualSdkRoot",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        },
+        {
+          "kind": "sameSourcePoseOldZ",
+          "woodComponent": 341,
+          "actualTriangleIntersectionPoints": 0,
+          "examples": []
+        }
+      ]
+    }
+  ],
+  "method": "Original near Head triangles with actual SDK root xyz/scale/unchanged source pitch/head angles; original source component328/341 triangles. Compare actual shifted Z and same original feeding pose at oldZ=-.8; no world change.",
+  "GPUUsed": false
+}

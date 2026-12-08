@@ -14,6 +14,9 @@ with tempfile.TemporaryDirectory(prefix='delivery-contract-smoke-',dir=actual/'.
  # Read-only source view follows the same sibling layout as clean prepare.
  (parent/'LegacyPrivate').symlink_to(actual.parent/'LegacyPrivate',target_is_directory=True)
  (root/'Tools').symlink_to(actual/'Tools',target_is_directory=True);(root/'ArtSource').symlink_to(actual/'ArtSource',target_is_directory=True);(root/'Docs/validation').mkdir(parents=True)
+ for name in json.loads((actual/'Tools/swine_navigation_manifest.json').read_text()).get('rebuildInputSHA256',{}):
+  if name.startswith('Docs/'):
+   destination=root/name;destination.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(actual/name,destination)
  fixture=root/'.local-fixtures';fixture.mkdir()
  for child in(actual/'.local-fixtures').iterdir():
   dest=fixture/child.name

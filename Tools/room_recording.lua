@@ -2,7 +2,7 @@
 -- The fixture/dining/nursery/pen projection owns independent SDK views; the
 -- original architecture and production workpieces remain in their existing renderers.
 local R={};local contacts;local SDK;local bound;local rooms={};local scene
-local SwineContact=require('Tools.swine_contact')
+local SwineContact=require('Tools.swine_worker_contact')
 local A=require('scheme1.Assets');local W=require('scheme1.World');local Library=require('scheme1.Library')
 local B=require('scheme1.Buildings');local ServiceStock=require('scheme1.ServiceStock')
 local DiningPortions=require('scheme1.DiningPortions');local PenAnimals=require('scheme1.PenAnimals');local AnimalModels=require('scheme1.AnimalModels')

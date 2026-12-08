@@ -1,0 +1,16 @@
+{
+  "schema": "swine-contact-wrapper-z-only-source-pose-delta-1",
+  "passed": true,
+  "actualSdkFrames": 12000,
+  "sourceNavigationPoseChildAnglesScaleRootXYNearFarAndCompleteEventQueueEveryFrameExact": true,
+  "actualSdkRootZOnlyDifference": true,
+  "maximumSdkFloatZDeltaErrorM": 2.384187003379168e-08,
+  "maximumAnalyticSideSpeedMPerS": 0.7500000000747877,
+  "originalSideSpeedCapMPerS": 0.75,
+  "sourceContactStageElapsedQueueAndOwnershipExact": true,
+  "sourceTrajectorySha256": "0cd746149af8f91380116279da14b25bbb149f933ecd2db0957c267cdc1552cf",
+  "wrapperTrajectorySha256": "fe5d44b94ae855c46173c84d018209804eaa396e8154f80b86ed171040cd3552",
+  "failures": [],
+  "sourceOldPoseNotUsedAsNewDisplayRoot": true,
+  "GPUUsed": false
+}

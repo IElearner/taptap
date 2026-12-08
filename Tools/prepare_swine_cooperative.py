@@ -6,7 +6,7 @@ import argparse,hashlib,json,os,shutil,subprocess,sys,tempfile
 from pathlib import Path
 from swine_room_bundle import validated_manifest
 ROOT=Path(__file__).resolve().parents[1]
-STEPS=('gameplay_swine_curved_edges.py','gameplay_swine_convex.py','gameplay_swine_static_convex.py','gameplay_swine_local_refine.py','gameplay_swine_local_plan.py')
+STEPS=('gameplay_swine_curved_edges.py','gameplay_swine_convex.py','gameplay_swine_static_convex.py','gameplay_swine_local_refine.py','gameplay_swine_worker_hull.py','gameplay_swine_worker_patch_hull.py','gameplay_swine_worker_graph.py','gameplay_swine_worker_contact_plan.py')
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--prepare',action='store_true');p.add_argument('--output',type=Path,default=ROOT/'.local-fixtures/swine-cooperative-rebuild');a=p.parse_args();m=validated_manifest(ROOT)
@@ -27,9 +27,10 @@ def main():
   native=game/'.local-fixtures/swine-convex-staging';native.mkdir()
   subprocess.run(['clang','-O3','-std=c++17','-dynamiclib','-fPIC',str(game/'Tools/gameplay_swine_gjk.cpp'),'-o',str(native/'libswine_gjk.dylib')],check=True)
   env=os.environ.copy();env['PYTHONHASHSEED']='0'
+  env['PYTHONPATH']=str(game/'ArtSource/Maintained/DerivedEditable/maintenance-tools')
   for i,name in enumerate(STEPS):
    with(destination/(str(i+1)+'-'+Path(name).stem+'.log')).open('w')as log:subprocess.run([sys.executable,str(game/'Tools'/name)],cwd=game,env=env,stdout=log,stderr=subprocess.STDOUT,check=True)
-  produced={'swine_navigation_data.lua':game/'.local-fixtures/swine-convex-staging/local-refined-data.lua','swine_cooperative_data.lua':game/'.local-fixtures/swine-local-cooperative-staging/cooperative-data.lua'}
+  produced={'swine_navigation_data.lua':game/'.local-fixtures/swine-worker-staging/worker-safe-data.lua','swine_cooperative_data.lua':game/'.local-fixtures/swine-worker-contact-cooperative-staging/cooperative-data.lua'}
   for name,source in produced.items():
    shutil.copyfile(source,destination/name)
    if sha(source)!=m['moduleSHA256']['Tools/'+name]:raise ValueError('Fresh graph differs; inspect isolated review output, do not promote: '+name)

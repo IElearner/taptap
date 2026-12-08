@@ -2,7 +2,7 @@
 """Package validated display-only contact modules without host file access in Lua."""
 from pathlib import Path,PurePosixPath
 import hashlib,json,re
-MODULES=('swine_navigation_data','swine_navigation_base','swine_navigation_factory','swine_cooperative_data','swine_navigation','swine_contact')
+MODULES=('swine_navigation_data','swine_navigation_base','swine_navigation_factory','swine_cooperative_data','swine_navigation','swine_contact','swine_worker_contact_factory','swine_worker_contact')
 
 def validated_manifest(root):
  root=Path(root);manifest=json.loads((root/'Tools/swine_navigation_manifest.json').read_text())

@@ -33,6 +33,7 @@ local function advance(s,dt)
   local p=Base.Pose(s.next);local d=distance(s,p);local dh=delta(s.yaw,p.yaw);local duration=math.max(d/.75,math.abs(dh)/(math.pi*2/3))
   if duration<=dt+1e-8 then moved=moved+d;turns=turns+math.abs(dh);s.x,s.z,s.yaw=p.x,p.z,p.yaw;s.at=s.next;s.next=nil;s.cursor=s.cursor+1;dt=math.max(0,dt-duration)
   else if dt>0 then local t=dt/duration;s.x=s.x+(p.x-s.x)*t;s.z=s.z+(p.z-s.z)*t;s.yaw=s.yaw+dh*t;moved=moved+d*t;turns=turns+math.abs(dh)*t end;break end
+  local nextId=s.path and s.path[s.cursor];if d>1e-7 and nextId and distance(s,Base.Pose(nextId))<1e-7 then break end -- settle before gait0 in-place turn
   if dt<=1e-9 then break end
  end
  s.phase=s.phase+moved*10;s.moved=moved;s.turned=turns;s.ready=s.at==Base.Data.seed and s.goal==Base.Data.seed and not s.next

@@ -1,0 +1,1142 @@
+{
+  "schema": "swine-actual-worker-two-frame-contact-1",
+  "sourceNativeInput": "../Captures/PlayerSwineCooperativeWholePen/initial-snapshot.exact2.json",
+  "sourceNativePrerollTicks": 360,
+  "sourceRestoreAndNativeStepsUnmodified": true,
+  "displayNavigationOnlyCandidateChanged": true,
+  "captureIndex": "../Captures/PlayerSwineCooperativeWholePen/index.json",
+  "frames": [
+    {
+      "frame": 0,
+      "tick": 577360,
+      "alpha": 0.3333333333333333,
+      "humanModel": "tripo-cast-v1/utAnimalBreeder/utAnimalBreeder.mdl",
+      "humanClipLayers": [
+        {
+          "file": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough.ani",
+          "time": 0.07182879745960236,
+          "weight": 1,
+          "layer": 0
+        }
+      ],
+      "fourBoneRootReconstructionMaxResidualMM": 0.0035000896028035975,
+      "humanRoot": [
+        73.87000364253839,
+        0.6900000162131903,
+        92.37000456774314
+      ],
+      "humanNativePoseRoot": [
+        73.86999999999999,
+        0.6900000000000001,
+        92.36999999999998
+      ],
+      "nativePoseRootResidualMM": 0.005842313451899705,
+      "results": [
+        {
+          "kind": "originalPigs",
+          "pig": 1,
+          "rootWorld": [
+            74.59000000953674,
+            0.6900000007450581,
+            91.22000007629393
+          ],
+          "rootLocal": [
+            -1.0099999904632568,
+            0.05000000074505806,
+            -2.5799999237060547
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 2,
+          "rootWorld": [
+            74.80999997854232,
+            0.6934871257841587,
+            91.96999995708464
+          ],
+          "rootLocal": [
+            -0.7900000214576721,
+            0.05348712578415871,
+            -1.8300000429153442
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 3,
+          "rootWorld": [
+            75.10499999523162,
+            0.6956778833270073,
+            92.8199999809265
+          ],
+          "rootLocal": [
+            -0.4950000047683716,
+            0.055677883327007294,
+            -0.9800000190734863
+          ],
+          "age": 1,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 4,
+          "rootWorld": [
+            73.99999997615814,
+            0.6900000007450581,
+            93.09000002145766
+          ],
+          "rootLocal": [
+            -1.600000023841858,
+            0.05000000074505806,
+            -0.7099999785423279
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 5,
+          "rootWorld": [
+            75.96000001430511,
+            0.6900000007450581,
+            94.48000000715254
+          ],
+          "rootLocal": [
+            0.36000001430511475,
+            0.05000000074505806,
+            0.6800000071525574
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 1,
+          "rootWorld": [
+            74.6,
+            0.6900000007450581,
+            93.10000001192091
+          ],
+          "rootLocal": [
+            -1.0,
+            0.05000000074505806,
+            -0.699999988079071
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 2,
+          "rootWorld": [
+            74.70000002384185,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -0.8999999761581421,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 3,
+          "rootWorld": [
+            76.20000002384185,
+            0.6900000007450581,
+            92.99999998807905
+          ],
+          "rootLocal": [
+            0.6000000238418579,
+            0.05000000074505806,
+            -0.800000011920929
+          ],
+          "age": 1,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 4,
+          "rootWorld": [
+            76.20000002384185,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            0.6000000238418579,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 5,
+          "rootWorld": [
+            75.49999999850988,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -0.10000000149011612,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        }
+      ]
+    },
+    {
+      "frame": 90,
+      "tick": 577390,
+      "alpha": 0.3333333333333333,
+      "humanModel": "tripo-cast-v1/utAnimalBreeder/utAnimalBreeder.mdl",
+      "humanClipLayers": [
+        {
+          "file": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough.ani",
+          "time": 0.21548637747764587,
+          "weight": 1,
+          "layer": 0
+        }
+      ],
+      "fourBoneRootReconstructionMaxResidualMM": 0.004880087565795576,
+      "humanRoot": [
+        73.87000297762648,
+        0.689999947603845,
+        92.3700020631719
+      ],
+      "humanNativePoseRoot": [
+        73.86999999999999,
+        0.6900000000000001,
+        92.36999999999998
+      ],
+      "nativePoseRootResidualMM": 0.0036229384846122935,
+      "results": [
+        {
+          "kind": "originalPigs",
+          "pig": 1,
+          "rootWorld": [
+            75.66500000506639,
+            0.7008376115560532,
+            91.22000007629393
+          ],
+          "rootLocal": [
+            0.0650000050663948,
+            0.06083761155605316,
+            -2.5799999237060547
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 2,
+          "rootWorld": [
+            75.32499999403953,
+            0.700188964009285,
+            91.96999995708464
+          ],
+          "rootLocal": [
+            -0.2750000059604645,
+            0.06018896400928497,
+            -1.8300000429153442
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 3,
+          "rootWorld": [
+            76.14000002145767,
+            0.6900000007450581,
+            92.8199999809265
+          ],
+          "rootLocal": [
+            0.5400000214576721,
+            0.05000000074505806,
+            -0.9800000190734863
+          ],
+          "age": 1,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 4,
+          "rootWorld": [
+            74.55267140865325,
+            0.6977764995396137,
+            93.633304092288
+          ],
+          "rootLocal": [
+            -1.0473285913467407,
+            0.057776499539613724,
+            -0.16669590771198273
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 5,
+          "rootWorld": [
+            75.48499999046325,
+            0.7031093531847,
+            94.48000000715254
+          ],
+          "rootLocal": [
+            -0.11500000953674316,
+            0.06310935318470001,
+            0.6800000071525574
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 1,
+          "rootWorld": [
+            73.81659421920776,
+            0.7036792033910751,
+            94.1834058344364
+          ],
+          "rootLocal": [
+            -1.7834057807922363,
+            0.06367920339107513,
+            0.3834058344364166
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 2,
+          "rootWorld": [
+            74.70000002384185,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -0.8999999761581421,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 3,
+          "rootWorld": [
+            76.20000002384185,
+            0.6900000007450581,
+            92.99999998807905
+          ],
+          "rootLocal": [
+            0.6000000238418579,
+            0.05000000074505806,
+            -0.800000011920929
+          ],
+          "age": 1,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 4,
+          "rootWorld": [
+            76.20000002384185,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            0.6000000238418579,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 5,
+          "rootWorld": [
+            75.49999999850988,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -0.10000000149011612,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        }
+      ]
+    },
+    {
+      "frame": 180,
+      "tick": 577420,
+      "alpha": 0.3333333333333333,
+      "humanModel": "tripo-cast-v1/utAnimalBreeder/utAnimalBreeder.mdl",
+      "humanClipLayers": [
+        {
+          "file": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough.ani",
+          "time": 0.3591439723968506,
+          "weight": 1,
+          "layer": 0
+        }
+      ],
+      "fourBoneRootReconstructionMaxResidualMM": 0.024754470718245335,
+      "humanRoot": [
+        73.86999890342747,
+        0.6899953584147035,
+        92.37000802882132
+      ],
+      "humanNativePoseRoot": [
+        73.86999999999999,
+        0.6900000000000001,
+        92.36999999999998
+      ],
+      "nativePoseRootResidualMM": 0.009338562923707586,
+      "results": [
+        {
+          "kind": "originalPigs",
+          "pig": 1,
+          "rootWorld": [
+            75.42499998807907,
+            0.6929197230935097,
+            91.22000007629393
+          ],
+          "rootLocal": [
+            -0.17500001192092896,
+            0.052919723093509674,
+            -2.5799999237060547
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 2,
+          "rootWorld": [
+            75.85999999046325,
+            0.7033279532194138,
+            91.96999995708464
+          ],
+          "rootLocal": [
+            0.25999999046325684,
+            0.06332795321941376,
+            -1.8300000429153442
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 3,
+          "rootWorld": [
+            74.53999993801116,
+            0.7000397102534771,
+            92.8199999809265
+          ],
+          "rootLocal": [
+            -1.0600000619888306,
+            0.0600397102534771,
+            -0.9800000190734863
+          ],
+          "age": 1,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 4,
+          "rootWorld": [
+            74.61499998569488,
+            0.6925687895715237,
+            93.67000000476835
+          ],
+          "rootLocal": [
+            -0.9850000143051147,
+            0.052568789571523666,
+            -0.12999999523162842
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 5,
+          "rootWorld": [
+            74.70000002384185,
+            0.6900000007450581,
+            94.48000000715254
+          ],
+          "rootLocal": [
+            -0.8999999761581421,
+            0.05000000074505806,
+            0.6800000071525574
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 1,
+          "rootWorld": [
+            73.19999990463256,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -2.4000000953674316,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 2,
+          "rootWorld": [
+            74.70000002384185,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -0.8999999761581421,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 3,
+          "rootWorld": [
+            75.14062500596046,
+            0.6993359656631947,
+            93.29999999999998
+          ],
+          "rootLocal": [
+            -0.4593749940395355,
+            0.059335965663194656,
+            -0.5
+          ],
+          "age": 1,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 4,
+          "rootWorld": [
+            76.20000002384185,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            0.6000000238418579,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 5,
+          "rootWorld": [
+            75.49999999850988,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -0.10000000149011612,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        }
+      ]
+    },
+    {
+      "frame": 300,
+      "tick": 577460,
+      "alpha": 0.3333333333333333,
+      "humanModel": "tripo-cast-v1/utAnimalBreeder/utAnimalBreeder.mdl",
+      "humanClipLayers": [
+        {
+          "file": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough.ani",
+          "time": 0.07735408842563629,
+          "weight": 1,
+          "layer": 0
+        }
+      ],
+      "fourBoneRootReconstructionMaxResidualMM": 0.006265338708474452,
+      "humanRoot": [
+        73.87000255315374,
+        0.6900000178263521,
+        92.37000256880323
+      ],
+      "humanNativePoseRoot": [
+        73.86999999999999,
+        0.6900000000000001,
+        92.36999999999998
+      ],
+      "nativePoseRootResidualMM": 0.0036218313047696044,
+      "results": [
+        {
+          "kind": "originalPigs",
+          "pig": 1,
+          "rootWorld": [
+            75.5150000065565,
+            0.7039136135578156,
+            91.22000007629393
+          ],
+          "rootLocal": [
+            -0.08499999344348907,
+            0.06391361355781555,
+            -2.5799999237060547
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 2,
+          "rootWorld": [
+            75.02500001192092,
+            0.7019582571089268,
+            91.96999995708464
+          ],
+          "rootLocal": [
+            -0.574999988079071,
+            0.06195825710892677,
+            -1.8300000429153442
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 3,
+          "rootWorld": [
+            75.55500000566244,
+            0.6956665137410164,
+            92.8199999809265
+          ],
+          "rootLocal": [
+            -0.044999994337558746,
+            0.05566651374101639,
+            -0.9800000190734863
+          ],
+          "age": 1,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 4,
+          "rootWorld": [
+            76.04999998807907,
+            0.6900000007450581,
+            93.67000000476835
+          ],
+          "rootLocal": [
+            0.44999998807907104,
+            0.05000000074505806,
+            -0.12999999523162842
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 5,
+          "rootWorld": [
+            75.96000001430511,
+            0.6900000007450581,
+            94.48000000715254
+          ],
+          "rootLocal": [
+            0.36000001430511475,
+            0.05000000074505806,
+            0.6800000071525574
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 1,
+          "rootWorld": [
+            73.19999990463256,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -2.4000000953674316,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 2,
+          "rootWorld": [
+            74.70000002384185,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -0.8999999761581421,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 3,
+          "rootWorld": [
+            73.99999997615814,
+            0.6901981340348721,
+            94.78437499999998
+          ],
+          "rootLocal": [
+            -1.600000023841858,
+            0.050198134034872055,
+            0.984375
+          ],
+          "age": 1,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 4,
+          "rootWorld": [
+            76.20000002384185,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            0.6000000238418579,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 5,
+          "rootWorld": [
+            75.49999999850988,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -0.10000000149011612,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        }
+      ]
+    },
+    {
+      "frame": 450,
+      "tick": 577510,
+      "alpha": 0.3333333333333333,
+      "humanModel": "tripo-cast-v1/utAnimalBreeder/utAnimalBreeder.mdl",
+      "humanClipLayers": [
+        {
+          "file": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough.ani",
+          "time": 0.7901167273521423,
+          "weight": 1,
+          "layer": 0
+        }
+      ],
+      "fourBoneRootReconstructionMaxResidualMM": 0.00756872480212399,
+      "humanRoot": [
+        73.87000243389916,
+        0.6899999219464872,
+        92.37000327646828
+      ],
+      "humanNativePoseRoot": [
+        73.86999999999999,
+        0.6900000000000001,
+        92.36999999999998
+      ],
+      "nativePoseRootResidualMM": 0.004082303525536057,
+      "results": [
+        {
+          "kind": "originalPigs",
+          "pig": 1,
+          "rootWorld": [
+            74.59000000953674,
+            0.6900000007450581,
+            91.22000007629393
+          ],
+          "rootLocal": [
+            -1.0099999904632568,
+            0.05000000074505806,
+            -2.5799999237060547
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 2,
+          "rootWorld": [
+            74.70000002384185,
+            0.6900000007450581,
+            91.96999995708464
+          ],
+          "rootLocal": [
+            -0.8999999761581421,
+            0.05000000074505806,
+            -1.8300000429153442
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 3,
+          "rootWorld": [
+            74.84000000953674,
+            0.695660828948021,
+            92.8199999809265
+          ],
+          "rootLocal": [
+            -0.7599999904632568,
+            0.055660828948020935,
+            -0.9800000190734863
+          ],
+          "age": 1,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 4,
+          "rootWorld": [
+            74.59000000953674,
+            0.6900000007450581,
+            93.67000000476835
+          ],
+          "rootLocal": [
+            -1.0099999904632568,
+            0.05000000074505806,
+            -0.12999999523162842
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 5,
+          "rootWorld": [
+            74.70000002384185,
+            0.6900000007450581,
+            94.48000000715254
+          ],
+          "rootLocal": [
+            -0.8999999761581421,
+            0.05000000074505806,
+            0.6800000071525574
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 1,
+          "rootWorld": [
+            73.19999990463256,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -2.4000000953674316,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 2,
+          "rootWorld": [
+            74.70000002384185,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -0.8999999761581421,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 3,
+          "rootWorld": [
+            73.99999997615814,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -1.600000023841858,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 1,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 4,
+          "rootWorld": [
+            74.49999997615814,
+            0.7631625005602837,
+            93.24999998807905
+          ],
+          "rootLocal": [
+            -1.100000023841858,
+            0.12316250056028366,
+            -0.550000011920929
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 5,
+          "rootWorld": [
+            75.49999999850988,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -0.10000000149011612,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        }
+      ]
+    },
+    {
+      "frame": 585,
+      "tick": 577555,
+      "alpha": 0.3333333333333333,
+      "humanModel": "tripo-cast-v1/utAnimalBreeder/utAnimalBreeder.mdl",
+      "humanClipLayers": [
+        {
+          "file": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough.ani",
+          "time": 1.0056030750274658,
+          "weight": 1,
+          "layer": 0
+        }
+      ],
+      "fourBoneRootReconstructionMaxResidualMM": 0.0022338388365277305,
+      "humanRoot": [
+        73.8700009895643,
+        0.6899999676630741,
+        92.37000205674853
+      ],
+      "humanNativePoseRoot": [
+        73.86999999999999,
+        0.6900000000000001,
+        92.36999999999998
+      ],
+      "nativePoseRootResidualMM": 0.0022826514912985185,
+      "results": [
+        {
+          "kind": "originalPigs",
+          "pig": 1,
+          "rootWorld": [
+            76.04999998807907,
+            0.6900000007450581,
+            91.22000007629393
+          ],
+          "rootLocal": [
+            0.44999998807907104,
+            0.05000000074505806,
+            -2.5799999237060547
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 2,
+          "rootWorld": [
+            75.96000001430511,
+            0.6900000007450581,
+            91.96999995708464
+          ],
+          "rootLocal": [
+            0.36000001430511475,
+            0.05000000074505806,
+            -1.8300000429153442
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 3,
+          "rootWorld": [
+            75.63000000678002,
+            0.701960369348526,
+            92.8199999809265
+          ],
+          "rootLocal": [
+            0.030000006780028343,
+            0.061960369348526,
+            -0.9800000190734863
+          ],
+          "age": 1,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 4,
+          "rootWorld": [
+            76.04999998807907,
+            0.6900000007450581,
+            93.67000000476835
+          ],
+          "rootLocal": [
+            0.44999998807907104,
+            0.05000000074505806,
+            -0.12999999523162842
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "originalPigs",
+          "pig": 5,
+          "rootWorld": [
+            75.96000001430511,
+            0.6900000007450581,
+            94.48000000715254
+          ],
+          "rootLocal": [
+            0.36000001430511475,
+            0.05000000074505806,
+            0.6800000071525574
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 1,
+          "rootWorld": [
+            73.19999990463256,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -2.4000000953674316,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 2,
+          "rootWorld": [
+            74.70000002384185,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -0.8999999761581421,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 3,
+          "rootWorld": [
+            73.99999997615814,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -1.600000023841858,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 1,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 4,
+          "rootWorld": [
+            74.03118214607238,
+            0.8278724247217178,
+            93.24999998807905
+          ],
+          "rootLocal": [
+            -1.5688178539276123,
+            0.18787242472171783,
+            -0.550000011920929
+          ],
+          "age": 3,
+          "partIntersections": []
+        },
+        {
+          "kind": "currentPigs",
+          "pig": 5,
+          "rootWorld": [
+            75.49999999850988,
+            0.6900000007450581,
+            94.79999999999998
+          ],
+          "rootLocal": [
+            -0.10000000149011612,
+            0.05000000074505806,
+            1.0
+          ],
+          "age": 3,
+          "partIntersections": []
+        }
+      ]
+    }
+  ],
+  "method": "Original source MDL skin/weights + actual Player UANI layer/time; four recorded final hand/socket world positions reconstruct root and quantify agreement. Original six-part pig source meshes with captured actual SDK child/root TRS. Actual noncoplanar segment/triangle intersections, no screen-depth inference. Original unmodified PenAnimals.Update roots compared before navigation/contact overwrites in same SDK frame.",
+  "scope": "Only most obvious0000/0090, not generic NPC collision system. Triangle crossings are real surface intersections, not watertight volume depth.",
+  "GPUUsed": false,
+  "formalToolsAssetsOrFrozenSourceChanged": false
+}

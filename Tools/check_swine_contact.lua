@@ -5,7 +5,7 @@ assert(os.execute('mkdir -p .local-fixtures/swine-contact-tests'))
 local function read(p)local f=assert(io.open(p,'rb'));local s=f:read('a');f:close();return s end
 local SDK=assert(loadfile('Tools/production_object_recording.lua'))();SDK.Configure(cjson.decode(read('.local-fixtures/production-object-data.json')))
 for _,name in ipairs({'swine_navigation_data','swine_navigation','swine_contact'})do package.preload['Tools.'..name]=assert(loadfile('Tools/'..name..'.lua'))end
-local Contact=require('Tools.swine_contact');local Nav=Contact.Navigation
+local Contact=require('Tools.swine_worker_contact');local Nav=Contact.Navigation
 local Pens=require('sim.economy.Pens');local Pen=require('scheme1.PenAnimals');local Codec=require('platform.Codec')
 local log=assert(io.open('.local-fixtures/swine-contact-tests/trajectory.jsonl','wb'));local reports={};local poseLog=assert(io.open('.local-fixtures/swine-contact-tests/contact-poses.jsonl','wb'))
 for age=0,3 do

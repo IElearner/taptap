@@ -1,7 +1,7 @@
 {
   "schema": "swine-cooperative-display-adoption-2",
-  "nodes": 6437,
-  "edges": 16221,
+  "nodes": 6089,
+  "edges": 15663,
   "step": 0.1,
   "yawBins": 16,
   "minimumContinuousStaticProxyClearanceM": 0.013999999999999999,
@@ -786,7 +786,15 @@
     "tripo-animals-v1/pig/90612849f4c9d3/Meshes/LegHindL.mdl": "05de7909af2bff66590c5bdae03ea7f94a0fdbbe418a74e7827dde16c1ed1906",
     "tripo-animals-v1/pig/90612849f4c9d3/Meshes/LegHindR.mdl": "b8231c7c510cff3e5ac695cae1cf134b4b05db76ffd1512c20a651907eeb9c86",
     "scheme1-v5/buildings/htSwine/Meshes/Structure.mdl": "ff87c21c204b8d342c2431957351c9bf5933bed09e7c9b9562efb1d4855643c5",
-    "tripo-animals-v1/district/pig/ed0748e9a86b6a/Distant/Distant.mdl": "bb66986e5733ae92543ba12c7ade485f7f530e7b859eea57ed12968d4ddcd58a"
+    "tripo-animals-v1/district/pig/ed0748e9a86b6a/Distant/Distant.mdl": "bb66986e5733ae92543ba12c7ade485f7f530e7b859eea57ed12968d4ddcd58a",
+    "tripo-cast-v1/utAnimalBreeder/utAnimalBreeder.mdl": "00d544d2d1a97f5dfd491b1cdd557a26d79f709854b0420d119e85ef65a84ed7",
+    "production-motion-v3/candidates/husbandry-meat-v2/htSwine/enter_feed_trough.ani": "f1300edcf0f08dcc1f55a4dfb1d6396fd4894aff1dc153b05ffec15cdf5dfa5a",
+    "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough.ani": "7bde409de7b0c133fb20eafb04351ce45345e3ecf6b633b7467c8237f030586c",
+    "production-motion-v3/candidates/husbandry-meat-v2/htSwine/leave_feed_trough.ani": "85da22e571b895d911c85d2bd410273da89ceb050df2e9284121a11423ba8998",
+    "production-motion-v3/index.json": "311bd9feab095a1398cc89fc13d92401091c2a4f5a77430f724e55d16b358ae2",
+    "production-motion-v3/candidates/husbandry-meat-v2/htSwine/root-review-manifest.json": "6b3cb69b6903b8c03398dd3eaff06c057040dca23313a0dee0b55bc5c4c31607",
+    "tripo-cast-v1/actors.json": "8eb31ac8ac09b4dcf51891528150d4feeadc9b5429f7f0470f5d5f68e6343294",
+    "occupation-characters-v1/actors.json": "8a5142b0ed7711fb4a8fb238097618b9df48a8dd6ef73f61e876e9a7c062ecb2"
   },
   "prestandSeed": [
     -1.0999999999999996,
@@ -800,32 +808,39 @@
     "native GPU view"
   ],
   "mainArea": "left aisle union south court; isolated L interior excluded; original initial pig2 explicitly remapped at initialization only",
-  "dataSHA256": "5475cb1c3755c2263c02a3b322ea67be60bab6c9761098d7fe1c516dd01dd07e",
+  "dataSHA256": "c7675a92842fe0bb5d674ac3b878b01273dfd9c97d27314b75bdfc0e29dfb712",
   "classification": "User-authorized presentation improvement for original swine fence and mutual body/head collisions; not frozen original navigation or simulation rules",
-  "status": "Candidate adopted for build; actual Player/GPU acceptance pending",
+  "status": "worker workspace and feeding clearance adopted for Mac Player validation",
   "baselineGraphCounts": {
     "nodes": 5798,
     "edges": 7976
   },
   "moduleSHA256": {
-    "Tools/swine_navigation_data.lua": "5475cb1c3755c2263c02a3b322ea67be60bab6c9761098d7fe1c516dd01dd07e",
+    "Tools/swine_navigation_data.lua": "c7675a92842fe0bb5d674ac3b878b01273dfd9c97d27314b75bdfc0e29dfb712",
     "Tools/swine_navigation_base.lua": "7f19a491283dc2200997ccc4462cd48ef56d4bc110d3faf2125d96a31fe412c0",
-    "Tools/swine_navigation_factory.lua": "a2ea0a93072802e872cb47866e3dcfb6352b50ac43a45a0ce9662c15a7fd8fae",
-    "Tools/swine_cooperative_data.lua": "70ab685cc488ac4139267af627288bfdf03fb8833a2d38f30f9f0f2dd8093276",
+    "Tools/swine_navigation_factory.lua": "321a19d2b63a7056950ddd368ae0510ba876c8dc27042f315c5aab777593d3e0",
+    "Tools/swine_cooperative_data.lua": "7880e208422fd9602acd264f117a8e0460cfe250230122791d035281cc82eac5",
     "Tools/swine_navigation.lua": "374a2994122895503bfe2e396930fa310f05afa765d64d7e841b279977a51dc3",
-    "Tools/swine_contact.lua": "eefec7467d699dd09a71d9977ce679582f611a164b407853afe604dbf9a0533c"
+    "Tools/swine_contact.lua": "eefec7467d699dd09a71d9977ce679582f611a164b407853afe604dbf9a0533c",
+    "Tools/swine_worker_contact_factory.lua": "bca594c94bffe0d3d12f4f8cb92cfeb924375d7cf6ddbd1a7daa2dac2a1fe783",
+    "Tools/swine_worker_contact.lua": "55954958038617ca763dc7914f514f2e38da12e94e682051b0760b1d12eb9735"
   },
   "producerCodeSHA256": {
-    "Tools/prepare_swine_cooperative.py": "67acf117e60769968861632b7902003e9a85952e8cb4e0d23f303ed1b96b2a51",
+    "Tools/prepare_swine_cooperative.py": "e1d0158c2ced7d542ddd20b2b0fbda3f55c7b1c45578306954d390c0271a3059",
     "Tools/prepare_swine_navigation.py": "cd927a24639b1e65b97b2dc2412856ed4e82ef5545a4951f009365c881d37f4d",
     "Tools/delivery_swine_geometry.py": "ad95b1025a9fc6c367998d49f8915f44d64f24365e5777a3e9033bfcfa95e5e0",
     "Tools/gameplay_swine_curved_edges.py": "bc92eb9c0bd048df614b400998ae8c1f1747e0eb02cf68aadfde1552d438878b",
     "Tools/gameplay_swine_convex.py": "a15ed6bd271f04ce99ee70246565199c46212ef34744c1e4b084b2071f024ed0",
     "Tools/gameplay_swine_static_convex.py": "6fa13719b7e40f5c072c338e9d0906cc705a91e40bfd841c4ba6dca9b12234e8",
     "Tools/gameplay_swine_local_refine.py": "b718e43e10c15b8be5973a88c34c6840f7a74a62d518ab10cb0576efebde0256",
-    "Tools/gameplay_swine_local_plan.py": "e58db9291a5f424d4db0e919cff68bd5558af8074bd49e70e0344d4a5468037d",
     "Tools/gameplay_swine_gjk.cpp": "dda17957f0c7c5755c54b1fee0648d8b3230ccdf860a0419611d198310d6e9e4",
-    "Tools/gameplay_swine_navigation_factory.lua": "a2ea0a93072802e872cb47866e3dcfb6352b50ac43a45a0ce9662c15a7fd8fae"
+    "Tools/gameplay_swine_navigation_factory.lua": "a2ea0a93072802e872cb47866e3dcfb6352b50ac43a45a0ce9662c15a7fd8fae",
+    "Tools/gameplay_swine_worker_hull.py": "49388f3700a8a4caaf1559ee08261a615f307afe3a1b97381b7a110c53678ad6",
+    "Tools/gameplay_swine_worker_patch_hull.py": "2bae08dc3bb1784293b2c14e97a09a870ec5cda886dcf0d7d5a55dc84804915e",
+    "Tools/gameplay_swine_worker_graph.py": "d0106a51a88525a5b358e7acde45d7ec21d927b4b660836f9b80a5b5f61428c2",
+    "Tools/gameplay_swine_worker_contact_plan.py": "241293790fd5ae9b1b74c815cc8dbb28f2cfb8bff55264d3921931c7d618426c",
+    "ArtSource/Maintained/DerivedEditable/maintenance-tools/original/native_rig.py": "ea4ae585ca43f66ab5fc7a35af977c24083691680b2d05a293ee4f48c63e3e8b",
+    "ArtSource/Maintained/DerivedEditable/maintenance-tools/native_editable_binary.py": "43b516c0856ef7e5f30f10a1a4f8cf246679d6087e8dc2e7544cfcde0187e4be"
   },
   "rebuildInputSHA256": {
     "Tools/swine_navigation_original_data.lua": "ce423017b5be1da0859586ed9a719b3342e849b7e23841477d316a12c8517731",
@@ -866,5 +881,12 @@
     "sixPartActualTriangleProbes": 8,
     "GPUAccepted": false,
     "sourceContactUnchanged": true
+  },
+  "workerClearance": {
+    "sourceReport": "Docs/validation/gameplay-swine-worker-contact-candidate.json",
+    "connectedNodes": 6089,
+    "winningOccupancies": 77,
+    "reachableOwnerGoals": 385,
+    "feedingRootZOffsetM": 0.25
   }
 }

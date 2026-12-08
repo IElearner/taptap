@@ -1,0 +1,170 @@
+{
+  "schema": "actual-worker-swine-confirmed-display-fix-candidate-1",
+  "status": "bounded-cpu-passed-awaiting-actual-player",
+  "createdUtc": "2026-12-08T06:44:31.203924+00:00",
+  "stagingOnly": true,
+  "frozenCandidateInputs": [
+    {
+      "path": "Tools/gameplay_swine_worker_navigation_factory.lua",
+      "sha256": "321a19d2b63a7056950ddd368ae0510ba876c8dc27042f315c5aab777593d3e0"
+    },
+    {
+      "path": ".local-fixtures/swine-worker-staging/worker-safe-data.lua",
+      "sha256": "c7675a92842fe0bb5d674ac3b878b01273dfd9c97d27314b75bdfc0e29dfb712"
+    },
+    {
+      "path": ".local-fixtures/swine-worker-contact-cooperative-staging/cooperative-data.lua",
+      "sha256": "7880e208422fd9602acd264f117a8e0460cfe250230122791d035281cc82eac5"
+    },
+    {
+      "path": "Tools/gameplay_swine_worker_contact_factory.lua",
+      "sha256": "bca594c94bffe0d3d12f4f8cb92cfeb924375d7cf6ddbd1a7daa2dac2a1fe783"
+    }
+  ],
+  "newProducerBindings": [
+    {
+      "path": "Tools/gameplay_swine_worker_hull.py",
+      "sha256": "49388f3700a8a4caaf1559ee08261a615f307afe3a1b97381b7a110c53678ad6"
+    },
+    {
+      "path": "Tools/gameplay_swine_worker_patch_hull.py",
+      "sha256": "2bae08dc3bb1784293b2c14e97a09a870ec5cda886dcf0d7d5a55dc84804915e"
+    },
+    {
+      "path": "Tools/gameplay_swine_worker_graph.py",
+      "sha256": "d0106a51a88525a5b358e7acde45d7ec21d927b4b660836f9b80a5b5f61428c2"
+    },
+    {
+      "path": "Tools/gameplay_swine_worker_contact_plan.py",
+      "sha256": "241293790fd5ae9b1b74c815cc8dbb28f2cfb8bff55264d3921931c7d618426c"
+    }
+  ],
+  "frozenHumanAndMetadataSources": {
+    "tripo-cast-v1/utAnimalBreeder/utAnimalBreeder.mdl": "00d544d2d1a97f5dfd491b1cdd557a26d79f709854b0420d119e85ef65a84ed7",
+    "production-motion-v3/candidates/husbandry-meat-v2/htSwine/enter_feed_trough.ani": "f1300edcf0f08dcc1f55a4dfb1d6396fd4894aff1dc153b05ffec15cdf5dfa5a",
+    "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough.ani": "7bde409de7b0c133fb20eafb04351ce45345e3ecf6b633b7467c8237f030586c",
+    "production-motion-v3/candidates/husbandry-meat-v2/htSwine/leave_feed_trough.ani": "85da22e571b895d911c85d2bd410273da89ceb050df2e9284121a11423ba8998",
+    "production-motion-v3/index.json": "311bd9feab095a1398cc89fc13d92401091c2a4f5a77430f724e55d16b358ae2",
+    "production-motion-v3/candidates/husbandry-meat-v2/htSwine/root-review-manifest.json": "6b3cb69b6903b8c03398dd3eaff06c057040dca23313a0dee0b55bc5c4c31607",
+    "tripo-cast-v1/actors.json": "8eb31ac8ac09b4dcf51891528150d4feeadc9b5429f7f0470f5d5f68e6343294",
+    "occupation-characters-v1/actors.json": "8a5142b0ed7711fb4a8fb238097618b9df48a8dd6ef73f61e876e9a7c062ecb2"
+  },
+  "sourceContactOriginalUnmodifiedSha256": "eefec7467d699dd09a71d9977ce679582f611a164b407853afe604dbf9a0533c",
+  "existingFailureEvidence": {
+    "initialActualPlayer": "Docs/validation/gameplay-swine-worker-actual-geometry.json",
+    "navOnlyStation585Failure": "Docs/validation/gameplay-swine-worker-nav-only-extra-failure.json",
+    "sourceSeedEnterExitHeadBoundary": "Docs/validation/gameplay-swine-worker-seed-probes.json",
+    "earlierPigPair8cmCoreFailure": "Docs/validation/gameplay-swine-residual-depth.json",
+    "originalFootFloor16mmContact": "Docs/validation/gameplay-swine-floor-classification.json"
+  },
+  "confirmedNewCause": {
+    "waitSlot16417": "New candidate pig(-1.6,-.8,N) tail/body entered original worker feet(-1.73,.05,-1.43); source Pens same tick clear. Actual frame0000 Body237/HindL149 original surface crossings.",
+    "stationContact": "After initial keepout fix, actual frame585 showed source contact-adapter adult pose(-1.5688,.18787,-.8) Body24/Head192 with original worker. Original Pens same tick clear. These were display adaptation omissions, not authority rule changes."
+  },
+  "fix": {
+    "fixedOriginalWorkstationKeepout": "Read original source worker MDL skin and complete feed_trough clip, preserve all original triangles; role/bank/clip/index SHA bound.6group containing human hulls, right arm split into complete triangle patches to remove false empty-corner blockage.",
+    "preciseContinuousRightArmEnvelope": "All original55 T/Q bone key times plus5487 dense samples; conservative articulated point acceleration bound5535.5464m/s² -> chord error<=47.24micrometres, add20micrometres numeric/clearance padding. No hand/foot source triangle ignored.",
+    "graph": {
+      "standingNodesRemoved": 274,
+      "sweptEdgesRemoved": 32,
+      "connectedNodes": 6089,
+      "seedGraphIDPreserved": 16509,
+      "seedEntryPureTurnNeighbor": 16510,
+      "badWait16417Absent": true,
+      "fullBodyHeadMutualAnd14mmSourceWoodMarginsUnchanged": true
+    },
+    "navigationFactory": "Settle translated root at safe node before next render frame begins pure in-place turn. Original gait stride0 when root does not move, same distance phase and .75m/s/120deg/s caps. Allows actual static source seed endpoint, not full walking-bob false envelope at rest.",
+    "stationWrapper": "Pure factory(BaseContact) retains original source contact module. Near/far root Z only shifts+.25 within original long trough; raise min(.25,.75*elapsed), lower min(.25,.75*(.65-elapsed)), other contact stages+.25, route0. Original rootXY/scale/angles/elapsed/queue/identity unchanged.",
+    "fullStationReservationBoundsXZ": [
+      -2.5299316834269088,
+      -1.150233147442341,
+      -0.1931442550632261,
+      -0.2054695695638657
+    ],
+    "closedPolicy": {
+      "candidateWaitSlots": 16,
+      "geometricallyValidFivePigMasks": 97,
+      "allOwnerClosedWinningMasks": 77,
+      "ownerTargets": 385,
+      "maxMacroMoves": 5,
+      "closure": [
+        {
+          "iteration": 0,
+          "allowedOccupancies": 97,
+          "allOwnerWinningOccupancies": 77
+        },
+        {
+          "iteration": 1,
+          "allowedOccupancies": 77,
+          "allOwnerWinningOccupancies": 77
+        }
+      ],
+      "runtimeExcludesOtherMasks": true
+    }
+  },
+  "validation": {
+    "actualNativeReview": "Same original577000 capture initial restored and actual360 Native.Step preroll, original speed1 convention. Same original worker actor/clip time/worldposition, no rule/resource/actor injection. Samples0/90/180/300/450/585; source human skin roots calibrated against actual recorded4 hand/socket points.",
+    "realCounterexampleFixed": "Docs/validation/gameplay-swine-worker-contact-fixed-geometry.json (all6 frames current/source pigs vs original worker actual surface intersections0)",
+    "allAgesSourceRuntime": "4ages*1000 unmodified Pens ticks/12000 productionSDK frames. Source building+actor/cargo sentinel exact every frame,15 original eat events conserved/age, all5 original pigs at original scales move3.12..13.44m and all5 enter actual contact poses; pause/nearfar/removal/fractional fallback pass. This is isolated SDK/Pens geometry QA, not an additional formal NativeSession gameplay lineage.",
+    "sourceContactOnlyZDiff": "Docs/validation/gameplay-swine-worker-contact-delta.json:12000 frames all original child angles, rootXY, scale, queue/stage/elapsed/ownership and navigation exact; actual near/far Z only, max float32 delta error2.39e-8m. Nominal .75m/s cap; printed analytic max has7.5e-11 decimal-time rounding excess.",
+    "pigMutual": {
+      "actualPigPairFrames": 120000,
+      "allPairsBodyHeadAtLeast12mmSeparated": true,
+      "allFiveContactIDsEveryAge": {
+        "0": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "1": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "2": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "3": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "boundedSixPartTriangleProbes": "Docs/validation/gameplay-swine-worker-contact-six-part-probes.json:8 source poses,0 surface crossings"
+    },
+    "humanFullLoop": {
+      "actualPigFrames": 60000,
+      "actualContactPigFrames": 4552,
+      "allSixOriginalPartContainingHullVsCompleteSourceFeedLoopPossibleContacts": 0,
+      "report": "Docs/validation/gameplay-swine-worker-contact-corridor-allframes.json",
+      "actualSdkPostWrapperRootUsed": true
+    },
+    "wood": {
+      "otherThanHead341": "All60000 actual pig frames, all six near parts vs original non-support source wood convex components:0 possible contacts except Head envelope vs341. Ground322 separately classified with unmodified original foot contact.",
+      "head341Refinement": "Head envelope filled authored empty neck space. All4552 actual contact poses refined to actual original Head triangles vs source341 solid; all28 original wood face planes prove component convex.4320 broad-phase candidate triangle-vs-solid tests,0 possible intersections,1micrometre pig numerical inflation.",
+      "allAgesPassed": true,
+      "report": "Docs/validation/gameplay-swine-contact-wood-exact-allframes.json",
+      "matchedOldNewZRepresentativeSurfaceProbes": "Docs/validation/gameplay-swine-contact-wood-probes.json:12cases*4 comparisons,0 actual surface crossings at old/new Z"
+    }
+  },
+  "limits": [
+    "Actual Player images after this wrapper still require Root validation; no GPU run by this agent.",
+    "Not a general NPC collision system; fixed reviewed source htSwine work area only.",
+    "Mutual Body/Head continuously protected; arbitrary unsampled leg/leg contacts are not declared impossible.",
+    "Pure static source seed has very close authored Head/hand boundary; source enter/leave endpoint hypothetical14 surface crossings separately retained and not silently rewritten. Complete feed loop workspace and actual6 Player times are the claimed human evidence.",
+    "Original16mm foot/support penetration remains as source evidence; no pig lift/shrink/gait amplitude change."
+  ],
+  "formalToolsAssetsOrFrozenFilesModifiedByThisAgent": false,
+  "rootAndReproHaveFrozenCandidate": true,
+  "GPUUsed": false
+}

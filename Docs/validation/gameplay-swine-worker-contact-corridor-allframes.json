@@ -1,0 +1,566 @@
+{
+  "schema": "swine-workstation-contact-complete-sdk-geometry-1",
+  "stagingOnly": true,
+  "actualSdkFrameCount": 12000,
+  "sourceTrajectory": ".local-fixtures/gameplay-swine-worker-contact-long-tests/trajectory.jsonl",
+  "sourceTrajectorySha256": "fe5d44b94ae855c46173c84d018209804eaa396e8154f80b86ed171040cd3552",
+  "allSixOriginalPartsEveryPigFrame": true,
+  "actualRootReadFromSdkAfterContactWrapper": true,
+  "oldSourcePoseNotUsedAsRoot": true,
+  "allOriginalModelDimensionsUnchanged": true,
+  "sourceHumanCompleteLoopContainingHulls": "Docs/validation/gameplay-swine-worker-patch-hull.json",
+  "countsByAge": {
+    "0": {
+      "pigFrames": 15000,
+      "sourceContactPigFrames": 1200,
+      "humanPossibleContacts": 0,
+      "nonSupportWoodPossibleContacts": 689
+    },
+    "1": {
+      "pigFrames": 15000,
+      "sourceContactPigFrames": 1164,
+      "humanPossibleContacts": 0,
+      "nonSupportWoodPossibleContacts": 684
+    },
+    "2": {
+      "pigFrames": 15000,
+      "sourceContactPigFrames": 1124,
+      "humanPossibleContacts": 0,
+      "nonSupportWoodPossibleContacts": 689
+    },
+    "3": {
+      "pigFrames": 15000,
+      "sourceContactPigFrames": 1064,
+      "humanPossibleContacts": 0,
+      "nonSupportWoodPossibleContacts": 684
+    }
+  },
+  "humanPossibleContacts": [],
+  "nonSupportWoodPossibleContacts": [
+    {
+      "age": 0,
+      "time": 16.533333333333,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.8999999761581,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "move"
+    },
+    {
+      "age": 0,
+      "time": 16.566666666667,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "headDown"
+    },
+    {
+      "age": 0,
+      "time": 16.6,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "headDown"
+    },
+    {
+      "age": 0,
+      "time": 16.633333333333,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "headDown"
+    },
+    {
+      "age": 0,
+      "time": 16.666666666667,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "headDown"
+    },
+    {
+      "age": 0,
+      "time": 16.7,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "headDown"
+    },
+    {
+      "age": 0,
+      "time": 16.733333333333,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "headDown"
+    },
+    {
+      "age": 0,
+      "time": 16.766666666667,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "headDown"
+    },
+    {
+      "age": 0,
+      "time": 16.8,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "headDown"
+    },
+    {
+      "age": 0,
+      "time": 16.833333333333,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "headDown"
+    },
+    {
+      "age": 0,
+      "time": 16.866666666667,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "headDown"
+    },
+    {
+      "age": 0,
+      "time": 16.9,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "headDown"
+    },
+    {
+      "age": 0,
+      "time": 16.933333333333,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 16.966666666667,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.0,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.033333333333,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.066666666667,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.1,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.133333333333,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.166666666667,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.2,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.233333333333,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.266666666667,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.3,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.333333333333,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.366666666667,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.4,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.433333333333,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.466666666667,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.5,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.533333333333,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.566666666667,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.6,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.633333333333,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.666666666667,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.7,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.733333333333,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.766666666667,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.8,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    },
+    {
+      "age": 0,
+      "time": 17.833333333333,
+      "pig": 1,
+      "part": "Head",
+      "woodComponent": 341,
+      "actualSdkRoot": [
+        -1.9124066829681,
+        0.32406333088875,
+        -0.55000001192093
+      ],
+      "stage": "loop"
+    }
+  ],
+  "originalGroundSupport322SeparatelyClassified": true,
+  "originalFootFloorPenetrationUnchanged": "Docs/validation/gameplay-swine-floor-classification.json",
+  "method": "Every original near-part convex hull transformed using actual SDK root xyz/scale plus recorded unmodified source child gait/contact angles.1micrometre pig numerical inflation. Continuous complete source human work-loop containing hulls; original non-support source wood convex components. Positive conservative contacts are retained for exact mesh followup.",
+  "runtimeSeconds": 44.518963208,
+  "GPUUsed": false
+}

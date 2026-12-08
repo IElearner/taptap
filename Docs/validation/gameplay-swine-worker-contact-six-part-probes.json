@@ -1,0 +1,305 @@
+{
+  "schema": "swine-staging-bounded-six-part-pair-probes-1",
+  "stagingOnly": true,
+  "trajectoryFrames": 12000,
+  "actualPairPoseSamples": 120000,
+  "minimumRootSeparationPerAgeM": {
+    "0": 0.65000001341105,
+    "1": 0.65000001341105,
+    "2": 0.65000001341105,
+    "3": 0.65000001341105
+  },
+  "boundedExactMeshProbeCount": 8,
+  "probeSelection": "For each age choose worst upright outer-Body-capsule separation and closest feeding-contact root pair across all1000sourceTicks/3000SDKframes. Eight selected actual poses; not an exhaustive all-frame six-part collision proof.",
+  "sixPartOriginalNearMeshes": {
+    "Body": {
+      "sha256": "79de2e209c95d0ca5bd08e0eed42e97a2393008494cf8895e7d0aaa8ebdaee10",
+      "triangles": 3057
+    },
+    "Head": {
+      "sha256": "23204adeb588d7278b5cc88d985d55376e02a55fec5e051da695b43b0f7c5eab",
+      "triangles": 1990
+    },
+    "LegFrontL": {
+      "sha256": "4ca95d9e83cf5b43c5170cd2f1272b931ed7e08fd7fef158e20697788fe9b7fb",
+      "triangles": 439
+    },
+    "LegFrontR": {
+      "sha256": "69b50bd9a35458083b0eee9e9605d701586ad73935dd0b5a765921183d1f2f4b",
+      "triangles": 442
+    },
+    "LegHindL": {
+      "sha256": "05de7909af2bff66590c5bdae03ea7f94a0fdbbe418a74e7827dde16c1ed1906",
+      "triangles": 292
+    },
+    "LegHindR": {
+      "sha256": "b8231c7c510cff3e5ac695cae1cf134b4b05db76ffd1512c20a651907eeb9c86",
+      "triangles": 303
+    }
+  },
+  "method": "Actual original near triangles; original prefab child offsets and captured SDK root scale/pose/stride. AABB/spatial hash only broad-phase; final noncoplanar segment/triangle intersections. Coplanar zero-thickness contacts not claimed exhaustively.",
+  "results": [
+    {
+      "age": 0,
+      "feedingPoseIncluded": false,
+      "time": 53.733333333333,
+      "pigs": [
+        1,
+        3
+      ],
+      "selectionScore": 0.17329207956130188,
+      "bodyBodySurfaceIntersections": 0,
+      "partPairIntersections": [],
+      "contact": {
+        "activeEvents": 1,
+        "ageRetargets": 0,
+        "cancelled": 0,
+        "cancelledEvents": 0,
+        "claims": 4,
+        "completed": 3,
+        "elapsed": 0,
+        "emptyFeedFrames": 37,
+        "events": 8,
+        "fractionalAgeFallbacks": 0,
+        "owner": 4,
+        "pendingEvents": 4,
+        "queue": [
+          5,
+          1,
+          2,
+          3
+        ],
+        "stage": "route",
+        "unverifiedEvents": 0
+      }
+    },
+    {
+      "age": 0,
+      "feedingPoseIncluded": true,
+      "time": 15.733333333333,
+      "pigs": [
+        1,
+        3
+      ],
+      "selectionScore": 0.65000001341105,
+      "bodyBodySurfaceIntersections": 0,
+      "partPairIntersections": [],
+      "contact": {
+        "activeEvents": 1,
+        "ageRetargets": 0,
+        "cancelled": 0,
+        "cancelledEvents": 0,
+        "claims": 1,
+        "completed": 0,
+        "elapsed": 0.26666666666667,
+        "emptyFeedFrames": 0,
+        "events": 2,
+        "fractionalAgeFallbacks": 0,
+        "owner": 1,
+        "pendingEvents": 1,
+        "queue": [
+          2
+        ],
+        "stage": "move",
+        "unverifiedEvents": 0
+      }
+    },
+    {
+      "age": 1,
+      "feedingPoseIncluded": false,
+      "time": 52.933333333333,
+      "pigs": [
+        1,
+        3
+      ],
+      "selectionScore": 0.1160123406078728,
+      "bodyBodySurfaceIntersections": 0,
+      "partPairIntersections": [],
+      "contact": {
+        "activeEvents": 1,
+        "ageRetargets": 0,
+        "cancelled": 0,
+        "cancelledEvents": 0,
+        "claims": 4,
+        "completed": 3,
+        "elapsed": 0,
+        "emptyFeedFrames": 17,
+        "events": 8,
+        "fractionalAgeFallbacks": 0,
+        "owner": 4,
+        "pendingEvents": 4,
+        "queue": [
+          5,
+          1,
+          2,
+          3
+        ],
+        "stage": "route",
+        "unverifiedEvents": 0
+      }
+    },
+    {
+      "age": 1,
+      "feedingPoseIncluded": true,
+      "time": 15.733333333333,
+      "pigs": [
+        1,
+        3
+      ],
+      "selectionScore": 0.65000001341105,
+      "bodyBodySurfaceIntersections": 0,
+      "partPairIntersections": [],
+      "contact": {
+        "activeEvents": 1,
+        "ageRetargets": 0,
+        "cancelled": 0,
+        "cancelledEvents": 0,
+        "claims": 1,
+        "completed": 0,
+        "elapsed": 0.26666666666667,
+        "emptyFeedFrames": 0,
+        "events": 2,
+        "fractionalAgeFallbacks": 0,
+        "owner": 1,
+        "pendingEvents": 1,
+        "queue": [
+          2
+        ],
+        "stage": "move",
+        "unverifiedEvents": 0
+      }
+    },
+    {
+      "age": 2,
+      "feedingPoseIncluded": false,
+      "time": 52.133333333333,
+      "pigs": [
+        1,
+        3
+      ],
+      "selectionScore": 0.0587325614880877,
+      "bodyBodySurfaceIntersections": 0,
+      "partPairIntersections": [],
+      "contact": {
+        "activeEvents": 1,
+        "ageRetargets": 0,
+        "cancelled": 0,
+        "cancelledEvents": 0,
+        "claims": 4,
+        "completed": 3,
+        "elapsed": 0,
+        "emptyFeedFrames": 5,
+        "events": 8,
+        "fractionalAgeFallbacks": 0,
+        "owner": 4,
+        "pendingEvents": 4,
+        "queue": [
+          5,
+          1,
+          2,
+          3
+        ],
+        "stage": "route",
+        "unverifiedEvents": 0
+      }
+    },
+    {
+      "age": 2,
+      "feedingPoseIncluded": true,
+      "time": 15.733333333333,
+      "pigs": [
+        1,
+        3
+      ],
+      "selectionScore": 0.65000001341105,
+      "bodyBodySurfaceIntersections": 0,
+      "partPairIntersections": [],
+      "contact": {
+        "activeEvents": 1,
+        "ageRetargets": 0,
+        "cancelled": 0,
+        "cancelledEvents": 0,
+        "claims": 1,
+        "completed": 0,
+        "elapsed": 0.26666666666667,
+        "emptyFeedFrames": 0,
+        "events": 2,
+        "fractionalAgeFallbacks": 0,
+        "owner": 1,
+        "pendingEvents": 1,
+        "queue": [
+          2
+        ],
+        "stage": "move",
+        "unverifiedEvents": 0
+      }
+    },
+    {
+      "age": 3,
+      "feedingPoseIncluded": false,
+      "time": 50.933333333333,
+      "pigs": [
+        1,
+        3
+      ],
+      "selectionScore": 0.0014528627010681472,
+      "bodyBodySurfaceIntersections": 0,
+      "partPairIntersections": [],
+      "contact": {
+        "activeEvents": 1,
+        "ageRetargets": 0,
+        "cancelled": 0,
+        "cancelledEvents": 0,
+        "claims": 4,
+        "completed": 3,
+        "elapsed": 0,
+        "emptyFeedFrames": 0,
+        "events": 8,
+        "fractionalAgeFallbacks": 0,
+        "owner": 4,
+        "pendingEvents": 4,
+        "queue": [
+          5,
+          1,
+          2,
+          3
+        ],
+        "stage": "route",
+        "unverifiedEvents": 0
+      }
+    },
+    {
+      "age": 3,
+      "feedingPoseIncluded": true,
+      "time": 15.733333333333,
+      "pigs": [
+        1,
+        3
+      ],
+      "selectionScore": 0.65000001341105,
+      "bodyBodySurfaceIntersections": 0,
+      "partPairIntersections": [],
+      "contact": {
+        "activeEvents": 1,
+        "ageRetargets": 0,
+        "cancelled": 0,
+        "cancelledEvents": 0,
+        "claims": 1,
+        "completed": 0,
+        "elapsed": 0.26666666666667,
+        "emptyFeedFrames": 0,
+        "events": 2,
+        "fractionalAgeFallbacks": 0,
+        "owner": 1,
+        "pendingEvents": 1,
+        "queue": [
+          2
+        ],
+        "stage": "move",
+        "unverifiedEvents": 0
+      }
+    }
+  ],
+  "formalToolsAssetsOrSourceModified": false,
+  "GPUUsed": false
+}

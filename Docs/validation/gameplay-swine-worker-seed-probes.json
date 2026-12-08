@@ -1,0 +1,160 @@
+{
+  "schema": "swine-fixed-seed-actual-source-human-head-probes-1",
+  "pigPose": [
+    -1.1,
+    0.05,
+    -0.8,
+    -90
+  ],
+  "age": 3,
+  "sourceDimensionsOriginal": true,
+  "records": [
+    {
+      "clip": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/enter_feed_trough.ani",
+      "time": 0,
+      "actualHeadHumanIntersections": 14,
+      "examples": [
+        {
+          "aTriangle": 723,
+          "bTriangle": 1208,
+          "point": [
+            -1.692146563103378,
+            0.8318312127539179,
+            -0.9880646101832021
+          ]
+        },
+        {
+          "aTriangle": 1065,
+          "bTriangle": 1234,
+          "point": [
+            -1.678282763617526,
+            0.834711722755897,
+            -0.9917562601048725
+          ]
+        },
+        {
+          "aTriangle": 723,
+          "bTriangle": 1234,
+          "point": [
+            -1.6915002297145878,
+            0.8320778501667205,
+            -0.9880085042003677
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/enter_feed_trough.ani",
+      "time": 0.16249999403953552,
+      "actualHeadHumanIntersections": 0,
+      "examples": []
+    },
+    {
+      "clip": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/enter_feed_trough.ani",
+      "time": 0.32499998807907104,
+      "actualHeadHumanIntersections": 0,
+      "examples": []
+    },
+    {
+      "clip": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/enter_feed_trough.ani",
+      "time": 0.48749998211860657,
+      "actualHeadHumanIntersections": 0,
+      "examples": []
+    },
+    {
+      "clip": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/enter_feed_trough.ani",
+      "time": 0.6499999761581421,
+      "actualHeadHumanIntersections": 0,
+      "examples": []
+    },
+    {
+      "clip": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough.ani",
+      "time": 0,
+      "actualHeadHumanIntersections": 0,
+      "examples": []
+    },
+    {
+      "clip": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough.ani",
+      "time": 0.35499998927116394,
+      "actualHeadHumanIntersections": 0,
+      "examples": []
+    },
+    {
+      "clip": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough.ani",
+      "time": 0.7099999785423279,
+      "actualHeadHumanIntersections": 0,
+      "examples": []
+    },
+    {
+      "clip": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough.ani",
+      "time": 1.0649999678134918,
+      "actualHeadHumanIntersections": 0,
+      "examples": []
+    },
+    {
+      "clip": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/feed_trough.ani",
+      "time": 1.4199999570846558,
+      "actualHeadHumanIntersections": 0,
+      "examples": []
+    },
+    {
+      "clip": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/leave_feed_trough.ani",
+      "time": 0,
+      "actualHeadHumanIntersections": 0,
+      "examples": []
+    },
+    {
+      "clip": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/leave_feed_trough.ani",
+      "time": 0.16249999403953552,
+      "actualHeadHumanIntersections": 0,
+      "examples": []
+    },
+    {
+      "clip": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/leave_feed_trough.ani",
+      "time": 0.32499998807907104,
+      "actualHeadHumanIntersections": 0,
+      "examples": []
+    },
+    {
+      "clip": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/leave_feed_trough.ani",
+      "time": 0.48749998211860657,
+      "actualHeadHumanIntersections": 0,
+      "examples": []
+    },
+    {
+      "clip": "production-motion-v3/candidates/husbandry-meat-v2/htSwine/leave_feed_trough.ani",
+      "time": 0.6499999761581421,
+      "actualHeadHumanIntersections": 14,
+      "examples": [
+        {
+          "aTriangle": 723,
+          "bTriangle": 1208,
+          "point": [
+            -1.6921465621453702,
+            0.8318311999331682,
+            -0.9880646368854415
+          ]
+        },
+        {
+          "aTriangle": 1065,
+          "bTriangle": 1234,
+          "point": [
+            -1.6782827760425185,
+            0.8347117109541855,
+            -0.9917562755252488
+          ]
+        },
+        {
+          "aTriangle": 723,
+          "bTriangle": 1234,
+          "point": [
+            -1.6915002085419482,
+            0.8320778450749204,
+            -0.9880085291170646
+          ]
+        }
+      ]
+    }
+  ],
+  "GPUUsed": false
+}

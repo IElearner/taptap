@@ -1,0 +1,38 @@
+{
+  "schema": "source-swine-head-solid-trough-actual-all-contact-poses-1",
+  "woodComponent": 341,
+  "woodOriginalTriangles": 28,
+  "woodOriginalVertices": 16,
+  "allOriginalFacePlanesProveWoodComponentConvex": true,
+  "sourceWoodSha256": "ff87c21c204b8d342c2431957351c9bf5933bed09e7c9b9562efb1d4855643c5",
+  "sourceHeadSha256": "23204adeb588d7278b5cc88d985d55376e02a55fec5e051da695b43b0f7c5eab",
+  "actualSdkRootUsed": true,
+  "contactPoseCases": 4552,
+  "originalHeadTriangleVsSolidWoodTests": 4320,
+  "countsByAge": {
+    "0": {
+      "actualSourceContactPoses": 1200,
+      "headTriangleSolidTests": 1702,
+      "possibleHeadWoodContactPoses": 0
+    },
+    "1": {
+      "actualSourceContactPoses": 1164,
+      "headTriangleSolidTests": 122,
+      "possibleHeadWoodContactPoses": 0
+    },
+    "2": {
+      "actualSourceContactPoses": 1124,
+      "headTriangleSolidTests": 1027,
+      "possibleHeadWoodContactPoses": 0
+    },
+    "3": {
+      "actualSourceContactPoses": 1064,
+      "headTriangleSolidTests": 1469,
+      "possibleHeadWoodContactPoses": 0
+    }
+  },
+  "possibleCollisions": [],
+  "method": "Original actual Head triangles (not Head convex envelope) vs proven convex original solid wood341. Every contact pose in recorded4age1000tick SDK trajectory, original child pitch/body pitch/actual root+scale.1micrometre Head numerical inflation; GJK uncertainty blocks. Broad AABB only skips disjoint actual triangles. Zero means all actual triangles separated from entire wood solid, including fully contained surfaces.",
+  "runtimeSeconds": 1.202353375,
+  "GPUUsed": false
+}
