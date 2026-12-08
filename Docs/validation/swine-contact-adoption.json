@@ -1,0 +1,19 @@
+{
+  "stageModules": {
+    "swine_navigation_data.lua": "ce423017b5be1da0859586ed9a719b3342e849b7e23841477d316a12c8517731",
+    "swine_navigation.lua": "8b8a6a973370b806f8d092fa127cfe85f5f45cb5a5a1e165f809de5024666cbf",
+    "swine_contact.lua": "e9f1b2f5f60844eae58d3b0e20639477d3168eda23124d0b6277f770bd1ce92d"
+  },
+  "adoptedModules": {
+    "swine_navigation_data.lua": "ce423017b5be1da0859586ed9a719b3342e849b7e23841477d316a12c8517731",
+    "swine_navigation.lua": "7f19a491283dc2200997ccc4462cd48ef56d4bc110d3faf2125d96a31fe412c0",
+    "swine_contact.lua": "eefec7467d699dd09a71d9977ce679582f611a164b407853afe604dbf9a0533c"
+  },
+  "changesAfterStage": [
+    "formal header wording only",
+    "initialMappings bounded to five slots, replacing per-respawn history append"
+  ],
+  "authorityChanges": false,
+  "assetsChangedForSourceGeometry": false,
+  "originalFrozenAnimalsFragmentKept": true
+}

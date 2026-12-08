@@ -106,6 +106,8 @@ if args.stage:
  shutil.copyfile(output/'production-object-assets.json',ROOT/'UnityProject/Assets/Game/Imported/production-object-assets.json')
  resources=ROOT/'UnityProject/Assets/Game/Resources';shutil.copyfile(output/'production-object-data.json',resources/'LegacyProductionObjectsData.json');shutil.copyfile(ROOT/'Tools/production_object_recording.lua',resources/'LegacyProductionObjects.lua.txt')
  room=ROOT/'Tools/room_recording.lua'
- if room.is_file():shutil.copyfile(room,resources/'LegacyRooms.lua.txt')
+ if room.is_file():
+  from swine_room_bundle import compose
+  (resources/'LegacyRooms.lua.txt').write_text(compose(ROOT))
 print('Engine builtin verified: actual official UrhoX Models/Box.mdl; source hash, MIT license and unchanged geometry payload checked')
 print('Prepared SDK references:',len(models),'models,',len(materials),'materials,',len(prefabs),'prefab/scene XML;',len(records),'verified dependencies; staged:',args.stage)

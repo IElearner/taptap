@@ -2,6 +2,7 @@
 -- The fixture/dining/nursery/pen projection owns independent SDK views; the
 -- original architecture and production workpieces remain in their existing renderers.
 local R={};local SDK;local bound;local rooms={};local scene
+local SwineContact=require('Tools.swine_contact')
 local A=require('scheme1.Assets');local W=require('scheme1.World');local Library=require('scheme1.Library')
 local B=require('scheme1.Buildings');local ServiceStock=require('scheme1.ServiceStock')
 local DiningPortions=require('scheme1.DiningPortions');local PenAnimals=require('scheme1.PenAnimals');local AnimalModels=require('scheme1.AnimalModels')
@@ -119,6 +120,7 @@ local function updateRoom(view,scene,w,time,far,s)
  end
  PenAnimals.Update(view,scene,b,time,far,w.paused)
 -- END FROZEN B.Update animals
+ SwineContact.Apply(view,b,time,far)
  if b.nativePlacement then ServiceStock.Update(view,scene,b,far,w)end
 -- BEGIN FROZEN B.Update loose stocks
  if far then

@@ -1,0 +1,89 @@
+{
+  "schema": "source-swine-collision-counterexample-1",
+  "sourcePensSHA256": "be508a3b05b41a07270fa1ad510d15e164a9e34b362bfe2c6913736513b18991",
+  "unmodifiedPensTickCalled": true,
+  "sourceInitialBeastsAge": 0,
+  "fixtureIsolatedNoAuthorityWorld": true,
+  "firstObservedPig1BodyCollision": {
+    "tick": 10,
+    "pig": 1,
+    "x": -1.2350214970109012,
+    "z": -2.5647509366786347,
+    "yaw": 90.51849968729067,
+    "stride": 5.25,
+    "mode": "roam",
+    "intersectingBodyTriangles": 177
+  },
+  "railMeasuredBounds": [
+    -0.9725001239776612,
+    0.19999998807907104,
+    -3.610000137875366,
+    -0.8874998474121094,
+    0.3199999928474426,
+    -1.6200000687339782
+  ],
+  "railInnerCoreBounds": [
+    -0.9605001239776612,
+    0.21199998807907106,
+    -3.598000137875366,
+    -0.8994998474121094,
+    0.3079999928474426,
+    -1.6320000687339782
+  ],
+  "innerCoreVerifiedInsideOriginalConvexMesh": {
+    "rail": {
+      "faceTriangles": 28,
+      "allInnerBoxCornersInsideEveryOriginalFacePlane": true
+    },
+    "trough": {
+      "faceTriangles": 28,
+      "allInnerBoxCornersInsideEveryOriginalFacePlane": true
+    }
+  },
+  "collisionMethod": "All triangle/box SAT axes (box axes, triangle normal,9edge cross axes). Rail inner box inset.012m from the component AABB; this is a conservative deep-core probe, not a full per-triangle fence collision solver.",
+  "feedingFullSourcePoseForelegIntersections": [
+    {
+      "age": 0,
+      "scale": 0.93,
+      "nearTroughBoardInnerCoreTriangleIntersections": 0
+    },
+    {
+      "age": 1,
+      "scale": 1.0150000000000001,
+      "nearTroughBoardInnerCoreTriangleIntersections": 0
+    },
+    {
+      "age": 2,
+      "scale": 1.1,
+      "nearTroughBoardInnerCoreTriangleIntersections": 39
+    },
+    {
+      "age": 3,
+      "scale": 1.185,
+      "nearTroughBoardInnerCoreTriangleIntersections": 76
+    }
+  ],
+  "feedingProbePosition": [
+    -1.6,
+    0.05,
+    -0.99
+  ],
+  "sourceRootPitch": -32,
+  "sourceFrontLegPitch": -36,
+  "formalInteriorsAndV5SelectedPenComponentBoundsEqual": true,
+  "adultBodyMinimumPlanarCaliperWidth": 0.6546981870075563,
+  "rootSuggestedRearGapWidth": 0.54,
+  "cannotPassAdultBodyThroughThatGapWithoutShapeChange": true,
+  "mainConnectedAreaRecommendation": "Use a presentation-only path outside L: left aisle plus south court. Map initially isolated pig2 into that area once; do not interpolate it visibly through the divider. Keep native beasts/pen/age/feed/actors/cargo unchanged.",
+  "orientationMatters": "The aisle between trough near face X=-2.0325 and L post west face X=-.995 is~1.0375m wide. An adult can move lengthwise north/south here (neutral Body+legs width~.65476m), but cannot turn east/west using a circular-radius or unconstrained root-clamp assumption. Turn in the south court.",
+  "feedingZConservativeAdultRange": [
+    -1.2,
+    -0.4
+  ],
+  "feedingZRangeMeaning": "Avoid north L-corner/end post and south trough end cap using measured adult source full-eat body+leg XZ support and .02m clearance; this is a candidate stop range requiring actual triangle sweep/visual review.",
+  "bodyAndLegsOnlyFullEatRootXMinAtAge3ForPoint02Clearance": -1.524325645407055,
+  "headContactBoundary": "Original full-eat front legs protrude farther toward trough than the head. A root translation alone cannot guarantee exact snout/grain contact and leg/board clearance. Test original transitional eat values/feeding stance separately; do not silently claim exact feeding contact from a root AABB clamp.",
+  "sourceAssetsModified": false,
+  "worldActorsCargoModified": false,
+  "UnityOrGPUUsed": false
+}

@@ -1,0 +1,525 @@
+{
+  "schema": "swine-six-part-feeding-solutions-1",
+  "passedSinglePoses": true,
+  "solutionKind": "User-authorized presentation-only clearance adjustment; these are derived poses, not claimed verbatim original PenAnimals rotations.",
+  "ages": [
+    {
+      "age": 0,
+      "scale": 0.93,
+      "settings": {
+        "rootX": -1.91240669540029,
+        "rootZ": -0.8,
+        "rootY": 0.32406332806501764,
+        "rootYaw": -90,
+        "rootPitch": -42,
+        "frontLegPitch": 42,
+        "hindLegPitch": 12,
+        "headPitch": 10
+      },
+      "noseOriginalFrontFaceVertex": [
+        -2.13,
+        0.9463334650428217,
+        -0.7842642975039781
+      ],
+      "rearFootMinimumYPerPart": [
+        0.056999999999999995,
+        0.0633716892886459
+      ],
+      "actualWoodIntersectingTriangles": 0,
+      "expandedWoodPoint005IntersectingTriangles": 0,
+      "parts": {
+        "Body": {
+          "bounds": [
+            -1.992006756815032,
+            0.1740111701297381,
+            -1.0591703182458878,
+            -1.0961320226307478,
+            0.9527986776520678,
+            -0.5453052318096161
+          ],
+          "collisions": []
+        },
+        "Head": {
+          "bounds": [
+            -2.13,
+            0.63306948981271,
+            -1.0506389793753623,
+            -1.5901691543061915,
+            1.1028290645203052,
+            -0.5625776931643487
+          ],
+          "collisions": []
+        },
+        "LegFrontL": {
+          "bounds": [
+            -1.9708183275233715,
+            0.39130253485652083,
+            -1.0089297615027428,
+            -1.7647158633243052,
+            0.6312425222179521,
+            -0.8124827066099645
+          ],
+          "collisions": []
+        },
+        "LegFrontR": {
+          "bounds": [
+            -1.9770833160053698,
+            0.3913025348565209,
+            -0.7391832970792056,
+            -1.770582639880082,
+            0.6312425222179521,
+            -0.602803403582573
+          ],
+          "collisions": []
+        },
+        "LegHindL": {
+          "bounds": [
+            -1.645764771010477,
+            0.056999999999999995,
+            -0.9718400795793534,
+            -1.3872476378027425,
+            0.3013425909225746,
+            -0.8541395197099448
+          ],
+          "collisions": []
+        },
+        "LegHindR": {
+          "bounds": [
+            -1.6485341449161626,
+            0.0633716892886459,
+            -0.7383688230776787,
+            -1.3977646277949887,
+            0.2989456974212929,
+            -0.6224123094940186
+          ],
+          "collisions": []
+        }
+      }
+    },
+    {
+      "age": 1,
+      "scale": 1.0150000000000001,
+      "settings": {
+        "rootX": -1.8137348950312941,
+        "rootZ": -0.8,
+        "rootY": 0.2912116514590341,
+        "rootYaw": -90,
+        "rootPitch": -34,
+        "frontLegPitch": 34,
+        "hindLegPitch": 34,
+        "headPitch": 0
+      },
+      "noseOriginalFrontFaceVertex": [
+        -2.1300000000000003,
+        0.9864382809496179,
+        -0.782826088136062
+      ],
+      "rearFootMinimumYPerPart": [
+        0.056999999999999995,
+        0.056999999999999995
+      ],
+      "actualWoodIntersectingTriangles": 0,
+      "expandedWoodPoint005IntersectingTriangles": 0,
+      "parts": {
+        "Body": {
+          "bounds": [
+            -1.9554451622630333,
+            0.1982628343461128,
+            -1.0828579279780388,
+            -0.9509029755701377,
+            1.017759864610292,
+            -0.5220266777276993
+          ],
+          "collisions": []
+        },
+        "Head": {
+          "bounds": [
+            -2.1300000000000003,
+            0.6375714871056026,
+            -1.0735468430817128,
+            -1.5406946497437675,
+            1.1484174167566021,
+            -0.5408778049051761
+          ],
+          "collisions": []
+        },
+        "LegFrontL": {
+          "bounds": [
+            -1.9412999097233201,
+            0.36916943836254446,
+            -1.0280254923927785,
+            -1.716360123527565,
+            0.6310394245688377,
+            -0.8136235991495848
+          ],
+          "collisions": []
+        },
+        "LegFrontR": {
+          "bounds": [
+            -1.9481375046794795,
+            0.36916943836254446,
+            -0.7336247812208534,
+            -1.7227631108438157,
+            0.6310394245688377,
+            -0.5847800587487221
+          ],
+          "collisions": []
+        },
+        "LegHindL": {
+          "bounds": [
+            -1.3487284121756296,
+            0.056999999999999995,
+            -0.987545893304348,
+            -1.1671762167756299,
+            0.3188699862062932,
+            -0.8590877553823592
+          ],
+          "collisions": []
+        },
+        "LegHindR": {
+          "bounds": [
+            -1.3533006327693204,
+            0.056999999999999995,
+            -0.732735866047144,
+            -1.169818588877175,
+            0.3188699862062932,
+            -0.6061811764907837
+          ],
+          "collisions": []
+        }
+      }
+    },
+    {
+      "age": 2,
+      "scale": 1.1,
+      "settings": {
+        "rootX": -1.7145432407822623,
+        "rootZ": -0.8,
+        "rootY": 0.24244551781905327,
+        "rootYaw": -90,
+        "rootPitch": -26,
+        "frontLegPitch": 26,
+        "hindLegPitch": 26,
+        "headPitch": -15
+      },
+      "noseOriginalFrontFaceVertex": [
+        -2.13,
+        1.0293431274316347,
+        -0.7813878787681461
+      ],
+      "rearFootMinimumYPerPart": [
+        0.056999999999999995,
+        0.056999999999999995
+      ],
+      "actualWoodIntersectingTriangles": 0,
+      "expandedWoodPoint005IntersectingTriangles": 0,
+      "parts": {
+        "Body": {
+          "bounds": [
+            -1.924558675664729,
+            0.2204217960202644,
+            -1.1065455377101898,
+            -0.8276874958454883,
+            1.0582386623358555,
+            -0.49874812364578247
+          ],
+          "collisions": []
+        },
+        "Head": {
+          "bounds": [
+            -2.13,
+            0.6265427876233713,
+            -1.0964547067880632,
+            -1.4969515963061981,
+            1.1698269941361688,
+            -0.5191779166460038
+          ],
+          "collisions": []
+        },
+        "LegFrontL": {
+          "bounds": [
+            -1.9219665091089466,
+            0.32221454380739184,
+            -1.0471212232828142,
+            -1.6781894009165026,
+            0.606014528858547,
+            -0.8147644916892052
+          ],
+          "collisions": []
+        },
+        "LegFrontR": {
+          "bounds": [
+            -1.9293767105392674,
+            0.3222145438073919,
+            -0.7280662653625012,
+            -1.6851285989932276,
+            0.606014528858547,
+            -0.5667567139148713
+          ],
+          "collisions": []
+        },
+        "LegHindL": {
+          "bounds": [
+            -1.2375681308657116,
+            0.056999999999999995,
+            -1.0032517070293427,
+            -1.0408120570331998,
+            0.3407999850511552,
+            -0.8640359910547735
+          ],
+          "collisions": []
+        },
+        "LegHindR": {
+          "bounds": [
+            -1.2425232467800564,
+            0.056999999999999995,
+            -0.7271029090166092,
+            -1.0436757115274853,
+            0.3407999850511552,
+            -0.5899500434875489
+          ],
+          "collisions": []
+        }
+      }
+    },
+    {
+      "age": 3,
+      "scale": 1.185,
+      "settings": {
+        "rootX": -1.5688178876992078,
+        "rootZ": -0.8,
+        "rootY": 0.1878724317949663,
+        "rootYaw": -90,
+        "rootPitch": -18,
+        "frontLegPitch": 0,
+        "hindLegPitch": 18,
+        "headPitch": -15
+      },
+      "noseOriginalFrontFaceVertex": [
+        -2.1300000000000003,
+        0.9650376292929752,
+        -0.77994966940023
+      ],
+      "rearFootMinimumYPerPart": [
+        0.056999999999999995,
+        0.05700000000000005
+      ],
+      "actualWoodIntersectingTriangles": 0,
+      "expandedWoodPoint005IntersectingTriangles": 0,
+      "parts": {
+        "Body": {
+          "bounds": [
+            -1.8514571163460751,
+            0.24939971232835767,
+            -1.130233147442341,
+            -0.6839880057299321,
+            1.0801942924520944,
+            -0.4754695695638657
+          ],
+          "collisions": []
+        },
+        "Head": {
+          "bounds": [
+            -2.1300000000000003,
+            0.5620349473054789,
+            -1.1193625704944135,
+            -1.441967349408504,
+            1.1593243848283379,
+            -0.4974780283868313
+          ],
+          "collisions": []
+        },
+        "LegFrontL": {
+          "bounds": [
+            -1.9942828372616108,
+            0.29876844685829634,
+            -1.0662169541728497,
+            -1.6602604016334108,
+            0.5970312512478176,
+            -0.8159053842288256
+          ],
+          "collisions": []
+        },
+        "LegFrontR": {
+          "bounds": [
+            -2.0026910472329424,
+            0.30148032640751815,
+            -0.722507749504149,
+            -1.6673699379199995,
+            0.6001018673739631,
+            -0.5487333690810203
+          ],
+          "collisions": []
+        },
+        "LegHindL": {
+          "bounds": [
+            -1.0940119156475427,
+            0.056999999999999995,
+            -1.0189575207543373,
+            -0.8820519633825186,
+            0.3627299838960171,
+            -0.8689842267271877
+          ],
+          "collisions": []
+        },
+        "LegHindR": {
+          "bounds": [
+            -1.0993499268825415,
+            0.05700000000000005,
+            -0.7214699519860746,
+            -0.8851369002695446,
+            0.3627299838960171,
+            -0.573718910484314
+          ],
+          "collisions": []
+        }
+      }
+    }
+  ],
+  "farStandingFallbacks": [
+    {
+      "age": 0,
+      "scale": 0.93,
+      "settings": {
+        "rootX": -1.4096699661016465,
+        "rootZ": -0.8,
+        "rootY": 0.05,
+        "rootYaw": -90,
+        "rootPitch": 0,
+        "frontLegPitch": -10.8,
+        "hindLegPitch": 9.3,
+        "headPitch": -15
+      },
+      "parts": {
+        "FarLOD": {
+          "bounds": [
+            -2.007499828338623,
+            0.05,
+            -1.0576117277145387,
+            -0.881592088341713,
+            0.7438950145244599,
+            -0.5405176809430123
+          ],
+          "collisions": []
+        }
+      },
+      "snoutOriginalFrontFaceVertex": null,
+      "minimumRearFootY": null,
+      "allOriginalWoodComponentsTested": 400,
+      "intersectingTriangles": 0
+    },
+    {
+      "age": 1,
+      "scale": 1.0150000000000001,
+      "settings": {
+        "rootX": -1.3550296023488047,
+        "rootZ": -0.8,
+        "rootY": 0.05,
+        "rootYaw": -90,
+        "rootPitch": 0,
+        "frontLegPitch": -10.8,
+        "hindLegPitch": 9.3,
+        "headPitch": -15
+      },
+      "parts": {
+        "FarLOD": {
+          "bounds": [
+            -2.007499828338623,
+            0.05,
+            -1.081156885623932,
+            -0.7786865422129632,
+            0.8073155266046526,
+            -0.5168015550076961
+          ],
+          "collisions": []
+        }
+      },
+      "snoutOriginalFrontFaceVertex": null,
+      "minimumRearFootY": null,
+      "allOriginalWoodComponentsTested": 400,
+      "intersectingTriangles": 0
+    },
+    {
+      "age": 2,
+      "scale": 1.1,
+      "settings": {
+        "rootX": -1.3003892385959626,
+        "rootZ": -0.8,
+        "rootY": 0.05,
+        "rootYaw": -90,
+        "rootPitch": 0,
+        "frontLegPitch": -10.8,
+        "hindLegPitch": 9.3,
+        "headPitch": -15
+      },
+      "parts": {
+        "FarLOD": {
+          "bounds": [
+            -2.007499828338623,
+            0.05,
+            -1.1047020435333252,
+            -0.6757809960842133,
+            0.8707360386848451,
+            -0.49308542907238007
+          ],
+          "collisions": []
+        }
+      },
+      "snoutOriginalFrontFaceVertex": null,
+      "minimumRearFootY": null,
+      "allOriginalWoodComponentsTested": 400,
+      "intersectingTriangles": 0
+    },
+    {
+      "age": 3,
+      "scale": 1.185,
+      "settings": {
+        "rootX": -1.2457488748431207,
+        "rootZ": -0.8,
+        "rootY": 0.05,
+        "rootYaw": -90,
+        "rootPitch": 0,
+        "frontLegPitch": -10.8,
+        "hindLegPitch": 9.3,
+        "headPitch": -15
+      },
+      "parts": {
+        "FarLOD": {
+          "bounds": [
+            -2.007499828338623,
+            0.05,
+            -1.1282472014427185,
+            -0.5728754499554635,
+            0.9341565507650377,
+            -0.469369303137064
+          ],
+          "collisions": []
+        }
+      },
+      "snoutOriginalFrontFaceVertex": null,
+      "minimumRearFootY": null,
+      "allOriginalWoodComponentsTested": 400,
+      "intersectingTriangles": 0
+    }
+  ],
+  "rootYaw": -90,
+  "rootZ": -0.8,
+  "meshDimensionsOrAssetsChanged": false,
+  "frozenRulesOrAuthorityChanged": false,
+  "originalWoodComponentsBroadPhaseCount": 400,
+  "exactCollisionMethod": "Transform every original pig triangle; clip against every overlapping original convex component face halfspace. AABB is broad phase only. Any overlapping nonconvex component causes explicit failure.",
+  "positiveMargin": ".005m outward-offset original wood face planes; ground components with top<=.050001 are excluded ONLY from this added margin. Unexpanded original geometry check still includes them.",
+  "mouthProxy": "An actual vertex of the original Head foremost-Z face (within.005m of source maximum Z); not an invented empty-space point.",
+  "mouthAcceptance": "ProxyX<=-2.12,ProxyY>=.79 (near plank top.77+.02). This proves reach above the trough lip, not physical contact with a particular dynamic grain heap.",
+  "rearFootAcceptance": "Both hind-part minimumY between.05 and.065; no scaling.",
+  "sourceSHA256": {
+    "pigActive": "fa65e104ed9c6d5f6adcbae8c43e21d38469a4fbd62d34a7b709554dba48b5e8",
+    "Structure": "ff87c21c204b8d342c2431957351c9bf5933bed09e7c9b9562efb1d4855643c5"
+  },
+  "fullPhaseOrNavigationPassed": false,
+  "entranceAndExitTransitionsVerified": false,
+  "ellipsePathVerified": false,
+  "farFeedingContactClaimed": false,
+  "UnityOrGPUUsed": false,
+  "nextBoundary": "Approach must couple lean/leg/head/root transition before moving close to wood; ordinary standing walk to the final near root is not safe."
+}

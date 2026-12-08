@@ -173,7 +173,12 @@ def main():
   value=json.loads(mounted.read_text());staged_checks.append(staged(mounted.relative_to(ROOT).as_posix(),value['animations'].items()))
  for source,target in (('delivery_presentation_binary','LegacyPresentationBinary'),('production_object_recording','LegacyProductionObjects'),('room_recording','LegacyRooms'),('mounted_recording','LegacyMounted'),('actor_line_recording','LegacyActorLines'),('distant_actor_recording','LegacyDistantActors'),('actor_readiness_recording','LegacyActorReadiness'),('source_effect_recording','LegacySourceEffects'),('original_pose_transition','LegacyPoseTransitions'),('night_model_recording','LegacyNightModels'),('night_quality_recording','LegacyNightQuality'),('night_recording','LegacyNight'),('money_house_recording','LegacyMoneyHouse'),('meadow_recording','LegacyMeadow')):
   source_path=need('Tools/'+source+'.lua');target_path=need('UnityProject/Assets/Game/Resources/'+target+'.lua.txt')
-  if source_path and target_path and sha(source_path)!=sha(target_path):failures.append({'file':target_path.relative_to(ROOT).as_posix(),'type':'stale-render-recording-adapter'})
+  if source_path and target_path:
+   if source=='room_recording':
+    from swine_room_bundle import compose
+    matches=target_path.read_text()==compose(ROOT)
+   else:matches=sha(source_path)==sha(target_path)
+   if not matches:failures.append({'file':target_path.relative_to(ROOT).as_posix(),'type':'stale-render-recording-adapter'})
  adapter=ROOT/'Tools/deposit_recording.lua';bundle=ROOT/'UnityProject/Assets/Game/Resources/LegacyDeposits.lua.txt'
  if bundle.is_file() and sha(adapter)!=sha(bundle):failures.append({'file':str(bundle.relative_to(ROOT)),'type':'stale-deposit-adapter'})
  high_source=need('.local-fixtures/actor-readiness-data.json');high_stage=need('UnityProject/Assets/Game/Resources/LegacyActorReadinessData.json')

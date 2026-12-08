@@ -1,0 +1,1708 @@
+{
+  "schema": "swine-feeding-small-head-loop-1",
+  "verifiedFixedRootAndLegEndpoints": true,
+  "angleStepDegrees": 0.5,
+  "ages": [
+    {
+      "age": 0,
+      "baseHeadPitch": 10,
+      "safeSampledPitchInterval": [
+        6.0,
+        10.5
+      ],
+      "samples": [
+        {
+          "angle": 0.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1107123718482574,
+            0.9951992730992989,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 0.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.111877239830736,
+            0.992841248581884,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 1.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1130214860739533,
+            0.9904731485890175,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 1.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.114145023439128,
+            0.9880951534606821,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 2.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.115247766364541,
+            0.9857074442904137,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 2.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.116329630872048,
+            0.9833102029115097,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 3.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.117390534573478,
+            0.9809036118831831,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 3.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1184303966769074,
+            0.9784878544766575,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 4.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1194491379928104,
+            0.9760631146612126,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 4.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.120446680940092,
+            0.9736295770901733,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 5.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.121422949551995,
+            0.9711874270868472,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 5.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.122377869481884,
+            0.9687368506304124,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 6.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1233113680089097,
+            0.9662780343417539,
+            -0.7842642975039781
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 6.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1242233740435448,
+            0.9638111654692516,
+            -0.7842642975039781
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 7.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1251138181329985,
+            0.961336431874521,
+            -0.7842642975039781
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 7.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1259826324665068,
+            0.9588540220181068,
+            -0.7842642975039781
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 8.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.126829750880494,
+            0.9563641249451305,
+            -0.7842642975039781
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 8.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1276551088636126,
+            0.9538669302708942,
+            -0.7842642975039781
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 9.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1284586435616575,
+            0.9513626281664409,
+            -0.7842642975039781
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 9.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1292402937823502,
+            0.9488514093440714,
+            -0.7842642975039781
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 10.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.13,
+            0.9463334650428217,
+            -0.7842642975039781
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 10.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1307377043600373,
+            0.943808987013899,
+            -0.7842642975039781
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 11.0,
+          "expandedWoodTriangles": 1,
+          "mouth": [
+            -2.1314533506834183,
+            0.9412781675060788,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 11.5,
+          "expandedWoodTriangles": 1,
+          "mouth": [
+            -2.1321468844709055,
+            0.9387411992510655,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 12.0,
+          "expandedWoodTriangles": 1,
+          "mouth": [
+            -2.1328182529072155,
+            0.9361982754488136,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 12.5,
+          "expandedWoodTriangles": 1,
+          "mouth": [
+            -2.1334674048650424,
+            0.9336495897528165,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 13.0,
+          "expandedWoodTriangles": 1,
+          "mouth": [
+            -2.1340942909089518,
+            0.9310953362553571,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 13.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.134698863299144,
+            0.9285357094727287,
+            -0.7842642975039781
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 14.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.135281075995091,
+            0.9259709043304207,
+            -0.7842642975039781
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 14.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.135840884659042,
+            0.9234011161482747,
+            -0.7842642975039781
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 15.0,
+          "expandedWoodTriangles": 3,
+          "mouth": [
+            -2.1363782466593992,
+            0.92082654062561,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 15.5,
+          "expandedWoodTriangles": 3,
+          "mouth": [
+            -2.136893121073966,
+            0.9182473738263208,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 16.0,
+          "expandedWoodTriangles": 3,
+          "mouth": [
+            -2.137385468693063,
+            0.9156638121639444,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 16.5,
+          "expandedWoodTriangles": 3,
+          "mouth": [
+            -2.1378552520225123,
+            0.9130760523867041,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 17.0,
+          "expandedWoodTriangles": 2,
+          "mouth": [
+            -2.1383024352864948,
+            0.9104842915625255,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 17.5,
+          "expandedWoodTriangles": 3,
+          "mouth": [
+            -2.138726984430273,
+            0.9078887270640303,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 18.0,
+          "expandedWoodTriangles": 4,
+          "mouth": [
+            -2.1391288671227864,
+            0.905289556553504,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 18.5,
+          "expandedWoodTriangles": 5,
+          "mouth": [
+            -2.1395080527591115,
+            0.9026869779678439,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 19.0,
+          "expandedWoodTriangles": 5,
+          "mouth": [
+            -2.1398645124627946,
+            0.9000811895034859,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 19.5,
+          "expandedWoodTriangles": 5,
+          "mouth": [
+            -2.140198219088049,
+            0.8974723896013099,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": 20.0,
+          "expandedWoodTriangles": 5,
+          "mouth": [
+            -2.1405091472218234,
+            0.8948607769315291,
+            -0.7842642975039781
+          ],
+          "passesGuard": false
+        }
+      ],
+      "headLocalVertexRadius": 0.344714940620234,
+      "maximumNearestSampleVertexDisplacement": 0.0013988143768593254,
+      "continuousHeadOnlyWoodClearanceLowerBound": 0.0036011856231406747,
+      "continuousMouthGuardRemaining": 0.0016011856231406747
+    },
+    {
+      "age": 1,
+      "baseHeadPitch": 0,
+      "safeSampledPitchInterval": [
+        -3.5,
+        10.0
+      ],
+      "samples": [
+        {
+          "angle": -10.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1071010862168897,
+            1.039003179324467,
+            -0.782826088136062
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -9.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1084614615168094,
+            1.036475573101057,
+            -0.782826088136062
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -9.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.109799727772372,
+            1.0339361917578012,
+            -0.782826088136062
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -8.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.11111578306942,
+            1.0313852286784204,
+            -0.782826088136062
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -8.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.112409527185248,
+            1.0288228781286295,
+            -0.782826088136062
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -7.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1136808615962317,
+            1.0262493352413433,
+            -0.782826088136062
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -7.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1149296894853347,
+            1.023664796001817,
+            -0.782826088136062
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -6.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1161559157494776,
+            1.0210694572327197,
+            -0.782826088136062
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -6.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1173594470067827,
+            1.0184635165791474,
+            -0.782826088136062
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -5.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1185401916036852,
+            1.0158471724935694,
+            -0.782826088136062
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -5.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.119698059621913,
+            1.013220624220718,
+            -0.782826088136062
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -4.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1208329628853333,
+            1.0105840717824133,
+            -0.782826088136062
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -4.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1219448149666684,
+            1.007937715962331,
+            -0.782826088136062
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -3.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.123033531194078,
+            1.0052817582907128,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -3.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1240990286576062,
+            1.0026164010290182,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -2.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.125141226215496,
+            0.9999418471545223,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -2.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.126160044500368,
+            0.9972583003448572,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -1.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.127155405925265,
+            0.9945659649625025,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -1.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1281272346895617,
+            0.9918650460392213,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -0.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1290754567847348,
+            0.9891557492604466,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 0.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1300000000000003,
+            0.9864382809496179,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 0.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.130900793927813,
+            0.9837128480524675,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 1.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1317777699692275,
+            0.9809796581212631,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 1.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1326308613391234,
+            0.9782389192989998,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 2.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1334600030712894,
+            0.9754908403035496,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 2.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1342651320233728,
+            0.9727356304117682,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 3.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1350461868816866,
+            0.969973499443556,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 3.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1358031081658795,
+            0.9672046577458802,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 4.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.136535838233465,
+            0.9644293161767561,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 4.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.137244321284212,
+            0.9616476860891892,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 5.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1379285033643924,
+            0.9588599793150803,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 5.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1385883323708925,
+            0.9560664081490933,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 6.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.139223758055179,
+            0.9532671853324883,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 6.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.139834732027125,
+            0.9504625240369202,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 7.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.140421207758698,
+            0.9476526378482057,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 7.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1409831405874993,
+            0.9448377407500566,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 8.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.14152048772017,
+            0.9420180471077857,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 8.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.142033208235644,
+            0.9391937716519803,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 9.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1425212630882697,
+            0.9363651294621511,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 9.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1429846151107803,
+            0.9335323359503525,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": 10.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1434232290171256,
+            0.930695606844778,
+            -0.782826088136062
+          ],
+          "passesGuard": true
+        }
+      ],
+      "headLocalVertexRadius": 0.344714940620234,
+      "maximumNearestSampleVertexDisplacement": 0.0015266630027013068,
+      "continuousHeadOnlyWoodClearanceLowerBound": 0.0034733369972986933,
+      "continuousMouthGuardRemaining": 0.0014733369972986933
+    },
+    {
+      "age": 2,
+      "baseHeadPitch": -15,
+      "safeSampledPitchInterval": [
+        -17.0,
+        -6.0
+      ],
+      "samples": [
+        {
+          "angle": -25.0,
+          "expandedWoodTriangles": 21,
+          "mouth": [
+            -2.098425905178696,
+            1.082861012364175,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -24.5,
+          "expandedWoodTriangles": 19,
+          "mouth": [
+            -2.1002230483092506,
+            1.080321824616533,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -24.0,
+          "expandedWoodTriangles": 18,
+          "mouth": [
+            -2.101997964698085,
+            1.0777670507200552,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -23.5,
+          "expandedWoodTriangles": 16,
+          "mouth": [
+            -2.103750519178443,
+            1.0751968852306655,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -23.0,
+          "expandedWoodTriangles": 13,
+          "mouth": [
+            -2.1054805782865174,
+            1.0726115238764162,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -22.5,
+          "expandedWoodTriangles": 12,
+          "mouth": [
+            -2.1071880102716083,
+            1.0700111635425846,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -22.0,
+          "expandedWoodTriangles": 8,
+          "mouth": [
+            -2.1088726851061588,
+            1.0673960022566777,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -21.5,
+          "expandedWoodTriangles": 6,
+          "mouth": [
+            -2.1105344744956587,
+            1.0647662391733521,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -21.0,
+          "expandedWoodTriangles": 5,
+          "mouth": [
+            -2.1121732518884113,
+            1.0621220745592486,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -20.5,
+          "expandedWoodTriangles": 2,
+          "mouth": [
+            -2.113788892485174,
+            1.0594637097777393,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -20.0,
+          "expandedWoodTriangles": 3,
+          "mouth": [
+            -2.11538127324866,
+            1.0567913472735952,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -19.5,
+          "expandedWoodTriangles": 3,
+          "mouth": [
+            -2.1169502729129093,
+            1.0541051905575674,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -19.0,
+          "expandedWoodTriangles": 1,
+          "mouth": [
+            -2.1184957719925217,
+            1.0514054441908893,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -18.5,
+          "expandedWoodTriangles": 1,
+          "mouth": [
+            -2.1200176527917596,
+            1.0486923137696993,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -18.0,
+          "expandedWoodTriangles": 1,
+          "mouth": [
+            -2.121515799413508,
+            1.0459660059093836,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -17.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.122990097768101,
+            1.0432267282288405,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -17.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.124440435582011,
+            1.040474689334672,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -16.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1258667024063977,
+            1.0377100988052936,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -16.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1272687896255214,
+            1.0349331671749782,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -15.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.128646590465012,
+            1.032144105917821,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -15.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.13,
+            1.0293431274316347,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -14.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1313289151631105,
+            1.0265304450217756,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -14.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.132633234752308,
+            1.023706272884899,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -13.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1339128594386065,
+            1.0208708260926471,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -13.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1351676917736317,
+            1.0180243205752713,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -12.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1363976361970427,
+            1.0151669731051873,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -12.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.13760259904381,
+            1.0122990012804678,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -11.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1387824885513473,
+            1.0094206235082706,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -11.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1399372148665012,
+            1.0065320589882076,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -10.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1410666900523916,
+            1.0036335276956503,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -10.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.14217082809511,
+            1.0007252503649788,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -9.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1432495449102693,
+            0.9978074484727717,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -9.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1443027583494088,
+            0.99488034422094,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -8.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1453303882062467,
+            0.9919441605198049,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -8.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.14633235622279,
+            0.9889991209711231,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -7.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1473085860952965,
+            0.9860454498510589,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -7.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1482590034800806,
+            0.9830833720931034,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -6.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1491835359991796,
+            0.980113113270946,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -6.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.150082113245862,
+            0.9771348995812956,
+            -0.7813878787681461
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -5.5,
+          "expandedWoodTriangles": 1,
+          "mouth": [
+            -2.150954666789992,
+            0.9741489578266558,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -5.0,
+          "expandedWoodTriangles": 1,
+          "mouth": [
+            -2.1518011301832383,
+            0.9711555153980513,
+            -0.7813878787681461
+          ],
+          "passesGuard": false
+        }
+      ],
+      "headLocalVertexRadius": 0.344714940620234,
+      "maximumNearestSampleVertexDisplacement": 0.0016545116285432882,
+      "continuousHeadOnlyWoodClearanceLowerBound": 0.003345488371456712,
+      "continuousMouthGuardRemaining": 0.001345488371456712
+    },
+    {
+      "age": 3,
+      "baseHeadPitch": -15,
+      "safeSampledPitchInterval": [
+        -18.0,
+        -14.5
+      ],
+      "samples": [
+        {
+          "angle": -25.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1043409064007155,
+            1.026863730139574,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -24.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.105877384752442,
+            1.0238855121601984,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -24.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1073878150748615,
+            1.0208939994493584,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -23.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1088720823428577,
+            1.0178894198223303,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -23.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1103300735237314,
+            1.0148720020894841,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -22.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1117616775858092,
+            1.011841976038863,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -22.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1131667855068996,
+            1.0087995724186822,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -21.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.114545290282594,
+            1.0057450229197566,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -21.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1158970869344165,
+            1.002678560157856,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -20.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1172220725178184,
+            0.9996004176559928,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -20.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1185201461300176,
+            0.9965108298266359,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -19.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.119791208917683,
+            0.9934100319538599,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -19.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1210351640844625,
+            0.9902982601754283,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -18.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.122251916898353,
+            0.9871757514648098,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -18.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.123441374698918,
+            0.9840427436131319,
+            -0.77994966940023
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -17.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1246034469043398,
+            0.9808994752110725,
+            -0.77994966940023
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -17.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1257380450183216,
+            0.97774618563069,
+            -0.77994966940023
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -16.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.126845082636824,
+            0.9745831150071945,
+            -0.77994966940023
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -16.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1279244754546465,
+            0.9714105042206602,
+            -0.77994966940023
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -15.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.128976141271846,
+            0.9682285948776819,
+            -0.77994966940023
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -15.0,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.1300000000000003,
+            0.9650376292929752,
+            -0.77994966940023
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -14.5,
+          "expandedWoodTriangles": 0,
+          "mouth": [
+            -2.130995973668302,
+            0.9618378504709238,
+            -0.77994966940023
+          ],
+          "passesGuard": true
+        },
+        {
+          "angle": -14.0,
+          "expandedWoodTriangles": 2,
+          "mouth": [
+            -2.131963986429501,
+            0.9586295020870732,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -13.5,
+          "expandedWoodTriangles": 2,
+          "mouth": [
+            -2.132903964565677,
+            0.9554128284695749,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -13.0,
+          "expandedWoodTriangles": 5,
+          "mouth": [
+            -2.1338158364938566,
+            0.9521880745805783,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -12.5,
+          "expandedWoodTriangles": 5,
+          "mouth": [
+            -2.134699532771461,
+            0.9489554859975775,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -12.0,
+          "expandedWoodTriangles": 5,
+          "mouth": [
+            -2.135554986101598,
+            0.9457153088947083,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -11.5,
+          "expandedWoodTriangles": 4,
+          "mouth": [
+            -2.136382131338184,
+            0.9424677900240022,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -11.0,
+          "expandedWoodTriangles": 4,
+          "mouth": [
+            -2.1371809054909074,
+            0.9392131766965943,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -10.5,
+          "expandedWoodTriangles": 5,
+          "mouth": [
+            -2.1379512477300233,
+            0.9359517167638902,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -10.0,
+          "expandedWoodTriangles": 6,
+          "mouth": [
+            -2.138693099390988,
+            0.9326836585986913,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -9.5,
+          "expandedWoodTriangles": 6,
+          "mouth": [
+            -2.139406403978925,
+            0.9294092510762794,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -9.0,
+          "expandedWoodTriangles": 4,
+          "mouth": [
+            -2.1400911071729287,
+            0.9261287435554648,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -8.5,
+          "expandedWoodTriangles": 2,
+          "mouth": [
+            -2.1407471568301997,
+            0.9228423858595964,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -8.0,
+          "expandedWoodTriangles": 2,
+          "mouth": [
+            -2.1413745029900166,
+            0.9195504282575362,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -7.5,
+          "expandedWoodTriangles": 3,
+          "mouth": [
+            -2.141973097877541,
+            0.9162531214446007,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -7.0,
+          "expandedWoodTriangles": 7,
+          "mouth": [
+            -2.1425428959074537,
+            0.9129507165234702,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -6.5,
+          "expandedWoodTriangles": 7,
+          "mouth": [
+            -2.143083853687429,
+            0.909643464985065,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -6.0,
+          "expandedWoodTriangles": 7,
+          "mouth": [
+            -2.143595930021438,
+            0.9063316186893943,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -5.5,
+          "expandedWoodTriangles": 9,
+          "mouth": [
+            -2.144079085912885,
+            0.9030154298463758,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        },
+        {
+          "angle": -5.0,
+          "expandedWoodTriangles": 9,
+          "mouth": [
+            -2.144533284567578,
+            0.8996951509966292,
+            -0.77994966940023
+          ],
+          "passesGuard": false
+        }
+      ],
+      "headLocalVertexRadius": 0.344714940620234,
+      "maximumNearestSampleVertexDisplacement": 0.0017823602543852693,
+      "continuousHeadOnlyWoodClearanceLowerBound": 0.003217639745614731,
+      "continuousMouthGuardRemaining": 0.0012176397456147307
+    }
+  ],
+  "geometryBound": "Only Head rotates about its original prefab pivot; nearest half-degree sample differs by<=.25deg. Any original Head vertex moves<=2*radius*scale*sin(.5deg/4). Each accepted sample clears the5mm outward-offset wood and has3mm nose proxy guards. Thus the entire contiguous tested interval retains positive wood clearance and at least one original nose-face vertex beyondX=-2.12/aboveY=.79.",
+  "wholeBodyApproachOrEllipseContinuousProof": false,
+  "dynamicFoodMeshContactClaimed": false,
+  "dimensionsOrAssetsChanged": false,
+  "GPUUsed": false
+}
