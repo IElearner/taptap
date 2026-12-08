@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="92" result="Failed(Child)" total="92" passed="91" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-08 00:20:07Z" end-time="2026-12-08 00:38:22Z" duration="1095.6538306">
+  <test-suite type="TestSuite" id="1141" name="MerchantKnightsReborn" fullname="MerchantKnightsReborn" runstate="Runnable" testcasecount="92" result="Failed" site="Child" start-time="2026-12-08 00:20:07Z" end-time="2026-12-08 00:38:22Z" duration="1095.653831" total="92" passed="91" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1278" name="MerchantKnights.Core.Tests.dll" fullname="/Users/juandanluo/Project/游戏开发/商人与骑士新生/CleanRebuild-latest-422tfe91/Game/UnityProject/Library/ScriptAssemblies/MerchantKnights.Core.Tests.dll" runstate="Runnable" testcasecount="92" result="Failed" site="Child" start-time="2026-12-08 00:20:07Z" end-time="2026-12-08 00:38:22Z" duration="1095.645889" total="92" passed="91" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="86743" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1279" name="MerchantKnights" fullname="MerchantKnights" runstate="Runnable" testcasecount="92" result="Failed" site="Child" start-time="2026-12-08 00:20:07Z" end-time="2026-12-08 00:38:22Z" duration="1095.644414" total="92" passed="91" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1280" name="Tests" fullname="MerchantKnights.Tests" runstate="Runnable" testcasecount="92" result="Failed" site="Child" start-time="2026-12-08 00:20:07Z" end-time="2026-12-08 00:38:22Z" duration="1095.640389" total="92" passed="91" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestFixture" id="1142" name="ActorLineRecordingTests" fullname="MerchantKnights.Tests.ActorLineRecordingTests" classname="MerchantKnights.Tests.ActorLineRecordingTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-08 00:20:07Z" end-time="2026-12-08 00:20:16Z" duration="9.510095" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1143" name="IsolatedOriginalDrawnBowProducesTwoVisibleSourceCords" fullname="MerchantKnights.Tests.ActorLineRecordingTests.IsolatedOriginalDrawnBowProducesTwoVisibleSourceCords" methodname="IsolatedOriginalDrawnBowProducesTwoVisibleSourceCords" classname="MerchantKnights.Tests.ActorLineRecordingTests" runstate="Runnable" seed="1468337437" result="Passed" start-time="2026-12-08 00:20:07Z" end-time="2026-12-08 00:20:16Z" duration="9.504538" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1144" name="ActorReadinessRecordingTests" fullname="MerchantKnights.Tests.ActorReadinessRecordingTests" classname="MerchantKnights.Tests.ActorReadinessRecordingTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-08 00:20:16Z" end-time="2026-12-08 00:20:35Z" duration="18.949731" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1145" name="NearPoseWaitsForActualUnityModelAnimationAndMaterialAsyncCompletion" fullname="MerchantKnights.Tests.ActorReadinessRecordingTests.NearPoseWaitsForActualUnityModelAnimationAndMaterialAsyncCompletion" methodname="NearPoseWaitsForActualUnityModelAnimationAndMaterialAsyncCompletion" classname="MerchantKnights.Tests.ActorReadinessRecordingTests" runstate="Runnable" seed="1922269663" result="Passed" start-time="2026-12-08 00:20:16Z" end-time="2026-12-08 00:20:35Z" duration="18.947571" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1146" name="BaselineParityTests" fullname="MerchantKnights.Tests.BaselineParityTests" classname="MerchantKnights.Tests.BaselineParityTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-12-08 00:20:35Z" end-time="2026-12-08 00:20:43Z" duration="7.902501" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1148" name="ClockMatches7200LuaFrameCheckpoints" fullname="MerchantKnights.Tests.BaselineParityTests.ClockMatches7200LuaFrameCheckpoints" methodname="ClockMatches7200LuaFrameCheckpoints" classname="MerchantKnights.Tests.BaselineParityTests" runstate="Runnable" seed="93071462" result="Passed" start-time="2026-12-08 00:20:35Z" end-time="2026-12-08 00:20:35Z" duration="0.036629" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1155" name="CyclesUnsupportedValuesAndPublic4xAreRejected" fullname="MerchantKnights.Tests.BaselineParityTests.CyclesUnsupportedValuesAndPublic4xAreRejected" methodname="CyclesUnsupportedValuesAndPublic4xAreRejected" classname="MerchantKnights.Tests.BaselineParityTests" runstate="Runnable" seed="1319365999" result="Passed" start-time="2026-12-08 00:20:35Z" end-time="2026-12-08 00:20:35Z" duration="0.001334" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1147" name="FrozenLuaSavesPreserveEveryTypeKeyAndDoubleBit" fullname="MerchantKnights.Tests.BaselineParityTests.FrozenLuaSavesPreserveEveryTypeKeyAndDoubleBit" methodname="FrozenLuaSavesPreserveEveryTypeKeyAndDoubleBit" classname="MerchantKnights.Tests.BaselineParityTests" runstate="Runnable" seed="1945494252" result="Passed" start-time="2026-12-08 00:20:35Z" end-time="2026-12-08 00:20:43Z" duration="7.859300" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1154" name="RejectMalformedOrLossyPayloads" fullname="MerchantKnights.Tests.BaselineParityTests.RejectMalformedOrLossyPayloads" classname="MerchantKnights.Tests.BaselineParityTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-08 00:20:43Z" end-time="2026-12-08 00:20:43Z" duration="0.001190" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1149" name="RejectMalformedOrLossyPayloads(&quot;[\&quot;t\&quot;,\&quot;i1\&quot;,true,\&quot;f3ff0000000000000\&quot;,false]&quot;)" fullname="MerchantKnights.Tests.BaselineParityTests.RejectMalformedOrLossyPayloads(&quot;[\&quot;t\&quot;,\&quot;i1\&quot;,true,\&quot;f3ff0000000000000\&quot;,false]&quot;)" methodname="RejectMalformedOrLossyPayloads" classname="MerchantKnights.Tests.BaselineParityTests" runstate="Runnable" seed="685778946" result="Passed" start-time="2026-12-08 00:20:43Z" end-time="2026-12-08 00:20:43Z" duration="0.000187" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1150" name="RejectMalformedOrLossyPayloads(&quot;\&quot;f7ff0000000000000\&quot;&quot;)" fullname="MerchantKnights.Tests.BaselineParityTests.RejectMalformedOrLossyPayloads(&quot;\&quot;f7ff0000000000000\&quot;&quot;)" methodname="RejectMalformedOrLossyPayloads" classname="MerchantKnights.Tests.BaselineParityTests" runstate="Runnable" seed="409773816" result="Passed" start-time="2026-12-08 00:20:43Z" end-time="2026-12-08 00:20:43Z" duration="0.000035" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1151" name="RejectMalformedOrLossyPayloads(&quot;\&quot;f7ff8000000000000\&quot;&quot;)" fullname="MerchantKnights.Tests.BaselineParityTests.RejectMalformedOrLossyPayloads(&quot;\&quot;f7ff8000000000000\&quot;&quot;)" methodname="RejectMalformedOrLossyPayloads" classname="MerchantKnights.Tests.BaselineParityTests" runstate="Runnable" seed="1260476351" result="Passed" start-time="2026-12-08 00:20:43Z" end-time="2026-12-08 00:20:43Z" duration="0.000029" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1152" name="RejectMalformedOrLossyPayloads(&quot;\&quot;i9223372036854775808\&quot;&quot;)" fullname="MerchantKnights.Tests.BaselineParityTests.RejectMalformedOrLossyPayloads(&quot;\&quot;i9223372036854775808\&quot;&quot;)" methodname="RejectMalformedOrLossyPayloads" classname="MerchantKnights.Tests.BaselineParityTests" runstate="Runnable" seed="276005042" result="Passed" start-time="2026-12-08 00:20:43Z" end-time="2026-12-08 00:20:43Z" duration="0.000028" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1153" name="RejectMalformedOrLossyPayloads(&quot;[\&quot;t\&quot;,true,\&quot;sbad-key\&quot;]&quot;)" fullname="MerchantKnights.Tests.BaselineParityTests.RejectMalformedOrLossyPayloads(&quot;[\&quot;t\&quot;,true,\&quot;sbad-key\&quot;]&quot;)" methodname="RejectMalformedOrLossyPayloads" classname="MerchantKnights.Tests.BaselineParityTests" runstate="Runnable" seed="2102993467" result="Passed" start-time="2026-12-08 00:20:43Z" end-time="2026-12-08 00:20:43Z" duration="0.000029" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1156" name="BinaryAssetTests" fullname="MerchantKnights.Tests.BinaryAssetTests" classname="MerchantKnights.Tests.BinaryAssetTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-08 00:20:43Z" end-time="2026-12-08 00:20:43Z" duration="0.060716" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1158" name="ShippedAnimationRetainsEveryChannelAndKeyBit" fullname="MerchantKnights.Tests.BinaryAssetTests.ShippedAnimationRetainsEveryChannelAndKeyBit" methodname="ShippedAnimationRetainsEveryChannelAndKeyBit" classname="MerchantKnights.Tests.BinaryAssetTests" runstate="Runnable" seed="810456365" result="Passed" start-time="2026-12-08 00:20:43Z" end-time="2026-12-08 00:20:43Z" duration="0.024724" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1157" name="ShippedModelsRetainAllVertexBytesDrawsAndBoneTransforms" fullname="MerchantKnights.Tests.BinaryAssetTests.ShippedModelsRetainAllVertexBytesDrawsAndBoneTransforms" methodname="ShippedModelsRetainAllVertexBytesDrawsAndBoneTransforms" classname="MerchantKnights.Tests.BinaryAssetTests" runstate="Runnable" seed="880065598" result="Passed" start-time="2026-12-08 00:20:43Z" end-time="2026-12-08 00:20:43Z" duration="0.031953" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1159" name="DepositRecordingTests" fullname="MerchantKnights.Tests.DepositRecordingTests" classname="MerchantKnights.Tests.DepositRecordingTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-08 00:20:43Z" end-time="2026-12-08 00:21:20Z" duration="37.323175" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <output><![CDATA[DEPOSIT_CATALOG_PASS models=82 materials=21
+]]></output>
+            <test-case id="1161" name="OriginalBridgeAndRoadworkFixtureRetainsSourceCoordinatesAndDeliveredPropModels" fullname="MerchantKnights.Tests.DepositRecordingTests.OriginalBridgeAndRoadworkFixtureRetainsSourceCoordinatesAndDeliveredPropModels" methodname="OriginalBridgeAndRoadworkFixtureRetainsSourceCoordinatesAndDeliveredPropModels" classname="MerchantKnights.Tests.DepositRecordingTests" runstate="Runnable" seed="1737049236" result="Passed" start-time="2026-12-08 00:20:44Z" end-time="2026-12-08 00:20:44Z" duration="0.005392" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1160" name="OriginalReviewGeologyRendersWithoutChangingAuthorityAndDoesNotResendUnchangedGeometry" fullname="MerchantKnights.Tests.DepositRecordingTests.OriginalReviewGeologyRendersWithoutChangingAuthorityAndDoesNotResendUnchangedGeometry" methodname="OriginalReviewGeologyRendersWithoutChangingAuthorityAndDoesNotResendUnchangedGeometry" classname="MerchantKnights.Tests.DepositRecordingTests" runstate="Runnable" seed="1917114789" result="Passed" start-time="2026-12-08 00:20:44Z" end-time="2026-12-08 00:21:20Z" duration="36.038646" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1162" name="DistantActorRecordingTests" fullname="MerchantKnights.Tests.DistantActorRecordingTests" classname="MerchantKnights.Tests.DistantActorRecordingTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-08 00:21:20Z" end-time="2026-12-08 00:21:39Z" duration="18.426252" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1163" name="OriginalCarryWaitsForCompleteStaticPoseAndRendersWithoutSkeletons" fullname="MerchantKnights.Tests.DistantActorRecordingTests.OriginalCarryWaitsForCompleteStaticPoseAndRendersWithoutSkeletons" methodname="OriginalCarryWaitsForCompleteStaticPoseAndRendersWithoutSkeletons" classname="MerchantKnights.Tests.DistantActorRecordingTests" runstate="Runnable" seed="1442413828" result="Passed" start-time="2026-12-08 00:21:20Z" end-time="2026-12-08 00:21:39Z" duration="18.373454" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1164" name="EnvironmentTests" fullname="MerchantKnights.Tests.EnvironmentTests" classname="MerchantKnights.Tests.EnvironmentTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-08 00:21:39Z" end-time="2026-12-08 00:22:17Z" duration="38.614614" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <output><![CDATA[DEPOSIT_CATALOG_PASS models=82 materials=21
+PRODUCTION_OBJECT_CATALOG_PASS models=834 materials=154
+Main Object Name 'lead_walk' does not match filename 'b80fd2aa4db484ac0cdac64b'
+Main Object Name 'lead_walk' does not match filename 'da946d0d2ee211a53cd80556'
+Main Object Name 'mount_walk' does not match filename '24e9abdef2a9d7f6057682b0'
+MOUNTED_CATALOG_PASS gaits=3
+DISTANT_ACTOR_CATALOG_REUSED models=14905
+SOURCE_EFFECTS_CATALOG_PASS models=13 materials=7
+Main Object Name 'OriginalInnRange0' does not match filename 'InnRange0'
+Main Object Name 'OriginalInnRange1' does not match filename 'InnRange1'
+SOURCE_NIGHT_CATALOG_PASS rain + exact original inn 120/60 index split
+Main Object Name 'count_coins' does not match filename '914f66dd87ae7f2c77e027de'
+Main Object Name 'walk' does not match filename '4f9b80b6759075ab6108dd97'
+Main Object Name 'shelf' does not match filename '73dd02d2c126a5532e4132b5'
+Main Object Name 'counter' does not match filename 'ea970cce3c246677de06f8c3'
+Main Object Name 'carry' does not match filename 'e72b92c9f914733cd33b10d5'
+SOURCE_MONEY_HOUSE_CATALOG_PASS models=51 animations=5
+ORIGINAL_MEADOW_CATALOG_PASS materials=3
+TOWN_CATALOG_PASS buildings=35 actors=68 animations=2142 props=524
+]]></output>
+            <test-case id="1165" name="OriginalEnvironmentSelectsImportedTreesWithoutMutatingWorldActorsOrCargo" fullname="MerchantKnights.Tests.EnvironmentTests.OriginalEnvironmentSelectsImportedTreesWithoutMutatingWorldActorsOrCargo" methodname="OriginalEnvironmentSelectsImportedTreesWithoutMutatingWorldActorsOrCargo" classname="MerchantKnights.Tests.EnvironmentTests" runstate="Runnable" seed="1679593382" result="Passed" start-time="2026-12-08 00:22:11Z" end-time="2026-12-08 00:22:17Z" duration="6.481293" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1166" name="FormalGameplayTests" fullname="MerchantKnights.Tests.FormalGameplayTests" classname="MerchantKnights.Tests.FormalGameplayTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-08 00:22:17Z" end-time="2026-12-08 00:24:29Z" duration="131.296675" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1174" name="FormalOpeningCommandsAndBothCodecFormatsContinueExactly" fullname="MerchantKnights.Tests.FormalGameplayTests.FormalOpeningCommandsAndBothCodecFormatsContinueExactly" classname="MerchantKnights.Tests.FormalGameplayTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-08 00:22:17Z" end-time="2026-12-08 00:24:29Z" duration="131.265217" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1167" name="FormalOpeningCommandsAndBothCodecFormatsContinueExactly(&quot;peace&quot;,&quot;normal&quot;)" fullname="MerchantKnights.Tests.FormalGameplayTests.FormalOpeningCommandsAndBothCodecFormatsContinueExactly(&quot;peace&quot;,&quot;normal&quot;)" methodname="FormalOpeningCommandsAndBothCodecFormatsContinueExactly" classname="MerchantKnights.Tests.FormalGameplayTests" runstate="Runnable" seed="1837393329" result="Passed" start-time="2026-12-08 00:22:17Z" end-time="2026-12-08 00:22:34Z" duration="16.448817" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1168" name="FormalOpeningCommandsAndBothCodecFormatsContinueExactly(&quot;conquest&quot;,&quot;novice&quot;)" fullname="MerchantKnights.Tests.FormalGameplayTests.FormalOpeningCommandsAndBothCodecFormatsContinueExactly(&quot;conquest&quot;,&quot;novice&quot;)" methodname="FormalOpeningCommandsAndBothCodecFormatsContinueExactly" classname="MerchantKnights.Tests.FormalGameplayTests" runstate="Runnable" seed="451874851" result="Passed" start-time="2026-12-08 00:22:34Z" end-time="2026-12-08 00:22:54Z" duration="20.209965" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1169" name="FormalOpeningCommandsAndBothCodecFormatsContinueExactly(&quot;conquest&quot;,&quot;normal&quot;)" fullname="MerchantKnights.Tests.FormalGameplayTests.FormalOpeningCommandsAndBothCodecFormatsContinueExactly(&quot;conquest&quot;,&quot;normal&quot;)" methodname="FormalOpeningCommandsAndBothCodecFormatsContinueExactly" classname="MerchantKnights.Tests.FormalGameplayTests" runstate="Runnable" seed="1647711942" result="Passed" start-time="2026-12-08 00:22:54Z" end-time="2026-12-08 00:23:14Z" duration="20.050559" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1170" name="FormalOpeningCommandsAndBothCodecFormatsContinueExactly(&quot;conquest&quot;,&quot;master&quot;)" fullname="MerchantKnights.Tests.FormalGameplayTests.FormalOpeningCommandsAndBothCodecFormatsContinueExactly(&quot;conquest&quot;,&quot;master&quot;)" methodname="FormalOpeningCommandsAndBothCodecFormatsContinueExactly" classname="MerchantKnights.Tests.FormalGameplayTests" runstate="Runnable" seed="828808456" result="Passed" start-time="2026-12-08 00:23:14Z" end-time="2026-12-08 00:23:35Z" duration="21.113849" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1171" name="FormalOpeningCommandsAndBothCodecFormatsContinueExactly(&quot;tutorial&quot;,&quot;novice&quot;)" fullname="MerchantKnights.Tests.FormalGameplayTests.FormalOpeningCommandsAndBothCodecFormatsContinueExactly(&quot;tutorial&quot;,&quot;novice&quot;)" methodname="FormalOpeningCommandsAndBothCodecFormatsContinueExactly" classname="MerchantKnights.Tests.FormalGameplayTests" runstate="Runnable" seed="784214904" result="Passed" start-time="2026-12-08 00:23:35Z" end-time="2026-12-08 00:23:52Z" duration="16.888163" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1172" name="FormalOpeningCommandsAndBothCodecFormatsContinueExactly(&quot;invasion&quot;,&quot;normal&quot;)" fullname="MerchantKnights.Tests.FormalGameplayTests.FormalOpeningCommandsAndBothCodecFormatsContinueExactly(&quot;invasion&quot;,&quot;normal&quot;)" methodname="FormalOpeningCommandsAndBothCodecFormatsContinueExactly" classname="MerchantKnights.Tests.FormalGameplayTests" runstate="Runnable" seed="375599749" result="Passed" start-time="2026-12-08 00:23:52Z" end-time="2026-12-08 00:24:11Z" duration="18.588339" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1173" name="FormalOpeningCommandsAndBothCodecFormatsContinueExactly(&quot;invasion&quot;,&quot;master&quot;)" fullname="MerchantKnights.Tests.FormalGameplayTests.FormalOpeningCommandsAndBothCodecFormatsContinueExactly(&quot;invasion&quot;,&quot;master&quot;)" methodname="FormalOpeningCommandsAndBothCodecFormatsContinueExactly" classname="MerchantKnights.Tests.FormalGameplayTests" runstate="Runnable" seed="1308675677" result="Passed" start-time="2026-12-08 00:24:11Z" end-time="2026-12-08 00:24:29Z" duration="17.964641" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1175" name="FrontendTests" fullname="MerchantKnights.Tests.FrontendTests" classname="MerchantKnights.Tests.FrontendTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-08 00:24:29Z" end-time="2026-12-08 00:24:30Z" duration="1.054675" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <output><![CDATA[ORIGINAL_UI_PREPARED assets=123
+]]></output>
+            <test-case id="1180" name="OriginalDprScalingAndSafeAreaKeepPhysicalInsets" fullname="MerchantKnights.Tests.FrontendTests.OriginalDprScalingAndSafeAreaKeepPhysicalInsets" methodname="OriginalDprScalingAndSafeAreaKeepPhysicalInsets" classname="MerchantKnights.Tests.FrontendTests" runstate="Runnable" seed="207000703" result="Passed" start-time="2026-12-08 00:24:29Z" end-time="2026-12-08 00:24:29Z" duration="0.189316" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1178" name="OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore" fullname="MerchantKnights.Tests.FrontendTests.OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore" classname="MerchantKnights.Tests.FrontendTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-08 00:24:29Z" end-time="2026-12-08 00:24:30Z" duration="0.313214" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1176" name="OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore(False)" fullname="MerchantKnights.Tests.FrontendTests.OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore(False)" methodname="OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore" classname="MerchantKnights.Tests.FrontendTests" runstate="Runnable" seed="1735298447" result="Passed" start-time="2026-12-08 00:24:29Z" end-time="2026-12-08 00:24:29Z" duration="0.166156" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1177" name="OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore(True)" fullname="MerchantKnights.Tests.FrontendTests.OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore(True)" methodname="OriginalMenuKeepsModesSeedActionsAndPersistsSettingsThroughGenerationStore" classname="MerchantKnights.Tests.FrontendTests" runstate="Runnable" seed="1949986213" result="Passed" start-time="2026-12-08 00:24:29Z" end-time="2026-12-08 00:24:30Z" duration="0.146501" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1179" name="WidgetRendererKeepsChineseFontOriginalSlicedImagesAndTextInputAcrossUpdates" fullname="MerchantKnights.Tests.FrontendTests.WidgetRendererKeepsChineseFontOriginalSlicedImagesAndTextInputAcrossUpdates" methodname="WidgetRendererKeepsChineseFontOriginalSlicedImagesAndTextInputAcrossUpdates" classname="MerchantKnights.Tests.FrontendTests" runstate="Runnable" seed="1041443636" result="Passed" start-time="2026-12-08 00:24:30Z" end-time="2026-12-08 00:24:30Z" duration="0.155708" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1181" name="HeldToolVisibilityTests" fullname="MerchantKnights.Tests.HeldToolVisibilityTests" classname="MerchantKnights.Tests.HeldToolVisibilityTests" runstate="Runnable" testcasecount="1" result="Failed" site="Child" start-time="2026-12-08 00:24:30Z" end-time="2026-12-08 00:24:55Z" duration="25.642506" total="1" passed="0" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-case id="1182" name="RealRoomHeldToolUsesOneVisibleOwnerAndReturnsToItsOriginalParking" fullname="MerchantKnights.Tests.HeldToolVisibilityTests.RealRoomHeldToolUsesOneVisibleOwnerAndReturnsToItsOriginalParking" methodname="RealRoomHeldToolUsesOneVisibleOwnerAndReturnsToItsOriginalParking" classname="MerchantKnights.Tests.HeldToolVisibilityTests" runstate="Runnable" seed="135515814" result="Failed" label="Error" start-time="2026-12-08 00:24:30Z" end-time="2026-12-08 00:24:55Z" duration="25.641755" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[System.IO.FileNotFoundException : Could not find file "/Users/juandanluo/Project/游戏开发/商人与骑士新生/CleanRebuild-latest-422tfe91/Game/Tools/held_tool_visibility_fixture.lua"]]></message>
+                <stack-trace><![CDATA[  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.IO.FileOptions options) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare,int,System.IO.FileOptions)
+  at System.IO.StreamReader..ctor (System.String path, System.Text.Encoding encoding, System.Boolean detectEncodingFromByteOrderMarks, System.Int32 bufferSize) [0x00055] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.IO.StreamReader..ctor (System.String path, System.Text.Encoding encoding, System.Boolean detectEncodingFromByteOrderMarks) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.StreamReader..ctor(string,System.Text.Encoding,bool)
+  at System.IO.File.InternalReadAllText (System.String path, System.Text.Encoding encoding) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.IO.File.ReadAllText (System.String path) [0x0002c] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at MerchantKnights.Tests.HeldToolVisibilityTests.RealRoomHeldToolUsesOneVisibleOwnerAndReturnsToItsOriginalParking () [0x000b6] in /Users/juandanluo/Project/游戏开发/商人与骑士新生/CleanRebuild-latest-422tfe91/Game/UnityProject/Assets/Game/Tests/Editor/HeldToolVisibilityTests.cs:18 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <cac1dea318b4499fb9eaf77618617c23>:0 ]]></stack-trace>
+              </failure>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1183" name="ImportedAssetTests" fullname="MerchantKnights.Tests.ImportedAssetTests" classname="MerchantKnights.Tests.ImportedAssetTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-08 00:24:55Z" end-time="2026-12-08 00:24:55Z" duration="0.141338" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1186" name="ImportedAnimationRetainsAllKeysAndFindsTheOriginalBones" fullname="MerchantKnights.Tests.ImportedAssetTests.ImportedAnimationRetainsAllKeysAndFindsTheOriginalBones" methodname="ImportedAnimationRetainsAllKeysAndFindsTheOriginalBones" classname="MerchantKnights.Tests.ImportedAssetTests" runstate="Runnable" seed="1668754070" result="Passed" start-time="2026-12-08 00:24:55Z" end-time="2026-12-08 00:24:55Z" duration="0.014481" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1185" name="OriginalBindPoseSkinsBackToTheOriginalCharacterMesh" fullname="MerchantKnights.Tests.ImportedAssetTests.OriginalBindPoseSkinsBackToTheOriginalCharacterMesh" methodname="OriginalBindPoseSkinsBackToTheOriginalCharacterMesh" classname="MerchantKnights.Tests.ImportedAssetTests" runstate="Runnable" seed="705464495" result="Passed" start-time="2026-12-08 00:24:55Z" end-time="2026-12-08 00:24:55Z" duration="0.001016" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1184" name="UnityMeshConversionPreservesOriginalPositionsAndDrawIndices" fullname="MerchantKnights.Tests.ImportedAssetTests.UnityMeshConversionPreservesOriginalPositionsAndDrawIndices" methodname="UnityMeshConversionPreservesOriginalPositionsAndDrawIndices" classname="MerchantKnights.Tests.ImportedAssetTests" runstate="Runnable" seed="423317005" result="Passed" start-time="2026-12-08 00:24:55Z" end-time="2026-12-08 00:24:55Z" duration="0.124874" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1187" name="InteractionGeometryTests" fullname="MerchantKnights.Tests.InteractionGeometryTests" classname="MerchantKnights.Tests.InteractionGeometryTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-08 00:24:55Z" end-time="2026-12-08 00:25:20Z" duration="24.562084" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1189" name="ActualLegalConstructionUsesPartialOriginalMeshPrefixes" fullname="MerchantKnights.Tests.InteractionGeometryTests.ActualLegalConstructionUsesPartialOriginalMeshPrefixes" methodname="ActualLegalConstructionUsesPartialOriginalMeshPrefixes" classname="MerchantKnights.Tests.InteractionGeometryTests" runstate="Runnable" seed="635583190" result="Passed" start-time="2026-12-08 00:24:55Z" end-time="2026-12-08 00:25:01Z" duration="6.014691" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1188" name="EveryOriginalPreviewEdgeSurvivesAndCancellationReleasesMeshes" fullname="MerchantKnights.Tests.InteractionGeometryTests.EveryOriginalPreviewEdgeSurvivesAndCancellationReleasesMeshes" methodname="EveryOriginalPreviewEdgeSurvivesAndCancellationReleasesMeshes" classname="MerchantKnights.Tests.InteractionGeometryTests" runstate="Runnable" seed="1553803470" result="Passed" start-time="2026-12-08 00:25:01Z" end-time="2026-12-08 00:25:20Z" duration="18.546882" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1190" name="InterfaceTests" fullname="MerchantKnights.Tests.InterfaceTests" classname="MerchantKnights.Tests.InterfaceTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-08 00:25:20Z" end-time="2026-12-08 00:26:37Z" duration="77.447614" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1196" name="FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex" fullname="MerchantKnights.Tests.InterfaceTests.FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex" classname="MerchantKnights.Tests.InterfaceTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-08 00:25:20Z" end-time="2026-12-08 00:25:59Z" duration="38.677073" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1194" name="FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex(False)" fullname="MerchantKnights.Tests.InterfaceTests.FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex(False)" methodname="FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex" classname="MerchantKnights.Tests.InterfaceTests" runstate="Runnable" seed="1974246390" result="Passed" start-time="2026-12-08 00:25:20Z" end-time="2026-12-08 00:25:40Z" duration="19.541261" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1195" name="FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex(True)" fullname="MerchantKnights.Tests.InterfaceTests.FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex(True)" methodname="FailedSaveUsesOriginalErrorDialogAndDoesNotWriteIndex" classname="MerchantKnights.Tests.InterfaceTests" runstate="Runnable" seed="973553960" result="Passed" start-time="2026-12-08 00:25:40Z" end-time="2026-12-08 00:25:59Z" duration="19.128138" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1193" name="OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo" fullname="MerchantKnights.Tests.InterfaceTests.OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo" classname="MerchantKnights.Tests.InterfaceTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-08 00:25:59Z" end-time="2026-12-08 00:26:37Z" duration="38.769492" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1191" name="OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo(False)" fullname="MerchantKnights.Tests.InterfaceTests.OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo(False)" methodname="OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo" classname="MerchantKnights.Tests.InterfaceTests" runstate="Runnable" seed="1977726242" result="Passed" start-time="2026-12-08 00:25:59Z" end-time="2026-12-08 00:26:18Z" duration="19.766686" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1192" name="OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo(True)" fullname="MerchantKnights.Tests.InterfaceTests.OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo(True)" methodname="OriginalTownInterfaceSharesAuthorityAndWritesExactActorsAndCargo" classname="MerchantKnights.Tests.InterfaceTests" runstate="Runnable" seed="756046143" result="Passed" start-time="2026-12-08 00:26:18Z" end-time="2026-12-08 00:26:37Z" duration="18.999031" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1197" name="MeadowRecordingTests" fullname="MerchantKnights.Tests.MeadowRecordingTests" classname="MerchantKnights.Tests.MeadowRecordingTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-08 00:26:37Z" end-time="2026-12-08 00:26:47Z" duration="9.522128" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <output><![CDATA[ORIGINAL_MEADOW_CATALOG_PASS materials=3
+]]></output>
+            <test-case id="1198" name="OriginalDecoratorsKeepOneChunkBudgetDragFadeAndAuthorityThenRenderTheirRealForms" fullname="MerchantKnights.Tests.MeadowRecordingTests.OriginalDecoratorsKeepOneChunkBudgetDragFadeAndAuthorityThenRenderTheirRealForms" methodname="OriginalDecoratorsKeepOneChunkBudgetDragFadeAndAuthorityThenRenderTheirRealForms" classname="MerchantKnights.Tests.MeadowRecordingTests" runstate="Runnable" seed="528648177" result="Passed" start-time="2026-12-08 00:26:38Z" end-time="2026-12-08 00:26:47Z" duration="9.109472" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1199" name="MilitaryAttachmentTests" fullname="MerchantKnights.Tests.MilitaryAttachmentTests" classname="MerchantKnights.Tests.MilitaryAttachmentTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-08 00:26:47Z" end-time="2026-12-08 00:27:17Z" duration="30.138619" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1200" name="ActualInitialMasterArmyRendersSelectedOriginalWeaponsWithoutAuthorityEdits" fullname="MerchantKnights.Tests.MilitaryAttachmentTests.ActualInitialMasterArmyRendersSelectedOriginalWeaponsWithoutAuthorityEdits" methodname="ActualInitialMasterArmyRendersSelectedOriginalWeaponsWithoutAuthorityEdits" classname="MerchantKnights.Tests.MilitaryAttachmentTests" runstate="Runnable" seed="1919604561" result="Passed" start-time="2026-12-08 00:26:47Z" end-time="2026-12-08 00:27:17Z" duration="30.137685" asserts="0">
+              <properties />
+              <output><![CDATA[TOWN_READY buildings=6 actors=30 terrainVertices=729714 tick=0
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1201" name="MoneyHouseRecordingTests" fullname="MerchantKnights.Tests.MoneyHouseRecordingTests" classname="MerchantKnights.Tests.MoneyHouseRecordingTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-08 00:27:17Z" end-time="2026-12-08 00:28:05Z" duration="47.873157" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1202" name="ActualPaidExchangeClerkUsesOriginalGenericSkeletonAndTrayFollowsActualCargoSocket" fullname="MerchantKnights.Tests.MoneyHouseRecordingTests.ActualPaidExchangeClerkUsesOriginalGenericSkeletonAndTrayFollowsActualCargoSocket" methodname="ActualPaidExchangeClerkUsesOriginalGenericSkeletonAndTrayFollowsActualCargoSocket" classname="MerchantKnights.Tests.MoneyHouseRecordingTests" runstate="Runnable" seed="45763228" result="Passed" start-time="2026-12-08 00:27:17Z" end-time="2026-12-08 00:28:05Z" duration="47.871748" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1203" name="MountedRecordingTests" fullname="MerchantKnights.Tests.MountedRecordingTests" classname="MerchantKnights.Tests.MountedRecordingTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-08 00:28:05Z" end-time="2026-12-08 00:28:52Z" duration="47.192758" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1207" name="IsolatedOriginalMountedGaitSamplesRealGenericBonesAndStops" fullname="MerchantKnights.Tests.MountedRecordingTests.IsolatedOriginalMountedGaitSamplesRealGenericBonesAndStops" classname="MerchantKnights.Tests.MountedRecordingTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-08 00:28:05Z" end-time="2026-12-08 00:28:52Z" duration="47.181295" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1204" name="IsolatedOriginalMountedGaitSamplesRealGenericBonesAndStops(&quot;utScout&quot;)" fullname="MerchantKnights.Tests.MountedRecordingTests.IsolatedOriginalMountedGaitSamplesRealGenericBonesAndStops(&quot;utScout&quot;)" methodname="IsolatedOriginalMountedGaitSamplesRealGenericBonesAndStops" classname="MerchantKnights.Tests.MountedRecordingTests" runstate="Runnable" seed="1964157691" result="Passed" start-time="2026-12-08 00:28:05Z" end-time="2026-12-08 00:28:20Z" duration="15.226056" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1205" name="IsolatedOriginalMountedGaitSamplesRealGenericBonesAndStops(&quot;utKnight&quot;)" fullname="MerchantKnights.Tests.MountedRecordingTests.IsolatedOriginalMountedGaitSamplesRealGenericBonesAndStops(&quot;utKnight&quot;)" methodname="IsolatedOriginalMountedGaitSamplesRealGenericBonesAndStops" classname="MerchantKnights.Tests.MountedRecordingTests" runstate="Runnable" seed="1331585332" result="Passed" start-time="2026-12-08 00:28:20Z" end-time="2026-12-08 00:28:36Z" duration="16.006705" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1206" name="IsolatedOriginalMountedGaitSamplesRealGenericBonesAndStops(&quot;utVagabond&quot;)" fullname="MerchantKnights.Tests.MountedRecordingTests.IsolatedOriginalMountedGaitSamplesRealGenericBonesAndStops(&quot;utVagabond&quot;)" methodname="IsolatedOriginalMountedGaitSamplesRealGenericBonesAndStops" classname="MerchantKnights.Tests.MountedRecordingTests" runstate="Runnable" seed="1016900416" result="Passed" start-time="2026-12-08 00:28:36Z" end-time="2026-12-08 00:28:52Z" duration="15.944391" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1208" name="NativeAuthorityTests" fullname="MerchantKnights.Tests.NativeAuthorityTests" classname="MerchantKnights.Tests.NativeAuthorityTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-08 00:28:52Z" end-time="2026-12-08 00:28:58Z" duration="6.116564" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1212" name="CompleteNativeSessionPreservesWorldActorsAndCargo" fullname="MerchantKnights.Tests.NativeAuthorityTests.CompleteNativeSessionPreservesWorldActorsAndCargo" methodname="CompleteNativeSessionPreservesWorldActorsAndCargo" classname="MerchantKnights.Tests.NativeAuthorityTests" runstate="Runnable" seed="1741090523" result="Passed" start-time="2026-12-08 00:28:52Z" end-time="2026-12-08 00:28:58Z" duration="5.522150" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1211" name="InstalledNativeFloat32MatchesOriginalPackUnpackBits" fullname="MerchantKnights.Tests.NativeAuthorityTests.InstalledNativeFloat32MatchesOriginalPackUnpackBits" methodname="InstalledNativeFloat32MatchesOriginalPackUnpackBits" classname="MerchantKnights.Tests.NativeAuthorityTests" runstate="Runnable" seed="266441225" result="Passed" start-time="2026-12-08 00:28:58Z" end-time="2026-12-08 00:28:58Z" duration="0.002118" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1209" name="NativeInterpreterIsActualLua54With64BitIntegers" fullname="MerchantKnights.Tests.NativeAuthorityTests.NativeInterpreterIsActualLua54With64BitIntegers" methodname="NativeInterpreterIsActualLua54With64BitIntegers" classname="MerchantKnights.Tests.NativeAuthorityTests" runstate="Runnable" seed="665839737" result="Passed" start-time="2026-12-08 00:28:58Z" end-time="2026-12-08 00:28:58Z" duration="0.000114" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1210" name="UnityNativeAuthorityMatchesUnmodifiedLuaAtTick0And100" fullname="MerchantKnights.Tests.NativeAuthorityTests.UnityNativeAuthorityMatchesUnmodifiedLuaAtTick0And100" methodname="UnityNativeAuthorityMatchesUnmodifiedLuaAtTick0And100" classname="MerchantKnights.Tests.NativeAuthorityTests" runstate="Runnable" seed="354359346" result="Passed" start-time="2026-12-08 00:28:58Z" end-time="2026-12-08 00:28:58Z" duration="0.591088" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1213" name="NightCatalogTests" fullname="MerchantKnights.Tests.NightCatalogTests" classname="MerchantKnights.Tests.NightCatalogTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-08 00:28:58Z" end-time="2026-12-08 00:28:58Z" duration="0.005430" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1214" name="InnNightSplitKeepsOriginalVertexAttributesAndOriginalRecordedIndexRuns" fullname="MerchantKnights.Tests.NightCatalogTests.InnNightSplitKeepsOriginalVertexAttributesAndOriginalRecordedIndexRuns" methodname="InnNightSplitKeepsOriginalVertexAttributesAndOriginalRecordedIndexRuns" classname="MerchantKnights.Tests.NightCatalogTests" runstate="Runnable" seed="1965455992" result="Passed" start-time="2026-12-08 00:28:58Z" end-time="2026-12-08 00:28:58Z" duration="0.004657" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1215" name="OriginalMeshLodTests" fullname="MerchantKnights.Tests.OriginalMeshLodTests" classname="MerchantKnights.Tests.OriginalMeshLodTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-08 00:28:58Z" end-time="2026-12-08 00:28:59Z" duration="0.580917" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <output><![CDATA[DISTANT_ACTOR_CATALOG_REUSED models=14905
+]]></output>
+            <test-case id="1218" name="All83CatalogBoundsMatchOriginalMdlHeaderRatherThanRecalculatedMeshBounds" fullname="MerchantKnights.Tests.OriginalMeshLodTests.All83CatalogBoundsMatchOriginalMdlHeaderRatherThanRecalculatedMeshBounds" methodname="All83CatalogBoundsMatchOriginalMdlHeaderRatherThanRecalculatedMeshBounds" classname="MerchantKnights.Tests.OriginalMeshLodTests" runstate="Runnable" seed="1454264374" result="Passed" start-time="2026-12-08 00:28:59Z" end-time="2026-12-08 00:28:59Z" duration="0.029034" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1217" name="EnabledZeroScaleNodeStillEnlargesOriginalGroupBoundingBox" fullname="MerchantKnights.Tests.OriginalMeshLodTests.EnabledZeroScaleNodeStillEnlargesOriginalGroupBoundingBox" methodname="EnabledZeroScaleNodeStillEnlargesOriginalGroupBoundingBox" classname="MerchantKnights.Tests.OriginalMeshLodTests" runstate="Runnable" seed="1868348617" result="Passed" start-time="2026-12-08 00:28:59Z" end-time="2026-12-08 00:28:59Z" duration="0.000850" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1216" name="NativeThresholdKeepsPreviousLevelAtEqualityAndUsesFullOrthoSpan" fullname="MerchantKnights.Tests.OriginalMeshLodTests.NativeThresholdKeepsPreviousLevelAtEqualityAndUsesFullOrthoSpan" methodname="NativeThresholdKeepsPreviousLevelAtEqualityAndUsesFullOrthoSpan" classname="MerchantKnights.Tests.OriginalMeshLodTests" runstate="Runnable" seed="1936353654" result="Passed" start-time="2026-12-08 00:28:59Z" end-time="2026-12-08 00:28:59Z" duration="0.000124" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1219" name="RealOriginalWhetstoneSelectsLod1ThenRevertsWhenSharedGroupEnlarges" fullname="MerchantKnights.Tests.OriginalMeshLodTests.RealOriginalWhetstoneSelectsLod1ThenRevertsWhenSharedGroupEnlarges" methodname="RealOriginalWhetstoneSelectsLod1ThenRevertsWhenSharedGroupEnlarges" classname="MerchantKnights.Tests.OriginalMeshLodTests" runstate="Runnable" seed="345455480" result="Passed" start-time="2026-12-08 00:28:59Z" end-time="2026-12-08 00:28:59Z" duration="0.136587" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1220" name="OriginalPoseTransitionTests" fullname="MerchantKnights.Tests.OriginalPoseTransitionTests" classname="MerchantKnights.Tests.OriginalPoseTransitionTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-08 00:28:59Z" end-time="2026-12-08 00:28:59Z" duration="0.133013" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1221" name="FirstPartialStateBlendsBindPoseAndEqualLayerStatesRemainSequential" fullname="MerchantKnights.Tests.OriginalPoseTransitionTests.FirstPartialStateBlendsBindPoseAndEqualLayerStatesRemainSequential" methodname="FirstPartialStateBlendsBindPoseAndEqualLayerStatesRemainSequential" classname="MerchantKnights.Tests.OriginalPoseTransitionTests" runstate="Runnable" seed="1035102741" result="Passed" start-time="2026-12-08 00:28:59Z" end-time="2026-12-08 00:28:59Z" duration="0.000521" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1222" name="SourceControllerKeepsOldTimeAndMaskWhilePausedFadeUsesEngineFrameOnly" fullname="MerchantKnights.Tests.OriginalPoseTransitionTests.SourceControllerKeepsOldTimeAndMaskWhilePausedFadeUsesEngineFrameOnly" methodname="SourceControllerKeepsOldTimeAndMaskWhilePausedFadeUsesEngineFrameOnly" classname="MerchantKnights.Tests.OriginalPoseTransitionTests" runstate="Runnable" seed="1149241325" result="Passed" start-time="2026-12-08 00:28:59Z" end-time="2026-12-08 00:28:59Z" duration="0.131775" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1223" name="PersistenceTests" fullname="MerchantKnights.Tests.PersistenceTests" classname="MerchantKnights.Tests.PersistenceTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-08 00:28:59Z" end-time="2026-12-08 00:29:15Z" duration="16.273338" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1224" name="AlternatingGenerationsRecoverTheLastGoodFileAfterTruncation" fullname="MerchantKnights.Tests.PersistenceTests.AlternatingGenerationsRecoverTheLastGoodFileAfterTruncation" methodname="AlternatingGenerationsRecoverTheLastGoodFileAfterTruncation" classname="MerchantKnights.Tests.PersistenceTests" runstate="Runnable" seed="916524694" result="Passed" start-time="2026-12-08 00:28:59Z" end-time="2026-12-08 00:28:59Z" duration="0.003748" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1225" name="BothCorruptFilesAreRetainedAndCannotBeSilentlyOverwritten" fullname="MerchantKnights.Tests.PersistenceTests.BothCorruptFilesAreRetainedAndCannotBeSilentlyOverwritten" methodname="BothCorruptFilesAreRetainedAndCannotBeSilentlyOverwritten" classname="MerchantKnights.Tests.PersistenceTests" runstate="Runnable" seed="966342753" result="Passed" start-time="2026-12-08 00:28:59Z" end-time="2026-12-08 00:28:59Z" duration="0.000727" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1227" name="InvalidRestoreKeepsTheExistingSessionAndPublicSpeedHasOnlyTwoChoices" fullname="MerchantKnights.Tests.PersistenceTests.InvalidRestoreKeepsTheExistingSessionAndPublicSpeedHasOnlyTwoChoices" methodname="InvalidRestoreKeepsTheExistingSessionAndPublicSpeedHasOnlyTwoChoices" classname="MerchantKnights.Tests.PersistenceTests" runstate="Runnable" seed="1909037870" result="Passed" start-time="2026-12-08 00:28:59Z" end-time="2026-12-08 00:29:04Z" duration="5.322469" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1226" name="RestoredNativeSessionContinuesToTheSameWorldActorsAndCargo" fullname="MerchantKnights.Tests.PersistenceTests.RestoredNativeSessionContinuesToTheSameWorldActorsAndCargo" methodname="RestoredNativeSessionContinuesToTheSameWorldActorsAndCargo" classname="MerchantKnights.Tests.PersistenceTests" runstate="Runnable" seed="1105649258" result="Passed" start-time="2026-12-08 00:29:04Z" end-time="2026-12-08 00:29:15Z" duration="10.945680" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1228" name="PresentationBinaryCodecTests" fullname="MerchantKnights.Tests.PresentationBinaryCodecTests" classname="MerchantKnights.Tests.PresentationBinaryCodecTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-08 00:29:15Z" end-time="2026-12-08 00:29:15Z" duration="0.003359" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1231" name="EveryComplexityGateIsEnforcedAndNilPairsCannotHideDuplicates" fullname="MerchantKnights.Tests.PresentationBinaryCodecTests.EveryComplexityGateIsEnforcedAndNilPairsCannotHideDuplicates" methodname="EveryComplexityGateIsEnforcedAndNilPairsCannotHideDuplicates" classname="MerchantKnights.Tests.PresentationBinaryCodecTests" runstate="Runnable" seed="1416522985" result="Passed" start-time="2026-12-08 00:29:15Z" end-time="2026-12-08 00:29:15Z" duration="0.000940" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1230" name="InvalidWireCannotAllocateUnboundedTablesOrAcceptBadTypes" fullname="MerchantKnights.Tests.PresentationBinaryCodecTests.InvalidWireCannotAllocateUnboundedTablesOrAcceptBadTypes" methodname="InvalidWireCannotAllocateUnboundedTablesOrAcceptBadTypes" classname="MerchantKnights.Tests.PresentationBinaryCodecTests" runstate="Runnable" seed="1526248107" result="Passed" start-time="2026-12-08 00:29:15Z" end-time="2026-12-08 00:29:15Z" duration="0.001179" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1229" name="TypedValuesRetainEveryInt64DoubleBitAndUtf8KeyOrdering" fullname="MerchantKnights.Tests.PresentationBinaryCodecTests.TypedValuesRetainEveryInt64DoubleBitAndUtf8KeyOrdering" methodname="TypedValuesRetainEveryInt64DoubleBitAndUtf8KeyOrdering" classname="MerchantKnights.Tests.PresentationBinaryCodecTests" runstate="Runnable" seed="130073985" result="Passed" start-time="2026-12-08 00:29:15Z" end-time="2026-12-08 00:29:15Z" duration="0.000350" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1232" name="PresentationBinaryFastTests" fullname="MerchantKnights.Tests.PresentationBinaryFastTests" classname="MerchantKnights.Tests.PresentationBinaryFastTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-08 00:29:15Z" end-time="2026-12-08 00:29:15Z" duration="0.001988" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1234" name="PoolHasStrictMemoryBoundsAndPreservesDistinctUnicodeKeys" fullname="MerchantKnights.Tests.PresentationBinaryFastTests.PoolHasStrictMemoryBoundsAndPreservesDistinctUnicodeKeys" methodname="PoolHasStrictMemoryBoundsAndPreservesDistinctUnicodeKeys" classname="MerchantKnights.Tests.PresentationBinaryFastTests" runstate="Runnable" seed="362244501" result="Passed" start-time="2026-12-08 00:29:15Z" end-time="2026-12-08 00:29:15Z" duration="0.000868" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1233" name="PoolRequiresExactValidUtf8IncludingCollisionsAndMutableInput" fullname="MerchantKnights.Tests.PresentationBinaryFastTests.PoolRequiresExactValidUtf8IncludingCollisionsAndMutableInput" methodname="PoolRequiresExactValidUtf8IncludingCollisionsAndMutableInput" classname="MerchantKnights.Tests.PresentationBinaryFastTests" runstate="Runnable" seed="1179566596" result="Passed" start-time="2026-12-08 00:29:15Z" end-time="2026-12-08 00:29:15Z" duration="0.000340" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1235" name="PreallocationReservesAncestorPairsAndKeepsAllDuplicateKeyGuards" fullname="MerchantKnights.Tests.PresentationBinaryFastTests.PreallocationReservesAncestorPairsAndKeepsAllDuplicateKeyGuards" methodname="PreallocationReservesAncestorPairsAndKeepsAllDuplicateKeyGuards" classname="MerchantKnights.Tests.PresentationBinaryFastTests" runstate="Runnable" seed="1905348341" result="Passed" start-time="2026-12-08 00:29:15Z" end-time="2026-12-08 00:29:15Z" duration="0.000397" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1236" name="PresentationFrameTests" fullname="MerchantKnights.Tests.PresentationFrameTests" classname="MerchantKnights.Tests.PresentationFrameTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-08 00:29:15Z" end-time="2026-12-08 00:29:38Z" duration="22.902531" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1237" name="OriginalPosesMatchTheFormalOpeningAndReadbackDoesNotChangeAuthority" fullname="MerchantKnights.Tests.PresentationFrameTests.OriginalPosesMatchTheFormalOpeningAndReadbackDoesNotChangeAuthority" methodname="OriginalPosesMatchTheFormalOpeningAndReadbackDoesNotChangeAuthority" classname="MerchantKnights.Tests.PresentationFrameTests" runstate="Runnable" seed="1580918984" result="Passed" start-time="2026-12-08 00:29:15Z" end-time="2026-12-08 00:29:33Z" duration="17.438089" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1238" name="PresentationRequiresNativeSessionAndRejectsInvalidInterpolation" fullname="MerchantKnights.Tests.PresentationFrameTests.PresentationRequiresNativeSessionAndRejectsInvalidInterpolation" methodname="PresentationRequiresNativeSessionAndRejectsInvalidInterpolation" classname="MerchantKnights.Tests.PresentationFrameTests" runstate="Runnable" seed="2062535685" result="Passed" start-time="2026-12-08 00:29:33Z" end-time="2026-12-08 00:29:38Z" duration="5.461481" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1239" name="PresentationFrameWireTests" fullname="MerchantKnights.Tests.PresentationFrameWireTests" classname="MerchantKnights.Tests.PresentationFrameWireTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-08 00:29:38Z" end-time="2026-12-08 00:30:22Z" duration="43.546928" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1240" name="SameActual300PersonFramePreservesEveryFieldAndNumericBitAcrossBothTransports" fullname="MerchantKnights.Tests.PresentationFrameWireTests.SameActual300PersonFramePreservesEveryFieldAndNumericBitAcrossBothTransports" methodname="SameActual300PersonFramePreservesEveryFieldAndNumericBitAcrossBothTransports" classname="MerchantKnights.Tests.PresentationFrameWireTests" runstate="Runnable" seed="847299283" result="Passed" start-time="2026-12-08 00:29:38Z" end-time="2026-12-08 00:30:22Z" duration="43.546209" asserts="0">
+              <properties />
+              <output><![CDATA[TOWN_READY buildings=118 actors=300 terrainVertices=489738 tick=577000
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1241" name="PresentationProjectionWireTests" fullname="MerchantKnights.Tests.PresentationProjectionWireTests" classname="MerchantKnights.Tests.PresentationProjectionWireTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-08 00:30:22Z" end-time="2026-12-08 00:31:19Z" duration="57.493607" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1242" name="Actual300EnvironmentDepositsConstructionAndPostBoneAuxPreserveTheSameTableAndSessionStillAdvances" fullname="MerchantKnights.Tests.PresentationProjectionWireTests.Actual300EnvironmentDepositsConstructionAndPostBoneAuxPreserveTheSameTableAndSessionStillAdvances" methodname="Actual300EnvironmentDepositsConstructionAndPostBoneAuxPreserveTheSameTableAndSessionStillAdvances" classname="MerchantKnights.Tests.PresentationProjectionWireTests" runstate="Runnable" seed="609169654" result="Passed" start-time="2026-12-08 00:30:22Z" end-time="2026-12-08 00:31:11Z" duration="49.502249" asserts="0">
+              <properties />
+              <output><![CDATA[TOWN_READY buildings=118 actors=300 terrainVertices=489738 tick=577000
+]]></output>
+            </test-case>
+            <test-case id="1243" name="LegalNonemptyConstructionKeepsFullFieldsAndOriginalGeometryPublication" fullname="MerchantKnights.Tests.PresentationProjectionWireTests.LegalNonemptyConstructionKeepsFullFieldsAndOriginalGeometryPublication" methodname="LegalNonemptyConstructionKeepsFullFieldsAndOriginalGeometryPublication" classname="MerchantKnights.Tests.PresentationProjectionWireTests" runstate="Runnable" seed="1129973532" result="Passed" start-time="2026-12-08 00:31:11Z" end-time="2026-12-08 00:31:19Z" duration="7.988150" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1244" name="PresentationRegressionTests" fullname="MerchantKnights.Tests.PresentationRegressionTests" classname="MerchantKnights.Tests.PresentationRegressionTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-08 00:31:19Z" end-time="2026-12-08 00:33:05Z" duration="105.386253" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1247" name="BakerInspectionUsesTheLiveInteriorAndAuthoredDoughMotion" fullname="MerchantKnights.Tests.PresentationRegressionTests.BakerInspectionUsesTheLiveInteriorAndAuthoredDoughMotion" methodname="BakerInspectionUsesTheLiveInteriorAndAuthoredDoughMotion" classname="MerchantKnights.Tests.PresentationRegressionTests" runstate="Runnable" seed="1701577249" result="Passed" start-time="2026-12-08 00:31:19Z" end-time="2026-12-08 00:32:15Z" duration="55.555957" asserts="0">
+              <properties />
+              <output><![CDATA[TOWN_READY buildings=118 actors=300 terrainVertices=489738 tick=577000
+]]></output>
+            </test-case>
+            <test-case id="1245" name="CarryingWorkerActuallyMovesFootBonesWhileTraversingTheOriginalRoute" fullname="MerchantKnights.Tests.PresentationRegressionTests.CarryingWorkerActuallyMovesFootBonesWhileTraversingTheOriginalRoute" methodname="CarryingWorkerActuallyMovesFootBonesWhileTraversingTheOriginalRoute" classname="MerchantKnights.Tests.PresentationRegressionTests" runstate="Runnable" seed="691137773" result="Passed" start-time="2026-12-08 00:32:15Z" end-time="2026-12-08 00:33:05Z" duration="49.516660" asserts="0">
+              <properties />
+              <output><![CDATA[TOWN_READY buildings=118 actors=300 terrainVertices=489738 tick=577000
+]]></output>
+            </test-case>
+            <test-case id="1246" name="DetailedBuildingsUseResolvedInteriorsAndEveryDeclaredProductionReplacement" fullname="MerchantKnights.Tests.PresentationRegressionTests.DetailedBuildingsUseResolvedInteriorsAndEveryDeclaredProductionReplacement" methodname="DetailedBuildingsUseResolvedInteriorsAndEveryDeclaredProductionReplacement" classname="MerchantKnights.Tests.PresentationRegressionTests" runstate="Runnable" seed="927119206" result="Passed" start-time="2026-12-08 00:33:05Z" end-time="2026-12-08 00:33:05Z" duration="0.071501" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1248" name="ProductionAttachmentTests" fullname="MerchantKnights.Tests.ProductionAttachmentTests" classname="MerchantKnights.Tests.ProductionAttachmentTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-08 00:33:05Z" end-time="2026-12-08 00:33:42Z" duration="37.472247" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1249" name="ToolAndCargoPresentationRuns1000TicksWithoutChangingAnyAuthorityState" fullname="MerchantKnights.Tests.ProductionAttachmentTests.ToolAndCargoPresentationRuns1000TicksWithoutChangingAnyAuthorityState" methodname="ToolAndCargoPresentationRuns1000TicksWithoutChangingAnyAuthorityState" classname="MerchantKnights.Tests.ProductionAttachmentTests" runstate="Runnable" seed="342648371" result="Passed" start-time="2026-12-08 00:33:05Z" end-time="2026-12-08 00:33:42Z" duration="36.919009" asserts="0">
+              <properties />
+              <output><![CDATA[TOWN_READY buildings=4 actors=9 terrainVertices=518094 tick=0
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1250" name="ProductionObjectRecordingTests" fullname="MerchantKnights.Tests.ProductionObjectRecordingTests" classname="MerchantKnights.Tests.ProductionObjectRecordingTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-08 00:33:42Z" end-time="2026-12-08 00:33:53Z" duration="11.273705" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <output><![CDATA[PRODUCTION_OBJECT_CATALOG_PASS models=834 materials=154
+]]></output>
+            <test-case id="1252" name="ActualEngineBoxDeclarationConversionPreservesOriginalVertexChannelsAndIndices" fullname="MerchantKnights.Tests.ProductionObjectRecordingTests.ActualEngineBoxDeclarationConversionPreservesOriginalVertexChannelsAndIndices" methodname="ActualEngineBoxDeclarationConversionPreservesOriginalVertexChannelsAndIndices" classname="MerchantKnights.Tests.ProductionObjectRecordingTests" runstate="Runnable" seed="1911306321" result="Passed" start-time="2026-12-08 00:33:52Z" end-time="2026-12-08 00:33:52Z" duration="0.128410" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1251" name="OriginalFlourPourChangesTheImportedCargoModelAndKeepsReceivingMaterialInHouseSpace" fullname="MerchantKnights.Tests.ProductionObjectRecordingTests.OriginalFlourPourChangesTheImportedCargoModelAndKeepsReceivingMaterialInHouseSpace" methodname="OriginalFlourPourChangesTheImportedCargoModelAndKeepsReceivingMaterialInHouseSpace" classname="MerchantKnights.Tests.ProductionObjectRecordingTests" runstate="Runnable" seed="1715966918" result="Passed" start-time="2026-12-08 00:33:52Z" end-time="2026-12-08 00:33:53Z" duration="1.151962" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1253" name="SharedAttachmentUsesOriginalNodeAndDoesNotRemoveParkedObjectWhenReleased" fullname="MerchantKnights.Tests.ProductionObjectRecordingTests.SharedAttachmentUsesOriginalNodeAndDoesNotRemoveParkedObjectWhenReleased" methodname="SharedAttachmentUsesOriginalNodeAndDoesNotRemoveParkedObjectWhenReleased" classname="MerchantKnights.Tests.ProductionObjectRecordingTests" runstate="Runnable" seed="180117711" result="Passed" start-time="2026-12-08 00:33:53Z" end-time="2026-12-08 00:33:53Z" duration="0.260586" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1254" name="RoomRecordingTests" fullname="MerchantKnights.Tests.RoomRecordingTests" classname="MerchantKnights.Tests.RoomRecordingTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-08 00:33:53Z" end-time="2026-12-08 00:34:43Z" duration="49.653140" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1255" name="OriginalInnGraphRendersAndSharedUtensilHasOneVisibleOwner" fullname="MerchantKnights.Tests.RoomRecordingTests.OriginalInnGraphRendersAndSharedUtensilHasOneVisibleOwner" methodname="OriginalInnGraphRendersAndSharedUtensilHasOneVisibleOwner" classname="MerchantKnights.Tests.RoomRecordingTests" runstate="Runnable" seed="737897961" result="Passed" start-time="2026-12-08 00:33:53Z" end-time="2026-12-08 00:34:43Z" duration="49.651545" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1256" name="SourceEffectRecordingTests" fullname="MerchantKnights.Tests.SourceEffectRecordingTests" classname="MerchantKnights.Tests.SourceEffectRecordingTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-08 00:34:43Z" end-time="2026-12-08 00:35:37Z" duration="53.635443" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1258" name="OriginalPaidSparkContactProducesVisibleOriginalFragmentMeshes" fullname="MerchantKnights.Tests.SourceEffectRecordingTests.OriginalPaidSparkContactProducesVisibleOriginalFragmentMeshes" methodname="OriginalPaidSparkContactProducesVisibleOriginalFragmentMeshes" classname="MerchantKnights.Tests.SourceEffectRecordingTests" runstate="Runnable" seed="376298073" result="Passed" start-time="2026-12-08 00:34:43Z" end-time="2026-12-08 00:35:10Z" duration="26.525109" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1257" name="OriginalV3WoodImpactExportsSixActualActorLocalChipMeshesAndHidesOutsideView" fullname="MerchantKnights.Tests.SourceEffectRecordingTests.OriginalV3WoodImpactExportsSixActualActorLocalChipMeshesAndHidesOutsideView" methodname="OriginalV3WoodImpactExportsSixActualActorLocalChipMeshesAndHidesOutsideView" classname="MerchantKnights.Tests.SourceEffectRecordingTests" runstate="Runnable" seed="1859815174" result="Passed" start-time="2026-12-08 00:35:10Z" end-time="2026-12-08 00:35:37Z" duration="27.106409" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1259" name="ThoughtsPresentationBridgeTests" fullname="MerchantKnights.Tests.ThoughtsPresentationBridgeTests" classname="MerchantKnights.Tests.ThoughtsPresentationBridgeTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-08 00:35:37Z" end-time="2026-12-08 00:37:18Z" duration="101.378821" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1262" name="Actual300ThoughtsKeepCompleteUiSnapshotAndWorldActorsCargoExact" fullname="MerchantKnights.Tests.ThoughtsPresentationBridgeTests.Actual300ThoughtsKeepCompleteUiSnapshotAndWorldActorsCargoExact" classname="MerchantKnights.Tests.ThoughtsPresentationBridgeTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-08 00:35:37Z" end-time="2026-12-08 00:37:18Z" duration="101.377564" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1260" name="Actual300ThoughtsKeepCompleteUiSnapshotAndWorldActorsCargoExact(False)" fullname="MerchantKnights.Tests.ThoughtsPresentationBridgeTests.Actual300ThoughtsKeepCompleteUiSnapshotAndWorldActorsCargoExact(False)" methodname="Actual300ThoughtsKeepCompleteUiSnapshotAndWorldActorsCargoExact" classname="MerchantKnights.Tests.ThoughtsPresentationBridgeTests" runstate="Runnable" seed="1374027694" result="Passed" start-time="2026-12-08 00:35:37Z" end-time="2026-12-08 00:36:29Z" duration="51.869870" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1261" name="Actual300ThoughtsKeepCompleteUiSnapshotAndWorldActorsCargoExact(True)" fullname="MerchantKnights.Tests.ThoughtsPresentationBridgeTests.Actual300ThoughtsKeepCompleteUiSnapshotAndWorldActorsCargoExact(True)" methodname="Actual300ThoughtsKeepCompleteUiSnapshotAndWorldActorsCargoExact" classname="MerchantKnights.Tests.ThoughtsPresentationBridgeTests" runstate="Runnable" seed="1609188610" result="Passed" start-time="2026-12-08 00:36:29Z" end-time="2026-12-08 00:37:18Z" duration="49.503466" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1263" name="TownIntegrationTests" fullname="MerchantKnights.Tests.TownIntegrationTests" classname="MerchantKnights.Tests.TownIntegrationTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-08 00:37:18Z" end-time="2026-12-08 00:37:50Z" duration="31.934451" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1265" name="CatalogReferencesOnlyMetadataUntilAnIndividualResourceIsRequested" fullname="MerchantKnights.Tests.TownIntegrationTests.CatalogReferencesOnlyMetadataUntilAnIndividualResourceIsRequested" methodname="CatalogReferencesOnlyMetadataUntilAnIndividualResourceIsRequested" classname="MerchantKnights.Tests.TownIntegrationTests" runstate="Runnable" seed="1759956906" result="Passed" start-time="2026-12-08 00:37:18Z" end-time="2026-12-08 00:37:18Z" duration="0.004328" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1267" name="LiveTownUsesAdoptedBuildingsAndSkinsAndKeepsAuthorityParityThrough100Ticks" fullname="MerchantKnights.Tests.TownIntegrationTests.LiveTownUsesAdoptedBuildingsAndSkinsAndKeepsAuthorityParityThrough100Ticks" methodname="LiveTownUsesAdoptedBuildingsAndSkinsAndKeepsAuthorityParityThrough100Ticks" classname="MerchantKnights.Tests.TownIntegrationTests" runstate="Runnable" seed="1193257541" result="Passed" start-time="2026-12-08 00:37:18Z" end-time="2026-12-08 00:37:43Z" duration="24.870607" asserts="0">
+              <properties />
+              <output><![CDATA[TOWN_READY buildings=4 actors=9 terrainVertices=518094 tick=0
+]]></output>
+            </test-case>
+            <test-case id="1264" name="NativeByteBridgePreservesEveryByteIncludingNulAndInvalidUtf8" fullname="MerchantKnights.Tests.TownIntegrationTests.NativeByteBridgePreservesEveryByteIncludingNulAndInvalidUtf8" methodname="NativeByteBridgePreservesEveryByteIncludingNulAndInvalidUtf8" classname="MerchantKnights.Tests.TownIntegrationTests" runstate="Runnable" seed="279218177" result="Passed" start-time="2026-12-08 00:37:43Z" end-time="2026-12-08 00:37:43Z" duration="0.006202" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1266" name="RecordedTerrainMatchesLuaOracleAndAnUnchangedReadReturnsNoGeometry" fullname="MerchantKnights.Tests.TownIntegrationTests.RecordedTerrainMatchesLuaOracleAndAnUnchangedReadReturnsNoGeometry" methodname="RecordedTerrainMatchesLuaOracleAndAnUnchangedReadReturnsNoGeometry" classname="MerchantKnights.Tests.TownIntegrationTests" runstate="Runnable" seed="1147331182" result="Passed" start-time="2026-12-08 00:37:43Z" end-time="2026-12-08 00:37:50Z" duration="6.847783" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1268" name="TownInteractionTests" fullname="MerchantKnights.Tests.TownInteractionTests" classname="MerchantKnights.Tests.TownInteractionTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-08 00:37:50Z" end-time="2026-12-08 00:38:19Z" duration="29.172948" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1270" name="CameraUsesOriginalStopsAndPixelDragAndPreservesFocusWhenZoomClamps" fullname="MerchantKnights.Tests.TownInteractionTests.CameraUsesOriginalStopsAndPixelDragAndPreservesFocusWhenZoomClamps" methodname="CameraUsesOriginalStopsAndPixelDragAndPreservesFocusWhenZoomClamps" classname="MerchantKnights.Tests.TownInteractionTests" runstate="Runnable" seed="806415254" result="Passed" start-time="2026-12-08 00:37:50Z" end-time="2026-12-08 00:37:50Z" duration="0.003241" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1269" name="SaveLoadRestoresOriginalSessionCameraAndSlotIndexWithoutChangingEarlierGeneration" fullname="MerchantKnights.Tests.TownInteractionTests.SaveLoadRestoresOriginalSessionCameraAndSlotIndexWithoutChangingEarlierGeneration" methodname="SaveLoadRestoresOriginalSessionCameraAndSlotIndexWithoutChangingEarlierGeneration" classname="MerchantKnights.Tests.TownInteractionTests" runstate="Runnable" seed="1508548501" result="Passed" start-time="2026-12-08 00:37:50Z" end-time="2026-12-08 00:38:19Z" duration="29.046906" asserts="0">
+              <properties />
+              <output><![CDATA[TOWN_READY buildings=4 actors=9 terrainVertices=518094 tick=0
+TOWN_READY buildings=4 actors=9 terrainVertices=518094 tick=100
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1271" name="UiPresentationWireTests" fullname="MerchantKnights.Tests.UiPresentationWireTests" classname="MerchantKnights.Tests.UiPresentationWireTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-08 00:38:19Z" end-time="2026-12-08 00:38:19Z" duration="0.250305" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1272" name="ActualMenuSnapshotsPreserveTheIdenticalFullTableAcrossSizesCallbacksAndStorageYield" fullname="MerchantKnights.Tests.UiPresentationWireTests.ActualMenuSnapshotsPreserveTheIdenticalFullTableAcrossSizesCallbacksAndStorageYield" methodname="ActualMenuSnapshotsPreserveTheIdenticalFullTableAcrossSizesCallbacksAndStorageYield" classname="MerchantKnights.Tests.UiPresentationWireTests" runstate="Runnable" seed="625443112" result="Passed" start-time="2026-12-08 00:38:19Z" end-time="2026-12-08 00:38:19Z" duration="0.248980" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1273" name="XmlAssetTests" fullname="MerchantKnights.Tests.XmlAssetTests" classname="MerchantKnights.Tests.XmlAssetTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-08 00:38:19Z" end-time="2026-12-08 00:38:22Z" duration="2.761234" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <output><![CDATA[XML_CALIBRATION_CONVERSION_PASS
+]]></output>
+            <test-case id="1274" name="ConvertedMillPreservesEveryNamedNodePivotAndMaterialSlot" fullname="MerchantKnights.Tests.XmlAssetTests.ConvertedMillPreservesEveryNamedNodePivotAndMaterialSlot" methodname="ConvertedMillPreservesEveryNamedNodePivotAndMaterialSlot" classname="MerchantKnights.Tests.XmlAssetTests" runstate="Runnable" seed="1688358232" result="Passed" start-time="2026-12-08 00:38:20Z" end-time="2026-12-08 00:38:20Z" duration="0.005296" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1275" name="ExtraUrhoXAOUvAndTangentBasisSurviveMeshConversion" fullname="MerchantKnights.Tests.XmlAssetTests.ExtraUrhoXAOUvAndTangentBasisSurviveMeshConversion" methodname="ExtraUrhoXAOUvAndTangentBasisSurviveMeshConversion" classname="MerchantKnights.Tests.XmlAssetTests" runstate="Runnable" seed="651206108" result="Passed" start-time="2026-12-08 00:38:20Z" end-time="2026-12-08 00:38:22Z" duration="2.211246" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1277" name="PackedAndTransparentMaterialsRetainTheOriginalFactors" fullname="MerchantKnights.Tests.XmlAssetTests.PackedAndTransparentMaterialsRetainTheOriginalFactors" methodname="PackedAndTransparentMaterialsRetainTheOriginalFactors" classname="MerchantKnights.Tests.XmlAssetTests" runstate="Runnable" seed="681835146" result="Passed" start-time="2026-12-08 00:38:22Z" end-time="2026-12-08 00:38:22Z" duration="0.001836" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1276" name="SourceTextureConfigurationControlsColorSpaceWrapAndPrecision" fullname="MerchantKnights.Tests.XmlAssetTests.SourceTextureConfigurationControlsColorSpaceWrapAndPrecision" methodname="SourceTextureConfigurationControlsColorSpaceWrapAndPrecision" classname="MerchantKnights.Tests.XmlAssetTests" runstate="Runnable" seed="1515691244" result="Passed" start-time="2026-12-08 00:38:22Z" end-time="2026-12-08 00:38:22Z" duration="0.001177" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

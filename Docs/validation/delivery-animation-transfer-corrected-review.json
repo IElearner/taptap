@@ -1,0 +1,1854 @@
+{
+  "schema": "animation-transfer-corrected-render-review-1",
+  "capture": "AnimationMatrixTransferCorrected",
+  "captureIndexSHA256": "c35b791ac80b50ee5f189ce2ce14e5caef42640807067b99944b4012e21103d0",
+  "casesReviewed": 78,
+  "PNGsIncluded": 780,
+  "sheetsViewed": 13,
+  "allCaseIdsListed": true,
+  "method": "All ten phase/yaw thumbnails per case viewed; three full-resolution followups",
+  "fullResolutionFollowups": [
+    "htTannery-r1-collectOutput-b1-03-yaw150.png",
+    "htStables-r1-placeMaterial-b9-02-yaw30.png",
+    "htSawmill-r1-collectOutput-b2-03-yaw30.png"
+  ],
+  "observedSourceContextRepairs": [
+    "collectOutput source Scene mapping now take",
+    "Five original NativeSession-initialized horse slots shown; authored age context overrides only selected target",
+    "Original Sawmill interaction model/ANI closure available"
+  ],
+  "discoveredBoundary": "Fixed workflowActor work/materialPlaced context bypassed original prepare:/finish: WorkPhases masks, e.g. tannery source skin persisted during finished leather pickup. Corrected CPU fixtures now execute original NativeInterior queue and Ready, including original action durations. This capture remains preserved and is not product-ownership acceptance.",
+  "nextDeltaReport": "delivery-animation-transfer-ownership-delta.json",
+  "finalOwnershipRenderReviewed": false,
+  "visualAcceptance": false,
+  "poseOrFeetChangedForAppearance": false,
+  "sourceRulesChanged": false,
+  "cases": [
+    {
+      "case": "htArmorSmithy-r1-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-00.jpg",
+      "row": 0,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htArmorSmithy-r1-placeMaterial-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-00.jpg",
+      "row": 1,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htArmorSmithy-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-00.jpg",
+      "row": 2,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htArmorSmithy-r2-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-00.jpg",
+      "row": 3,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htArmorSmithy-r2-placeMaterial-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-00.jpg",
+      "row": 4,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htArmorSmithy-r2-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-00.jpg",
+      "row": 5,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htArmorWorkshop-r1-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-01.jpg",
+      "row": 0,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htArmorWorkshop-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-01.jpg",
+      "row": 1,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htArmorWorkshop-r2-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-01.jpg",
+      "row": 2,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htArmorWorkshop-r2-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-01.jpg",
+      "row": 3,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htBakery-r1-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-01.jpg",
+      "row": 4,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htBakery-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-01.jpg",
+      "row": 5,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htBakery-r1-collectOutput-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-02.jpg",
+      "row": 0,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htBakery-r2-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-02.jpg",
+      "row": 1,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htBakery-r2-placeMaterial-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-02.jpg",
+      "row": 2,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htBakery-r2-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-02.jpg",
+      "row": 3,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htBakery-r3-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-02.jpg",
+      "row": 4,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htBakery-r3-placeMaterial-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-02.jpg",
+      "row": 5,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htBakery-r3-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-03.jpg",
+      "row": 0,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htButchers-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-03.jpg",
+      "row": 1,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htButchers-r1-collectOutput-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-03.jpg",
+      "row": 2,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htButchers-r1-collectOutput-b3",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-03.jpg",
+      "row": 3,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htCoalMine-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-03.jpg",
+      "row": 4,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [
+        "Controlled fixture has no sourceId/bound deposit resource; body/cargo motion visible but natural mineral-pile contact context is unverified."
+      ],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htFarm-r1-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-03.jpg",
+      "row": 5,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htFarm-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-04.jpg",
+      "row": 0,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htGoldMine-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-04.jpg",
+      "row": 1,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [
+        "Controlled fixture has no sourceId/bound deposit resource; body/cargo motion visible but natural mineral-pile contact context is unverified."
+      ],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htIronMine-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-04.jpg",
+      "row": 2,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [
+        "Controlled fixture has no sourceId/bound deposit resource; body/cargo motion visible but natural mineral-pile contact context is unverified."
+      ],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htIronSmithy-r1-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-04.jpg",
+      "row": 3,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htIronSmithy-r1-placeMaterial-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-04.jpg",
+      "row": 4,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htIronSmithy-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-04.jpg",
+      "row": 5,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htMetallurgists-r1-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-05.jpg",
+      "row": 0,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htMetallurgists-r1-placeMaterial-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-05.jpg",
+      "row": 1,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htMetallurgists-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-05.jpg",
+      "row": 2,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htMill-r1-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-05.jpg",
+      "row": 3,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [
+        "Pitch60/yaw30 still exterior-occluded; yaw150 reveals cap/partial body under mill machinery, not full contact. Source inspection/actor-only motion view required."
+      ],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htMill-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-05.jpg",
+      "row": 4,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [
+        "Pitch60/yaw30 still exterior-occluded; yaw150 reveals cap/partial body under mill machinery, not full contact. Source inspection/actor-only motion view required."
+      ],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htQuarry-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-05.jpg",
+      "row": 5,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htQuarry-r1-collectOutput-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-06.jpg",
+      "row": 0,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htQuarry-r1-collectOutput-b3",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-06.jpg",
+      "row": 1,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htSaltWell-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-06.jpg",
+      "row": 2,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htSaltWorks-r1-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-06.jpg",
+      "row": 3,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htSaltWorks-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-06.jpg",
+      "row": 4,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [
+        "Table/shelf pickup is partly hidden by wall/cabinet; no fine contact acceptance from this view."
+      ],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htSaltWorks-r1-collectOutput-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-06.jpg",
+      "row": 5,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [
+        "Table/shelf pickup is partly hidden by wall/cabinet; no fine contact acceptance from this view."
+      ],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htSawmill-r1-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-07.jpg",
+      "row": 0,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htSawmill-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-07.jpg",
+      "row": 1,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htSawmill-r1-collectOutput-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-07.jpg",
+      "row": 2,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-07.jpg",
+      "row": 3,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": true,
+      "observations": [
+        "Original horse roots and authored age scale are present; display age context is controlled QA, not a demonstrated legal growth/feed cycle."
+      ],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-07.jpg",
+      "row": 4,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": true,
+      "observations": [
+        "Original horse roots and authored age scale are present; display age context is controlled QA, not a demonstrated legal growth/feed cycle."
+      ],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b3",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-07.jpg",
+      "row": 5,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": true,
+      "observations": [
+        "Original horse roots and authored age scale are present; display age context is controlled QA, not a demonstrated legal growth/feed cycle."
+      ],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b4",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-08.jpg",
+      "row": 0,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": true,
+      "observations": [
+        "Original horse roots and authored age scale are present; display age context is controlled QA, not a demonstrated legal growth/feed cycle."
+      ],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b5",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-08.jpg",
+      "row": 1,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": true,
+      "observations": [
+        "Original horse roots and authored age scale are present; display age context is controlled QA, not a demonstrated legal growth/feed cycle."
+      ],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b6",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-08.jpg",
+      "row": 2,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": true,
+      "observations": [
+        "Original horse roots and authored age scale are present; display age context is controlled QA, not a demonstrated legal growth/feed cycle."
+      ],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b7",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-08.jpg",
+      "row": 3,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": true,
+      "observations": [
+        "Original horse roots and authored age scale are present; display age context is controlled QA, not a demonstrated legal growth/feed cycle."
+      ],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b8",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-08.jpg",
+      "row": 4,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": true,
+      "observations": [
+        "Original horse roots and authored age scale are present; display age context is controlled QA, not a demonstrated legal growth/feed cycle."
+      ],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b9",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-08.jpg",
+      "row": 5,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": true,
+      "observations": [
+        "Original horse roots and authored age scale are present; display age context is controlled QA, not a demonstrated legal growth/feed cycle."
+      ],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htStoneWorks-r1-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-09.jpg",
+      "row": 0,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htStoneWorks-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-09.jpg",
+      "row": 1,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htSwine-r1-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-09.jpg",
+      "row": 2,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htTannery-r1-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-09.jpg",
+      "row": 3,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htTannery-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-09.jpg",
+      "row": 4,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htTannery-r1-collectOutput-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-09.jpg",
+      "row": 5,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponSmithy-r1-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-10.jpg",
+      "row": 0,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponSmithy-r1-placeMaterial-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-10.jpg",
+      "row": 1,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponSmithy-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-10.jpg",
+      "row": 2,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponSmithy-r2-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-10.jpg",
+      "row": 3,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponSmithy-r2-placeMaterial-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-10.jpg",
+      "row": 4,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponSmithy-r2-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-10.jpg",
+      "row": 5,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponSmithy-r3-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-11.jpg",
+      "row": 0,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponSmithy-r3-placeMaterial-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-11.jpg",
+      "row": 1,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponSmithy-r3-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-11.jpg",
+      "row": 2,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponWorkshop-r1-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-11.jpg",
+      "row": 3,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponWorkshop-r1-placeMaterial-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-11.jpg",
+      "row": 4,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponWorkshop-r1-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-11.jpg",
+      "row": 5,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponWorkshop-r2-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-12.jpg",
+      "row": 0,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponWorkshop-r2-placeMaterial-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-12.jpg",
+      "row": 1,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponWorkshop-r2-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-12.jpg",
+      "row": 2,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponWorkshop-r3-placeMaterial-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-12.jpg",
+      "row": 3,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponWorkshop-r3-placeMaterial-b2",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-12.jpg",
+      "row": 4,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    },
+    {
+      "case": "htWeaponWorkshop-r3-collectOutput-b1",
+      "PNGsViewed": 10,
+      "phases": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.999
+      ],
+      "yaws": [
+        30,
+        150
+      ],
+      "pitch": 60,
+      "sheet": "transfer-12.jpg",
+      "row": 5,
+      "grossBodyThroughStationFailureConfirmed": false,
+      "animalPresent": false,
+      "observations": [],
+      "ownershipMaskSupersededByOriginalNativeQueue": true,
+      "visualAcceptance": false
+    }
+  ]
+}

@@ -6,7 +6,16 @@ import re
 import subprocess
 import sys
 from delivery_audit import ROOT,sha,verify_hashes
-from delivery_inputs import RESOURCE_NAMES,FORMAL_CASES,UNITY_GENERATORS
+from delivery_inputs import RESOURCE_NAMES,FORMAL_CASES,UNITY_GENERATORS,EDITOR_TEST_SOURCE_INPUTS,editor_tool_inputs,required_scripts
+
+def editor_fixture_contract(root):
+ failures=[];hashes={};refs=editor_tool_inputs(root);declared=set(required_scripts())
+ for name in sorted(set(refs)|set(EDITOR_TEST_SOURCE_INPUTS)):
+  if name not in declared:failures.append({'file':name,'type':'undeclared-editor-tool-input'})
+  path=root/name
+  if not path.is_file()or not path.stat().st_size:failures.append({'file':name,'type':'missing-editor-tool-input'})
+  else:hashes[name]=sha(path)
+ return failures,hashes,refs
 
 def presentation_native_contract(root):
  """Small source-only check; never loads a DLL or evaluates private test code."""
@@ -45,6 +54,7 @@ def native_pbr_contract(root):
 
 def main():
  failures=[];required={}
+ fixture_failures,fixture_hashes,fixture_refs=editor_fixture_contract(ROOT);failures.extend(fixture_failures);required.update(fixture_hashes)
  native_failures,native_hashes=presentation_native_contract(ROOT);failures.extend(native_failures);required.update(native_hashes)
  direct_failures,direct_hashes=native_pbr_contract(ROOT);failures.extend(direct_failures);required.update(direct_hashes)
  def need(name):
@@ -182,7 +192,7 @@ def main():
  syntax=subprocess.run([str(ROOT.parent/'Toolchain/bin/lua'),'-e',"for p in io.lines()do assert(loadfile(p))end"],input='\n'.join(map(str,bundles))+'\n',text=True,capture_output=True)
  if syntax.returncode:failures.append({'file':'generated-lua-bundles','type':'syntax-check-failed'})
  report={'schema':'merchant-knights-delivery-ready-inputs-2','passed':not failures,'failures':failures,
-         'construction':construction,'stagedOriginalChecks':staged_checks,'requiredInputHashes':required,
+         'editorToolInputReads':fixture_refs,'construction':construction,'stagedOriginalChecks':staged_checks,'requiredInputHashes':required,
          'staticTextAssetReads':sorted(static_reads),'unresolvedTextAssets':unresolved,'syntaxCheckedLuaBundles':len(bundles),
          'formalEditorCases':list(FORMAL_CASES),'unityGeneratorsStillRequired':list(UNITY_GENERATORS),
          'unityLaunched':False,'blenderLaunched':False,'scope':'All current non-Unity Editor test inputs. Unity-generated catalogs/prefabs and the Editor suite must run separately.'}

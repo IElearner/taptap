@@ -1,0 +1,15 @@
+{
+  "schema": "original-runtime-font-license-1",
+  "runtimePath": "Fonts/Reborn/FusionPixel-12px-Prop-zh_hans.ttf",
+  "fontSHA256": "d3de6c841199f8abb52c644a98855b768268e6c14d50d780de717e1c2c9d3c73",
+  "embeddedNameVersion": "2026.02.27",
+  "embeddedCopyright": "Copyright (c) 2022, TakWolf (https://takwolf.com), with Reserved Font Name \"Fusion Pixel\"",
+  "embeddedLicense": "SIL Open Font License, Version 1.1",
+  "embeddedLicenseURL": "https://github.com/TakWolf/fusion-pixel-font/blob/master/LICENSE-OFL",
+  "licenseFile": "Docs/licenses/FusionPixel-OFL.txt",
+  "licenseSHA256": "f73f7f8b8ac89d8c99bd64aeacf25b46eec89f1ef5385576f825c762bca58469",
+  "officialLicenseGitBlob": "0427d1db87f97040016b5954b4892790878beeaa",
+  "fontUnmodified": true,
+  "licenseRetrievedVia": "official repository GitHub connector",
+  "credentialsRead": false
+}

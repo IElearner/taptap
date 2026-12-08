@@ -1,0 +1,16 @@
+{
+  "schema": "delivery-original-mesh-lod-cpu-compile-1",
+  "passed": true,
+  "files": {
+    "delivery_mesh_lod_math.cs": "0206ba4d146a314b10eaecea8e9f126653c0ffbef0c3426611b0cea068984c90",
+    "delivery_mesh_lod_catalog.cs": "18d199e49c5a5cdd966904085944fbab264df79aec876a81ca70b26c6b47e9f1",
+    "delivery_mesh_lod_view.cs": "6cd52389b3b9f88a4acc7b7b1493ae13744f39c928d7d4b6f6c31da2dfa8a5d6",
+    "delivery_mesh_lod_editor.cs": "b227de0770a789b524806af943060d06df6f9945bcda84fc421c163965c776cf",
+    "delivery_mesh_lod_tests.cs": "a0c8ed1b3777ccbdcf371976df46d10d369846b2a7a35f61657afce1d515b828"
+  },
+  "dependency": "Existing AssetDigest method extracted verbatim; other dependencies reference actual installed editor and previous project assemblies",
+  "expectedDuplicateTypeWarnings": "New source types intentionally supersede current assembly versions during isolated CPU compile",
+  "UnityEditorLaunched": false,
+  "GPU": false,
+  "EditorTestsExecuted": false
+}

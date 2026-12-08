@@ -17,7 +17,7 @@ from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[1]
 GENERATED = ('UnityProject/Assets/Game/Imported/', 'UnityProject/Assets/Game/Calibration/')
-from delivery_inputs import RESOURCE_NAMES, required_scripts, ignored_probes
+from delivery_inputs import RESOURCE_NAMES, required_scripts, ignored_probes, editor_tool_input_status
 
 
 def sha(path):
@@ -69,6 +69,8 @@ def audit():
     if not result['nativeEngineResources']['passed']:result['blockers'].append('missing-or-different-official-native-engine-resources')
     result['requiredPreparationScripts']={'missing':[n for n in required_scripts() if not (ROOT/n).is_file()]}
     if result['requiredPreparationScripts']['missing']:result['blockers'].append('missing-preparation-input-script')
+    result['editorTestSourceInputs']=editor_tool_input_status(ROOT,tracked)
+    if any(result['editorTestSourceInputs'][k]for k in ('missing','notTracked','undeclared')):result['blockers'].append('missing-untracked-or-undeclared-editor-tool-input')
     result['frozenBaseline'] = verify_hashes(legacy, freeze)
     transfer_path = backup / 'TRANSFER_MANIFEST.json'
     if transfer_path.is_file():

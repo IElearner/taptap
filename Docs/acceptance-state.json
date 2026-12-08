@@ -3,7 +3,7 @@
   "status": "in-progress",
   "baseline": "v1.2.29 · 20261206.02",
   "baselineBuildPublished": false,
-  "localUnityCommit": "9c1ea12 (local checkpoint; further changes under validation)",
+  "localUnityCommit": "1c2be30 (local checkpoint; independent clone 92 tests passed across full+targeted runs, IL2CPP MacRelease building)",
   "remoteUnityCommit": null,
   "machineReport": "../../Reports/environment.json",
   "editorVersion": "2022.3.62f1c1",
@@ -73,8 +73,10 @@
         "validation/gameplay-formal300-economy-v6-held.json",
         "validation/gameplay-formal300-v6-preservation.json",
         "validation/gameplay-formal300-native-save-capacity.json",
-        "validation/gameplay-formal300-native-save-capacity-fix.json"
-      ]
+        "validation/gameplay-formal300-native-save-capacity-fix.json",
+        "validation/gameplay-formal300-final-audit.json"
+      ],
+      "formalChallengeStatus": "passed-with-documented-original-record-order-nondeterminism"
     },
     "M7-builds-devices": {
       "status": "in-progress",
@@ -89,7 +91,13 @@
       "evidence": []
     }
   },
-  "blockers": [],
+  "blockers": [
+    "Normal and master conquest actual current-profile victories incomplete",
+    "Complete work/groom/contact cycles and live post-bone finalizer visual acceptance incomplete",
+    "Actual Player performance acceptance failed: latest measured Mono Development 12.30fps, p95 109.72ms; latest optimized Release not measured",
+    "Formal MacRelease IL2CPP build and runtime result pending; latest cold full92 was91/92, missing tracked fixture repaired and targeted1/1 passed",
+    "Required non-Mac target/device delivery and final publication review incomplete"
+  ],
   "differences": [
     {
       "kind": "confirmed-original-bug",
@@ -106,11 +114,17 @@
       "kind": "rendering-under-validation",
       "subject": "actual current UrhoX HDR/ACES/IBL and Unity output",
       "detail": "Current source render path is being traced; significant lighting/color differences are not accepted as engine differences."
+    },
+    {
+      "kind": "confirmed-original-bug",
+      "subject": "annexed recruit combat guard",
+      "detail": "After conquest, lawful recruitment/training can preserve campId while omitting enemy guard coordinates. The frozen original independently crashed. A separately audited five-predicate loader repair sends player units through ordinary friendly combat; stats, costs, resource ownership and victory rules stay unchanged. Full real diagnostic1000ticks source/product exact.",
+      "evidence": "validation/gameplay-conquest-combined-repairs-product.json"
     }
   ],
   "zeroDeathHonorGrantedByFixture": false,
   "platforms": {
-    "mac-native": "partial development player: 4 buildings/9 actors/100 ticks passed; complete migrated game pending",
+    "mac-native": "Actual 300-person migrated Mono Development Player captured at1280x720 with ordinary HUD/source-state comparisons; latest measured12.30fps fails performance budget. Independent clone92 cases pass across two runs. First MacRelease IL2CPP build/runtime pending.",
     "taptap-mobile": "not-tested",
     "taptap-pc-click-to-play": "not-tested",
     "wechat-minigame": "not-tested",
@@ -133,13 +147,21 @@
   ],
   "currentValidation": {
     "date": "2026-12-08",
-    "latestEditorSuite": "../../Reports/complete-animation-full-tests.xml",
-    "latestEditorSuiteStatus": "65/66 in full run; remaining actual async readiness test passed targeted retest after EditMode driver correction. All 66 cases passed across these runs, before night/money.",
+    "latestEditorSuite": "../../CleanRebuild-latest-422tfe91/04-all-editmode.xml",
+    "latestEditorSuiteStatus": "Latest independent-clone full92:91passed/1failed/0skipped in1095.65s. Sole failure was missing tracked held-tool fixture, repaired by Git checkpoint1c2be30; targeted rerun1/1passed in39.69s. All92passed across two runs; no single full92pass claim.",
     "sourceAnimationIntegration": "passed read-only Lua near/far queue handoff; completion mocked in CLI, actual Unity completion is separately tested",
     "wholeMigrationAccepted": false,
     "remotePushAuthorizedAfterWholeAcceptance": true,
-    "colorPipeline": "Changed Unity Gamma to Linear + HDR based on actual V5 VisualQuality.Create and final SceneSurface GammaCorrection; camera and actual player visual retest pending; source ACES/IBL/bloom still incomplete.",
-    "nextIntegration": "Original night, lamps, rain, money-house, HDR FXAA/bloom/ACES adapter code connected; C# Core/Runtime/Editor/Tests Roslyn preflight passed, actual Unity import/GPU run pending.",
-    "playerCapture": "62 completed cases/5580 actual player frames, normal exit; all world/actors/cargo exact against independent source for1860ticks with explicit audited storage compatibility. Build predates night/money/postprocess; visual review ongoing."
+    "colorPipeline": "Actual source-direct-BRDF repair compiled Metal and controlled body re-rendered. Mean linearRGB ratio source/Unity now [.9990,.9958,.9969] vs prior~1.67. Remaining raster/quantization pixels under diagnosis; whole-player lighting not yet accepted.",
+    "nextIntegration": "388 presentation-QA cases/3880PNG rendered; corrected source-queue transfer78/780PNG, all78midpoints plus selected extras visually reviewed(85images). Field actor-only5/50PNG rendered. Work/groom/contact full cycles, actual live finalizers and complete Player/platform acceptance remain.",
+    "playerCapture": "Actual offscreen ordinary HUD/source-state and profession recordings exist. Real profession snapshot62cases5580frames exercises16roles/43clips. Presentation matrix broadens source fixtures to33roles/35building kinds/24production banks, but does not establish all legal gameplay or complete animation acceptance.",
+    "latestEnvironmentSuite": "Superseded main-worktree full80/80 plus targeted shader/projection6/6; latest independent-clone92 results and fixture-only targeted repair are recorded separately.",
+    "latestEnvironmentSuiteFile": "validation/latest-cold-suite-resolved.json",
+    "M6B": "Formal New0→300(240/60), zero deaths,203920 stable ticks and every person two meals passed; actual119MB Native two-generation save/fallback/+250tick source/product byte-exact. Strict raw events order exception retained with24 original VM natural proof.",
+    "sourceRebuild": "IndependentGit/LFS3616objects materialized SHA-verified; own frozen inputs restored without old generated Assets/Library, original-source read denied,44/44 CLI preparation. Initial cold import then updates by Git only through1c2be30, clone resources regenerated locally;92Editor cases passed across full91/92 and fixture-only1/1.",
+    "M5Novice": "Formal New0 parent→391900 actual NativeSave/Read→victory586070→postwar596070. Source/default-bundle5complete artifacts byte-exact; two-generation/fallback/restore-reference/+250to5963216artifacts byte-exact. Unrestored read has2original derived-field changes retained as rawfalse.",
+    "performance": "Three actual Player diagnoses:4.085fps/p95322.07ms,10.295fps/p95169.14ms,latest properly packaged MonoDevelopment1280x72012.299fps/p95109.72ms. Performance remains failed. Later direct-thoughts/native-f32 optimizations passed Editor regressions but optimized Release Player performance is not measured.",
+    "animationCoverage": "388case/3880PNG actual Editor Camera.Render with explicit original UANI load; original first178 attempt retained as invalid(147cases phase-invariant due missing fixture loads). Old35collectOutput captures invalid Scene-mode context. Corrected source-queue78transfer renders and85full-resolution reviewed images do not cover all780frames, all endpoint handoffs, grooming or live post-bone effects/lines.",
+    "coldClone": "Cold session28771 produced91/92; session67918 targeted fixture rerun1/1. latest-cold-suite-resolved.json retains both. MacRelease IL2CPP now running in same serialized Root window; result pending."
   }
 }

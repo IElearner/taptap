@@ -1,0 +1,72 @@
+{
+  "schema": "delivery-M7-clean-clone-1",
+  "commit": "0c78ac3692e53fb0d8b7da83979675d5f46b1519",
+  "clone": "/Users/juandanluo/Project/\u6e38\u620f\u5f00\u53d1/\u5546\u4eba\u4e0e\u9a91\u58eb\u65b0\u751f/CleanRebuild-20261208-040109-40bf6d/Game",
+  "sourceRepository": "/Users/juandanluo/Project/\u6e38\u620f\u5f00\u53d1/\u5546\u4eba\u4e0e\u9a91\u58eb\u65b0\u751f/Game",
+  "initialClone": "--no-hardlinks --no-checkout; explicit GIT_LFS_SKIP_SMUDGE=1 then detached checkout",
+  "lfsRestored": true,
+  "initialOriginIsLocalSource": true,
+  "externalInputLinks": [
+    "LegacyPrivate",
+    "Toolchain",
+    "Handoff"
+  ],
+  "oldGeneratedDirectoriesCopied": false,
+  "UnityLaunched": false,
+  "GPU": false,
+  "remoteWritten": false,
+  "lfsFiles": 460,
+  "lfsPointersRemaining": [],
+  "lfsHashMismatches": [],
+  "lfsRestoration": "git lfs fetch origin <fixed-commit> local transport; install --local --skip-smudge in clone; checkout; fsck --objects HEAD",
+  "lfsInitialCheckoutIssue": "checkout exit 0 reported not installed and left all 460 pointers; local filter install corrected this; materialized bytes independently checked",
+  "sourceRepoConfigModified": false,
+  "independentMaintenanceVerification": {
+    "OSDeniedReads": [
+      "original Game",
+      "LegacyPrivate",
+      "Handoff"
+    ],
+    "networkDenied": true,
+    "BlenderLaunched": false,
+    "results": [
+      {
+        "package": "ArtSource/Maintained",
+        "files": 468,
+        "sources": 94,
+        "passed": true,
+        "requiresLegacyPrivate": false
+      },
+      {
+        "package": "ArtSource/Maintained/Production",
+        "passed": true,
+        "files": 65,
+        "sources": 6,
+        "requiresLegacyPrivate": false
+      }
+    ]
+  },
+  "prepared": true,
+  "preparationSteps": 42,
+  "allStepsPassed": true,
+  "preparedTextResources": 33,
+  "initialCommittedGeneratedTextResources": [],
+  "postPreparationCodeChanges": [],
+  "postPreparationTrackedChanges": [
+    "Docs/validation/delivery-meadow-shore-night.json",
+    "Docs/validation/delivery-ready-inputs.json",
+    "Docs/validation/delivery-gameplay-preparation.json"
+  ],
+  "unityLibraryStillAbsent": true,
+  "allSourceAssetsVerifiedBeforePreparation": {
+    "expected": 42748,
+    "missing": [],
+    "different": [],
+    "passed": true
+  },
+  "preparedInputVerificationPassed": true,
+  "sourceToolsPatchesRequired": false,
+  "stepLogRoot": "/Users/juandanluo/Project/\u6e38\u620f\u5f00\u53d1/\u5546\u4eba\u4e0e\u9a91\u58eb\u65b0\u751f/CleanRebuild-20261208-040109-40bf6d/Game/.local-evidence/delivery",
+  "preparationReportSHA256": "859d0e0a12f417da21132d2dd19fb6f5b35b52264235eb9879a693d8602cfd33",
+  "scope": "Exact committed 0c78ac3 clean clone with local LFS restore, complete non-Unity preparation and independent maintenance package integrity; later main-worktree changes are outside this evidence"
+}

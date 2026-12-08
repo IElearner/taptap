@@ -1,0 +1,26 @@
+{
+  "schema": "frozen-reconstruction-input-negative-1",
+  "passed": true,
+  "checks": [
+    {
+      "case": "missing-LFS-part",
+      "passed": true
+    },
+    {
+      "case": "unrestored-LFS-pointer",
+      "passed": true
+    },
+    {
+      "case": "entry-path-traversal",
+      "passed": true
+    },
+    {
+      "case": "existing-input-root-not-overwritten",
+      "passed": true
+    }
+  ],
+  "realPackageModified": false,
+  "existingOriginalsModified": false,
+  "UnityLaunched": false,
+  "GPU": false
+}

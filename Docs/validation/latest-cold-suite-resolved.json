@@ -1,0 +1,21 @@
+{
+  "commit": "1c2be30",
+  "fullSuite": {
+    "path": "CleanRebuild-latest-422tfe91/04-all-editmode.xml",
+    "total": 92,
+    "passed": 91,
+    "failed": 1,
+    "failure": "Missing tracked fixture Tools/held_tool_visibility_fixture.lua"
+  },
+  "repair": "Fixture included in local Git checkpoint 1c2be30 and clone updated by Git",
+  "targetedRerun": {
+    "path": "CleanRebuild-latest-422tfe91/05-held-tool-rerun.xml",
+    "total": 1,
+    "passed": 1,
+    "failed": 0
+  },
+  "all92PassedAcrossRuns": true,
+  "fullSingleRunPassed": false,
+  "macReleaseBuild": "started; result pending",
+  "runtimeBehaviorChangedForRepair": false
+}

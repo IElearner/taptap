@@ -1,0 +1,42 @@
+{
+  "schema": "delivery-M7-unity-cold-plan-1",
+  "baselineCommit": "0c78ac3692e53fb0d8b7da83979675d5f46b1519",
+  "latestCheckpointSynchronizationRequired": true,
+  "preparedCLI": true,
+  "baselineLibraryAbsent": true,
+  "requiredMethods": [
+    "MerchantKnights.Editor.PrepareTownCatalog.Run",
+    "MerchantKnights.Editor.PrepareOriginalUi.Run",
+    "MerchantKnights.Editor.UrhoXmlAssets.PrepareCalibration",
+    "all EditMode tests",
+    "MerchantKnights.Editor.BuildTownPlayer.Mac"
+  ],
+  "townCatalogCascades": [
+    "Deposits",
+    "ProductionObjects",
+    "Mounted",
+    "DistantActors",
+    "SourceEffects",
+    "Night",
+    "MoneyHouse",
+    "LegacyVisualPostProcess",
+    "LegacyVisualIbl",
+    "Meadow"
+  ],
+  "extraRequiredGenerators": [
+    "OriginalUI",
+    "Calibration"
+  ],
+  "prohibitCacheCopy": [
+    ".local-fixtures",
+    "Imported",
+    "Resources",
+    "Library"
+  ],
+  "noGraphics": false,
+  "UnityExecuted": false,
+  "GPUExecuted": false,
+  "EditorTestsExecuted": false,
+  "MacBuildExecuted": false,
+  "recipe": "Docs/M7_COLD_UNITY_IMPORT.md"
+}

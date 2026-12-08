@@ -1,0 +1,630 @@
+{
+  "schema": "player-professions-sol-visual-review-1",
+  "status": "partial full-resolution review; original tool visibility omission found and fixed in Tools; new Player proof pending",
+  "indexSHA256": "99c6f37d1af3e7830fac642d68c3a60806086f91ace8f122acdf01a2e4d90efd",
+  "captureTotalCases": 62,
+  "captureTotalFrames": 5580,
+  "captureActualRoles": [
+    "utAnimalBreeder",
+    "utBaker",
+    "utBrewer",
+    "utBuilder",
+    "utButcher",
+    "utCarpenter",
+    "utFarmer",
+    "utFisher",
+    "utForester",
+    "utMilitia",
+    "utMiner",
+    "utSaltWorker",
+    "utSerf",
+    "utStonecutter",
+    "utStonemason",
+    "utWoodcutter"
+  ],
+  "captureActualClipCount": 43,
+  "reviewedImages": [
+    {
+      "case": "profession-000",
+      "unit": 10702,
+      "frame": 0,
+      "file": "../Captures/PlayerProfessions/profession-000-frames/0000.png",
+      "sha256": "4c477684f9296f3489cbc8e59de05bb2334335e10a4a95af139ce577e58a91ea",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 0,
+        "tick": 577000,
+        "role": "utFarmer",
+        "building": "htInn",
+        "mode": "dine",
+        "clip": "dine_left_repaired"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-000",
+      "unit": 10702,
+      "frame": 45,
+      "file": "../Captures/PlayerProfessions/profession-000-frames/0045.png",
+      "sha256": "d9e7b8426d3dcff3125f0063a444ef1ce9ced8c19fb371f1db38cfc34f477b2d",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 45,
+        "tick": 577015,
+        "role": "utFarmer",
+        "building": "htInn",
+        "mode": "dine",
+        "clip": "dine_left_repaired"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-000",
+      "unit": 10702,
+      "frame": 89,
+      "file": "../Captures/PlayerProfessions/profession-000-frames/0089.png",
+      "sha256": "be4a8b03aabe323e4293313d8835d244c69da9af79f86bd774fda70127bd3a28",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": null,
+      "note": "index logs every15 frames only through75; do not infer exact89 clip from last sample"
+    },
+    {
+      "case": "profession-001",
+      "unit": 12115,
+      "frame": 0,
+      "file": "../Captures/PlayerProfessions/profession-001-frames/0000.png",
+      "sha256": "65c9ddb4775c09e1e7468420e0677d20110df280c8420f2f1d287a4dc8727d31",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 0,
+        "tick": 577030,
+        "role": "utFarmer",
+        "building": "htInn",
+        "mode": "dine",
+        "clip": "dine_repaired"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-001",
+      "unit": 12115,
+      "frame": 45,
+      "file": "../Captures/PlayerProfessions/profession-001-frames/0045.png",
+      "sha256": "1a7afc223994d30f67a6e9c3ad540768dbd8c9927a90801c598773e269d13227",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 45,
+        "tick": 577045,
+        "role": "utFarmer",
+        "building": "htInn",
+        "mode": "dine",
+        "clip": "dine_repaired"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-001",
+      "unit": 12115,
+      "frame": 89,
+      "file": "../Captures/PlayerProfessions/profession-001-frames/0089.png",
+      "sha256": "727df9fb502e66c73c3b39dd6a0c5d0c42cd437e13f3860c56598147e4091ea3",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": null,
+      "note": "index logs every15 frames only through75; do not infer exact89 clip from last sample"
+    },
+    {
+      "case": "profession-002",
+      "unit": 5704,
+      "frame": 45,
+      "file": "../Captures/PlayerProfessions/profession-002-frames/0045.png",
+      "sha256": "7b6a25d963aa4bc70685e3093934f94e7caa1b02d40773063b42ee2c03c74692",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 45,
+        "tick": 577075,
+        "role": "utSerf",
+        "building": "htInn",
+        "mode": "dine",
+        "clip": "dine_drink_repaired"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-002",
+      "unit": 5704,
+      "frame": 89,
+      "file": "../Captures/PlayerProfessions/profession-002-frames/0089.png",
+      "sha256": "bbefe422fa5909ac086446cc320bdc3441bd2833db9810709bd1bb8542424f0f",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": null,
+      "note": "index logs every15 frames only through75; do not infer exact89 clip from last sample"
+    },
+    {
+      "case": "profession-006",
+      "unit": 24682,
+      "frame": 45,
+      "file": "../Captures/PlayerProfessions/profession-006-frames/0045.png",
+      "sha256": "af811cc28823a96092b38292573e46831b54b92cc912a42dc7a5427b88c8bcdf",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 45,
+        "tick": 577195,
+        "role": "utBaker",
+        "building": "htBakery",
+        "mode": "rest",
+        "clip": "rest_bench"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-011",
+      "unit": 1952,
+      "frame": 0,
+      "file": "../Captures/PlayerProfessions/profession-011-frames/0000.png",
+      "sha256": "08740cdac3452337da43076302bd6eb3c3595bd7223548f2c913e3ed33642e3b",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 0,
+        "tick": 577330,
+        "role": "utSaltWorker",
+        "building": "htSaltWell",
+        "mode": "work",
+        "clip": "wind_brine"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-011",
+      "unit": 1952,
+      "frame": 45,
+      "file": "../Captures/PlayerProfessions/profession-011-frames/0045.png",
+      "sha256": "0031aac3ef3141520d11b476dfcafd8281bc316e710e35a5b8fd91fef6e7db6e",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 45,
+        "tick": 577345,
+        "role": "utSaltWorker",
+        "building": "htSaltWell",
+        "mode": "work",
+        "clip": "wind_brine"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-011",
+      "unit": 1952,
+      "frame": 89,
+      "file": "../Captures/PlayerProfessions/profession-011-frames/0089.png",
+      "sha256": "4fac4734a0ab53bb3ab15de219565e8b9c7d77ad7683af876bde7a4379481778",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": null,
+      "note": "index logs every15 frames only through75; do not infer exact89 clip from last sample"
+    },
+    {
+      "case": "profession-012",
+      "unit": 9883,
+      "frame": 0,
+      "file": "../Captures/PlayerProfessions/profession-012-frames/0000.png",
+      "sha256": "409cb78595887badf9abd3ea0805009aba4f36ca331ebdb2a04af4dc3feb9044",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 0,
+        "tick": 577360,
+        "role": "utAnimalBreeder",
+        "building": "htSwine",
+        "mode": "work",
+        "clip": "feed_trough"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-012",
+      "unit": 9883,
+      "frame": 45,
+      "file": "../Captures/PlayerProfessions/profession-012-frames/0045.png",
+      "sha256": "38f35c5da97fa1ac51929a8a3e234c6c9f9e84403ea1e06ea5c4b35ac113b9b1",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 45,
+        "tick": 577375,
+        "role": "utAnimalBreeder",
+        "building": "htSwine",
+        "mode": "work",
+        "clip": "feed_trough"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-012",
+      "unit": 9883,
+      "frame": 89,
+      "file": "../Captures/PlayerProfessions/profession-012-frames/0089.png",
+      "sha256": "d2f6f372c264e6f8d794c0f178cb4967f973cfc6f79aa6538389ead3d33dd84e",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": null,
+      "note": "index logs every15 frames only through75; do not infer exact89 clip from last sample"
+    },
+    {
+      "case": "profession-014",
+      "unit": 1476,
+      "frame": 45,
+      "file": "../Captures/PlayerProfessions/profession-014-frames/0045.png",
+      "sha256": "17743ea925aaa5452010da8e0653d95fed3553e0cee139374f6e8a339647adb8",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 45,
+        "tick": 577435,
+        "role": "utBaker",
+        "building": "htMill",
+        "mode": "work",
+        "clip": "scoop_grain_v2"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-019",
+      "unit": 9549,
+      "frame": 45,
+      "file": "../Captures/PlayerProfessions/profession-019-frames/0045.png",
+      "sha256": "9eb03d6aa7684296709c679631f3593ed9372edcdc99354673c47f555c159b34",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 45,
+        "tick": 577585,
+        "role": "utFisher",
+        "building": "htFishermans",
+        "mode": "rest",
+        "clip": "rest_cot_doze"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-022",
+      "unit": 1860,
+      "frame": 0,
+      "file": "../Captures/PlayerProfessions/profession-022-frames/0000.png",
+      "sha256": "6386a5d3928a2a1107b343fe52d0193b864d9b6a1398b7dd506897b346944fea",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 0,
+        "tick": 577660,
+        "role": "utSaltWorker",
+        "building": "htSaltWorks",
+        "mode": "work",
+        "clip": "skim_salt"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-022",
+      "unit": 1860,
+      "frame": 45,
+      "file": "../Captures/PlayerProfessions/profession-022-frames/0045.png",
+      "sha256": "0083095e4371434a2b33055b556485695d80c3d834801feaf4baa289e61cb70b",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 45,
+        "tick": 577675,
+        "role": "utSaltWorker",
+        "building": "htSaltWorks",
+        "mode": "work",
+        "clip": "skim_salt"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-025",
+      "unit": 187,
+      "frame": 45,
+      "file": "../Captures/PlayerProfessions/profession-025-frames/0045.png",
+      "sha256": "f1dd8769c37f8a9df16394a6ca6be39e86085fc1ebd4819859f88814b41465b0",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 45,
+        "tick": 577765,
+        "role": "utWoodcutter",
+        "building": "htWoodcutters",
+        "mode": "rest",
+        "clip": "rest_recline"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-035",
+      "unit": 12317,
+      "frame": 0,
+      "file": "../Captures/PlayerProfessions/profession-035-frames/0000.png",
+      "sha256": "d9fc3b5e06714cc7f56df654539d11123943cc39011a842d9687a2bda5105a13",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 0,
+        "tick": 578050,
+        "role": "utBrewer",
+        "building": "htBrewery",
+        "mode": "work",
+        "clip": "turn_marc_at_press_v2"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-035",
+      "unit": 12317,
+      "frame": 45,
+      "file": "../Captures/PlayerProfessions/profession-035-frames/0045.png",
+      "sha256": "b4608c82f93b20842b563cb67a35ee016b2a9f1743c664e9b246867b46eea38e",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 45,
+        "tick": 578065,
+        "role": "utBrewer",
+        "building": "htBrewery",
+        "mode": "work",
+        "clip": "turn_marc_at_press_v2"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-035",
+      "unit": 12317,
+      "frame": 89,
+      "file": "../Captures/PlayerProfessions/profession-035-frames/0089.png",
+      "sha256": "11736c04f3545fa0c444f5078c153709b9a941d10e4b5c7b7a0daac24e970f12",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": null,
+      "note": "index logs every15 frames only through75; do not infer exact89 clip from last sample"
+    },
+    {
+      "case": "profession-042",
+      "unit": 9003,
+      "frame": 45,
+      "file": "../Captures/PlayerProfessions/profession-042-frames/0045.png",
+      "sha256": "70192db80170746528120c4f971191fe64409543054b84a97744af1770dd8073",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 45,
+        "tick": 578275,
+        "role": "utFarmer",
+        "building": "htVineyard",
+        "mode": "work",
+        "clip": "snip_grapes_v3"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-043",
+      "unit": 12164,
+      "frame": 45,
+      "file": "../Captures/PlayerProfessions/profession-043-frames/0045.png",
+      "sha256": "a2622c68ce98263290e14c21692c8f1dcee17e59368b07b86c1b2fe6ddf8800e",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 45,
+        "tick": 578305,
+        "role": "utFarmer",
+        "building": "htVineyard",
+        "mode": "work",
+        "clip": "snip_grapes_v3"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-045",
+      "unit": 22553,
+      "frame": 0,
+      "file": "../Captures/PlayerProfessions/profession-045-frames/0000.png",
+      "sha256": "8a8c3316d2292643d4ba7b5ce14d2c5c6c71123be3fddaf6f4ffe41af0726a64",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 0,
+        "tick": 578350,
+        "role": "utSerf",
+        "building": null,
+        "mode": "walk",
+        "clip": "carry_flour-770b8"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-045",
+      "unit": 22553,
+      "frame": 45,
+      "file": "../Captures/PlayerProfessions/profession-045-frames/0045.png",
+      "sha256": "37453d0dff66b0ebda02583911942becd5162bfa136d46e8f4c8f2d8e5131e77",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 45,
+        "tick": 578365,
+        "role": "utSerf",
+        "building": null,
+        "mode": "walk",
+        "clip": "carry_flour-770b8"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-045",
+      "unit": 22553,
+      "frame": 89,
+      "file": "../Captures/PlayerProfessions/profession-045-frames/0089.png",
+      "sha256": "bcd571a4148e8013cb215ea81df8799356d93ad6a980603fd581445bbf97f895",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": null,
+      "note": "index logs every15 frames only through75; do not infer exact89 clip from last sample"
+    },
+    {
+      "case": "profession-055",
+      "unit": 6180,
+      "frame": 0,
+      "file": "../Captures/PlayerProfessions/profession-055-frames/0000.png",
+      "sha256": "1fbd3ecfeebb4f1366a0a25738519aca6ebbb0ed8b38f3b697a4b8eebb50404a",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 0,
+        "tick": 578650,
+        "role": "utSerf",
+        "building": null,
+        "mode": "walk",
+        "clip": "carry_sack-770b8"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-055",
+      "unit": 6180,
+      "frame": 45,
+      "file": "../Captures/PlayerProfessions/profession-055-frames/0045.png",
+      "sha256": "7d65d60bcb5171b6b941451de01c257dc40caf4f5d873a9a718ee7622e1a3c24",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": {
+        "i": 45,
+        "tick": 578665,
+        "role": "utSerf",
+        "building": null,
+        "mode": "walk",
+        "clip": "carry_sack-770b8"
+      },
+      "note": null
+    },
+    {
+      "case": "profession-055",
+      "unit": 6180,
+      "frame": 89,
+      "file": "../Captures/PlayerProfessions/profession-055-frames/0089.png",
+      "sha256": "1b4a4390e0c9c270be6082b1e96dc078cd7c6af6c882233fa72c10775ffec1d7",
+      "width": 1280,
+      "height": 720,
+      "viewedVia": "view_image, original full1280 image; no crop/downscale",
+      "exactIndexSample": null,
+      "note": "index logs every15 frames only through75; do not infer exact89 clip from last sample"
+    }
+  ],
+  "reviewedImageCount": 31,
+  "reviewedCaseCount": 15,
+  "reviewedRoles": [
+    "utAnimalBreeder",
+    "utBaker",
+    "utBrewer",
+    "utFarmer",
+    "utFisher",
+    "utSaltWorker",
+    "utSerf",
+    "utWoodcutter"
+  ],
+  "issues": [
+    {
+      "id": "held-tool-visibility",
+      "classification": "confirmed migration omission in source-equivalent Attach path; exact new-Player case retake pending",
+      "observedCases": [
+        "profession-012/0000,0045,0089",
+        "profession-022/0000,0045",
+        "profession-035/0000,0045,0089"
+      ],
+      "observation": "Work hands visible in grip pose without a clearly visible feed scoop/skim tool/ladle; some contact points partly occluded. Original dining spoon/cup and carried cargo do appear.",
+      "sourceEvidence": [
+        "SkinnedActors.add calls A.SetCompositeEnabled(n,true)",
+        "SkinnedActors.Attach1015-1017 re-enables only toolN nodes after room toolsHeld hides parking",
+        "Buildings.Update/room_recording.updateRoom hide held source node",
+        "SDK.Actor borrowed SourceNodeKey and exported enabled=false without original Attach re-enable"
+      ],
+      "fix": "Tools/production_object_recording.lua now restores original actor.visible + ^tool%d+$ enable before UpdateTools/ObjectMotion; no coordinate or animation changes",
+      "verification": [
+        "check_held_tool_visibility.lua actual brewery11869/ladle hidden->same node visible/exported->release originalparking, invisible/cargo/dining guards, authority exact",
+        "check_production_object_recording.lua original3chains+3toolbanks14keys pass",
+        "check_room_recording.lua original9utensil ownership/return +actual24ticks+far/near pass",
+        "staged HeldToolVisibilityTests compiled offline only; Unity/GPU pending"
+      ]
+    },
+    {
+      "id": "brine-hand-contact",
+      "classification": "unresolved visual candidate; do not change coordinates",
+      "observedCases": [
+        "profession-011/0000,0045,0089"
+      ],
+      "observation": "Narrow apparent gap between right fist and visible crank endpoint; must retake after held-tool enable fix and inspect original machine/held crank relationship. Perspective alone does not prove world-space error.",
+      "verification": "No source-native image or final bone/socket measurement for these frames; no cause assigned"
+    },
+    {
+      "id": "contact-camera-occlusion",
+      "classification": "capture evidence gap, not a proven source/migration geometry defect",
+      "observedCases": [
+        "profession-014/0045 windmill blade obscures scoop/hand",
+        "profession-042/0045 and043/0045 vineyard leaves obscure actor hands and shears",
+        "profession-022/0045 body/hat/front post obscure skim tool",
+        "profession-055/0000 foreground roof covers actor"
+      ],
+      "next": "Use source QA camera alternatives/appropriate cutaway, without changing shipped resource geometry or deleting original obstructions"
+    }
+  ],
+  "observations": [
+    "000/001 spoon, food stage reduction and seating visible; 002 cup reaches face; no obvious new torso/table penetration in viewed frames",
+    "019cot0045 body lies on actual bedding/pillow; 006bench0045 seated support visible, 025recline0045 original seat visible though foreground post occludes torso",
+    "0450000/0045/0089 and0550045/0089 show differing leg poses and carried flour/sack present; no recurrence of completely static carrying legs in these viewed samples"
+  ],
+  "limits": [
+    "Only 31 full images across 15 cases reviewed; not all43clips visually covered.",
+    "Only16roles exist in captures, not all33roles",
+    "Selected full frames are a sparse visual check, not continuous complete animation/contact acceptance",
+    "Capture Player predates Night/Meadow/post/IBL fixes and current held-tool fix; no acceptance for those changes",
+    "No Unity/Player/native GPU launched by this review; no pose/coordinate edits"
+  ]
+}

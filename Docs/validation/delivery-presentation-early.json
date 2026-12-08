@@ -1,0 +1,52 @@
+{
+  "schema": "presentation-early-source-proof-1",
+  "passed": true,
+  "results": [
+    {
+      "case": "mounted",
+      "variant": "baseline",
+      "frames": 49,
+      "bytes": 62257,
+      "allBytesEqual": true
+    },
+    {
+      "case": "mounted",
+      "variant": "optimized",
+      "frames": 49,
+      "bytes": 62257,
+      "allBytesEqual": true
+    },
+    {
+      "case": "distant",
+      "variant": "baseline",
+      "frames": 211,
+      "bytes": 29226578,
+      "allBytesEqual": true
+    },
+    {
+      "case": "distant",
+      "variant": "optimized",
+      "frames": 211,
+      "bytes": 29226578,
+      "allBytesEqual": true
+    }
+  ],
+  "comparison": "Same frozen tool snapshots and same native Lua state/hash seed; every original Frame wire byte streamed and compared, not only counts",
+  "coverage": [
+    "3 original mounted roles, gait/teleport/idle/patrol/near/far/hide/remove",
+    "2 original led animals, trail/near/far/hide/remove",
+    "existing mount replaced by normal role and empty normal-role calls",
+    "real 300-person source far cold carry/readiness transitions",
+    "real source room/dining ownership near/offscreen release and far return"
+  ],
+  "snapshotSHA256": {
+    "authority.lua": "b080e6ba993e1fd51f3c20e50dab554c4c4da9f02fc755e00e923ee73991bb45",
+    "distant_actor_recording.before.lua": "919451e53c61d990cbe7144627bd8f2696f257227baa855e6ddc5e14cec89b22",
+    "distant_actor_recording.lua": "95a86c8aaec305e3b969fe56b8526ad66e47f63a3d1613d39cc51f5ab117833d",
+    "mounted_recording.before.lua": "6705e3497405be4cb4719c13d322948851adaf9a1656fe2e725bb74f62d34663",
+    "mounted_recording.lua": "5e773d935632e79d86ddd427845febda6c20af55755a6ea3f81c83fb52a6a5e2"
+  },
+  "UnityLaunched": false,
+  "GPU": false,
+  "sourceRulesChanged": false
+}

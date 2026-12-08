@@ -1,7 +1,7 @@
 {
   "schema": "presentation-binary-fast-cpu-proof-1",
   "passed": true,
-  "allCorpusCases": 19,
+  "allCorpusCases": 20,
   "boundsTests": 6,
   "baselineSHA256": "eba6cc496ddd4364704cf3539563bcf1ba7fd7af08c73fe7b54c4a9cf4eded66",
   "sourceSHA256": {
@@ -12,21 +12,60 @@
   },
   "measurements": [
     {
+      "name": "complete-frame-original-decoder-oracle",
+      "bytes": 904731,
+      "allFieldsAndBitsIdentical": true,
+      "baseline": {
+        "mean": 9.040497500000003,
+        "median": 8.0883,
+        "p95": 18.074,
+        "allocatedBytesPerDecode": 7341032.0,
+        "gen0": 133,
+        "gen1": 26
+      },
+      "capacityDecoder": {
+        "mean": 6.91091875,
+        "median": 6.6275,
+        "p95": 9.8873,
+        "allocatedBytesPerDecode": 5744912.0,
+        "gen0": 104,
+        "gen1": 25,
+        "poolEntries": 0,
+        "poolUtf8Bytes": 0,
+        "poolHits": 0,
+        "poolMisses": 0
+      },
+      "sessionPool": {
+        "mean": 6.545427500000001,
+        "median": 6.1005,
+        "p95": 10.1224,
+        "allocatedBytesPerDecode": 4231880.0,
+        "gen0": 80,
+        "gen1": 16,
+        "poolEntries": 1938,
+        "poolUtf8Bytes": 28642,
+        "poolHits": 3037758,
+        "poolMisses": 1938
+      },
+      "medianSpeedup": 1.3258421440865502,
+      "allocationReduction": 0.4235306425581581
+    },
+    {
       "name": "environment-review300-false",
       "bytes": 129730,
       "allFieldsAndBitsIdentical": true,
       "baseline": {
-        "mean": 0.9547699999999999,
-        "median": 0.7214,
-        "p95": 1.8548,
+        "mean": 1.0052462500000001,
+        "median": 0.7285,
+        "p95": 2.1128,
         "allocatedBytesPerDecode": 932688.0,
         "gen0": 17,
         "gen1": 3
       },
       "capacityDecoder": {
-        "mean": 0.7410325,
-        "median": 0.5269,
-        "p95": 1.8175,
+        "mean": 0.7682075,
+        "median": 0.5272,
+        "p95": 1.9382,
         "allocatedBytesPerDecode": 795232.0,
         "gen0": 14,
         "gen1": 3,
@@ -36,9 +75,9 @@
         "poolMisses": 0
       },
       "sessionPool": {
-        "mean": 0.7611874999999999,
-        "median": 0.5645,
-        "p95": 1.872,
+        "mean": 0.8024812500000001,
+        "median": 0.5769,
+        "p95": 1.9948,
         "allocatedBytesPerDecode": 655064.0,
         "gen0": 12,
         "gen1": 3,
@@ -47,7 +86,7 @@
         "poolHits": 273211,
         "poolMisses": 29
       },
-      "medianSpeedup": 1.2779450841452613,
+      "medianSpeedup": 1.262783844687121,
       "allocationReduction": 0.2976600964095174
     },
     {
@@ -55,17 +94,17 @@
       "bytes": 132278,
       "allFieldsAndBitsIdentical": true,
       "baseline": {
-        "mean": 0.9142187500000004,
-        "median": 0.7196,
-        "p95": 1.8545,
+        "mean": 1.0087812499999997,
+        "median": 0.7417,
+        "p95": 2.1883,
         "allocatedBytesPerDecode": 937952.0,
         "gen0": 17,
         "gen1": 3
       },
       "capacityDecoder": {
-        "mean": 0.7823575,
-        "median": 0.5355,
-        "p95": 1.837,
+        "mean": 0.7663024999999999,
+        "median": 0.5317,
+        "p95": 2.0336,
         "allocatedBytesPerDecode": 800496.0,
         "gen0": 14,
         "gen1": 3,
@@ -75,9 +114,9 @@
         "poolMisses": 0
       },
       "sessionPool": {
-        "mean": 0.7332962500000002,
-        "median": 0.5777,
-        "p95": 1.8323,
+        "mean": 0.7767849999999997,
+        "median": 0.5774,
+        "p95": 2.0305,
         "allocatedBytesPerDecode": 655064.0,
         "gen0": 12,
         "gen1": 3,
@@ -86,7 +125,7 @@
         "poolHits": 273211,
         "poolMisses": 29
       },
-      "medianSpeedup": 1.2456292193179852,
+      "medianSpeedup": 1.2845514374783513,
       "allocationReduction": 0.301601787724745
     },
     {
@@ -94,17 +133,17 @@
       "bytes": 107208,
       "allFieldsAndBitsIdentical": true,
       "baseline": {
-        "mean": 0.7052424999999998,
-        "median": 0.6477,
-        "p95": 1.2208,
+        "mean": 0.71661,
+        "median": 0.629,
+        "p95": 1.2052,
         "allocatedBytesPerDecode": 907888.0,
         "gen0": 16,
         "gen1": 1
       },
       "capacityDecoder": {
-        "mean": 0.557915,
-        "median": 0.5025,
-        "p95": 1.0499,
+        "mean": 0.5763050000000002,
+        "median": 0.5039,
+        "p95": 1.1421,
         "allocatedBytesPerDecode": 749768.0,
         "gen0": 13,
         "gen1": 1,
@@ -114,9 +153,9 @@
         "poolMisses": 0
       },
       "sessionPool": {
-        "mean": 0.5612037499999999,
-        "median": 0.5523,
-        "p95": 0.9453,
+        "mean": 0.5737387500000001,
+        "median": 0.5548,
+        "p95": 0.897,
         "allocatedBytesPerDecode": 573640.0,
         "gen0": 11,
         "gen1": 0,
@@ -125,7 +164,7 @@
         "poolHits": 354351,
         "poolMisses": 465
       },
-      "medianSpeedup": 1.1727322107550244,
+      "medianSpeedup": 1.1337418889689979,
       "allocationReduction": 0.36815994924484075
     },
     {
@@ -133,17 +172,17 @@
       "bytes": 689022,
       "allFieldsAndBitsIdentical": true,
       "baseline": {
-        "mean": 5.31640875,
-        "median": 5.2398,
-        "p95": 6.6879,
+        "mean": 5.688048749999998,
+        "median": 5.5501,
+        "p95": 7.2717,
         "allocatedBytesPerDecode": 5052648.0,
         "gen0": 89,
         "gen1": 17
       },
       "capacityDecoder": {
-        "mean": 3.9593350000000007,
-        "median": 4.0544,
-        "p95": 5.8081,
+        "mean": 4.211929999999999,
+        "median": 4.1222,
+        "p95": 6.4623,
         "allocatedBytesPerDecode": 3511672.0,
         "gen0": 66,
         "gen1": 13,
@@ -153,9 +192,9 @@
         "poolMisses": 0
       },
       "sessionPool": {
-        "mean": 3.8607512500000007,
-        "median": 3.6857,
-        "p95": 5.8567,
+        "mean": 4.141800000000002,
+        "median": 4.0894,
+        "p95": 6.7495,
         "allocatedBytesPerDecode": 2136080.0,
         "gen0": 39,
         "gen1": 7,
@@ -164,12 +203,12 @@
         "poolHits": 2328567,
         "poolMisses": 529
       },
-      "medianSpeedup": 1.4216566730878801,
+      "medianSpeedup": 1.357191764072969,
       "allocationReduction": 0.5772355406511596
     }
   ],
   "UnityLaunched": false,
   "GPU": false,
   "PlayerFPSMeasured": false,
-  "scope": "Pinned standalone Mono; original ExactCodec data + original wire bytes; no fields or update-frequency changes"
+  "scope": "Pinned standalone Mono; 19 original ExactCodec table oracles + optional complete Frame native wire using independently compiled original decoder as oracle, full canonical wire bytes checked in all cases; no fields or update-frequency changes"
 }

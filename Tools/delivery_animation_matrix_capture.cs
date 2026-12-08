@@ -16,6 +16,7 @@ namespace MerchantKnights.Editor
  public static class CaptureOriginalAnimationMatrix
  {
   static string Option(string key,string fallback=null)=>Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith(key+"=",StringComparison.Ordinal))?.Substring(key.Length+1)??fallback;
+  static string SHA(byte[] bytes){using(var sha=System.Security.Cryptography.SHA256.Create())return BitConverter.ToString(sha.ComputeHash(bytes)).Replace("-","").ToLowerInvariant();}
   public static void Run()
   {
    string input=Path.GetFullPath(Option("--animation-matrix-root",Path.Combine(Application.dataPath,"../../.local-fixtures/animation-matrix")));
@@ -37,7 +38,7 @@ namespace MerchantKnights.Editor
      string id=(string)item["id"];var samples=new JArray();int sampleNumber=0;
      foreach(var token in (JArray)item["samples"])
      {
-      var frame=(LuaTable)ExactSaveCodec.Decode(File.ReadAllText(Path.Combine(input,(string)token["file"]))).Data;var geometry=File.ReadAllBytes(Path.Combine(input,(string)token["geometry"]));var root=new GameObject("OriginalPresentationQA-"+id);
+      var inputBytes=File.ReadAllBytes(Path.Combine(input,(string)token["file"]));var frame=(LuaTable)ExactSaveCodec.Decode(System.Text.Encoding.UTF8.GetString(inputBytes)).Data;var geometry=File.ReadAllBytes(Path.Combine(input,(string)token["geometry"]));var root=new GameObject("OriginalPresentationQA-"+id);
       try
       {
        var buildingViews=new Dictionary<long,TownBuildingView>();var actorViews=new Dictionary<long,TownRigView>();var workpieces=root.AddComponent<TownWorkpieces>();var props=new GameObject("OriginalObjectGraphs").AddComponent<TownProductionObjectView>();props.transform.SetParent(root.transform,false);props.Bind(objects,store);props.BeginFrame();
@@ -70,8 +71,8 @@ namespace MerchantKnights.Editor
         camera.cullingMask=1<<31;
        }
        var actorRoot=actorViews.Values.First().UnitRoot;var focus=actorRoot.position+Vector3.up*.85f;camera.orthographicSize=1.9f;int phaseIndex=sampleNumber++;foreach(float yaw in yaws){camera.transform.position=focus+Quaternion.Euler(pitch,yaw,0)*new Vector3(0,0,-20);camera.transform.LookAt(focus);
-       string filename=id+"-"+phaseIndex.ToString("D2")+"-yaw"+yaw.ToString("0.##",System.Globalization.CultureInfo.InvariantCulture)+".png";camera.Render();var old=RenderTexture.active;try{RenderTexture.active=target;image.ReadPixels(new Rect(0,0,960,540),0,0);image.Apply();}finally{RenderTexture.active=old;}File.WriteAllBytes(Path.Combine(output,filename),image.EncodeToPNG());frames++;
-       samples.Add(new JObject{{"image",filename},{"input",(string)token["file"]},{"meta",token["meta"].DeepClone()},{"skinnedMeshes",root.GetComponentsInChildren<SkinnedMeshRenderer>(true).Length},{"actualCameraRender",true},{"animationAssetsExplicitlyLoaded",true},{"yaw",yaw},{"pitch",pitch}});}
+       string filename=id+"-"+phaseIndex.ToString("D2")+"-yaw"+yaw.ToString("0.##",System.Globalization.CultureInfo.InvariantCulture)+".png";camera.Render();var old=RenderTexture.active;try{RenderTexture.active=target;image.ReadPixels(new Rect(0,0,960,540),0,0);image.Apply();}finally{RenderTexture.active=old;}var png=image.EncodeToPNG();File.WriteAllBytes(Path.Combine(output,filename),png);frames++;
+       samples.Add(new JObject{{"image",filename},{"imageSHA256",SHA(png)},{"inputSHA256",SHA(inputBytes)},{"geometrySHA256",SHA(geometry)},{"actorOnlyInspection",Option("--animation-matrix-actor-only")=="true"},{"input",(string)token["file"]},{"meta",token["meta"].DeepClone()},{"skinnedMeshes",root.GetComponentsInChildren<SkinnedMeshRenderer>(true).Length},{"actualCameraRender",true},{"animationAssetsExplicitlyLoaded",true},{"yaw",yaw},{"pitch",pitch}});}
       }
       finally{UnityEngine.Object.DestroyImmediate(root);}
      }

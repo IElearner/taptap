@@ -1,0 +1,28 @@
+{
+  "schema": "frozen-reconstruction-input-plan-1",
+  "counts": {
+    "files": 43063,
+    "runtimeAssets": 42748,
+    "frozenLua": 311,
+    "jsonAdapters": 1,
+    "licensesAndNotices": 2,
+    "filteredInventories": 1
+  },
+  "uncompressedBytes": 2943426304,
+  "runtimeAssetBytes": 2928044895,
+  "chunkLimitBytes": 67108864,
+  "sensitiveFindings": [],
+  "originalTransferSHA256": "ad469634b1e9e927bfd66e5633e08fb2a27cfcf519efab1465c4b7b81e6eb4b7",
+  "freezeSHA256": "fc949fa0d0a84eec3ce70735737bcd5e70f3d682b466ae6d3b798b0606891689",
+  "excluded": [
+    "LegacySource/assets and all historical blend files",
+    "LegacyPublish/docs and private design chapters",
+    "LegacySource/docs",
+    "Handoff documents",
+    "Original full TRANSFER_MANIFEST with private/historical names",
+    "Maker credentials and SDK binaries/source/textures",
+    "Unity caches and generated Imported/Resources"
+  ],
+  "licensing": "Original project AGPL code/notice retained; user-authorized frozen game runtime inputs. No ownership claim over official SDK resources; SDK package remains installed-tool prerequisite.",
+  "passed": true
+}

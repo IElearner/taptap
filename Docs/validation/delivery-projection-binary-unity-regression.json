@@ -1,0 +1,40 @@
+{
+  "schema": "projection-binary-root-editor-run-1",
+  "report": "projection-source-brdf-regression.xml",
+  "sha256": "8b26537bc7304642e4dfeb30d9c8254efae92a3654906dc4620ae14bffc91a72",
+  "rootRanEditor": true,
+  "thisAgentLaunchedUnity": false,
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "projectionTests": [
+    {
+      "id": "1214",
+      "name": "Actual300EnvironmentDepositsConstructionAndPostBoneAuxPreserveTheSameTableAndSessionStillAdvances",
+      "fullname": "MerchantKnights.Tests.PresentationProjectionWireTests.Actual300EnvironmentDepositsConstructionAndPostBoneAuxPreserveTheSameTableAndSessionStillAdvances",
+      "methodname": "Actual300EnvironmentDepositsConstructionAndPostBoneAuxPreserveTheSameTableAndSessionStillAdvances",
+      "classname": "MerchantKnights.Tests.PresentationProjectionWireTests",
+      "runstate": "Runnable",
+      "seed": "1005166848",
+      "result": "Passed",
+      "start-time": "2026-12-07 22:47:02Z",
+      "end-time": "2026-12-07 22:47:53Z",
+      "duration": "51.671378",
+      "asserts": "0"
+    },
+    {
+      "id": "1215",
+      "name": "LegalNonemptyConstructionKeepsFullFieldsAndOriginalGeometryPublication",
+      "fullname": "MerchantKnights.Tests.PresentationProjectionWireTests.LegalNonemptyConstructionKeepsFullFieldsAndOriginalGeometryPublication",
+      "methodname": "LegalNonemptyConstructionKeepsFullFieldsAndOriginalGeometryPublication",
+      "classname": "MerchantKnights.Tests.PresentationProjectionWireTests",
+      "runstate": "Runnable",
+      "seed": "429160918",
+      "result": "Passed",
+      "start-time": "2026-12-07 22:47:53Z",
+      "end-time": "2026-12-07 22:47:59Z",
+      "duration": "6.045182",
+      "asserts": "0"
+    }
+  ]
+}

@@ -1,9 +1,21 @@
 #!/usr/bin/env python3
 """The non-Unity preparation contract for every current Editor test input."""
 from pathlib import Path
+import re
 
 ROOT=Path(__file__).resolve().parents[1]
 NATIVE_PBR_INPUTS=('Tools/native_pbr_direct_lighting.cginc','Tools/check_native_pbr_direct.py','Tools/prepare_native_pbr_direct.py','Tools/check_native_pbr_contract.py')
+EDITOR_TEST_SOURCE_INPUTS=('Tools/held_tool_visibility_fixture.lua',)
+
+def editor_tool_inputs(root):
+ # Literal project-relative Tool reads only; generated fixtures use the existing
+ # preparation manifest. This deliberately does not guess dynamic filenames.
+ refs={}
+ for source in (root/'UnityProject/Assets/Game/Tests/Editor').glob('*.cs'):
+  for name in re.findall(r'"(?:\.\./)*(Tools/[A-Za-z0-9_./-]+)"',source.read_text()):
+   refs.setdefault(name,[]).append(source.relative_to(root).as_posix())
+ return {name:sorted(set(paths))for name,paths in sorted(refs.items())}
+
 FORMAL_CASES=('peace-normal','conquest-novice','conquest-normal','conquest-master','tutorial-novice','invasion-normal','invasion-master')
 RESOURCE_NAMES=('LegacyAuthority.lua.txt','LegacyPresentation.lua.txt','LegacyGraphics.lua.txt',
  'LegacyFrontend.lua.txt','LegacyInterface.lua.txt','LegacyAttachments.lua.txt','LegacyProduction.lua.txt',
@@ -43,7 +55,13 @@ def commands(python,lua,legacy,adapter):
  ]
 
 def required_scripts():
- return sorted(set(ADAPTERS)|set(NATIVE_PBR_INPUTS)|{'Tools/delivery_float32_native.h','Tools/delivery_actor_contexts.lua','Tools/extract_actor_attachments.py','Tools/delivery_frozen_inputs.py','Tools/gameplay_combat_camp_compatibility.lua','Tools/delivery_prepare.py','Tools/delivery_audit.py','Tools/delivery_inputs.py','Tools/delivery_snapshot.py','Tools/delivery_verify_prepared.py','Tools/delivery_mesh_lod_audit.py','Tools/delivery_mesh_lod_math.cs','Tools/delivery_mesh_lod_catalog.cs','Tools/delivery_mesh_lod_view.cs','Tools/delivery_mesh_lod_editor.cs','Tools/delivery_mesh_lod_tests.cs','Tools/delivery_mesh_lod_stage.py','Tools/delivery_mesh_lod_cpu_compile.py','Tools/delivery_engine_builtin.py','Tools/delivery_render_pak_extract.mjs','Tools/delivery_visual_postprocess.cs','Tools/delivery_visual_postprocess.shader','Tools/delivery_visual_postprocess_editor.cs','Tools/delivery_visual_ibl_importer.cs','Tools/delivery_visual_ibl_hook.cginc','Tools/delivery_visual_ibl_binding.cs','Tools/night_engine_preset.mjs','Tools/export_night_variant.lua','Tools/delivery_meadow_catalog.cs','Tools/delivery_meadow_view.cs','Tools/delivery_meadow_editor.cs','Tools/delivery_meadow_tufts.shader','Tools/delivery_meadow_plants.shader','Tools/delivery_meadow_tests.cs'}|{c[1] for c in commands('python','lua','legacy','adapter')})
+ return sorted(set(ADAPTERS)|set(NATIVE_PBR_INPUTS)|set(EDITOR_TEST_SOURCE_INPUTS)|{'Tools/delivery_float32_native.h','Tools/delivery_actor_contexts.lua','Tools/extract_actor_attachments.py','Tools/delivery_frozen_inputs.py','Tools/gameplay_combat_camp_compatibility.lua','Tools/delivery_prepare.py','Tools/delivery_audit.py','Tools/delivery_inputs.py','Tools/delivery_snapshot.py','Tools/delivery_verify_prepared.py','Tools/delivery_mesh_lod_audit.py','Tools/delivery_mesh_lod_math.cs','Tools/delivery_mesh_lod_catalog.cs','Tools/delivery_mesh_lod_view.cs','Tools/delivery_mesh_lod_editor.cs','Tools/delivery_mesh_lod_tests.cs','Tools/delivery_mesh_lod_stage.py','Tools/delivery_mesh_lod_cpu_compile.py','Tools/delivery_engine_builtin.py','Tools/delivery_render_pak_extract.mjs','Tools/delivery_visual_postprocess.cs','Tools/delivery_visual_postprocess.shader','Tools/delivery_visual_postprocess_editor.cs','Tools/delivery_visual_ibl_importer.cs','Tools/delivery_visual_ibl_hook.cginc','Tools/delivery_visual_ibl_binding.cs','Tools/night_engine_preset.mjs','Tools/export_night_variant.lua','Tools/delivery_meadow_catalog.cs','Tools/delivery_meadow_view.cs','Tools/delivery_meadow_editor.cs','Tools/delivery_meadow_tufts.shader','Tools/delivery_meadow_plants.shader','Tools/delivery_meadow_tests.cs'}|{c[1] for c in commands('python','lua','legacy','adapter')})
+
+def editor_tool_input_status(root,tracked):
+ refs=editor_tool_inputs(root);names=set(EDITOR_TEST_SOURCE_INPUTS)|set(refs)
+ return {'references':refs,'missing':[n for n in sorted(names)if not (root/n).is_file()],
+         'notTracked':[n for n in sorted(names)if n not in tracked],
+         'undeclared':[n for n in sorted(names)if n not in required_scripts()]}
 
 def ignored_probes():
  return ['LegacyPrivate/probe','.env','Captures/probe','.local-fixtures/probe','.local-evidence/probe',

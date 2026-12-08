@@ -1,0 +1,453 @@
+{
+  "schema": "delivery-final-stage-candidates-1",
+  "head": "1c2be30901d73e406d9a2b0bc482041e7a8a9de6",
+  "recommendationOnly": true,
+  "gitAddExecuted": false,
+  "commitOrPushExecuted": false,
+  "includeThisManifestPath": "Docs/validation/delivery-final-stage-candidates.json",
+  "files": [
+    {
+      "path": "Docs/MIGRATION_ACCEPTANCE_CHECKLIST.md",
+      "group": "current-checklist-and-fixture-contract",
+      "gitStatus": "??",
+      "bytes": 10002,
+      "sha256": "214cab69b87d073a9e7244dddf1e1d4e9e612f46f15d513b72c32e7f0d050ee3",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/acceptance-state.json",
+      "group": "current-checklist-and-fixture-contract",
+      "gitStatus": " M",
+      "bytes": 10705,
+      "sha256": "90ae40c30cfc3531ca2fc17100ef19ac20d22f0bff949d327cf81dc5a01167a9",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Tools/delivery_audit.py",
+      "group": "current-checklist-and-fixture-contract",
+      "gitStatus": " M",
+      "bytes": 14706,
+      "sha256": "bb83cb2f0ae83d2113049d93b8308cda6e808ea51a68c106b03f400216e6ef71",
+      "adoptionMeaning": "audit/preparation/presentation-QA source only; no frozen rule edits"
+    },
+    {
+      "path": "Tools/delivery_inputs.py",
+      "group": "current-checklist-and-fixture-contract",
+      "gitStatus": " M",
+      "bytes": 7751,
+      "sha256": "5924455136c33ae013e7036e19c0d493d8741fae9d4785fa83fec67ef58260d1",
+      "adoptionMeaning": "audit/preparation/presentation-QA source only; no frozen rule edits"
+    },
+    {
+      "path": "Tools/delivery_verify_prepared.py",
+      "group": "current-checklist-and-fixture-contract",
+      "gitStatus": " M",
+      "bytes": 16772,
+      "sha256": "2b3b9abe81ed6eff138b576bb301607ac54fe85454641902109ac0c02adad0ec",
+      "adoptionMeaning": "audit/preparation/presentation-QA source only; no frozen rule edits"
+    },
+    {
+      "path": "Tools/delivery_fixture_contract_smoke.py",
+      "group": "current-checklist-and-fixture-contract",
+      "gitStatus": "??",
+      "bytes": 2577,
+      "sha256": "a57d81a43a4590084ae69dce673fc059679fd98085cd4f885dc6197bce83d1c9",
+      "adoptionMeaning": "audit/preparation/presentation-QA source only; no frozen rule edits"
+    },
+    {
+      "path": "Docs/validation/delivery-editor-fixture-contract.json",
+      "group": "current-checklist-and-fixture-contract",
+      "gitStatus": "??",
+      "bytes": 1000,
+      "sha256": "afc4af056db5a689c8d5ccef8ac964c00bf18c29787ec4645d76f68df86ea713",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Tools/delivery_animation_matrix.lua",
+      "group": "stable-presentation-QA-and-reproducers",
+      "gitStatus": " M",
+      "bytes": 15101,
+      "sha256": "97b817fede9f7f426edfa4af3d64da74aee8ec351f529eb1f25bee44864feb13",
+      "adoptionMeaning": "audit/preparation/presentation-QA source only; no frozen rule edits"
+    },
+    {
+      "path": "Tools/delivery_animation_matrix_capture.cs",
+      "group": "stable-presentation-QA-and-reproducers",
+      "gitStatus": " M",
+      "bytes": 10893,
+      "sha256": "507f714dc2791efe77f42dbc3072aeb23230fafa2b74211b1bf849fec805328d",
+      "adoptionMeaning": "audit/preparation/presentation-QA source only; no frozen rule edits"
+    },
+    {
+      "path": "Tools/delivery_animation_transfer_source.lua",
+      "group": "stable-presentation-QA-and-reproducers",
+      "gitStatus": "??",
+      "bytes": 3636,
+      "sha256": "9f5a33d7fc00c13f93b50261479a88a76f4a71a1d1757d6f284fb27302132204",
+      "adoptionMeaning": "audit/preparation/presentation-QA source only; no frozen rule edits"
+    },
+    {
+      "path": "Tools/delivery_animation_transfer_compare.lua",
+      "group": "stable-presentation-QA-and-reproducers",
+      "gitStatus": "??",
+      "bytes": 2870,
+      "sha256": "4c6f39e4e3dbd1e24b240b3abdabb14e7090c88b52ed368a257d1493d5d2e238",
+      "adoptionMeaning": "audit/preparation/presentation-QA source only; no frozen rule edits"
+    },
+    {
+      "path": "Tools/delivery_presentation_binary_fast_check.py",
+      "group": "stable-presentation-QA-and-reproducers",
+      "gitStatus": " M",
+      "bytes": 4774,
+      "sha256": "1b9b00d8b36e5b4d0a35c81fdc384ead89ea750077c3d306972e74484362cecc",
+      "adoptionMeaning": "audit/preparation/presentation-QA source only; no frozen rule edits"
+    },
+    {
+      "path": "Tools/delivery_presentation_binary_fast_oracle.cs",
+      "group": "stable-presentation-QA-and-reproducers",
+      "gitStatus": "??",
+      "bytes": 3986,
+      "sha256": "2b1074d005e3c72d5d1fe320ecf94fdd6040ede8e2a7c72237345f996aa3cbe7",
+      "adoptionMeaning": "audit/preparation/presentation-QA source only; no frozen rule edits"
+    },
+    {
+      "path": "Tools/delivery_presentation_early_check.py",
+      "group": "stable-presentation-QA-and-reproducers",
+      "gitStatus": "??",
+      "bytes": 7448,
+      "sha256": "9c286e03caff0a06a487c7be012a9196d23d3a936a44855305617a7e3486ca5c",
+      "adoptionMeaning": "audit/preparation/presentation-QA source only; no frozen rule edits"
+    },
+    {
+      "path": "Tools/delivery_presentation_early_profile.lua",
+      "group": "stable-presentation-QA-and-reproducers",
+      "gitStatus": "??",
+      "bytes": 3667,
+      "sha256": "3cb1102fb85c999eb70cbd4bb32d78a1cd5c1779b3887d68e45b6ae69246500e",
+      "adoptionMeaning": "audit/preparation/presentation-QA source only; no frozen rule edits"
+    },
+    {
+      "path": "Tools/delivery_presentation_profile.lua",
+      "group": "stable-presentation-QA-and-reproducers",
+      "gitStatus": "??",
+      "bytes": 8484,
+      "sha256": "a4acd7833ea2c35a25b99742e97118ff25a8cd77292ba4baaa078671bbff25db",
+      "adoptionMeaning": "audit/preparation/presentation-QA source only; no frozen rule edits"
+    },
+    {
+      "path": "Tools/delivery_presentation_profile.py",
+      "group": "stable-presentation-QA-and-reproducers",
+      "gitStatus": "??",
+      "bytes": 1456,
+      "sha256": "53c054ffa0946eb3287a59648ed1648542c7fadf9e704afd4757cb9fe4bc1863",
+      "adoptionMeaning": "audit/preparation/presentation-QA source only; no frozen rule edits"
+    },
+    {
+      "path": "Tools/delivery_frozen_input_smoke.py",
+      "group": "stable-presentation-QA-and-reproducers",
+      "gitStatus": "??",
+      "bytes": 2129,
+      "sha256": "7262cf7814aa6333f122f7252271907416f9138b5b2779b3da2b235cc28523a4",
+      "adoptionMeaning": "audit/preparation/presentation-QA source only; no frozen rule edits"
+    },
+    {
+      "path": "Docs/FROZEN_REBUILD_INPUTS.md",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 3924,
+      "sha256": "80fa54485d3de3386d35ed7b4f8db955f971dabb6cdb48c512bd385225b5ad6c",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-M7-clean-clone.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 2857,
+      "sha256": "9e5267e53083eaf1efeca4f548df43d37ea4c24f46fce9d9a58495cc95062e86",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-M7-preparation.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 47347,
+      "sha256": "859d0e0a12f417da21132d2dd19fb6f5b35b52264235eb9879a693d8602cfd33",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-M7-unity-cold-plan.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 1068,
+      "sha256": "5c33376e2bd59e96ef25632e55f44341c2ea6b045f0521659b15394cf9cfed80",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-animation-matrix.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 338708,
+      "sha256": "1c9bceb1515edbb2c6a04f982ce053bf0494ac8ba5f633d2f8188f5003403e33",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-animation-matrix-cpu-compile.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 238,
+      "sha256": "496b4f125e35a32be84fc56c1e53095ec2f76188158a8ca0d2ed7d5f1b91efca",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-animation-transfer-place-review.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 29965,
+      "sha256": "edcfbacc920f9b18bdd17f8236d63ce4813c86765d20b798d738aace8d911116",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-animation-transfer-corrected-review.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 43017,
+      "sha256": "4198f3214f7f3d8ca78a84cd22ebe5a0c798c2923ff978bbb38de4daa3806c40",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-animation-transfer-ownership-delta.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 74002,
+      "sha256": "0334c0aa624ff9e785614e4e4b8dd65f46b73d728c57b12842b7754f1f11b522",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-projection-binary-test-compile.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 181,
+      "sha256": "6f6ade50ba8048f3e0319c23e8981ca9b1fae5739a29bbe9c46ef2e34ba0f88f",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-projection-binary-unity-regression.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 1715,
+      "sha256": "582ba709832d3e2b17ce2c67564d51c21c33d55be36ebe931969689d7ba71417",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-presentation-binary-fast.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": " M",
+      "bytes": 6139,
+      "sha256": "73af6464991fd199e900ab9c97a2072b10cb02849f3a6b5d8b5ff8defa1d1067",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-presentation-cpu-profile.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 3858,
+      "sha256": "abdb5bb8c61bdf1dc84aa5840abb2d59158acb4d7a045e0e4a653d0cf5c47510",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-presentation-early.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 1780,
+      "sha256": "02885173a1d3f030b523ef239148825d37f7e239853a8ca387a9fafb63c2f1bb",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-presentation-early-profile.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 769,
+      "sha256": "929cdef737ae6426682c5028dafb81dcc767adf697b4960d7af0d5de701fcecc",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-presentation-gc.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 1120,
+      "sha256": "bd9e7a0522f0ebc62a61c681f56858cf85c30e7f36d621b7252a6f521e8ebfb5",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-frozen-input-negative.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 506,
+      "sha256": "acf8c7b6da6aa05fe9e51c857615e1f265c996c0b83a19269095a4a2ba5b8cda",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-frozen-input-plan.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 1116,
+      "sha256": "1fdd5686176502bee3e2a9378a77dcc16d4e48b5a769b0fd7ae2acbf9fe1f98a",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-font-license.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 845,
+      "sha256": "87bc5364b3a29dd591114f66bad1107d022bb0adfe04295de5240c8330d94819",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-mesh-lod-audit.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 86454,
+      "sha256": "896d68dc5cdb4efaa6127c50d208c5a0a4053eb84245aac3834b99dcdff4ca81",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-mesh-lod-cpu-compile.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 970,
+      "sha256": "acbe9bf6ee30e42fb35d13e1775479fd07263e028c952274a1b77b45e30bf45f",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/delivery-mesh-lod-staging.json",
+      "group": "stable-scoped-delivery-evidence",
+      "gitStatus": "??",
+      "bytes": 1313,
+      "sha256": "0f495484da0acba6b315161167eb3c3b2bb2bfdb2aefa66f0a492ea16740bced",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/latest-cold-suite-resolved.json",
+      "group": "root-owned-current-results-to-include-with-stated-boundaries",
+      "gitStatus": "??",
+      "bytes": 632,
+      "sha256": "b912ce99cb207228374e2dcdbaaeaf53d7a4788d655cbcc25dd0aa68bf718191",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/animation-matrix-first-attempt.json",
+      "group": "root-owned-current-results-to-include-with-stated-boundaries",
+      "gitStatus": "??",
+      "bytes": 14074,
+      "sha256": "d3d7e1f3bed4fae663e59c7802cccd83ae45493fb90446d498619b50a7d469f1",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/animation-matrix-current-render.json",
+      "group": "root-owned-current-results-to-include-with-stated-boundaries",
+      "gitStatus": "??",
+      "bytes": 1435,
+      "sha256": "20cbfadb4f00947a95a01f4eba857f6e6fce7d7019b283bc4e616347b40bb8ad",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/base-role-sol-visual-review.json",
+      "group": "root-owned-current-results-to-include-with-stated-boundaries",
+      "gitStatus": "??",
+      "bytes": 188649,
+      "sha256": "16428cc80e9145ac6dafe92610d428cd0682d865a4a52bc32fb71421f073f43f",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/production-matrix-sol-visual-review.json",
+      "group": "root-owned-current-results-to-include-with-stated-boundaries",
+      "gitStatus": "??",
+      "bytes": 38344,
+      "sha256": "a0e4efed8ed3c64b79ef651f6c51f9eb2fa0686953e0f876af05b31a130e8a79",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/transfer-source-queue-sol-visual-review.json",
+      "group": "root-owned-current-results-to-include-with-stated-boundaries",
+      "gitStatus": "??",
+      "bytes": 207755,
+      "sha256": "fdb45d4bbd6f6796676f611645cd0a7a843f5c33441206994fc5623e3c11202d",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/player-professions-sol-visual-review.json",
+      "group": "root-owned-current-results-to-include-with-stated-boundaries",
+      "gitStatus": "??",
+      "bytes": 21952,
+      "sha256": "77b69b5267c22ec5d1ffa876b6796bbcf23d66bab70f84bb5c44ad8fe3d00fb6",
+      "adoptionMeaning": "evidence/QA only; does not change acceptance to passed"
+    },
+    {
+      "path": "Docs/validation/editor-evidence/cold-clone-full92.xml",
+      "group": "unaltered-cold-Editor-XML-evidence",
+      "gitStatus": "??",
+      "bytes": 81678,
+      "sha256": "f303e9c9681ce281e286dcbad1d2ab110a547d1d38aaa0c205702a5c3ddd5dbb",
+      "adoptionMeaning": "Original test output; full-run failure and targeted pass both retained."
+    },
+    {
+      "path": "Docs/validation/editor-evidence/cold-clone-held-tool-rerun.xml",
+      "group": "unaltered-cold-Editor-XML-evidence",
+      "gitStatus": "??",
+      "bytes": 3114,
+      "sha256": "2d8ef4e7990bd0464960af2b8452334ae174efd934d46d567b31c101b3f0b1d4",
+      "adoptionMeaning": "Original test output; full-run failure and targeted pass both retained."
+    }
+  ],
+  "explicitExclusions": [
+    {
+      "path": "Tools/delivery_deposit_transform_recording.lua",
+      "reason": "Unproven world-transform cache; not adopted or verified."
+    },
+    {
+      "path": ".local-evidence/deposit-transform-staging",
+      "reason": "Quarantined cache candidate and baselines."
+    },
+    {
+      "path": ".local-evidence/float32-staging/wrapper.c",
+      "reason": "Private oracle uses fixed Lua hashseed; production may not adopt."
+    },
+    {
+      "path": "UnityProject/Assets/Game/Scenes",
+      "reason": "Generated scene changes require Root build-state review; no blanket stage recommendation."
+    },
+    {
+      "path": "private cube/SDK caches and old Library/Imported/Resources copies",
+      "reason": "Not public original project input; forbidden shortcut for cold rebuild."
+    }
+  ],
+  "otherWorktreeFiles": "Gameplay/conquest experiments and other agents runtime/Assets files require their owner/root review; intentionally no wildcard recommendation.",
+  "coldXmlEvidence": [
+    {
+      "file": "Docs/validation/editor-evidence/cold-clone-full92.xml",
+      "sha256": "f303e9c9681ce281e286dcbad1d2ab110a547d1d38aaa0c205702a5c3ddd5dbb",
+      "sourceName": "04-all-editmode.xml",
+      "counts": {
+        "total": "92",
+        "passed": "91",
+        "failed": "1",
+        "skipped": "0",
+        "duration": "1095.6538306"
+      },
+      "historicalFailureRetained": true
+    },
+    {
+      "file": "Docs/validation/editor-evidence/cold-clone-held-tool-rerun.xml",
+      "sha256": "2d8ef4e7990bd0464960af2b8452334ae174efd934d46d567b31c101b3f0b1d4",
+      "sourceName": "05-held-tool-rerun.xml",
+      "counts": {
+        "total": "1",
+        "passed": "1",
+        "failed": "0",
+        "skipped": "0",
+        "duration": "39.6885448"
+      },
+      "historicalFailureRetained": false
+    }
+  ]
+}

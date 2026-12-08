@@ -1,0 +1,26 @@
+{
+  "schema": "delivery-editor-fixture-contract-1",
+  "passed": true,
+  "checks": [
+    "current-Editor-Tool-literals-declared-present-and-tracked",
+    "missing-held-tool-fixture-rejected-before-Unity",
+    "present-but-untracked-fixture-rejected-before-clone",
+    "new-literal-Tool-fixture-must-enter-contract"
+  ],
+  "literalInputs": {
+    "Tools/held_tool_visibility_fixture.lua": [
+      "UnityProject/Assets/Game/Tests/Editor/HeldToolVisibilityTests.cs"
+    ],
+    "Tools/presentation_adapter.lua": [
+      "UnityProject/Assets/Game/Tests/Editor/PresentationFrameTests.cs"
+    ]
+  },
+  "inputHashes": {
+    "Tools/held_tool_visibility_fixture.lua": "d44258cd1e10a7fe1357882a2a0c6b4adb0068dcc69413cc865c9432a748c61b",
+    "Tools/presentation_adapter.lua": "b172d30969225a3dd5ebe93361a0d99abff612a2d9b3d9817ff4cd1d5f8ee3c0"
+  },
+  "generatedFixtureScope": "existing preparation manifest; dynamic paths are not inferred",
+  "unityLaunched": false,
+  "GPUUsed": false,
+  "AssetsModified": false
+}

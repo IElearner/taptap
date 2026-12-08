@@ -1,0 +1,600 @@
+{
+  "schema": "animation-matrix-capture-first-attempt-1",
+  "cases": 178,
+  "images": 1780,
+  "captureRenderCompleted": true,
+  "animationAcceptance": false,
+  "diagnosis": "Capture harness did not load referenced UrhoAnimationAsset into TownAssetStore before TownRigView.Apply. OriginalPoseTransition.Sample correctly skipped not-yet-loaded clips; fixtures therefore show rest pose. Ordinary TownSession already loads its animation assets. Fixed harness must re-render all cases.",
+  "staticCases": [
+    {
+      "case": "htCoalMine-r1-s1",
+      "clip": "loosen_coal_enter"
+    },
+    {
+      "case": "htCoalMine-r1-s2",
+      "clip": "loosen_coal"
+    },
+    {
+      "case": "htCoalMine-r1-s3",
+      "clip": "loosen_coal"
+    },
+    {
+      "case": "htIronMine-r1-s1",
+      "clip": "break_iron_vein_enter"
+    },
+    {
+      "case": "htMetallurgists-r1-s1",
+      "clip": "pour_gold_mold_enter"
+    },
+    {
+      "case": "htArmorSmithy-r1-s1",
+      "clip": "shape_shield"
+    },
+    {
+      "case": "htArmorSmithy-r1-s2",
+      "clip": "shape_shield"
+    },
+    {
+      "case": "htArmorSmithy-r1-s3",
+      "clip": "shape_shield"
+    },
+    {
+      "case": "htArmorSmithy-r1-s4",
+      "clip": "shape_shield"
+    },
+    {
+      "case": "htArmorSmithy-r1-s5",
+      "clip": "shape_shield_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r1-s6",
+      "clip": "shape_shield_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r1-s7",
+      "clip": "shape_shield_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r1-s8",
+      "clip": "shape_shield_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r1-s9",
+      "clip": "shape_shield_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r1-s10",
+      "clip": "shape_shield_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r1-s11",
+      "clip": "shape_shield_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r1-s12",
+      "clip": "shape_shield_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r1-s13",
+      "clip": "shape_shield_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r1-s14",
+      "clip": "shape_shield_finished"
+    },
+    {
+      "case": "htArmorSmithy-r2-s1",
+      "clip": "shape_plate"
+    },
+    {
+      "case": "htArmorSmithy-r2-s2",
+      "clip": "shape_plate"
+    },
+    {
+      "case": "htArmorSmithy-r2-s3",
+      "clip": "shape_plate"
+    },
+    {
+      "case": "htArmorSmithy-r2-s4",
+      "clip": "shape_plate"
+    },
+    {
+      "case": "htArmorSmithy-r2-s5",
+      "clip": "shape_plate_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r2-s6",
+      "clip": "shape_plate_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r2-s7",
+      "clip": "shape_plate_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r2-s8",
+      "clip": "shape_plate_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r2-s9",
+      "clip": "shape_plate_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r2-s10",
+      "clip": "shape_plate_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r2-s11",
+      "clip": "shape_plate_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r2-s12",
+      "clip": "shape_plate_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r2-s13",
+      "clip": "shape_plate_shaped"
+    },
+    {
+      "case": "htArmorSmithy-r2-s14",
+      "clip": "shape_plate_finished"
+    },
+    {
+      "case": "htWeaponSmithy-r1-s1",
+      "clip": "finish_sword_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r1-s2",
+      "clip": "finish_sword_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r1-s3",
+      "clip": "finish_sword_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r1-s4",
+      "clip": "finish_sword_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r1-s5",
+      "clip": "finish_sword_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r1-s6",
+      "clip": "finish_sword_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r1-s7",
+      "clip": "finish_sword_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r1-s8",
+      "clip": "finish_sword_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r1-s9",
+      "clip": "finish_sword_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r1-s10",
+      "clip": "finish_sword_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r1-s11",
+      "clip": "finish_sword_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r2-s1",
+      "clip": "finish_pike_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r2-s2",
+      "clip": "finish_pike_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r2-s3",
+      "clip": "finish_pike_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r2-s4",
+      "clip": "finish_pike_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r2-s5",
+      "clip": "finish_pike_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r2-s6",
+      "clip": "finish_pike_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r2-s7",
+      "clip": "finish_pike_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r2-s8",
+      "clip": "finish_pike_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r2-s9",
+      "clip": "finish_pike_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r2-s10",
+      "clip": "finish_pike_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r2-s11",
+      "clip": "finish_pike_blank"
+    },
+    {
+      "case": "htWeaponSmithy-r3-s1",
+      "clip": "fit_crossbow_hardware"
+    },
+    {
+      "case": "htWeaponSmithy-r3-s2",
+      "clip": "fit_crossbow_hardware"
+    },
+    {
+      "case": "htWeaponSmithy-r3-s3",
+      "clip": "fit_crossbow_hardware"
+    },
+    {
+      "case": "htWeaponSmithy-r3-s4",
+      "clip": "fit_crossbow_hardware"
+    },
+    {
+      "case": "htWeaponSmithy-r3-s5",
+      "clip": "fit_crossbow_hardware"
+    },
+    {
+      "case": "htWeaponSmithy-r3-s6",
+      "clip": "fit_crossbow_hardware"
+    },
+    {
+      "case": "htWeaponSmithy-r3-s7",
+      "clip": "fit_crossbow_hardware"
+    },
+    {
+      "case": "htWeaponSmithy-r3-s8",
+      "clip": "fit_crossbow_hardware"
+    },
+    {
+      "case": "htWeaponSmithy-r3-s9",
+      "clip": "fit_crossbow_hardware"
+    },
+    {
+      "case": "htWeaponSmithy-r3-s10",
+      "clip": "fit_crossbow_hardware"
+    },
+    {
+      "case": "htWeaponSmithy-r3-s11",
+      "clip": "fit_crossbow_hardware"
+    },
+    {
+      "case": "htArmorWorkshop-r1-s1",
+      "clip": "stitch_leather_enter"
+    },
+    {
+      "case": "htArmorWorkshop-r1-s2",
+      "clip": "stitch_leather"
+    },
+    {
+      "case": "htArmorWorkshop-r1-s3",
+      "clip": "stitch_leather"
+    },
+    {
+      "case": "htArmorWorkshop-r1-s4",
+      "clip": "stitch_leather"
+    },
+    {
+      "case": "htArmorWorkshop-r1-s5",
+      "clip": "stitch_leather_stitchedFront"
+    },
+    {
+      "case": "htArmorWorkshop-r1-s6",
+      "clip": "stitch_leather_stitchedFront"
+    },
+    {
+      "case": "htArmorWorkshop-r1-s7",
+      "clip": "stitch_leather_stitchedFront"
+    },
+    {
+      "case": "htArmorWorkshop-r1-s8",
+      "clip": "stitch_leather_stitchedFront"
+    },
+    {
+      "case": "htArmorWorkshop-r1-s9",
+      "clip": "stitch_leather_stitchedFront"
+    },
+    {
+      "case": "htArmorWorkshop-r1-s10",
+      "clip": "stitch_leather_stitchedFront"
+    },
+    {
+      "case": "htArmorWorkshop-r1-s11",
+      "clip": "stitch_leather_stitchedFront"
+    },
+    {
+      "case": "htArmorWorkshop-r1-s12",
+      "clip": "stitch_leather_leatherArmor"
+    },
+    {
+      "case": "htArmorWorkshop-r1-s13",
+      "clip": "stitch_leather_leatherArmor"
+    },
+    {
+      "case": "htArmorWorkshop-r2-s1",
+      "clip": "bind_shield_sawnBlank_enter"
+    },
+    {
+      "case": "htArmorWorkshop-r2-s2",
+      "clip": "bind_shield_sawnBlank"
+    },
+    {
+      "case": "htArmorWorkshop-r2-s3",
+      "clip": "bind_shield_sawnBlank"
+    },
+    {
+      "case": "htArmorWorkshop-r2-s4",
+      "clip": "bind_shield_sawnBlank"
+    },
+    {
+      "case": "htArmorWorkshop-r2-s5",
+      "clip": "bind_shield"
+    },
+    {
+      "case": "htArmorWorkshop-r2-s6",
+      "clip": "bind_shield"
+    },
+    {
+      "case": "htArmorWorkshop-r2-s7",
+      "clip": "bind_shield"
+    },
+    {
+      "case": "htArmorWorkshop-r2-s8",
+      "clip": "bind_shield"
+    },
+    {
+      "case": "htArmorWorkshop-r2-s9",
+      "clip": "bind_shield"
+    },
+    {
+      "case": "htArmorWorkshop-r2-s10",
+      "clip": "bind_shield"
+    },
+    {
+      "case": "htArmorWorkshop-r2-s11",
+      "clip": "bind_shield"
+    },
+    {
+      "case": "htArmorWorkshop-r2-s12",
+      "clip": "bind_shield_woodenShield"
+    },
+    {
+      "case": "htArmorWorkshop-r2-s13",
+      "clip": "bind_shield_woodenShield"
+    },
+    {
+      "case": "htStables-r1-s1",
+      "clip": "groom_horse"
+    },
+    {
+      "case": "htStables-r1-s2",
+      "clip": "groom_horse"
+    },
+    {
+      "case": "htStables-r1-s3",
+      "clip": "groom_horse"
+    },
+    {
+      "case": "htStables-r1-s4",
+      "clip": "groom_horse"
+    },
+    {
+      "case": "htStables-r1-s5",
+      "clip": "groom_horse"
+    },
+    {
+      "case": "htArmorSmithy-r1-placeMaterial-b2",
+      "clip": "placeMaterial_htArmorSmithy_wtIronShield_wtCoal_1"
+    },
+    {
+      "case": "htArmorSmithy-r1-collectOutput-b1",
+      "clip": "collectOutput_htArmorSmithy_wtIronShield_wtIronShield_1"
+    },
+    {
+      "case": "htArmorSmithy-r2-placeMaterial-b2",
+      "clip": "placeMaterial_htArmorSmithy_wtIronArmor_wtCoal_1"
+    },
+    {
+      "case": "htArmorSmithy-r2-collectOutput-b1",
+      "clip": "collectOutput_htArmorSmithy_wtIronArmor_wtIronArmor_1"
+    },
+    {
+      "case": "htArmorWorkshop-r1-placeMaterial-b1",
+      "clip": "bench_wtLeatherArmor_placeMaterial_1"
+    },
+    {
+      "case": "htArmorWorkshop-r1-collectOutput-b1",
+      "clip": "bench_wtLeatherArmor_collectOutput_1"
+    },
+    {
+      "case": "htArmorWorkshop-r2-placeMaterial-b1",
+      "clip": "bench_wtWoodenShield_placeMaterial_1"
+    },
+    {
+      "case": "htArmorWorkshop-r2-collectOutput-b1",
+      "clip": "bench_wtWoodenShield_collectOutput_1"
+    },
+    {
+      "case": "htCoalMine-r1-collectOutput-b1",
+      "clip": "collectOutput_htCoalMine_wtCoal_1"
+    },
+    {
+      "case": "htIronMine-r1-collectOutput-b1",
+      "clip": "collectOutput_htIronMine_wtIronOre_1"
+    },
+    {
+      "case": "htIronSmithy-r1-placeMaterial-b1",
+      "clip": "placeMaterial_htIronSmithy_wtIronOre_1"
+    },
+    {
+      "case": "htIronSmithy-r1-placeMaterial-b2",
+      "clip": "placeMaterial_htIronSmithy_wtCoal_1"
+    },
+    {
+      "case": "htIronSmithy-r1-collectOutput-b1",
+      "clip": "collectOutput_htIronSmithy_wtIron_1"
+    },
+    {
+      "case": "htMetallurgists-r1-placeMaterial-b1",
+      "clip": "placeMaterial_htMetallurgists_wtGoldOre_1"
+    },
+    {
+      "case": "htMetallurgists-r1-placeMaterial-b2",
+      "clip": "placeMaterial_htMetallurgists_wtCoal_1"
+    },
+    {
+      "case": "htMetallurgists-r1-collectOutput-b1",
+      "clip": "collectOutput_htMetallurgists_wtGold_1"
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b1",
+      "clip": "pour_corn_stall_1"
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b2",
+      "clip": "pour_corn_stall_1"
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b3",
+      "clip": "pour_corn_stall_1"
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b5",
+      "clip": "hand_feed_yard_age0"
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b6",
+      "clip": "hand_feed_yard_age1"
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b7",
+      "clip": "hand_feed_yard_age2"
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b8",
+      "clip": "hand_feed_yard_age3"
+    },
+    {
+      "case": "htStables-r1-placeMaterial-b9",
+      "clip": "hand_feed_yard_age4"
+    },
+    {
+      "case": "htWeaponSmithy-r1-placeMaterial-b1",
+      "clip": "placeMaterial_htWeaponSmithy_wtSword_wtIron_1"
+    },
+    {
+      "case": "htWeaponSmithy-r1-placeMaterial-b2",
+      "clip": "placeMaterial_htWeaponSmithy_wtSword_wtCoal_1"
+    },
+    {
+      "case": "htWeaponSmithy-r1-collectOutput-b1",
+      "clip": "collectOutput_htWeaponSmithy_wtSword_wtSword_1"
+    },
+    {
+      "case": "htWeaponSmithy-r2-placeMaterial-b1",
+      "clip": "placeMaterial_htWeaponSmithy_wtPike_wtIron_1"
+    },
+    {
+      "case": "htWeaponSmithy-r2-placeMaterial-b2",
+      "clip": "placeMaterial_htWeaponSmithy_wtPike_wtCoal_1"
+    },
+    {
+      "case": "htWeaponSmithy-r2-collectOutput-b1",
+      "clip": "collectOutput_htWeaponSmithy_wtPike_wtPike_1"
+    },
+    {
+      "case": "htWeaponSmithy-r3-placeMaterial-b1",
+      "clip": "placeMaterial_htWeaponSmithy_wtCrossbow_wtIron_1"
+    },
+    {
+      "case": "htWeaponSmithy-r3-placeMaterial-b2",
+      "clip": "placeMaterial_htWeaponSmithy_wtCrossbow_wtCoal_1"
+    },
+    {
+      "case": "htWeaponSmithy-r3-collectOutput-b1",
+      "clip": "collectOutput_htWeaponSmithy_wtCrossbow_wtCrossbow_1"
+    },
+    {
+      "case": "utBowman-idle",
+      "clip": "idle"
+    },
+    {
+      "case": "utBowman-attack",
+      "clip": "attack"
+    },
+    {
+      "case": "utBowman-guard",
+      "clip": "guard"
+    },
+    {
+      "case": "utBowman-die",
+      "clip": "idle"
+    },
+    {
+      "case": "utKnight-idle",
+      "clip": "ride_idle"
+    },
+    {
+      "case": "utKnight-attack",
+      "clip": "ride_attack"
+    },
+    {
+      "case": "utKnight-die",
+      "clip": "ride_idle"
+    },
+    {
+      "case": "utPikeman-idle",
+      "clip": "idle"
+    },
+    {
+      "case": "utPikeman-attack",
+      "clip": "attack"
+    },
+    {
+      "case": "utPikeman-guard",
+      "clip": "guard"
+    },
+    {
+      "case": "utPikeman-die",
+      "clip": "idle"
+    },
+    {
+      "case": "utScout-guard",
+      "clip": "ride_guard"
+    },
+    {
+      "case": "utSwordFighter-idle",
+      "clip": "idle"
+    },
+    {
+      "case": "utSwordFighter-attack",
+      "clip": "attack"
+    },
+    {
+      "case": "utSwordFighter-guard",
+      "clip": "guard"
+    },
+    {
+      "case": "utSwordFighter-die",
+      "clip": "idle"
+    },
+    {
+      "case": "utVagabond-idle",
+      "clip": "ride_idle"
+    }
+  ],
+  "separateConfirmedMigrationOmission": "Military weapon selection block was omitted from generated attachments; original-source fix pending actual military regression.",
+  "wholeMigrationAccepted": false
+}

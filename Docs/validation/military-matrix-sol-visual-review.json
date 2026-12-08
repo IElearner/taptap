@@ -1,0 +1,53 @@
+{
+  "reviewer": "native Sol root",
+  "capture": "Captures/AnimationMatrixComplete",
+  "fullImagesViewed": [
+    {
+      "name": "utBowman-attack-02-yaw30.png",
+      "sha256": "ad59db5062e0cd3721fb58d38cf353823d61e9ce8213815cbf1c22b614a631f5"
+    },
+    {
+      "name": "utCrossbowman-attack-02-yaw30.png",
+      "sha256": "e2a1db64bd627dcff2bbda9f00c87c59ca844b3fc77d42eba41a3e196668251c"
+    },
+    {
+      "name": "utKnight-walk-02-yaw30.png",
+      "sha256": "803b4b80a00dcce308ebd92d4c7a35621627ba789bf26546ba0d8784e50b2f03"
+    },
+    {
+      "name": "utVagabond-attack-02-yaw30.png",
+      "sha256": "d5092259be86c98d3a64700dc4087f28a3bde75bffdf03fdf3c90451c9dae878"
+    },
+    {
+      "name": "utBowman-attack-03-yaw150.png",
+      "sha256": "d760fbee2d3e92df1de6b134efa39bb13c4ab94af9fcaa8b7e713bdbabebc185"
+    },
+    {
+      "name": "utCrossbowman-attack-03-yaw150.png",
+      "sha256": "3b3458b7ab298e69072462a870e09fb80682f802701c066f9c377e0e493663eb"
+    },
+    {
+      "name": "utKnight-attack-03-yaw150.png",
+      "sha256": "89eff12018f57a4f501918db5857c4c5c73af64bffd6b250a16a0358abcff56b"
+    },
+    {
+      "name": "utVagabond-die-03-yaw150.png",
+      "sha256": "ef9e481f9404c25844a4dd005291429ecb60758ac73b2a7f633841c3dca90aa8"
+    }
+  ],
+  "definiteNewRuntimeBugFound": false,
+  "unresolved": [
+    {
+      "image": "utVagabond-die-03-yaw150.png",
+      "observation": "Vagabond remains upright/mounted at die-labelled sample",
+      "classification": "source mode and fixture semantics under review; no runtime correction authorized by this observation"
+    }
+  ],
+  "excluded": [
+    "live bow-string/fishing-line post-bone finalizers",
+    "actual combat transitions",
+    "whole animation sequence acceptance",
+    "original-engine paired visual acceptance"
+  ],
+  "wholeMigrationAccepted": false
+}
