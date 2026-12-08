@@ -75,7 +75,11 @@ namespace MerchantKnights.Runtime
             }
             Timed(ref timer,"ui-thoughts-input");var value=Session.Widgets.TownThoughtsFromPresentation(points,CameraState());Timed(ref timer,"ui-thoughts-bridge");Apply(value);Timed(ref timer,"ui-thoughts-apply");
         }
-        public void LoadedCamera(LuaTable saved=null){Refresh();Apply(Session.Widgets.TownLoadedCamera(saved));}
+        public void LoadedCamera(LuaTable saved=null)
+        {
+            Refresh();Apply(Session.Widgets.TownLoadedCamera(saved));
+            Failure=null;enabled=true;
+        }
         public void LoadFailure(string message,bool initial=false)=>Apply(Session.Widgets.TownLoadFailure(message,initial));
         public void QuickSave(){try{Apply(Session.Widgets.SaveTown("quick"));}catch(Exception error){Fail(error);}}
         private void Update()

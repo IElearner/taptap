@@ -74,6 +74,7 @@ return function(host)
   elseif kind=='startStroke'then Normal.StartStroke(state,x,y)
   elseif kind=='extendStroke'then Normal.ExtendStroke(state,x,y)
   elseif kind=='endStroke'then Normal.EndStroke(state)
+  elseif kind=='cancelStroke'then Normal.CancelStroke(state)
   elseif kind=='select'then
    if state.placement then
     local p=state.placement

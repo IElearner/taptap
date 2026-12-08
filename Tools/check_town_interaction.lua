@@ -30,6 +30,8 @@ action('placeRoad','stone');x,y=position('road','stone')
 count=session.authority.nextId
 host.TownPointer('startStroke',x,y);host.TownPointer('endStroke');assert(s.roadStroke and #s.roadStroke.cells==1 and session.authority.nextId==count)
 action('undoRoadPlan');assert(not s.roadStroke and s.placement)
+host.TownPointer('startStroke',x,y);host.TownPointer('cancelStroke')
+assert(s.placement and not s.roadStroke and session.authority.nextId==count)
 host.TownPointer('startStroke',x,y);action('cancelRoadPlan');assert(not s.placement and not s.roadStroke and session.authority.nextId==count)
 action('placeRoad','stone');host.TownPointer('startStroke',x,y);host.TownPointer('endStroke');action('confirmRoadPlan');assert(not s.placement and not s.roadStroke)
 -- Fields use the same original staged stroke workflow.

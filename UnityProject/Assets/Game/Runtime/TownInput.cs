@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace MerchantKnights.Runtime
@@ -50,14 +51,17 @@ namespace MerchantKnights.Runtime
             Rig.Pan(from,to,Session.Authority.Ground);
         }
         private sealed class Finger{public Vector2 Point;public float Distance;public bool World,Road,Pinched;}
-        private readonly System.Collections.Generic.Dictionary<int,Finger> fingers=new System.Collections.Generic.Dictionary<int,Finger>();
+        private readonly Dictionary<int,Finger> fingers=new Dictionary<int,Finger>();
         private int pairA=-1,pairB=-1;private Vector2 pairPointA,pairPointB;
-        private void TouchInput()
+        private static readonly Func<int,Touch> InputTouch=Input.GetTouch;
+        private void TouchInput()=>ProcessTouches(Input.touchCount,InputTouch);
+        private void ProcessTouches(int count,Func<int,Touch> readTouch)
         {
-            var ended=new System.Collections.Generic.List<int>();
-            for(int i=0;i<Input.touchCount;i++)
+            var ended=new List<int>();
+            for(int i=0;i<count;i++)
             {
-                var touch=Input.GetTouch(i);var point=touch.position;
+                var touch=readTouch(i);var point=touch.position;
+                if(touch.phase==TouchPhase.Canceled){CancelFinger(touch.fingerId);continue;}
                 if(touch.phase==TouchPhase.Began)
                 {
                     if(road&&Interaction)Interaction.Pointer("endStroke",point);button=-1;road=false;
@@ -73,9 +77,9 @@ namespace MerchantKnights.Runtime
                 if(value.Road){if(!value.Pinched&&!other&&World(point)&&Interaction)Interaction.Pointer("extendStroke",point);}
                 else if(!other&&value.World&&!(value.Pinched&&Interaction&&Interaction.StrokeMode))Pan(value.Point,point);
                 value.Distance+=Mathf.Abs(delta.x)+Mathf.Abs(delta.y);value.Point=point;
-                if(touch.phase==TouchPhase.Ended||touch.phase==TouchPhase.Canceled)ended.Add(touch.fingerId);
+                if(touch.phase==TouchPhase.Ended)ended.Add(touch.fingerId);
             }
-            var ids=new System.Collections.Generic.List<int>();foreach(var entry in fingers)if(entry.Value.World)ids.Add(entry.Key);ids.Sort();
+            var ids=new List<int>();foreach(var entry in fingers)if(entry.Value.World)ids.Add(entry.Key);ids.Sort();
             if(ids.Count>=2)
             {
                 int a=ids[0],b=ids[1];var pa=fingers[a].Point;var pb=fingers[b].Point;fingers[a].Pinched=fingers[b].Pinched=true;
@@ -92,13 +96,36 @@ namespace MerchantKnights.Runtime
             }
             foreach(int id in ended)
             {
-                var value=fingers[id];
+                if(!fingers.TryGetValue(id,out var value))continue;
                 if(value.Road){if(!value.Pinched&&Interaction)Interaction.Pointer("endStroke",value.Point);}
                 else if(value.World&&!value.Pinched&&value.Distance<10&&Interaction)Interaction.Pointer("select",value.Point);
                 fingers.Remove(id);if(pairA==id||pairB==id){pairA=pairB=-1;}
             }
             if(fingers.Count<2)pairA=pairB=-1;
         }
-        private void OnDisable(){button=-1;road=false;fingers.Clear();pairA=pairB=-1;}
+        private void CancelFinger(int id)
+        {
+            if(!fingers.ContainsKey(id))return;
+            foreach(var value in fingers.Values)
+            {
+                if(value.Road)CancelStroke();
+                value.Road=false;value.Pinched=true;
+            }
+            fingers.Remove(id);pairA=pairB=-1;
+        }
+        private void CancelStroke()
+        {
+            if(Session&&Session.Ready&&Session.Widgets!=null&&Interaction)Interaction.Pointer("cancelStroke",Vector2.zero);
+        }
+        private void ResetGestures()
+        {
+            bool hasStroke=road;
+            foreach(var finger in fingers.Values)hasStroke|=finger.Road;
+            if(hasStroke)CancelStroke();
+            button=-1;road=false;fingers.Clear();pairA=pairB=-1;
+        }
+        private void OnApplicationFocus(bool focused){if(!focused)ResetGestures();}
+        private void OnApplicationPause(bool paused){if(paused)ResetGestures();}
+        private void OnDisable()=>ResetGestures();
     }
 }

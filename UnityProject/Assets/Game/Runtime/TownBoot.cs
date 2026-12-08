@@ -44,9 +44,14 @@ namespace MerchantKnights.Runtime
         }
         private IEnumerator Load(string slot)
         {
-            busy=true;var operations=new StackEnumerator(session.Load(slot));while(operations.MoveNext())yield return operations.Current;
-            if(operations.Error!=null)session.InterfaceView.LoadFailure(LoadMessage(operations.Error));
-            busy=false;
+            busy=true;
+            try
+            {
+                using var operations=new StackEnumerator(session.Load(slot));
+                while(operations.MoveNext())yield return operations.Current;
+                if(operations.Error!=null)session.InterfaceView.LoadFailure(LoadMessage(operations.Error));
+            }
+            finally{busy=false;}
         }
         private IEnumerator Open(LuaTable options,string slot,bool review,bool legacy=false)
         {
@@ -91,7 +96,7 @@ namespace MerchantKnights.Runtime
                 session.SetPaused(true);input.enabled=false;showingMenu=true;menu.Restart();
             }
         }
-        private sealed class StackEnumerator:IEnumerator
+        private sealed class StackEnumerator:IEnumerator,IDisposable
         {
             private readonly System.Collections.Generic.Stack<IEnumerator> stack=new System.Collections.Generic.Stack<IEnumerator>();
             public Exception Error;public object Current{get;private set;}
@@ -100,12 +105,13 @@ namespace MerchantKnights.Runtime
             {
                 while(stack.Count>0)
                 {
-                    bool moved;try{moved=stack.Peek().MoveNext();}catch(Exception error){Error=error;return false;}
-                    if(!moved){stack.Pop();continue;}Current=stack.Peek().Current;if(Current is IEnumerator nested){stack.Push(nested);continue;}return true;
+                    bool moved;try{moved=stack.Peek().MoveNext();}catch(Exception error){Error=error;Dispose();return false;}
+                    if(!moved){(stack.Pop() as IDisposable)?.Dispose();continue;}Current=stack.Peek().Current;if(Current is IEnumerator nested){stack.Push(nested);continue;}return true;
                 }
                 return false;
             }
             public void Reset()=>throw new NotSupportedException();
+            public void Dispose(){while(stack.Count>0)(stack.Pop() as IDisposable)?.Dispose();}
         }
     }
 }

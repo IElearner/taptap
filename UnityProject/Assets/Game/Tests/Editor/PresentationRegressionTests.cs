@@ -64,5 +64,32 @@ namespace MerchantKnights.Tests
             }
             finally{Object.DestroyImmediate(root);}
         }
+        [Test]public void NearbyUnselectedBakeryLoadsItsOwnWorkpiece()
+        {
+            var root=new GameObject("NearbyBakeryWorkpiece");var game=root.AddComponent<TownSession>();
+            game.AutoStart=false;game.BundledReview=true;game.EnableOriginalInterface=true;
+            var camera=root.AddComponent<Camera>();var rig=root.AddComponent<TownCameraRig>();rig.Camera=camera;
+            rig.DisplaySizeOverride=new Vector2Int(1280,720);camera.aspect=1280f/720;game.CameraRig=rig;
+            try
+            {
+                game.InitializeSynchronously();
+                var piece=game.PoseFrame.Table("workpieces").First(x=>((LuaTable)x.Value).Get("prop")as string=="dough");
+                long building=((LuaTable)piece.Value).Integer("building");
+                var row=(LuaTable)game.PoseFrame.Table("buildings")[building];
+                rig.Span=6;rig.Focus=TownValues.Vector(row.Table("position"))+Vector3.up;rig.Apply();
+                game.Advance(0);
+                Assert.That(game.InterfaceView.Extra.Get("selectedId"),Is.Null);
+                var view=root.transform.Find("Building-"+building).GetComponent<TownBuildingView>();
+                Assert.That(view.Detailed,Is.True);
+                var actual=game.Workpieces.Node((string)piece.Key);
+                Assert.That(actual,Is.Not.Null,"A cold, unselected interior must load its visible dough.");
+                Assert.That(actual.gameObject.activeInHierarchy,Is.True);
+                rig.Span=200;rig.Apply();game.Advance(0);
+                Assert.That(actual.gameObject.activeInHierarchy,Is.False);
+                game.InspectBuilding(building);
+                Assert.That(game.Workpieces.Node((string)piece.Key).gameObject.activeInHierarchy,Is.True);
+            }
+            finally{Object.DestroyImmediate(root);}
+        }
     }
 }

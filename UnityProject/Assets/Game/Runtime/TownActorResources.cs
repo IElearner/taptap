@@ -31,17 +31,28 @@ namespace MerchantKnights.Runtime
             return resource;
         }
         public bool Begin(LuaTable row)=>pending.Add((string)row.Get("key"));
-        private void Complete(string key){authority.ActorResourcesReady(new LuaTable{[1L]=key});pending.Remove(key);}
+        private void Complete(string key)=>authority.ActorResourcesReady(new LuaTable{[1L]=key});
         public IEnumerator Load(LuaTable row)
         {
-            string kind=(string)row.Get("kind"),path=Resolve(kind,(string)row.Get("path"));
-            if(kind=="Model")yield return store.LoadAsync<GameObject>(path);else if(kind=="Animation")yield return store.LoadAsync<UrhoAnimationAsset>(path);else yield return store.LoadAsync<Material>(path);
-            Complete((string)row.Get("key"));
+            string key=(string)row.Get("key");
+            try
+            {
+                string kind=(string)row.Get("kind"),path=Resolve(kind,(string)row.Get("path"));
+                if(kind=="Model")yield return store.LoadAsync<GameObject>(path);else if(kind=="Animation")yield return store.LoadAsync<UrhoAnimationAsset>(path);else yield return store.LoadAsync<Material>(path);
+                Complete(key);
+            }
+            finally{pending.Remove(key);}
         }
         public void LoadSynchronously(LuaTable row)
         {
-            string kind=(string)row.Get("kind"),path=Resolve(kind,(string)row.Get("path"));
-            if(kind=="Model")store.Load<GameObject>(path);else if(kind=="Animation")store.Load<UrhoAnimationAsset>(path);else store.Load<Material>(path);Complete((string)row.Get("key"));
+            string key=(string)row.Get("key");
+            try
+            {
+                string kind=(string)row.Get("kind"),path=Resolve(kind,(string)row.Get("path"));
+                if(kind=="Model")store.Load<GameObject>(path);else if(kind=="Animation")store.Load<UrhoAnimationAsset>(path);else store.Load<Material>(path);
+                Complete(key);
+            }
+            finally{pending.Remove(key);}
         }
         public static bool EntryReady(LuaTable frame)
         {

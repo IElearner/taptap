@@ -25,8 +25,12 @@ namespace MerchantKnights.Runtime
                 string prop=(string)row.Get("prop");
                 if(item==null||!item.Node||item.Prop!=prop)
                 {
+                    if(item?.Node)
+                    {
+                        item.Node.SetActive(false);Remove(item.Node);items.Remove(key);
+                    }
                     var prefab=store.Get<GameObject>(catalog.Prop(prop));if(!prefab)continue;
-                    if(item!=null)Remove(item.Node);item=new Item{Prop=prop,Node=Instantiate(prefab,parent)};item.Node.name="OriginalWorkpiece-"+prop+"-"+key;items[key]=item;
+                    item=new Item{Prop=prop,Node=Instantiate(prefab,parent)};item.Node.name="OriginalWorkpiece-"+prop+"-"+key;items[key]=item;
                 }
                 item.Node.SetActive(true);var node=item.Node.transform;node.SetParent(parent,false);node.localPosition=TownValues.Vector(row.Table("position"));node.localScale=TownValues.Vector(row.Table("scale"));
                 var q=row.Table("rotation");node.localRotation=new Quaternion(TownValues.Number(q[1L]),TownValues.Number(q[2L]),TownValues.Number(q[3L]),TownValues.Number(q[4L]));

@@ -55,21 +55,31 @@ namespace MerchantKnights.Runtime
         private LuaTable frame,environmentFrame,constructionFrame,depositFrame;private Light sun;private bool editorSynchronous;
         private GenerationSaveStore saves;
         private double presentationEngineDelta;private long presentationFrameToken;
+        private long failureRevision;
+        private bool loadingSnapshot;
         private byte[] initialTerrainGeometry;
         private bool? environmentDistant;
         private IEnumerator Start(){if(AutoStart)yield return Guard(Initialize());}
         private IEnumerator Guard(IEnumerator operation)
         {
             var stack=new Stack<IEnumerator>();stack.Push(operation);
-            while(stack.Count>0)
+            try
             {
-                object current=null;bool moved=false;
-                try{moved=stack.Peek().MoveNext();if(moved)current=stack.Peek().Current;}
-                catch(Exception error){Failure=error.ToString();clock.SetPaused(true);Debug.LogException(error);yield break;}
-                if(!moved){stack.Pop();continue;}
-                if(current is IEnumerator nested){stack.Push(nested);continue;}
-                yield return current;
+                while(stack.Count>0)
+                {
+                    object current=null;bool moved=false;
+                    try{moved=stack.Peek().MoveNext();if(moved)current=stack.Peek().Current;}
+                    catch(Exception error){ReportFailure(error);yield break;}
+                    if(!moved){(stack.Pop() as IDisposable)?.Dispose();continue;}
+                    if(current is IEnumerator nested){stack.Push(nested);continue;}
+                    yield return current;
+                }
             }
+            finally{while(stack.Count>0)(stack.Pop() as IDisposable)?.Dispose();}
+        }
+        private void ReportFailure(Exception error)
+        {
+            failureRevision++;Failure=error.ToString();clock.SetPaused(true);Debug.LogException(error);
         }
         private void CreateAuthority()
         {
@@ -159,16 +169,35 @@ namespace MerchantKnights.Runtime
         public IEnumerator Initialize()
         {
             CreateAuthority();
-            for(int attempt=0;!TownActorResources.EntryReady(frame);attempt++)
-            {
-                if(attempt>1024)throw new InvalidOperationException("Original actor entry resources did not settle.");
-                foreach(var request in TownActorResources.Requests(frame))if(actorResources.Begin(request))yield return actorResources.Load(request);
-                frame=ReadFrame();
-            }
+            yield return WaitForActorEntry();
             foreach(var entry in catalog.Materials)yield return store.LoadAsync<Material>(entry.Resource);
             foreach(string path in RequiredModels(frame).Concat(EnvironmentView.RequiredModels(environmentFrame,catalog)).Concat(AuxiliaryModels()).Distinct())yield return store.LoadAsync<GameObject>(path);
             foreach(string path in RequiredAnimations(frame).Distinct())yield return store.LoadAsync<UrhoAnimationAsset>(path);
-            FinishInitialize();
+            FinishInitialize();MarkReady();
+        }
+        private IEnumerator WaitForActorEntry()
+        {
+            const double stalledSeconds=60;
+            long priorFailure=failureRevision;
+            double lastCompletion=Time.realtimeSinceStartupAsDouble;
+            while(!TownActorResources.EntryReady(frame))
+            {
+                bool started=false;
+                foreach(var request in TownActorResources.Requests(frame))
+                {
+                    if(!actorResources.Begin(request))continue;
+                    started=true;
+                    yield return actorResources.Load(request);
+                    lastCompletion=Time.realtimeSinceStartupAsDouble;
+                }
+                // Existing async requests may belong to the view before a restore.
+                // They still complete into the shared store and current Lua stream.
+                if(!started)yield return null;
+                if(failureRevision!=priorFailure)throw new InvalidOperationException(Failure);
+                if(Time.realtimeSinceStartupAsDouble-lastCompletion>=stalledSeconds)
+                    throw new InvalidOperationException("Original actor entry resources did not settle.");
+                frame=ReadFrame();
+            }
         }
         public void InitializeSynchronously()
         {
@@ -182,19 +211,22 @@ namespace MerchantKnights.Runtime
             foreach(var entry in catalog.Materials)store.Load<Material>(entry.Resource);
             foreach(string path in RequiredModels(frame).Concat(EnvironmentView.RequiredModels(environmentFrame,catalog)).Concat(AuxiliaryModels()).Distinct())store.Load<GameObject>(path);
             foreach(string path in RequiredAnimations(frame).Distinct())store.Load<UrhoAnimationAsset>(path);
-            FinishInitialize();
+            FinishInitialize();MarkReady();
         }
         private void FinishInitialize()
         {
             Terrain.Apply(initialTerrainGeometry??Authority.TerrainGeometry());initialTerrainGeometry=null;ApplyFrame(frame);EnvironmentView.Apply(environmentFrame,catalog,store);
             ApplyAuxiliaryFrames();
             if(CameraRig!=null)CameraRig.Overview(frame.Table("buildings"));
-            Ready=true;
             if(EnableOriginalInterface)
             {
                 if(!InterfaceView){InterfaceView=new GameObject("OriginalTownInterface").AddComponent<OriginalTownInterface>();InterfaceView.transform.SetParent(transform,false);InterfaceView.Session=this;InterfaceView.ActionRequested+=value=>InterfaceAction?.Invoke(value);}
                 InterfaceView.Initialize();
             }
+        }
+        private void MarkReady()
+        {
+            Ready=true;
             Debug.Log("TOWN_READY buildings="+BuildingCount+" actors="+ActorCount+" terrainVertices="+Terrain.VertexCount+" tick="+Tick);
         }
         private bool EnvironmentDistant=>frame?.Get("visualSelection")is LuaTable selection&&selection.Get("environmentDistant")is bool far&&far;
@@ -216,9 +248,18 @@ namespace MerchantKnights.Runtime
                 var row=(LuaTable)entry.Value;if((string)row.Get("state")!="complete")continue;var asset=catalog.Building((string)row.Get("kind"));
                 bool bound=row.Get("boundDeposit")is bool hasDeposit&&hasDeposit;
                 yield return asset.ExteriorFor(bound);
-                if(row.Get("visual")is LuaTable visual?visual.Get("wantsDetail")is bool detail&&detail:inspectedBuilding==(long)entry.Key)yield return asset.InteriorFor(row.Integer("recipeIndex"),bound).Resource;
+                if(WantsDetail((long)entry.Key,row))yield return asset.InteriorFor(row.Integer("recipeIndex"),bound).Resource;
             }
-            if(value.Get("workpieces")is LuaTable pieces)foreach(LuaTable piece in pieces.Values)if(inspectedBuilding==piece.Integer("building"))yield return catalog.Prop((string)piece.Get("prop"));
+            if(value.Get("workpieces")is LuaTable pieces)
+            {
+                var rows=value.Table("buildings");
+                foreach(LuaTable piece in pieces.Values)
+                {
+                    long id=piece.Integer("building");
+                    if(rows.TryGetValue(id,out var candidate)&&candidate is LuaTable row&&(string)row.Get("state")=="complete"&&WantsDetail(id,row))
+                        yield return catalog.Prop((string)piece.Get("prop"));
+                }
+            }
             foreach(LuaTable row in value.Table("units").Values)
             {
                 if(row.Get("wantsNear")is bool wanted&&!wanted&&row.Get("nearVisible")is bool close&&!close)continue;
@@ -226,6 +267,8 @@ namespace MerchantKnights.Runtime
                 if(row.Table("animation").Get("attachments")is LuaTable attachments)foreach(LuaTable item in attachments.Values)yield return catalog.Prop((string)item.Get("prop"));
             }
         }
+        private bool WantsDetail(long id,LuaTable row)=>row.Get("visual")is LuaTable visual?
+            visual.Get("wantsDetail")is bool detail&&detail:inspectedBuilding==id;
         private TownActorAsset ActorAsset(LuaTable row)
         {
             string model=(string)row.Table("animation").Get("model");
@@ -254,7 +297,12 @@ namespace MerchantKnights.Runtime
         private void Request<T>(string path)where T:UnityEngine.Object
         {
             if(editorSynchronous){store.Load<T>(path);return;}
-            if(requested.Add(path))StartCoroutine(Guard(store.LoadAsync<T>(path)));
+            if(requested.Add(path))StartCoroutine(Guard(LoadRequested<T>(path)));
+        }
+        private IEnumerator LoadRequested<T>(string path)where T:UnityEngine.Object
+        {
+            try{yield return store.LoadAsync<T>(path);}
+            finally{requested.Remove(path);}
         }
         private void ApplyFrame(LuaTable value)
         {
@@ -269,8 +317,8 @@ namespace MerchantKnights.Runtime
                     if((string)row.Get("state")!="complete")continue;
                     instance=new GameObject("Building-"+id);instance.transform.SetParent(transform,false);instance.AddComponent<TownBuildingView>().Bind(catalog.Building((string)row.Get("kind")));buildings.Add(id,instance);
                 }
-                var visual=row.Get("visual")as LuaTable;bool detailed=visual==null?inspectedBuilding==id:visual.Get("wantsDetail")is bool detail&&detail;
-                instance.GetComponent<TownBuildingView>().Apply(row,detailed,store);instance.SetActive(visual==null||!(visual.Get("visible")is bool show)||show);
+                var visual=row.Get("visual")as LuaTable;
+                instance.GetComponent<TownBuildingView>().Apply(row,WantsDetail(id,row),store);instance.SetActive(visual==null||!(visual.Get("visible")is bool show)||show);
                 instance.transform.localPosition=TownValues.Vector(row.Table("position"));
             }
             foreach(long id in buildings.Keys.Where(x=>!live.Contains(x)).ToArray()){Remove(buildings[id]);buildings.Remove(id);}
@@ -381,31 +429,36 @@ namespace MerchantKnights.Runtime
         }
         public IEnumerator LoadSnapshot(string payload)
         {
+            if(loadingSnapshot)throw new InvalidOperationException("A town restore is already in progress.");
             var data=(LuaTable)ExactSaveCodec.Decode(payload).Data;
             if(!(data.Get("version")is long version)||version!=1)throw new FormatException("Incompatible save version.");
-            // Original RestoreSnapshot validates the candidate before swapping the live authority.
-            Authority.RestoreSnapshot(payload);frameStrings.Clear();
-            initialTerrainGeometry=Authority.TerrainGeometry();
-            Ready=false;BundledReview=false;clock.SetPaused(false);clock.RestoreLegacySpeed(data.Table("world").Integer("speed"));Authority.SetDisplaySpeed(clock.DisplaySpeed);
-            CreateObjectViews();
-            if(CameraRig&&data.Get("camera")is LuaTable initialCamera)CameraRig.Restore(initialCamera);
-            environmentFrame=ReadEnvironment();frame=ReadFrame();environmentFrame=ReadEnvironment();
-            for(int attempt=0;!TownActorResources.EntryReady(frame);attempt++)
+            long priorFailure=failureRevision;
+            loadingSnapshot=true;
+            try
             {
-                if(attempt>1024)throw new InvalidOperationException("Original loaded actor resources did not settle.");
-                foreach(var request in TownActorResources.Requests(frame))if(actorResources.Begin(request))yield return actorResources.Load(request);
-                frame=ReadFrame();
+                // The source validates a save before swapping the live authority.
+                Authority.RestoreSnapshot(payload);
+                Ready=false;BundledReview=false;inspectedBuilding=null;frameStrings.Clear();
+                initialTerrainGeometry=Authority.TerrainGeometry();
+                clock.SetPaused(false);clock.RestoreLegacySpeed(data.Table("world").Integer("speed"));Authority.SetDisplaySpeed(clock.DisplaySpeed);
+                CreateObjectViews();
+                if(CameraRig&&data.Get("camera")is LuaTable initialCamera)CameraRig.Restore(initialCamera);
+                environmentFrame=ReadEnvironment();frame=ReadFrame();environmentFrame=ReadEnvironment();
+                yield return WaitForActorEntry();
+                Remove(EnvironmentView.gameObject);EnvironmentView=new GameObject("OriginalEnvironment").AddComponent<TownEnvironmentView>();EnvironmentView.transform.SetParent(transform,false);
+                foreach(var instance in buildings.Values)Remove(instance);buildings.Clear();foreach(var actor in actors.Values)Remove((actor.UnitRoot?actor.UnitRoot:actor.transform).gameObject);actors.Clear();
+                Remove(Workpieces.gameObject);Workpieces=new GameObject("OriginalWorkpieces").AddComponent<TownWorkpieces>();Workpieces.transform.SetParent(transform,false);
+                CreateAuxiliaryViews();ReadAuxiliaryFrames();
+                Remove(Terrain.gameObject);Terrain=new GameObject("OriginalTerrain").AddComponent<TownTerrainView>();Terrain.transform.SetParent(transform,false);Terrain.Bind(catalog,store);
+                foreach(string path in RequiredModels(frame).Concat(EnvironmentView.RequiredModels(environmentFrame,catalog)).Concat(AuxiliaryModels()).Distinct())yield return store.LoadAsync<GameObject>(path);
+                foreach(string path in RequiredAnimations(frame).Distinct())yield return store.LoadAsync<UrhoAnimationAsset>(path);
+                if(failureRevision!=priorFailure)throw new InvalidOperationException(Failure);
+                FinishInitialize();
+                if(InterfaceView)InterfaceView.LoadedCamera(data.Get("camera")as LuaTable);
+                else if(CameraRig&&data.Get("camera")is LuaTable camera)CameraRig.Restore(camera);
+                Failure=null;MarkReady();
             }
-            Remove(EnvironmentView.gameObject);EnvironmentView=new GameObject("OriginalEnvironment").AddComponent<TownEnvironmentView>();EnvironmentView.transform.SetParent(transform,false);
-            foreach(var instance in buildings.Values)Remove(instance);buildings.Clear();foreach(var actor in actors.Values)Remove((actor.UnitRoot?actor.UnitRoot:actor.transform).gameObject);actors.Clear();
-            Remove(Workpieces.gameObject);Workpieces=new GameObject("OriginalWorkpieces").AddComponent<TownWorkpieces>();Workpieces.transform.SetParent(transform,false);
-            CreateAuxiliaryViews();ReadAuxiliaryFrames();
-            Remove(Terrain.gameObject);Terrain=new GameObject("OriginalTerrain").AddComponent<TownTerrainView>();Terrain.transform.SetParent(transform,false);Terrain.Bind(catalog,store);
-            foreach(string path in RequiredModels(frame).Concat(EnvironmentView.RequiredModels(environmentFrame,catalog)).Concat(AuxiliaryModels()).Distinct())yield return store.LoadAsync<GameObject>(path);
-            foreach(string path in RequiredAnimations(frame).Distinct())yield return store.LoadAsync<UrhoAnimationAsset>(path);
-            FinishInitialize();
-            if(InterfaceView)InterfaceView.LoadedCamera(data.Get("camera")as LuaTable);
-            else if(CameraRig&&data.Get("camera")is LuaTable camera)CameraRig.Restore(camera);
+            finally{loadingSnapshot=false;}
         }
         public void LoadSlot(string slot=null)=>StartCoroutine(Guard(Load(slot)));
         public void SetPaused(bool paused)=>clock.SetPaused(paused);
@@ -413,7 +466,7 @@ namespace MerchantKnights.Runtime
         private void Update()
         {
             if(!Ready||Failure!=null)return;
-            try{Advance(Time.deltaTime);}catch(Exception error){Failure=error.ToString();clock.SetPaused(true);Debug.LogException(error);}
+            try{Advance(Time.deltaTime);}catch(Exception error){ReportFailure(error);}
         }
         private void OnDestroy()
         {

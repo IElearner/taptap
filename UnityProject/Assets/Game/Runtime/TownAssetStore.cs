@@ -22,10 +22,16 @@ namespace MerchantKnights.Runtime
         {
             if(Get<T>(path))yield break;
             if(!pending.TryGetValue(path,out var request)){request=Resources.LoadAsync<T>(path);pending.Add(path,request);}
-            yield return request;
-            if(!request.asset)throw new InvalidOperationException("Adopted resource failed to load: "+path);
-            if(!loaded.ContainsKey(path))loaded.Add(path,request.asset);
-            pending.Remove(path);
+            try
+            {
+                yield return request;
+                if(!request.asset)throw new InvalidOperationException("Adopted resource failed to load: "+path);
+                if(!loaded.ContainsKey(path))loaded.Add(path,request.asset);
+            }
+            finally
+            {
+                if(request.isDone&&pending.TryGetValue(path,out var current)&&current==request)pending.Remove(path);
+            }
         }
     }
 }

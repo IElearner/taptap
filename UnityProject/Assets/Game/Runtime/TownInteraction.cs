@@ -29,11 +29,12 @@ namespace MerchantKnights.Runtime
         public void Draw()=>guides.Apply(Session.Widgets.TownGeometry());
         public void Pointer(string kind,Vector2 point)
         {
-            var at=Session.CameraRig.GroundPoint(point,Session.Authority.Ground);if(!at.HasValue&&kind!="endStroke")return;
+            if(kind=="endStroke"||kind=="cancelStroke"){Interface.ApplyPointer(kind,0,0,null,0);return;}
+            var at=Session.CameraRig.GroundPoint(point,Session.Authority.Ground);if(!at.HasValue)return;
             string hitKind=null;long id=0;
             if(kind=="select"||kind=="rightClick")Hit(point,out hitKind,out id);
             float cell=TownValues.Number(Interface.Extra.Get("cell"));
-            Interface.ApplyPointer(kind,at.HasValue?at.Value.x/cell:0,at.HasValue?at.Value.z/cell:0,hitKind,id);
+            Interface.ApplyPointer(kind,at.Value.x/cell,at.Value.z/cell,hitKind,id);
         }
         private void Hit(Vector2 point,out string kind,out long id)
         {
