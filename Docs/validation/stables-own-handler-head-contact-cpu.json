@@ -1,0 +1,43 @@
+{
+  "schema": "stables-own-handler-head-contact-cpu-1",
+  "scope": "Only actual Player frames 0165,0180,0195, ticks609096,609101,609106. CPU source geometry audit; no new native VM/GPU/render.",
+  "evidence": ".local-evidence/stables-handler-head-review/result.json",
+  "conclusion": "Real transverse surface intersection with handler head region exists in all three sampled actual Player poses. It is already present with original LeadingMotion .95m ordered trail; corrected and raw follower TRS and tested head vertices are identical here, so the door repair does not increase this contact.",
+  "frames": [
+    {
+      "frame": 165,
+      "tick": 609096,
+      "headTrianglePairs": 168,
+      "fourMeasuredBoneMaxRootResidualMM": 0.001853555981554198,
+      "exampleTransverseSurfaceCrossingSegmentLengthMM": 3.5952086888197954,
+      "sourceFixedHeadVertexDifferenceMM": 0.0
+    },
+    {
+      "frame": 180,
+      "tick": 609101,
+      "headTrianglePairs": 120,
+      "fourMeasuredBoneMaxRootResidualMM": 0.0022298366719458564,
+      "exampleTransverseSurfaceCrossingSegmentLengthMM": 10.197834292796415,
+      "sourceFixedHeadVertexDifferenceMM": 0.0
+    },
+    {
+      "frame": 195,
+      "tick": 609106,
+      "headTrianglePairs": 142,
+      "fourMeasuredBoneMaxRootResidualMM": 0.0025095747731818606,
+      "exampleTransverseSurfaceCrossingSegmentLengthMM": 0.14447276893392313,
+      "sourceFixedHeadVertexDifferenceMM": 0.0
+    }
+  ],
+  "sourceBasis": [
+    "LeadingMotion.lua length=.95, trailing() samples actual ordered path.",
+    "The actual carrier walk clip is fullBody: SkinnedActors.bodyPose skips extra arms/gait layers; Player records exactly one layer.",
+    "Only actual led MDL head/upper-neck triangles whose vertices have 100% Body weight were tested. Their maximum deformation across gait phases 0,.25,.5,.75,1 is exactly0; raw/fixed current phases also give exactly identical tested head vertices."
+  ],
+  "limits": [
+    "Triangle-pair counts are surface tessellation counts, not independent contacts or overlap volumes.",
+    "A positive transverse crossing length proves mesh-surface intersection; it does not measure penetration depth.",
+    "This is a bounded three-pose source/Player reconstruction, not a full-body/general animal contact proof."
+  ],
+  "changedRuntimeAssetsPathsOrSpacing": false
+}

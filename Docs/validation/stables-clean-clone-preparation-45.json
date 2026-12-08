@@ -1,0 +1,893 @@
+{
+  "schema": "merchant-knights-delivery-preparation-1",
+  "createdAt": "2026-12-08T04:34:35.515161+00:00",
+  "prepared": true,
+  "unityLaunched": false,
+  "blenderLaunched": false,
+  "remoteWritten": false,
+  "steps": [
+    {
+      "script": "Tools/prepare_baseline.py",
+      "scriptSHA256": "2fcfec4e09e6fcc330d51243148e5ba861e0ecf2afd9a6bdc13d2297c0b12ab5",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/01-prepare_baseline.log"
+    },
+    {
+      "script": "Tools/prepare_native_authority.py",
+      "scriptSHA256": "85cf1cd69ede1021db84cd0259c0da1db1cc7fb1b2845f3f1e70ef10b7d95b28",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/02-prepare_native_authority.log"
+    },
+    {
+      "script": "Tools/prepare_asset_probes.py",
+      "scriptSHA256": "f119699c7b1460745fcc6561746c2e571cf9019b6f085ecbf29272eee0fe6697",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/03-prepare_asset_probes.log"
+    },
+    {
+      "script": "Tools/prepare_calibration.py",
+      "scriptSHA256": "fdb30e22fd65cc2a6dbcfa7c18eb3d9789260274bd1fad47aec2b97940ffd97c",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/04-prepare_calibration.log"
+    },
+    {
+      "script": "Tools/prepare_visual_calibration.py",
+      "scriptSHA256": "0741991cb2b97884e8135530217d040bc6e996a642d8ebd29d2ba2cc26f69ed9",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/05-prepare_visual_calibration.log"
+    },
+    {
+      "script": "Tools/export_legacy_catalog.lua",
+      "scriptSHA256": "795a7b25938304c613171d6797ae884a18feedd9eb8e575e24345d2b99e80571",
+      "arguments": [
+        "/Users/juandanluo/Project/游戏开发/商人与骑士新生/CleanRebuild-latest-422tfe91/LegacyPrivate/LegacyPublish",
+        "/Users/juandanluo/Project/游戏开发/商人与骑士新生/CleanRebuild-latest-422tfe91/LegacyPrivate/BackupBundle/LegacySource/tests/campaign-v1/json.lua",
+        ".local-fixtures/runtime-catalog.json"
+      ],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/06-export_legacy_catalog.log"
+    },
+    {
+      "script": "Tools/audit_runtime_catalog.py",
+      "scriptSHA256": "8ee38c2e0a6e2456eec750efda9b17b4b4a7f9e03dab0dcc9449664a97623139",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/07-audit_runtime_catalog.log"
+    },
+    {
+      "script": "Tools/prepare_town_assets.py",
+      "scriptSHA256": "e0e7e21827b84a86764e5d2bd80fdcbc966c0393f6775696508e02efc42900d8",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/08-prepare_town_assets.log"
+    },
+    {
+      "script": "Tools/prepare_ui_assets.py",
+      "scriptSHA256": "7c62c851bbf4ce84081d74b48b1b33c1f0f1c286a0f9aac5d280ab6a092ed901",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/09-prepare_ui_assets.log"
+    },
+    {
+      "script": "Tools/prepare_review_save.py",
+      "scriptSHA256": "4d56343945b70e317cd3bea145d0ac622d1281a5a6d4f503344d40dd949bc4de",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/10-prepare_review_save.log"
+    },
+    {
+      "script": "Tools/convert_road_shader.py",
+      "scriptSHA256": "a33b5753f2f436d7ebe75e139b7b0f7745014635588164d4e4e55fa041048d30",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/11-convert_road_shader.log"
+    },
+    {
+      "script": "Tools/prepare_geometry_oracle.lua",
+      "scriptSHA256": "009a9756d3ea50148ba6456ed099eebb303ac20d58354ed5eb6b823012d482c4",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/12-prepare_geometry_oracle.log"
+    },
+    {
+      "script": "Tools/prepare_restore_oracle.lua",
+      "scriptSHA256": "2fa729dc29b71fe484db46dacb3e7e95c2abbfc1c2d20e6a330f1e22cc575b73",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/13-prepare_restore_oracle.log"
+    },
+    {
+      "script": "Tools/prepare_walk_probes.lua",
+      "scriptSHA256": "0825d4de177f7192683b3c795213ae93eb834b8abe7a1161189ecd315530cc50",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/14-prepare_walk_probes.log"
+    },
+    {
+      "script": "Tools/prepare_deposit_recording.py",
+      "scriptSHA256": "c860250200c6ed53a3d6878ee98819fcabf26e828de1b6383361a1557eb47763",
+      "arguments": [
+        "--stage"
+      ],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/15-prepare_deposit_recording.log"
+    },
+    {
+      "script": "Tools/check_deposit_recording.lua",
+      "scriptSHA256": "55023f0287c9e19927c6cb2d63e6af7f9a30834f19e97c1d7b3d3a3143e36b9f",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/16-check_deposit_recording.log"
+    },
+    {
+      "script": "Tools/prepare_production_object_assets.py",
+      "scriptSHA256": "e5115e94260954d741d45374d98cb067ea7367ca5d222a0c0198f9a6ffb26f71",
+      "arguments": [
+        "--stage"
+      ],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/17-prepare_production_object_assets.log"
+    },
+    {
+      "script": "Tools/prepare_mounted_assets.py",
+      "scriptSHA256": "827ddc1abaa6ca694501a0a22e5f3c7b2e1d09860f8db566a217c9188aeb2524",
+      "arguments": [
+        "--stage"
+      ],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/18-prepare_mounted_assets.log"
+    },
+    {
+      "script": "Tools/prepare_distant_actor_assets.py",
+      "scriptSHA256": "c449a6aa5e994a60e47db3fbfa0e0f8f859b07238117323311db3d6722acdd7a",
+      "arguments": [
+        "--stage"
+      ],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/19-prepare_distant_actor_assets.log"
+    },
+    {
+      "script": "Tools/prepare_actor_readiness_assets.py",
+      "scriptSHA256": "6847527637230db7e4e6d2444b9afac6d763db2014ab34f376ef7fdab880e1fe",
+      "arguments": [
+        "--stage"
+      ],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/20-prepare_actor_readiness_assets.log"
+    },
+    {
+      "script": "Tools/prepare_source_effect_assets.py",
+      "scriptSHA256": "b4c307e38add87272ca17191d9d67994d1c34e52d4b4e6442b995248ded502c4",
+      "arguments": [
+        "--stage"
+      ],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/21-prepare_source_effect_assets.log"
+    },
+    {
+      "script": "Tools/prepare_pose_transition_assets.py",
+      "scriptSHA256": "efafe17d1a30e70fa16053e87c60fa15b9fabdf2310a78e7e0d7688c410007da",
+      "arguments": [
+        "--stage"
+      ],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/22-prepare_pose_transition_assets.log"
+    },
+    {
+      "script": "Tools/prepare_night_assets.py",
+      "scriptSHA256": "13a015702c5cdd215765ec1a86f6d9be7e7ca5448fa0a2caee58227c62a71d4d",
+      "arguments": [
+        "--stage"
+      ],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/23-prepare_night_assets.log"
+    },
+    {
+      "script": "Tools/prepare_money_house_assets.py",
+      "scriptSHA256": "58373a08386ca7aed133910532fccfad56eac3107fe8a0ed42b66f27013510db",
+      "arguments": [
+        "--stage"
+      ],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/24-prepare_money_house_assets.log"
+    },
+    {
+      "script": "Tools/prepare_meadow_assets.py",
+      "scriptSHA256": "ed8df02d69ab34d4164632896a821008125a608b6d686a21cbb86665a717faf4",
+      "arguments": [
+        "--stage"
+      ],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/25-prepare_meadow_assets.log"
+    },
+    {
+      "script": "Tools/delivery_prepare_visual_pipeline.py",
+      "scriptSHA256": "4f48e5ac858960d734596710aa24200ea86d34ff2f43a1c5edfb8c5402d914c1",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/26-delivery_prepare_visual_pipeline.log"
+    },
+    {
+      "script": "Tools/delivery_prepare_visual_ibl.py",
+      "scriptSHA256": "ade669ab5f6724e4894f5f5e02e8c2b4c220f37b34c43c4be3023492391eb09e",
+      "arguments": [
+        "--download",
+        "--stage-shaders"
+      ],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/27-delivery_prepare_visual_ibl.log"
+    },
+    {
+      "script": "Tools/check_native_pbr_direct.py",
+      "scriptSHA256": "d0e58473a661df97604255d226d3863e43fdbbecb04d244fa1b61ce3709a9c2d",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/28-check_native_pbr_direct.log"
+    },
+    {
+      "script": "Tools/check_native_pbr_contract.py",
+      "scriptSHA256": "638473e2a60c7c9d11b901a17bd88563fcfc707a1c57353a9e56ba3653df0caf",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/29-check_native_pbr_contract.log"
+    },
+    {
+      "script": "Tools/check_production_object_recording.lua",
+      "scriptSHA256": "9030049b1644a43e711c817c2363ff138a6b8f90a9b6fdc5b563b2659fc32936",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/30-check_production_object_recording.log"
+    },
+    {
+      "script": "Tools/check_room_recording.lua",
+      "scriptSHA256": "4c9a1bcb9b5b256795b2dfc379368a134b0fe53ee85735017684a0559efd2e7e",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/31-check_room_recording.log"
+    },
+    {
+      "script": "Tools/check_swine_contact.lua",
+      "scriptSHA256": "a448a54da5f36cbc648fa9080930f7f43552813076692240fde0903636bf838e",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/32-check_swine_contact.log"
+    },
+    {
+      "script": "Tools/check_mounted_recording.lua",
+      "scriptSHA256": "bd28eb5dca2e92c271d4f933287db88b593a1559e3fb9209f6dc553cc242eee2",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/33-check_mounted_recording.log"
+    },
+    {
+      "script": "Tools/check_actor_line_recording.lua",
+      "scriptSHA256": "13b8de0777dbb76aa3c791ad40e6a6aece9c445b4b16c147019484409d33427b",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/34-check_actor_line_recording.log"
+    },
+    {
+      "script": "Tools/check_distant_actor_recording.lua",
+      "scriptSHA256": "942ffc520b139283c1c3958d0a0cce3b21faf7a4d5e3e0f2670ad667cc10527a",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/35-check_distant_actor_recording.log"
+    },
+    {
+      "script": "Tools/check_actor_readiness_recording.lua",
+      "scriptSHA256": "73307737eef1d803e10030dc8402dbd0393e1845eb7356115c1b74c021fd4567",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/36-check_actor_readiness_recording.log"
+    },
+    {
+      "script": "Tools/check_actor_readiness_live.lua",
+      "scriptSHA256": "57d637acc3c2d12d39dfaaf63f6f97bd4a0ac72939e2f9b97cad135f30831807",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/37-check_actor_readiness_live.log"
+    },
+    {
+      "script": "Tools/check_source_effect_recording.lua",
+      "scriptSHA256": "e744b5d0383df3ba5caa5d926af3a7145cf83e42237fd5cd4f6e1c63bd5e3fbf",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/38-check_source_effect_recording.log"
+    },
+    {
+      "script": "Tools/check_original_pose_transition.lua",
+      "scriptSHA256": "a9c4910a2e5825a420db7efd03fd9c982fc4225df89a5eec0ffc377e555f1b2a",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/39-check_original_pose_transition.log"
+    },
+    {
+      "script": "Tools/check_night_recording.lua",
+      "scriptSHA256": "8543a6efc73da9350febdc0c2b2d7db867f1d9b9ec4a4ac6d15b1e2dba48e1a4",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/40-check_night_recording.log"
+    },
+    {
+      "script": "Tools/check_money_house_recording.lua",
+      "scriptSHA256": "5f565f0506b8adf78e50180734d45b29bd7923feda058566a5a8b3556af79892",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/41-check_money_house_recording.log"
+    },
+    {
+      "script": "Tools/check_meadow_recording.lua",
+      "scriptSHA256": "d23c46df8d9bc77fa7d5087f0fa25e25a1e5258cfe19731a489a359b8c5a36c1",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/42-check_meadow_recording.log"
+    },
+    {
+      "script": "Tools/check_meadow_shore_night.lua",
+      "scriptSHA256": "3f971fff05c8050484b7fc263dde8439ce573d95e161883371eabe51b879d374",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/43-check_meadow_shore_night.log"
+    },
+    {
+      "script": "Tools/gameplay_regression.py",
+      "scriptSHA256": "de22d2b0fa9118d0cc306e95edbd0871998760d9d5da226a0c7624340f573239",
+      "arguments": [
+        "--cases",
+        "peace-normal",
+        "conquest-novice",
+        "conquest-normal",
+        "conquest-master",
+        "tutorial-novice",
+        "invasion-normal",
+        "invasion-master",
+        "--report",
+        "delivery-gameplay-preparation.json"
+      ],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/44-gameplay_regression.log"
+    },
+    {
+      "script": "Tools/delivery_verify_prepared.py",
+      "scriptSHA256": "bb11f56b9c9a3f34388029b0d656ae0b02c3140884c78bf157e7c54592fed3dd",
+      "arguments": [],
+      "returncode": 0,
+      "log": ".local-evidence/delivery/45-delivery_verify_prepared.log"
+    }
+  ],
+  "preflight": {
+    "schema": "merchant-knights-delivery-audit-1",
+    "createdAt": "2026-12-08T04:34:35.560976+00:00",
+    "scope": "worktree and current index; no remote or historical secret clearance",
+    "head": "5f514e219b1debf80aa3366f883f7805caa1ae8f",
+    "blockers": [],
+    "nativeEngineResources": {
+      "resource": "official engine-res 1.36 Res.pak",
+      "available": true,
+      "passed": true,
+      "expectedSHA256": "8ab8806cc098b797b64c151cd91ba4f7edfcac38aa5e252dfcac9777432d623d",
+      "credentialsRead": false,
+      "rawPackageRedistributed": false
+    },
+    "requiredPreparationScripts": {
+      "missing": []
+    },
+    "editorTestSourceInputs": {
+      "references": {
+        "Tools/held_tool_visibility_fixture.lua": [
+          "UnityProject/Assets/Game/Tests/Editor/HeldToolVisibilityTests.cs"
+        ],
+        "Tools/presentation_adapter.lua": [
+          "UnityProject/Assets/Game/Tests/Editor/PresentationFrameTests.cs"
+        ]
+      },
+      "missing": [],
+      "notTracked": [],
+      "undeclared": []
+    },
+    "frozenBaseline": {
+      "expected": 388,
+      "missing": [],
+      "different": [],
+      "passed": true
+    },
+    "extraOriginalInputs": {
+      "expected": 1,
+      "missing": [],
+      "different": [],
+      "passed": true
+    },
+    "runtimeJsonInputs": {
+      "expected": 84,
+      "missing": [],
+      "different": [],
+      "passed": true
+    },
+    "unmanifestedInputs": [],
+    "transferManifest": {
+      "path": "../LegacyPrivate/BackupBundle/TRANSFER_MANIFEST.json",
+      "sha256": "c6bdf8543598fa015ef2eff35a789e051336ec9bcd0cdcf66b16a5df7057b767",
+      "trust": "Local verified handoff required; hash inventory is integrity evidence, not distribution authorization."
+    },
+    "lua54Source": {
+      "expected": 59,
+      "missing": [],
+      "different": [],
+      "passed": true
+    },
+    "unity": {
+      "editor": "2022.3.62f1c1",
+      "revisionPinned": true,
+      "directPackages": 33,
+      "lockEntries": 35,
+      "unmatchedLock": [],
+      "packageRegistryNetworkOrCacheRequired": true,
+      "editorLaunched": false
+    },
+    "tools": {
+      "lua": {
+        "available": true,
+        "source": "sibling Toolchain/bin"
+      },
+      "git-lfs": {
+        "available": true,
+        "source": "sibling Toolchain/bin"
+      },
+      "clang": {
+        "available": true,
+        "source": "PATH"
+      },
+      "unity-editor": {
+        "available": true,
+        "source": "sibling Toolchain/bin"
+      }
+    },
+    "lfs": {
+      "indexEntries": 3616,
+      "missingOrDifferent": [],
+      "passed": true,
+      "verification": "Materialized worktree SHA256 versus captured index LFS OID; no Git config/history copy or repair"
+    },
+    "unityMeta": {
+      "missing": [],
+      "notYetTracked": [],
+      "unexplainedOrphan": [],
+      "generatedTreeMetas": "Ignored with generated trees; Unity import required after preparation. Imported assets GUID stability is not proven by this static check."
+    },
+    "publicSurface": {
+      "candidateFiles": 5525,
+      "findings": [],
+      "unexpectedlyVisibleIgnoredInputs": [],
+      "legacyPrivateTracked": [],
+      "limits": "Heuristic worktree scan only. Does not prove every secret/private chapter absent; historic Git objects and ownership require separate review."
+    },
+    "artSource": {
+      "integrity": {
+        "expected": 18,
+        "missing": [],
+        "different": [],
+        "passed": true
+      },
+      "editableScenes": 4,
+      "completeGameCoverage": false,
+      "independentOpen": {
+        "status": "previously recorded only; not rerun",
+        "tool": "Blender 5.1.2",
+        "evidence": "ArtSource/source-integrity.json",
+        "dependencies": "Editable scenes record embedded images; original scenes retain shared external texture paths. Preserve Original/assets and relative directories.",
+        "exportReimport": "pending"
+      },
+      "uncoveredTypes": [
+        "retained building bases/interiors",
+        "actors/rigs/animation",
+        "props/tools/production machinery",
+        "terrain/environment",
+        "UI/font/audio"
+      ],
+      "rights": "Per-asset public redistribution evidence is not recorded in a complete reviewed manifest. AGPL code and integrity hashes do not license all binary assets."
+    },
+    "previousPreparation": {
+      "scriptDrift": [
+        "Tools/prepare_native_authority.py",
+        "Tools/export_legacy_catalog.lua",
+        "Tools/prepare_town_assets.py",
+        "Tools/delivery_verify_prepared.py"
+      ],
+      "scope": "Script hashes only; dependent adapter/runtime changes still require fresh preparation and Unity validation."
+    },
+    "releaseBlockers": [
+      "whole-game-art-source-coverage",
+      "per-asset-redistribution-rights-review",
+      "clean-checkout-full-preparation-and-Unity-build",
+      "complete-game-acceptance",
+      "historical-git-private-content-review"
+    ],
+    "preflightPassed": true,
+    "releaseReady": false
+  },
+  "luaVersion": "Lua 5.4.8  Copyright (C) 1994-2025 Lua.org, PUC-Rio",
+  "allSourceAssets": {
+    "expected": 42748,
+    "missing": [],
+    "different": [],
+    "passed": true
+  },
+  "unmanifestedAssetNames": [],
+  "generatedResourceHashes": {
+    "LegacyAuthority.lua.txt": "b080e6ba993e1fd51f3c20e50dab554c4c4da9f02fc755e00e923ee73991bb45",
+    "LegacyPresentation.lua.txt": "2fc25c55d95f94d0a2bc0be27ce78c12c2b8bd13e446d4a1c7d754038676f4c1",
+    "LegacyGraphics.lua.txt": "fa721ccff4a848d976927f2049e83ee8c2e1f389208e21b2593efd82a475b3e9",
+    "LegacyFrontend.lua.txt": "658a906ae093a972802de9658598912a6aa3c135f28e509b64538909b4a868a1",
+    "LegacyInterface.lua.txt": "fe856e6c437bf603d82f2e3173af1622b50fad03b2142d072ae2bb55a5cc3410",
+    "LegacyAttachments.lua.txt": "012f52b0818caf6229fdab2f46d1678dd384160a0f7afab31fcf161da8833392",
+    "LegacyProduction.lua.txt": "53328d70dfc392248211236bc8725f03a7b2f64be14045bde412c550d69f6b30",
+    "LegacySpatial.lua.txt": "05c1fb0251999fab0d23e57ec02e0c287964b0e65998b1672e5c23d147e1d687",
+    "LegacyBuildingMotion.lua.txt": "d773a41c625dd01324e8b6844b8740f41d35b3ce7c6b0e58949c1620e44546d1",
+    "LegacyDeposits.lua.txt": "2b7bf5a6c7666f37e5fb1ed6910ea5e7ade931f233e4ee15a05c55ec68eb0082",
+    "LegacyDepositsData.json": "513abc07fa9cd6cfc4a3437c9d5ca68839c414208b8217c467a8e4334a6e36f8",
+    "AuthorityProbeExpected.json": "700eea00485a731ddda8e4a2a057ecf1cb67f3cc30a16e782e29b2c19f9e01b0",
+    "LegacyAuthorityDataHashes.json": "caaf244e9cb67f6c4b3ff3a31b80a078e8d5c7f53a99845f80f33681a751d233",
+    "LegacyProductionObjects.lua.txt": "f6b5924d670f600f78c647ff92efa966595a6d23866df3b105336d3d9916d1ef",
+    "LegacyProductionObjectsData.json": "40b0e1b36da0003514961dbb62edb8d95896520f488efc9fdb6f69fc792bbf9e",
+    "LegacyRooms.lua.txt": "a74d749a8cb2a2f1a5427ccabec105873157a86c5d052cd21a04f71c95c0059d",
+    "LegacyStablesLeadContact.lua.txt": "508a20984fb6811ee58858ff44d2eae98c61a38455db4fa0d5e4bba4dc99fae2",
+    "LegacyStablesLeadPaths.lua.txt": "8c44f3527d893fb10405a7af4f817be6646e74ab3e35965695ebf44e7102a93a",
+    "LegacyStablesContactContext.lua.txt": "a685e52fa375477db6efe1ee800899b06e7382c6fa1bd415a8c011a334fec6f5",
+    "LegacyMounted.lua.txt": "0809f05b5da0a26452afe70defed1fd36c7d4fc012fe63d50be84a10892f314c",
+    "LegacyActorLines.lua.txt": "ae875362757fc584595813da179e3f3441b17cf5f84d1b583eb288fc73f23dee",
+    "LegacyDistantActors.lua.txt": "95a86c8aaec305e3b969fe56b8526ad66e47f63a3d1613d39cc51f5ab117833d",
+    "LegacyDistantActorsData.json": "2c9994cbd89de936a32d12af5f8c29272ea32ff0f484ae90211b16d9423a271e",
+    "LegacyActorReadiness.lua.txt": "a9a373a6bf09305b478176a657a7fa0cb7bfe44545e2f8af52bfd0f869773c06",
+    "LegacyActorReadinessData.json": "fb5896bc12dc4386a0990c38594651efe3310bea23c41ca0d56344779e5ad0f1",
+    "LegacySourceEffects.lua.txt": "dc9543ba5d8016a86d394bba31d296e5d109d85a82b6cbaa8795fad25e842ffa",
+    "LegacySourceEffectsData.json": "e657bc45b6b2dd46386563b5e0b25fcb2f9148c760a2b628df6ed0606a257084",
+    "LegacyPoseTransitions.lua.txt": "9086352a58dc2bec64c3a87dd4fdc7a55c231b9c724b438161f82ba90ca987f4",
+    "LegacyNightData.json": "d6fe4514f67553be03f68a0e65f407e8db7497a0033437db8d455d278d3fc003",
+    "LegacyNightModels.lua.txt": "df1be364834e9b6d89cf8a47ebebf36d8d7ae3bb658a6c18389cb93d56200189",
+    "LegacyNightQuality.lua.txt": "a702f9d008ca65e848bfd6e7510a7eaa41a793f62b04985267b72a9744d968dc",
+    "LegacyNight.lua.txt": "270c9bcaa9da0dfcbc0c0ff36925d9f4e17f11685a3af2f2c5b7b0216a1d3b5b",
+    "LegacyMoneyHouseData.json": "b286df3f61e802cad5d37b048168d65733192b4da782e47df07d09b4291e4bf6",
+    "LegacyMoneyHouse.lua.txt": "0bd7a170d8c414c21b70f3af091110f0e5dab7f1280e8870f770fb759a9a0676",
+    "LegacyMeadow.lua.txt": "7188c990b245384641517336765877e2c3ae68023d25fd79e1724ea7f1b4589d",
+    "LegacyMeadowData.json": "f14cd2cdb552dd28f6877051c1ad6309a53277f12595341101d7a3b1adf44b61",
+    "LegacyPresentationBinary.lua.txt": "cd371e92345fb193a88ca1543ccf82c28390c36e61b4252a5d5f1592d897b9ac"
+  },
+  "inputContract": {
+    "schema": "merchant-knights-delivery-ready-inputs-2",
+    "passed": true,
+    "failures": [],
+    "editorToolInputReads": {
+      "Tools/held_tool_visibility_fixture.lua": [
+        "UnityProject/Assets/Game/Tests/Editor/HeldToolVisibilityTests.cs"
+      ],
+      "Tools/presentation_adapter.lua": [
+        "UnityProject/Assets/Game/Tests/Editor/PresentationFrameTests.cs"
+      ]
+    },
+    "construction": {
+      "activeNearOrBoundNearProfiles": 38,
+      "preparedProfiles": 38,
+      "mismatch": [],
+      "inactiveFarVariantsNotRequired": true,
+      "nodeTransformMetadataPresent": true,
+      "environmentFarProfiles": 22
+    },
+    "stagedOriginalChecks": [
+      {
+        "manifest": "UnityProject/Assets/Game/Imported/town-assets.json",
+        "manifestSHA256": "dc06dcd2298cf141b0811c06b6b22db832e2777d5faba4ce3b1f6a2ddd84b85c",
+        "files": 4442,
+        "passed": true
+      },
+      {
+        "manifest": "UnityProject/Assets/Game/Imported/deposit-assets.json",
+        "manifestSHA256": "205fa7b6281c7ce3e77bd3a6c8cd590647efd20b0d22fc5ec26d968a86fe0768",
+        "files": 152,
+        "passed": true
+      },
+      {
+        "manifest": "UnityProject/Assets/Game/Imported/production-object-assets.json",
+        "manifestSHA256": "e9de3c51bb98d5ee0b029a8d7ee47f9ff7f6444b34e47fda42daa0ebbb9c4640",
+        "files": 1854,
+        "passed": true
+      },
+      {
+        "manifest": "UnityProject/Assets/Game/Imported/distant-actor-assets.json",
+        "manifestSHA256": "218e1cb6cf3a6ea68a1032a7bfa73e098fbdad9d09d751291d6c3b0ed58b1c52",
+        "files": 15834,
+        "passed": true
+      },
+      {
+        "manifest": "UnityProject/Assets/Game/Imported/source-effects-assets.json",
+        "manifestSHA256": "5dc54653ca1cd23f45240e93162a288876ce58a6f5d304725e24e7344fb50f43",
+        "files": 25,
+        "passed": true
+      },
+      {
+        "manifest": "UnityProject/Assets/Game/Imported/night-assets.json",
+        "manifestSHA256": "51710fb2357be880198b7201ca023120355fab9ce968075321eabbd5274f00e5",
+        "files": 25,
+        "passed": true
+      },
+      {
+        "manifest": "UnityProject/Assets/Game/Imported/money-house-assets.json",
+        "manifestSHA256": "171cdfa036f00befc3df4444a15c858fcecfc0cd79defd4797e08d6199c64180",
+        "files": 360,
+        "passed": true
+      },
+      {
+        "manifest": "UnityProject/Assets/Game/Imported/meadow-assets.json",
+        "manifestSHA256": "b6f9b921b60231b0be5d0aad85689e88ab07f1cf365335cefe2ba5049520714c",
+        "files": 10,
+        "passed": true
+      },
+      {
+        "manifest": "UnityProject/Assets/Game/Imported/mounted-animations.json",
+        "manifestSHA256": "b3de9b152c443d65713c51c3664d10f590b2cc33fd2f034828618a71887ac5b6",
+        "files": 3,
+        "passed": true
+      }
+    ],
+    "requiredInputHashes": {
+      "Tools/held_tool_visibility_fixture.lua": "d44258cd1e10a7fe1357882a2a0c6b4adb0068dcc69413cc865c9432a748c61b",
+      "Tools/presentation_adapter.lua": "2fc25c55d95f94d0a2bc0be27ce78c12c2b8bd13e446d4a1c7d754038676f4c1",
+      "Tools/delivery_float32_native.h": "6acc34744168b1abb8cbabe820a6ef296aee8d9f2bbb2a021179be08d05f7326",
+      "UnityProject/Assets/Game/Plugins/WebGL/mk_float32.h": "6acc34744168b1abb8cbabe820a6ef296aee8d9f2bbb2a021179be08d05f7326",
+      "Tools/delivery_presentation_binary_fast.cs": "34f08c253e0f0bfa392e6c4969c67e7e1a485f8d59b54232baa9e02989946638",
+      "UnityProject/Assets/Game/Core/PresentationBinaryCodec.cs": "34f08c253e0f0bfa392e6c4969c67e7e1a485f8d59b54232baa9e02989946638",
+      "Tools/delivery_presentation_binary_table.cs": "396a5ce1784c6beec8fb1e3c97c0363a09e1896c9c6843622cca8fee99160350",
+      "UnityProject/Assets/Game/Core/LuaTable.cs": "396a5ce1784c6beec8fb1e3c97c0363a09e1896c9c6843622cca8fee99160350",
+      "Tools/delivery_presentation_binary_pool.cs": "b06715c1e61b437765803e32393bd55b4352da40c1b06402ea5d9c6c0594ac67",
+      "UnityProject/Assets/Game/Core/PresentationBinaryStringPool.cs": "b06715c1e61b437765803e32393bd55b4352da40c1b06402ea5d9c6c0594ac67",
+      "UnityProject/Assets/Game/Plugins/WebGL/mk_lua54.c": "f97f93e9baffba9b006a0d4f3e30e466f654a0e2dccad8de6cf29dc614942153",
+      "Tools/prepare_native_authority.py": "85cf1cd69ede1021db84cd0259c0da1db1cc7fb1b2845f3f1e70ef10b7d95b28",
+      "UnityProject/Assets/Game/Runtime/LegacyVisualIbl.cginc": "71a3f974e5f437bba27d73ec12aa6cefa12f35d845d2255d9281171bb58751eb",
+      "UnityProject/Assets/Game/Runtime/LegacyNativePbrDirect.cginc": "b230d6d00cab41920b3f00f875411a49cb62f1158e177e1afab44f7419f01407",
+      "Tools/prepare_stables_lead_paths.py": "33a337d36d6b354707aa72a8ba7af29276b95c7adec0d92999a7b4eccaab0b24",
+      "Tools/delivery_swine_geometry.py": "ad95b1025a9fc6c367998d49f8915f44d64f24365e5777a3e9033bfcfa95e5e0",
+      "ArtSource/Maintained/DerivedEditable/maintenance-tools/original/native_rig.py": "ea4ae585ca43f66ab5fc7a35af977c24083691680b2d05a293ee4f48c63e3e8b",
+      "Tools/stables_lead_contact.lua": "508a20984fb6811ee58858ff44d2eae98c61a38455db4fa0d5e4bba4dc99fae2",
+      "Tools/stables_contact_context.lua": "a685e52fa375477db6efe1ee800899b06e7382c6fa1bd415a8c011a334fec6f5",
+      "Tools/stables_lead_paths.lua": "8c44f3527d893fb10405a7af4f817be6646e74ab3e35965695ebf44e7102a93a",
+      "Tools/stables_contact_manifest.json": "2aa65bbeaaac540b2f4ed1a71cba54d0eec8e21c6701637ef40072907c9c206b",
+      "UnityProject/Assets/Game/Resources/LegacyStablesLeadContact.lua.txt": "508a20984fb6811ee58858ff44d2eae98c61a38455db4fa0d5e4bba4dc99fae2",
+      "UnityProject/Assets/Game/Resources/LegacyStablesLeadPaths.lua.txt": "8c44f3527d893fb10405a7af4f817be6646e74ab3e35965695ebf44e7102a93a",
+      "UnityProject/Assets/Game/Resources/LegacyStablesContactContext.lua.txt": "a685e52fa375477db6efe1ee800899b06e7382c6fa1bd415a8c011a334fec6f5",
+      "UnityProject/Assets/Game/Resources/LegacyAuthority.lua.txt": "b080e6ba993e1fd51f3c20e50dab554c4c4da9f02fc755e00e923ee73991bb45",
+      "UnityProject/Assets/Game/Resources/LegacyPresentation.lua.txt": "2fc25c55d95f94d0a2bc0be27ce78c12c2b8bd13e446d4a1c7d754038676f4c1",
+      "UnityProject/Assets/Game/Resources/LegacyGraphics.lua.txt": "fa721ccff4a848d976927f2049e83ee8c2e1f389208e21b2593efd82a475b3e9",
+      "UnityProject/Assets/Game/Resources/LegacyFrontend.lua.txt": "658a906ae093a972802de9658598912a6aa3c135f28e509b64538909b4a868a1",
+      "UnityProject/Assets/Game/Resources/LegacyInterface.lua.txt": "fe856e6c437bf603d82f2e3173af1622b50fad03b2142d072ae2bb55a5cc3410",
+      "UnityProject/Assets/Game/Resources/LegacyAttachments.lua.txt": "012f52b0818caf6229fdab2f46d1678dd384160a0f7afab31fcf161da8833392",
+      "UnityProject/Assets/Game/Resources/LegacyProduction.lua.txt": "53328d70dfc392248211236bc8725f03a7b2f64be14045bde412c550d69f6b30",
+      "UnityProject/Assets/Game/Resources/LegacySpatial.lua.txt": "05c1fb0251999fab0d23e57ec02e0c287964b0e65998b1672e5c23d147e1d687",
+      "UnityProject/Assets/Game/Resources/LegacyBuildingMotion.lua.txt": "d773a41c625dd01324e8b6844b8740f41d35b3ce7c6b0e58949c1620e44546d1",
+      "UnityProject/Assets/Game/Resources/LegacyDeposits.lua.txt": "2b7bf5a6c7666f37e5fb1ed6910ea5e7ade931f233e4ee15a05c55ec68eb0082",
+      "UnityProject/Assets/Game/Resources/LegacyDepositsData.json": "513abc07fa9cd6cfc4a3437c9d5ca68839c414208b8217c467a8e4334a6e36f8",
+      "UnityProject/Assets/Game/Resources/AuthorityProbeExpected.json": "700eea00485a731ddda8e4a2a057ecf1cb67f3cc30a16e782e29b2c19f9e01b0",
+      "UnityProject/Assets/Game/Resources/LegacyAuthorityDataHashes.json": "caaf244e9cb67f6c4b3ff3a31b80a078e8d5c7f53a99845f80f33681a751d233",
+      "UnityProject/Assets/Game/Resources/LegacyProductionObjects.lua.txt": "f6b5924d670f600f78c647ff92efa966595a6d23866df3b105336d3d9916d1ef",
+      "UnityProject/Assets/Game/Resources/LegacyProductionObjectsData.json": "40b0e1b36da0003514961dbb62edb8d95896520f488efc9fdb6f69fc792bbf9e",
+      "UnityProject/Assets/Game/Resources/LegacyRooms.lua.txt": "a74d749a8cb2a2f1a5427ccabec105873157a86c5d052cd21a04f71c95c0059d",
+      "UnityProject/Assets/Game/Resources/LegacyMounted.lua.txt": "0809f05b5da0a26452afe70defed1fd36c7d4fc012fe63d50be84a10892f314c",
+      "UnityProject/Assets/Game/Resources/LegacyActorLines.lua.txt": "ae875362757fc584595813da179e3f3441b17cf5f84d1b583eb288fc73f23dee",
+      "UnityProject/Assets/Game/Resources/LegacyDistantActors.lua.txt": "95a86c8aaec305e3b969fe56b8526ad66e47f63a3d1613d39cc51f5ab117833d",
+      "UnityProject/Assets/Game/Resources/LegacyDistantActorsData.json": "2c9994cbd89de936a32d12af5f8c29272ea32ff0f484ae90211b16d9423a271e",
+      "UnityProject/Assets/Game/Resources/LegacyActorReadiness.lua.txt": "a9a373a6bf09305b478176a657a7fa0cb7bfe44545e2f8af52bfd0f869773c06",
+      "UnityProject/Assets/Game/Resources/LegacyActorReadinessData.json": "fb5896bc12dc4386a0990c38594651efe3310bea23c41ca0d56344779e5ad0f1",
+      "UnityProject/Assets/Game/Resources/LegacySourceEffects.lua.txt": "dc9543ba5d8016a86d394bba31d296e5d109d85a82b6cbaa8795fad25e842ffa",
+      "UnityProject/Assets/Game/Resources/LegacySourceEffectsData.json": "e657bc45b6b2dd46386563b5e0b25fcb2f9148c760a2b628df6ed0606a257084",
+      "UnityProject/Assets/Game/Resources/LegacyPoseTransitions.lua.txt": "9086352a58dc2bec64c3a87dd4fdc7a55c231b9c724b438161f82ba90ca987f4",
+      "UnityProject/Assets/Game/Resources/LegacyNightData.json": "d6fe4514f67553be03f68a0e65f407e8db7497a0033437db8d455d278d3fc003",
+      "UnityProject/Assets/Game/Resources/LegacyNightModels.lua.txt": "df1be364834e9b6d89cf8a47ebebf36d8d7ae3bb658a6c18389cb93d56200189",
+      "UnityProject/Assets/Game/Resources/LegacyNightQuality.lua.txt": "a702f9d008ca65e848bfd6e7510a7eaa41a793f62b04985267b72a9744d968dc",
+      "UnityProject/Assets/Game/Resources/LegacyNight.lua.txt": "270c9bcaa9da0dfcbc0c0ff36925d9f4e17f11685a3af2f2c5b7b0216a1d3b5b",
+      "UnityProject/Assets/Game/Resources/LegacyMoneyHouseData.json": "b286df3f61e802cad5d37b048168d65733192b4da782e47df07d09b4291e4bf6",
+      "UnityProject/Assets/Game/Resources/LegacyMoneyHouse.lua.txt": "0bd7a170d8c414c21b70f3af091110f0e5dab7f1280e8870f770fb759a9a0676",
+      "UnityProject/Assets/Game/Resources/LegacyMeadow.lua.txt": "7188c990b245384641517336765877e2c3ae68023d25fd79e1724ea7f1b4589d",
+      "UnityProject/Assets/Game/Resources/LegacyMeadowData.json": "f14cd2cdb552dd28f6877051c1ad6309a53277f12595341101d7a3b1adf44b61",
+      "UnityProject/Assets/Game/Resources/LegacyPresentationBinary.lua.txt": "cd371e92345fb193a88ca1543ccf82c28390c36e61b4252a5d5f1592d897b9ac",
+      ".local-fixtures/oracle-cases.json": "b2732ea9a55aa857f70995cb91077f64ece55c7c0a2908217de3f0dd7500757e",
+      ".local-fixtures/assets/expectations.json": "0563df5a386afdfa1ab22de33bc3b32e407adf9c88a5f7f4fa9a1d0e502880b7",
+      ".local-fixtures/formal-terrain-seed17.mkg": "4eaeeafc12af09f2b2412170feebdc1e580eaa31355293c5d6fecf97cd10992b",
+      ".local-fixtures/formal-native-peace-seed17-restored-tick200.exact2.json": "007fbbab745091119da682fd121e9bd5277b149278f4bce406a1d927caef0fb3",
+      ".local-fixtures/formal-deposits-seed17.exact2.json": "719ebee85762217b30392ce1b2f584610ff26cc7d00fc58c945d65c87a843cb0",
+      ".local-fixtures/formal-deposits-seed17.mkg": "672ecfbf64140be48be6e30acf0912dd33b3dc723e93d05288adacfa44e50bab",
+      ".local-fixtures/review-deposits.exact2.json": "8da2c3211d28baaa36d0ea29e72718911474bcda2253d43fbe8c5d76554085e4",
+      ".local-fixtures/review-deposits.mkg": "f47934442eb6846b66f634db2a7a5ffd6aa8a8a51819c9582682b85eb9921c73",
+      ".local-fixtures/bridge-roadwork.exact2.json": "1f01ab6df69ed2b44f35e974625f5312180139fe482c5478f75dbfa5f205e495",
+      ".local-fixtures/bridge-roadwork.mkg": "32a9e1d80782587c9c5b8918c9694f2cc73cbb2b27d00ecbb06a36a4e52c87ee",
+      "UnityProject/Assets/Game/Imported/town-assets.json": "dc06dcd2298cf141b0811c06b6b22db832e2777d5faba4ce3b1f6a2ddd84b85c",
+      "UnityProject/Assets/Game/Imported/deposit-assets.json": "205fa7b6281c7ce3e77bd3a6c8cd590647efd20b0d22fc5ec26d968a86fe0768",
+      "UnityProject/Assets/Game/Imported/Resources/OriginalUI/catalog.json": "8c0a65386c741f996c9c5830ba4985fe88847d0a712046a152951df8deaea04d",
+      "UnityProject/Assets/Game/Imported/Resources/Reviews/peace300.json": "5f33d2d1dd89fbfe9a9847f56509ba93f5a2a310a929c7ae6ccf746b7fd99706",
+      "UnityProject/Assets/Game/Plugins/macOS/libmk_lua54.dylib": "e7fd119d3ee2588bdb8f05ce4a41109e7d2db0296d001db2d6946b380a97a38d",
+      ".local-fixtures/edge-values.exact2.json": "f162bdf50d094267bc97ca8eae5e151784570838ea17ac45d0ae72db5baabe9e",
+      ".local-fixtures/edge-values.exact1.json": "ed77777a889102a4387e2718f47d5df468db1773c383d531afd6000df8809d83",
+      ".local-fixtures/empty-table.exact2.json": "847092b38dc6fe9d8290d0a7b20b7280742d127bf93005c37078a1520e550682",
+      ".local-fixtures/empty-table.exact1.json": "326858439003f91d38408af770363c41272d59154b026e715258d5d14f65909e",
+      ".local-fixtures/scalar-string.exact2.json": "560853e756a8d73add8313067f3e9016127b6c3e76a5e07d43422c5e952a05fa",
+      ".local-fixtures/scalar-string.exact1.json": "45d28c8f68abd0e21ea5a132c9fad1437585a4e97e13a769562902f98055a0a5",
+      ".local-fixtures/formal-peace-seed17-tick0.exact2.json": "44d49489c9c65ae04fd7ba699cbae5701b4b0d43fb92cd17c73c04d8c0f04195",
+      ".local-fixtures/formal-peace-seed17-tick0.exact1.json": "b0e140fc3612cc809cb2d2379feb7bdfc06fd162209da409000974683d785d7f",
+      ".local-fixtures/formal-peace-seed17-tick100.exact2.json": "6c71cc70613ea8ce6f7ceb5c2e33628f0cce0573c162d6babc92f82e19ff635e",
+      ".local-fixtures/formal-peace-seed17-tick100.exact1.json": "90e00201c97124a815dd53abe4adbdbc67845c10b8b71a0b557d83740dba6028",
+      ".local-fixtures/formal-native-peace-seed17-tick0.exact2.json": "bf8fd297239ab8dd0761ed502598f68860c03e49f4bdce34e7b31343e22972b1",
+      ".local-fixtures/formal-native-peace-seed17-tick0.exact1.json": "6d07765004bb04fb78356b8974ca33717c49ce152aa3c9ff2a1a7db963875338",
+      ".local-fixtures/formal-native-peace-seed17-tick100.exact2.json": "ffa3ad6c7d8f79a3227d8b38fe977ca3e1a1c6fdb352d76630ac753686f17577",
+      ".local-fixtures/formal-native-peace-seed17-tick100.exact1.json": "0157508306b0e2aae414cb7bb58c777eb1a28f20b7c0a8de11e5980c45dad0a8",
+      ".local-fixtures/peace-population-300.exact2.json": "acd6fef7540695005620d7c451197e59e8228cf09ea7e659543ea65eea3da2dc",
+      ".local-fixtures/assets/model-0.mdl": "8834505750a2b011676ffdc7baeb91f969397cc61e618ac14caf6ea273918fd9",
+      "UnityProject/Assets/Game/Calibration/model-0.mdl": "8834505750a2b011676ffdc7baeb91f969397cc61e618ac14caf6ea273918fd9",
+      ".local-fixtures/assets/model-1.mdl": "1db862bb2abf4e70138e5be478d468bfd13de004971f21405effa6c2a23f9a3d",
+      "UnityProject/Assets/Game/Calibration/model-1.mdl": "1db862bb2abf4e70138e5be478d468bfd13de004971f21405effa6c2a23f9a3d",
+      ".local-fixtures/assets/model-2.mdl": "c1dcb43b8b0de6cbc4cf8c2176f58e5fc60c7fb1ccd516a529a4519abc432b44",
+      "UnityProject/Assets/Game/Calibration/model-2.mdl": "c1dcb43b8b0de6cbc4cf8c2176f58e5fc60c7fb1ccd516a529a4519abc432b44",
+      ".local-fixtures/assets/baker.ani": "7a44fc7870c46b5f327815f77c0aa89e1669dc21f49852ba10e1ebc5c7bd768e",
+      "UnityProject/Assets/Game/Calibration/baker.ani": "7a44fc7870c46b5f327815f77c0aa89e1669dc21f49852ba10e1ebc5c7bd768e",
+      ".local-fixtures/gameplay-regression/peace-normal/source/tick0.json": "bf8fd297239ab8dd0761ed502598f68860c03e49f4bdce34e7b31343e22972b1",
+      ".local-fixtures/gameplay-regression/peace-normal/bundle/tick0.json": "bf8fd297239ab8dd0761ed502598f68860c03e49f4bdce34e7b31343e22972b1",
+      ".local-fixtures/gameplay-regression/peace-normal/source/tick25.json": "2309c67d797fb9e07db3a785915bfb1e148596f47d04463b9cf480583c3024b9",
+      ".local-fixtures/gameplay-regression/peace-normal/bundle/tick25.json": "2309c67d797fb9e07db3a785915bfb1e148596f47d04463b9cf480583c3024b9",
+      ".local-fixtures/gameplay-regression/peace-normal/source/continued-exact1.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e",
+      ".local-fixtures/gameplay-regression/peace-normal/bundle/continued-exact1.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e",
+      ".local-fixtures/gameplay-regression/peace-normal/source/continued-exact2.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e",
+      ".local-fixtures/gameplay-regression/peace-normal/bundle/continued-exact2.json": "7bcd45d8add31b615e16d21f17d03ebd0af15949fe6f03f3a76513e415ea363e",
+      ".local-fixtures/gameplay-regression/conquest-novice/source/tick0.json": "839a4238a965ced12c499aa8f3228cc25f3691a3d85cd2ae9e8d3dc6e6c02dbd",
+      ".local-fixtures/gameplay-regression/conquest-novice/bundle/tick0.json": "839a4238a965ced12c499aa8f3228cc25f3691a3d85cd2ae9e8d3dc6e6c02dbd",
+      ".local-fixtures/gameplay-regression/conquest-novice/source/tick25.json": "0d8014a221f7b355ac70c5475ea4bca89793e205b5d75bd1424f10b8559d0540",
+      ".local-fixtures/gameplay-regression/conquest-novice/bundle/tick25.json": "0d8014a221f7b355ac70c5475ea4bca89793e205b5d75bd1424f10b8559d0540",
+      ".local-fixtures/gameplay-regression/conquest-novice/source/continued-exact1.json": "da83e76277d2c936a5890983cb1f86921c9f626ab216f4de8278a8d484db311a",
+      ".local-fixtures/gameplay-regression/conquest-novice/bundle/continued-exact1.json": "da83e76277d2c936a5890983cb1f86921c9f626ab216f4de8278a8d484db311a",
+      ".local-fixtures/gameplay-regression/conquest-novice/source/continued-exact2.json": "da83e76277d2c936a5890983cb1f86921c9f626ab216f4de8278a8d484db311a",
+      ".local-fixtures/gameplay-regression/conquest-novice/bundle/continued-exact2.json": "da83e76277d2c936a5890983cb1f86921c9f626ab216f4de8278a8d484db311a",
+      ".local-fixtures/gameplay-regression/conquest-normal/source/tick0.json": "6dc362add44bacd9e50c0ae48fd454c90b38a14983bf1a28b1ae0e0c4b4b358c",
+      ".local-fixtures/gameplay-regression/conquest-normal/bundle/tick0.json": "6dc362add44bacd9e50c0ae48fd454c90b38a14983bf1a28b1ae0e0c4b4b358c",
+      ".local-fixtures/gameplay-regression/conquest-normal/source/tick25.json": "09542f8f414b4b4d3088df7000a49e939c2696c3c4a99cbc24bd61ccf41bf3c1",
+      ".local-fixtures/gameplay-regression/conquest-normal/bundle/tick25.json": "09542f8f414b4b4d3088df7000a49e939c2696c3c4a99cbc24bd61ccf41bf3c1",
+      ".local-fixtures/gameplay-regression/conquest-normal/source/continued-exact1.json": "f2000ec9c6c6bc9cce86a52abdb3c84a177bd5accfc3554c793eab98502a66c9",
+      ".local-fixtures/gameplay-regression/conquest-normal/bundle/continued-exact1.json": "f2000ec9c6c6bc9cce86a52abdb3c84a177bd5accfc3554c793eab98502a66c9",
+      ".local-fixtures/gameplay-regression/conquest-normal/source/continued-exact2.json": "f2000ec9c6c6bc9cce86a52abdb3c84a177bd5accfc3554c793eab98502a66c9",
+      ".local-fixtures/gameplay-regression/conquest-normal/bundle/continued-exact2.json": "f2000ec9c6c6bc9cce86a52abdb3c84a177bd5accfc3554c793eab98502a66c9",
+      ".local-fixtures/gameplay-regression/conquest-master/source/tick0.json": "6e9bf5a0365a949ccdbdea19637a8248584450919b3ee8d197392c0b21c2246f",
+      ".local-fixtures/gameplay-regression/conquest-master/bundle/tick0.json": "6e9bf5a0365a949ccdbdea19637a8248584450919b3ee8d197392c0b21c2246f",
+      ".local-fixtures/gameplay-regression/conquest-master/source/tick25.json": "99ef9df68855152413155871b316d01aa8ee8f1873df3f3b93506e4079247d27",
+      ".local-fixtures/gameplay-regression/conquest-master/bundle/tick25.json": "99ef9df68855152413155871b316d01aa8ee8f1873df3f3b93506e4079247d27",
+      ".local-fixtures/gameplay-regression/conquest-master/source/continued-exact1.json": "89cd7089f265f5c8d0fd0590bf9c4f7e047491d3d6a6b6f2497c1303cec2b9d7",
+      ".local-fixtures/gameplay-regression/conquest-master/bundle/continued-exact1.json": "89cd7089f265f5c8d0fd0590bf9c4f7e047491d3d6a6b6f2497c1303cec2b9d7",
+      ".local-fixtures/gameplay-regression/conquest-master/source/continued-exact2.json": "89cd7089f265f5c8d0fd0590bf9c4f7e047491d3d6a6b6f2497c1303cec2b9d7",
+      ".local-fixtures/gameplay-regression/conquest-master/bundle/continued-exact2.json": "89cd7089f265f5c8d0fd0590bf9c4f7e047491d3d6a6b6f2497c1303cec2b9d7",
+      ".local-fixtures/gameplay-regression/tutorial-novice/source/tick0.json": "c828e555258ac43f0409af15a115f17bf06857d4e10d8c33744c2bab994475d1",
+      ".local-fixtures/gameplay-regression/tutorial-novice/bundle/tick0.json": "c828e555258ac43f0409af15a115f17bf06857d4e10d8c33744c2bab994475d1",
+      ".local-fixtures/gameplay-regression/tutorial-novice/source/tick25.json": "187b048b454b1f3b5e06a4a2cc1b56a98f42e7d04c159ead3ecdcba58bdf2e03",
+      ".local-fixtures/gameplay-regression/tutorial-novice/bundle/tick25.json": "187b048b454b1f3b5e06a4a2cc1b56a98f42e7d04c159ead3ecdcba58bdf2e03",
+      ".local-fixtures/gameplay-regression/tutorial-novice/source/continued-exact1.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e",
+      ".local-fixtures/gameplay-regression/tutorial-novice/bundle/continued-exact1.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e",
+      ".local-fixtures/gameplay-regression/tutorial-novice/source/continued-exact2.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e",
+      ".local-fixtures/gameplay-regression/tutorial-novice/bundle/continued-exact2.json": "6b5ccff203b7eeae629e2c3dc0f431ed9f8a60cd05cdc15d495585cf972f179e",
+      ".local-fixtures/gameplay-regression/invasion-normal/source/tick0.json": "1cd06dd89becc274c2249a47363eee9fa7f16871863304e6975a4e69d63fd1f0",
+      ".local-fixtures/gameplay-regression/invasion-normal/bundle/tick0.json": "1cd06dd89becc274c2249a47363eee9fa7f16871863304e6975a4e69d63fd1f0",
+      ".local-fixtures/gameplay-regression/invasion-normal/source/tick25.json": "7210842faeb523650fe6436a45f85c8f5d9ebab52ab68fcc4b44e63ddf6bf0d1",
+      ".local-fixtures/gameplay-regression/invasion-normal/bundle/tick25.json": "7210842faeb523650fe6436a45f85c8f5d9ebab52ab68fcc4b44e63ddf6bf0d1",
+      ".local-fixtures/gameplay-regression/invasion-normal/source/continued-exact1.json": "79bc59b574b976c00ad2732c33e741793ce50fee03964e105405b01535862040",
+      ".local-fixtures/gameplay-regression/invasion-normal/bundle/continued-exact1.json": "79bc59b574b976c00ad2732c33e741793ce50fee03964e105405b01535862040",
+      ".local-fixtures/gameplay-regression/invasion-normal/source/continued-exact2.json": "79bc59b574b976c00ad2732c33e741793ce50fee03964e105405b01535862040",
+      ".local-fixtures/gameplay-regression/invasion-normal/bundle/continued-exact2.json": "79bc59b574b976c00ad2732c33e741793ce50fee03964e105405b01535862040",
+      ".local-fixtures/gameplay-regression/invasion-master/source/tick0.json": "ed699a75c54c838bce7c5df7ef928c2e986ee496bf0483c474f920ead7957868",
+      ".local-fixtures/gameplay-regression/invasion-master/bundle/tick0.json": "ed699a75c54c838bce7c5df7ef928c2e986ee496bf0483c474f920ead7957868",
+      ".local-fixtures/gameplay-regression/invasion-master/source/tick25.json": "c359a089b3dd2f831622287d26e3193cfe96aaf444d96c8c07a12568f9ca1ca1",
+      ".local-fixtures/gameplay-regression/invasion-master/bundle/tick25.json": "c359a089b3dd2f831622287d26e3193cfe96aaf444d96c8c07a12568f9ca1ca1",
+      ".local-fixtures/gameplay-regression/invasion-master/source/continued-exact1.json": "7acab6dfe503694690a0e75be2273fa94b0a4c019a8aaffe0664a6d363718a73",
+      ".local-fixtures/gameplay-regression/invasion-master/bundle/continued-exact1.json": "7acab6dfe503694690a0e75be2273fa94b0a4c019a8aaffe0664a6d363718a73",
+      ".local-fixtures/gameplay-regression/invasion-master/source/continued-exact2.json": "7acab6dfe503694690a0e75be2273fa94b0a4c019a8aaffe0664a6d363718a73",
+      ".local-fixtures/gameplay-regression/invasion-master/bundle/continued-exact2.json": "7acab6dfe503694690a0e75be2273fa94b0a4c019a8aaffe0664a6d363718a73",
+      "UnityProject/Assets/Game/Imported/production-object-assets.json": "e9de3c51bb98d5ee0b029a8d7ee47f9ff7f6444b34e47fda42daa0ebbb9c4640",
+      ".local-fixtures/production-object-data.json": "40b0e1b36da0003514961dbb62edb8d95896520f488efc9fdb6f69fc792bbf9e",
+      "UnityProject/Assets/Game/Imported/distant-actor-assets.json": "218e1cb6cf3a6ea68a1032a7bfa73e098fbdad9d09d751291d6c3b0ed58b1c52",
+      ".local-fixtures/distant-actor-data.json": "2c9994cbd89de936a32d12af5f8c29272ea32ff0f484ae90211b16d9423a271e",
+      "UnityProject/Assets/Game/Imported/source-effects-assets.json": "5dc54653ca1cd23f45240e93162a288876ce58a6f5d304725e24e7344fb50f43",
+      ".local-fixtures/source-effects-data.json": "e657bc45b6b2dd46386563b5e0b25fcb2f9148c760a2b628df6ed0606a257084",
+      "UnityProject/Assets/Game/Imported/night-assets.json": "51710fb2357be880198b7201ca023120355fab9ce968075321eabbd5274f00e5",
+      ".local-fixtures/night-data.json": "d6fe4514f67553be03f68a0e65f407e8db7497a0033437db8d455d278d3fc003",
+      "UnityProject/Assets/Game/Imported/money-house-assets.json": "171cdfa036f00befc3df4444a15c858fcecfc0cd79defd4797e08d6199c64180",
+      ".local-fixtures/money-house-data.json": "b286df3f61e802cad5d37b048168d65733192b4da782e47df07d09b4291e4bf6",
+      "UnityProject/Assets/Game/Imported/meadow-assets.json": "b6f9b921b60231b0be5d0aad85689e88ab07f1cf365335cefe2ba5049520714c",
+      ".local-fixtures/meadow-data.json": "f14cd2cdb552dd28f6877051c1ad6309a53277f12595341101d7a3b1adf44b61",
+      "UnityProject/Assets/Game/Imported/mounted-animations.json": "b3de9b152c443d65713c51c3664d10f590b2cc33fd2f034828618a71887ac5b6",
+      "Tools/delivery_presentation_binary.lua": "cd371e92345fb193a88ca1543ccf82c28390c36e61b4252a5d5f1592d897b9ac",
+      "Tools/production_object_recording.lua": "f6b5924d670f600f78c647ff92efa966595a6d23866df3b105336d3d9916d1ef",
+      "Tools/room_recording.lua": "9b2d0e7dd4fe20bd16c17faa9e8e823cfb18274a9ec84e66d213dec517f9f6cf",
+      "Tools/swine_navigation_manifest.json": "c7134ff36da38066c1de7ba05862b2d764469ea9e4a5a9852fd31b96bfce268a",
+      "Tools/swine_room_bundle.py": "5d2188c627d3384e656f75539dbdfc4d9a539874519628c81a0ef5d8c416fc1b",
+      "Tools/swine_navigation_data.lua": "ce423017b5be1da0859586ed9a719b3342e849b7e23841477d316a12c8517731",
+      "Tools/swine_navigation.lua": "7f19a491283dc2200997ccc4462cd48ef56d4bc110d3faf2125d96a31fe412c0",
+      "Tools/swine_contact.lua": "eefec7467d699dd09a71d9977ce679582f611a164b407853afe604dbf9a0533c",
+      "Tools/mounted_recording.lua": "0809f05b5da0a26452afe70defed1fd36c7d4fc012fe63d50be84a10892f314c",
+      "Tools/actor_line_recording.lua": "ae875362757fc584595813da179e3f3441b17cf5f84d1b583eb288fc73f23dee",
+      "Tools/distant_actor_recording.lua": "95a86c8aaec305e3b969fe56b8526ad66e47f63a3d1613d39cc51f5ab117833d",
+      "Tools/actor_readiness_recording.lua": "a9a373a6bf09305b478176a657a7fa0cb7bfe44545e2f8af52bfd0f869773c06",
+      "Tools/source_effect_recording.lua": "dc9543ba5d8016a86d394bba31d296e5d109d85a82b6cbaa8795fad25e842ffa",
+      "Tools/original_pose_transition.lua": "9086352a58dc2bec64c3a87dd4fdc7a55c231b9c724b438161f82ba90ca987f4",
+      "Tools/night_model_recording.lua": "df1be364834e9b6d89cf8a47ebebf36d8d7ae3bb658a6c18389cb93d56200189",
+      "Tools/night_quality_recording.lua": "a702f9d008ca65e848bfd6e7510a7eaa41a793f62b04985267b72a9744d968dc",
+      "Tools/night_recording.lua": "270c9bcaa9da0dfcbc0c0ff36925d9f4e17f11685a3af2f2c5b7b0216a1d3b5b",
+      "Tools/money_house_recording.lua": "0bd7a170d8c414c21b70f3af091110f0e5dab7f1280e8870f770fb759a9a0676",
+      "Tools/meadow_recording.lua": "7188c990b245384641517336765877e2c3ae68023d25fd79e1724ea7f1b4589d",
+      ".local-fixtures/actor-readiness-data.json": "fb5896bc12dc4386a0990c38594651efe3310bea23c41ca0d56344779e5ad0f1",
+      "ArtSource/EngineBuiltins/Urho3D-1.7.1/Models/Box.mdl": "03f75411a1d890c9ade21ebe46206cefca556674c40f0e599bcaae1c7418eba6",
+      "ArtSource/EngineBuiltins/Urho3D-1.7.1/LICENSE": "97b83738c758e0870aa1c006eff920381464f564d205bf21163762490b2bdcca",
+      "ArtSource/EngineBuiltins/provenance.json": "e764f49a1b0d4ea3fe7f82a34e419520ec56e1000eef106dad88ae454c2a810b"
+    },
+    "staticTextAssetReads": [
+      "AuthorityProbeExpected",
+      "LegacyActorLines.lua",
+      "LegacyActorReadiness.lua",
+      "LegacyActorReadinessData",
+      "LegacyAttachments.lua",
+      "LegacyAuthority.lua",
+      "LegacyBuildingMotion.lua",
+      "LegacyDeposits.lua",
+      "LegacyDepositsData",
+      "LegacyDistantActors.lua",
+      "LegacyDistantActorsData",
+      "LegacyFrontend.lua",
+      "LegacyGraphics.lua",
+      "LegacyInterface.lua",
+      "LegacyMeadow.lua",
+      "LegacyMeadowData",
+      "LegacyMoneyHouse.lua",
+      "LegacyMoneyHouseData",
+      "LegacyMounted.lua",
+      "LegacyNight.lua",
+      "LegacyNightData",
+      "LegacyNightModels.lua",
+      "LegacyNightQuality.lua",
+      "LegacyPoseTransitions.lua",
+      "LegacyPresentation.lua",
+      "LegacyPresentationBinary.lua",
+      "LegacyProduction.lua",
+      "LegacyProductionObjects.lua",
+      "LegacyProductionObjectsData",
+      "LegacyRooms.lua",
+      "LegacySourceEffects.lua",
+      "LegacySourceEffectsData",
+      "LegacySpatial.lua",
+      "LegacyStablesContactContext.lua",
+      "LegacyStablesLeadContact.lua",
+      "LegacyStablesLeadPaths.lua",
+      "OriginalUI/catalog",
+      "Reviews/peace300"
+    ],
+    "unresolvedTextAssets": [],
+    "syntaxCheckedLuaBundles": 27,
+    "formalEditorCases": [
+      "peace-normal",
+      "conquest-novice",
+      "conquest-normal",
+      "conquest-master",
+      "tutorial-novice",
+      "invasion-normal",
+      "invasion-master"
+    ],
+    "unityGeneratorsStillRequired": [
+      "MerchantKnights.Editor.PrepareTownCatalog.Run",
+      "MerchantKnights.Editor.PrepareOriginalUi.Run",
+      "MerchantKnights.Editor.PrepareDepositCatalog.Run",
+      "MerchantKnights.Editor.PrepareProductionObjectCatalog.Run",
+      "MerchantKnights.Editor.PrepareMountedCatalog.Run",
+      "MerchantKnights.Editor.PrepareDistantActorCatalog.Run",
+      "MerchantKnights.Editor.UrhoXmlAssets.PrepareCalibration",
+      "MerchantKnights.Editor.PrepareLegacyVisualPostProcess.Run",
+      "MerchantKnights.Editor.PrepareMeadowCatalog.Run"
+    ],
+    "unityLaunched": false,
+    "blenderLaunched": false,
+    "scope": "All current non-Unity Editor test inputs. Unity-generated catalogs/prefabs and the Editor suite must run separately."
+  },
+  "acceptance": "Source preparation only. Unity import, complete Editor tests, Mac/WebGL build/runtime, game parity, art maintenance coverage and publication review remain separate gates."
+}

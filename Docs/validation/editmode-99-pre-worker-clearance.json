@@ -1,0 +1,13 @@
+{
+  "testedCommit": "6b4eb06",
+  "log": "Reports/16-full-editmode-stables-swine.log",
+  "xmlSHA256": "76ee3fb7dfe3956031709d73758c8ca912b716c0b255925744accdfc87b2e3a5",
+  "tests": {
+    "total": 99,
+    "passed": 99,
+    "failed": 0,
+    "inconclusive": 0,
+    "skipped": 0
+  },
+  "scope": "Complete EditMode run before final worker clearance. This later display adapter is separately checked in a focused regression and Mac Player."
+}

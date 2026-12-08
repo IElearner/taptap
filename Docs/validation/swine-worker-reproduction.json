@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "adoptedSourceChanged": false,
+  "freshGeometryCaches": true,
+  "outputs": {
+    "swine_navigation_data.lua": "c7675a92842fe0bb5d674ac3b878b01273dfd9c97d27314b75bdfc0e29dfb712",
+    "swine_cooperative_data.lua": "7880e208422fd9602acd264f117a8e0460cfe250230122791d035281cc82eac5"
+  }
+}
