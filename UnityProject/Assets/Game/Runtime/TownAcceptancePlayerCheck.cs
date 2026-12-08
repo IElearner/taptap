@@ -13,6 +13,17 @@ namespace MerchantKnights.Runtime
     public sealed class TownAcceptancePlayerCheck:MonoBehaviour
     {
         private TownSession session;private string output;
+        private bool allowAutomaticCameras,renderingExplicitly;
+        private int automaticSceneRenders,automaticOtherRenders,explicitSceneRenders;
+        private void CountCameraRender(Camera camera)
+        {
+            if(camera==session.CameraRig.Camera)
+            {
+                if(renderingExplicitly)explicitSceneRenders++;
+                else automaticSceneRenders++;
+            }
+            else if(!renderingExplicitly)automaticOtherRenders++;
+        }
         private static long? ResidentBytes()
         {
             try{using(var process=System.Diagnostics.Process.GetCurrentProcess())return process.WorkingSet64;}
@@ -25,6 +36,13 @@ namespace MerchantKnights.Runtime
             if(option==null){enabled=false;return;}
             output=Path.GetFullPath(option.Substring("--town-acceptance-check=".Length));Directory.CreateDirectory(output);
             session=GetComponent<TownSession>();session.CameraRig.DisplaySizeOverride=new Vector2Int(1280,720);session.CameraRig.Camera.aspect=1280f/720;session.AutoStart=false;session.BundledReview=true;session.EnableOriginalInterface=true;session.enabled=false;
+            allowAutomaticCameras=Environment.GetCommandLineArgs().Contains("--town-acceptance-allow-auto-camera");
+            if(!allowAutomaticCameras)
+            {
+                // The offscreen harness explicitly renders to its own target.
+                // Keep Unity's automatic render loop out of the measurement.
+                session.CameraRig.Camera.enabled=false;
+            }
             var input=GetComponent<TownInput>();if(input)input.enabled=false;Application.runInBackground=true;
         }
         private IEnumerator Start()
@@ -63,6 +81,7 @@ namespace MerchantKnights.Runtime
         private IEnumerator Run()
         {
             yield return session.Initialize();
+            if(!allowAutomaticCameras&&session.CameraRig.SceneSurface)session.CameraRig.SceneSurface.UseManualPresentation();
             string snapshotOption=Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith("--town-acceptance-snapshot=",StringComparison.Ordinal));
             if(snapshotOption!=null)
             {
@@ -80,13 +99,30 @@ namespace MerchantKnights.Runtime
             while(Time.realtimeSinceStartupAsDouble-warm<10){session.Advance(Time.unscaledDeltaTime);TownOffscreenCapture.Render(session,target);yield return null;}
             var phases=new Dictionary<string,List<double>>();session.PerformanceSample=(name,ms)=>{if(!phases.TryGetValue(name,out var list))phases[name]=list=new List<double>();list.Add(ms);};
             var timing=new List<double>();double start=Time.realtimeSinceStartupAsDouble,previous=start;
-            while(Time.realtimeSinceStartupAsDouble-start<performanceSeconds)
+            Camera.onPreRender+=CountCameraRender;
+            try
             {
-                double now=Time.realtimeSinceStartupAsDouble;timing.Add((now-previous)*1000);previous=now;var cpu=System.Diagnostics.Stopwatch.StartNew();session.Advance(Time.unscaledDeltaTime);double advanceMs=cpu.Elapsed.TotalMilliseconds;session.PerformanceSample("advance-total",advanceMs);cpu.Restart();TownOffscreenCapture.Render(session,target);session.PerformanceSample("explicit-render-submit",cpu.Elapsed.TotalMilliseconds);yield return null;
+                while(Time.realtimeSinceStartupAsDouble-start<performanceSeconds)
+                {
+                    double now=Time.realtimeSinceStartupAsDouble;
+                    timing.Add((now-previous)*1000);previous=now;
+                    var cpu=System.Diagnostics.Stopwatch.StartNew();
+                    session.Advance(Time.unscaledDeltaTime);
+                    session.PerformanceSample("advance-total",cpu.Elapsed.TotalMilliseconds);
+                    cpu.Restart();
+                    renderingExplicitly=true;
+                    try{TownOffscreenCapture.Render(session,target);}
+                    finally{renderingExplicitly=false;}
+                    session.PerformanceSample("explicit-render-submit",cpu.Elapsed.TotalMilliseconds);
+                    yield return null;
+                }
             }
+            finally{Camera.onPreRender-=CountCameraRender;}
+            if(explicitSceneRenders!=timing.Count||(!allowAutomaticCameras&&(automaticSceneRenders!=0||automaticOtherRenders!=0)))
+                throw new InvalidOperationException("Unexpected camera render count in the offscreen benchmark.");
             session.PerformanceSample=null;var phaseSummary=phases.ToDictionary(x=>x.Key,x=>new{samples=x.Value.Count,averageMs=x.Value.Average(),p95Ms=x.Value.OrderBy(v=>v).ElementAt(Math.Min(x.Value.Count-1,(int)(x.Value.Count*.95))),maxMs=x.Value.Max()});
             timing.Sort();double p95=timing[Math.Min(timing.Count-1,(int)(timing.Count*.95))],p99=timing[Math.Min(timing.Count-1,(int)(timing.Count*.99))];
-            File.WriteAllText(Path.Combine(output,"performance.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{uncapturedSeconds=performanceSeconds,width,height,virtualDisplayForLockedCapture=true,explicitOffscreenRendering=true,phases=phaseSummary,frames=timing.Count,p95Milliseconds=p95,p99Milliseconds=p99,maxMilliseconds=timing[timing.Count-1],averageFps=1000/timing.Average(),managedBytes=GC.GetTotalMemory(false),residentBytes=ResidentBytes(),residentBytesFallback="external OS process sampling when unsupported",medianMilliseconds=timing[timing.Count/2],sourceDisplaySpeed=session.DisplaySpeed,smallSpan=small,largeSpan=large,platform=Application.platform.ToString(),device=SystemInfo.graphicsDeviceName},Newtonsoft.Json.Formatting.Indented));
+            File.WriteAllText(Path.Combine(output,"performance.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{uncapturedSeconds=performanceSeconds,width,height,virtualDisplayForLockedCapture=true,explicitOffscreenRendering=true,allowAutomaticCameras,automaticSceneRenders,automaticOtherRenders,explicitSceneRenders,phases=phaseSummary,frames=timing.Count,p95Milliseconds=p95,p99Milliseconds=p99,maxMilliseconds=timing[timing.Count-1],averageFps=1000/timing.Average(),managedBytes=GC.GetTotalMemory(false),residentBytes=ResidentBytes(),residentBytesFallback="external OS process sampling when unsupported",medianMilliseconds=timing[timing.Count/2],sourceDisplaySpeed=session.DisplaySpeed,smallSpan=small,largeSpan=large,platform=Application.platform.ToString(),device=SystemInfo.graphicsDeviceName},Newtonsoft.Json.Formatting.Indented));
             long captureStartTick=session.Tick;double videoStart=Time.realtimeSinceStartupAsDouble,next=videoStart;int count=0;bool wide=false;
             try
             {

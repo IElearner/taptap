@@ -10,6 +10,12 @@ namespace MerchantKnights.Runtime
     {
         private Camera sceneCamera,presenter;
         private RenderTexture texture;
+        private bool manualPresentation;
+        internal void UseManualPresentation()
+        {
+            manualPresentation=true;
+            if(presenter)presenter.enabled=false;
+        }
         public bool Active=>texture!=null;
         public void Bind(Camera camera){sceneCamera=camera;}
         public void Apply(LuaTable selection)
@@ -24,6 +30,7 @@ namespace MerchantKnights.Runtime
             texture=new RenderTexture(width,height,24,RenderTextureFormat.ARGBHalf,RenderTextureReadWrite.Default){name="OriginalTownSceneSurface",filterMode=FilterMode.Bilinear,useMipMap=false};texture.Create();
             sceneCamera.targetTexture=texture;
             var node=new GameObject("TownSurfacePresenter");node.transform.SetParent(transform,false);presenter=node.AddComponent<Camera>();presenter.cullingMask=0;presenter.clearFlags=CameraClearFlags.Nothing;presenter.depth=sceneCamera.depth+1;presenter.allowHDR=false;
+            presenter.enabled=!manualPresentation;
             node.AddComponent<TownSurfaceBlit>().Source=texture;
         }
         private void Release()
