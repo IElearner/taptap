@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="7" result="Passed" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-08 02:12:49Z" end-time="2026-12-08 02:12:50Z" duration="0.5318208">
+  <test-suite type="TestSuite" id="1150" name="MerchantKnightsReborn" fullname="MerchantKnightsReborn" runstate="Runnable" testcasecount="99" result="Passed" start-time="2026-12-08 02:12:49Z" end-time="2026-12-08 02:12:50Z" duration="0.531821" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1296" name="MerchantKnights.Core.Tests.dll" fullname="/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/UnityProject/Library/ScriptAssemblies/MerchantKnights.Core.Tests.dll" runstate="Runnable" testcasecount="99" result="Passed" start-time="2026-12-08 02:12:49Z" end-time="2026-12-08 02:12:50Z" duration="0.526019" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="17013" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1297" name="MerchantKnights" fullname="MerchantKnights" runstate="Runnable" testcasecount="99" result="Passed" start-time="2026-12-08 02:12:49Z" end-time="2026-12-08 02:12:50Z" duration="0.524177" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1298" name="Tests" fullname="MerchantKnights.Tests" runstate="Runnable" testcasecount="99" result="Passed" start-time="2026-12-08 02:12:49Z" end-time="2026-12-08 02:12:50Z" duration="0.520576" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1268" name="SourceRenderOrderTests" fullname="MerchantKnights.Tests.SourceRenderOrderTests" classname="MerchantKnights.Tests.SourceRenderOrderTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-08 02:12:49Z" end-time="2026-12-08 02:12:50Z" duration="0.516996" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1276" name="ExistingWrongSerializedRoadPriorityIsCorrectedOnReimport" fullname="MerchantKnights.Tests.SourceRenderOrderTests.ExistingWrongSerializedRoadPriorityIsCorrectedOnReimport" methodname="ExistingWrongSerializedRoadPriorityIsCorrectedOnReimport" classname="MerchantKnights.Tests.SourceRenderOrderTests" runstate="Runnable" seed="1295365815" result="Passed" start-time="2026-12-08 02:12:49Z" end-time="2026-12-08 02:12:49Z" duration="0.049882" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1274" name="FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority" fullname="MerchantKnights.Tests.SourceRenderOrderTests.FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority" classname="MerchantKnights.Tests.SourceRenderOrderTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-08 02:12:49Z" end-time="2026-12-08 02:12:49Z" duration="0.003038" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1269" name="FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority(null,3128)" fullname="MerchantKnights.Tests.SourceRenderOrderTests.FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority(null,3128)" methodname="FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority" classname="MerchantKnights.Tests.SourceRenderOrderTests" runstate="Runnable" seed="2126992831" result="Passed" start-time="2026-12-08 02:12:49Z" end-time="2026-12-08 02:12:49Z" duration="0.000235" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1270" name="FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority(&quot;0&quot;,3000)" fullname="MerchantKnights.Tests.SourceRenderOrderTests.FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority(&quot;0&quot;,3000)" methodname="FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority" classname="MerchantKnights.Tests.SourceRenderOrderTests" runstate="Runnable" seed="2087827914" result="Passed" start-time="2026-12-08 02:12:49Z" end-time="2026-12-08 02:12:49Z" duration="0.000292" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1271" name="FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority(&quot;1&quot;,3001)" fullname="MerchantKnights.Tests.SourceRenderOrderTests.FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority(&quot;1&quot;,3001)" methodname="FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority" classname="MerchantKnights.Tests.SourceRenderOrderTests" runstate="Runnable" seed="1850750782" result="Passed" start-time="2026-12-08 02:12:49Z" end-time="2026-12-08 02:12:49Z" duration="0.000021" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1272" name="FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority(&quot;128&quot;,3128)" fullname="MerchantKnights.Tests.SourceRenderOrderTests.FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority(&quot;128&quot;,3128)" methodname="FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority" classname="MerchantKnights.Tests.SourceRenderOrderTests" runstate="Runnable" seed="849459467" result="Passed" start-time="2026-12-08 02:12:49Z" end-time="2026-12-08 02:12:49Z" duration="0.000019" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1273" name="FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority(&quot;255&quot;,3255)" fullname="MerchantKnights.Tests.SourceRenderOrderTests.FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority(&quot;255&quot;,3255)" methodname="FrozenUnsignedMaterialOrderPreservesExplicitAndDefaultPriority" classname="MerchantKnights.Tests.SourceRenderOrderTests" runstate="Runnable" seed="1514663967" result="Passed" start-time="2026-12-08 02:12:49Z" end-time="2026-12-08 02:12:49Z" duration="0.000043" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1275" name="RealConvertedTurfRoadAndRainKeepOriginalDrawingPriority" fullname="MerchantKnights.Tests.SourceRenderOrderTests.RealConvertedTurfRoadAndRainKeepOriginalDrawingPriority" methodname="RealConvertedTurfRoadAndRainKeepOriginalDrawingPriority" classname="MerchantKnights.Tests.SourceRenderOrderTests" runstate="Runnable" seed="34864908" result="Passed" start-time="2026-12-08 02:12:49Z" end-time="2026-12-08 02:12:50Z" duration="0.459149" asserts="0">
+              <properties />
+              <output><![CDATA[Main Object Name 'OriginalInnRange0' does not match filename 'InnRange0'
+Main Object Name 'OriginalInnRange1' does not match filename 'InnRange1'
+SOURCE_NIGHT_CATALOG_PASS rain + exact original inn 120/60 index split
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

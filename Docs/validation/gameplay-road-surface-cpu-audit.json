@@ -1,0 +1,354 @@
+{
+  "schema": "stone-road-full-cpu-chain-audit-1",
+  "scope": "Actual original review577000, no GPU and no authority steps or mutations",
+  "run": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-road-surface-unu_eu6i",
+  "sourceAndBundleAllExactPhysicalTrianglesAndMaterialDescriptorsEqual": true,
+  "strictRawMkgBytesEqual": false,
+  "rawMkgOrderDifference": "Native pairs triangle/chunk ordering only; each original packed triangle retained and compared exactly in multiset audit",
+  "roadChunks": 47,
+  "roadVertices": 5772,
+  "sourceCompletedLogicalRoads": 1018,
+  "sourcePavingTiles": 962,
+  "sourceRoadYOffsetMetres": 0.042,
+  "sourceRoadGeometryPresent": true,
+  "originalTurfTexture": {
+    "width": 1024,
+    "height": 1024,
+    "colorChannels": 3,
+    "alphaExtremaBytes": [
+      255,
+      255
+    ],
+    "sha256": "9f5c53d66ac1b859a24491819e8e3cf57f244ac200ccb9e54512a9325396cb37"
+  },
+  "nearHomeConcreteOcclusionExamples": [
+    {
+      "roadCell": [
+        15,
+        16
+      ],
+      "logicalMask": 14,
+      "worldCenter": [
+        42.0,
+        0.8420000000000001,
+        44.8
+      ],
+      "sourceTurfHeightAtSameXZ": 0.800000011920929,
+      "roadHeightAboveTurf": 0.04199998807907113,
+      "turfVertexAlphaAtCenter": 1.0,
+      "sampledOriginalTextureAlpha": 1.0,
+      "effectiveTurfAlpha": 1.0,
+      "stoneColorSurvivingWrongLaterTurfDraw": 0.0,
+      "correctRoadCenterAlphaFromOriginalContour": 1.0
+    },
+    {
+      "roadCell": [
+        14,
+        16
+      ],
+      "logicalMask": 10,
+      "worldCenter": [
+        39.199999999999996,
+        0.8420000000000001,
+        44.8
+      ],
+      "sourceTurfHeightAtSameXZ": 0.800000011920929,
+      "roadHeightAboveTurf": 0.04199998807907113,
+      "turfVertexAlphaAtCenter": 1.0,
+      "sampledOriginalTextureAlpha": 1.0,
+      "effectiveTurfAlpha": 1.0,
+      "stoneColorSurvivingWrongLaterTurfDraw": 0.0,
+      "correctRoadCenterAlphaFromOriginalContour": 1.0
+    },
+    {
+      "roadCell": [
+        16,
+        16
+      ],
+      "logicalMask": 14,
+      "worldCenter": [
+        44.8,
+        0.8420000000000001,
+        44.8
+      ],
+      "sourceTurfHeightAtSameXZ": 0.800000011920929,
+      "roadHeightAboveTurf": 0.04199998807907113,
+      "turfVertexAlphaAtCenter": 1.0,
+      "sampledOriginalTextureAlpha": 1.0,
+      "effectiveTurfAlpha": 1.0,
+      "stoneColorSurvivingWrongLaterTurfDraw": 0.0,
+      "correctRoadCenterAlphaFromOriginalContour": 1.0
+    },
+    {
+      "roadCell": [
+        15,
+        17
+      ],
+      "logicalMask": 7,
+      "worldCenter": [
+        42.0,
+        0.8420000000000001,
+        47.599999999999994
+      ],
+      "sourceTurfHeightAtSameXZ": 0.800000011920929,
+      "roadHeightAboveTurf": 0.04199998807907113,
+      "turfVertexAlphaAtCenter": 1.0,
+      "sampledOriginalTextureAlpha": 1.0,
+      "effectiveTurfAlpha": 1.0,
+      "stoneColorSurvivingWrongLaterTurfDraw": 0.0,
+      "correctRoadCenterAlphaFromOriginalContour": 1.0
+    },
+    {
+      "roadCell": [
+        13,
+        16
+      ],
+      "logicalMask": 14,
+      "worldCenter": [
+        36.4,
+        0.8420000000000001,
+        44.8
+      ],
+      "sourceTurfHeightAtSameXZ": 0.800000011920929,
+      "roadHeightAboveTurf": 0.04199998807907113,
+      "turfVertexAlphaAtCenter": 1.0,
+      "sampledOriginalTextureAlpha": 1.0,
+      "effectiveTurfAlpha": 1.0,
+      "stoneColorSurvivingWrongLaterTurfDraw": 0.0,
+      "correctRoadCenterAlphaFromOriginalContour": 1.0
+    },
+    {
+      "roadCell": [
+        17,
+        16
+      ],
+      "logicalMask": 14,
+      "worldCenter": [
+        47.599999999999994,
+        0.8420000000000001,
+        44.8
+      ],
+      "sourceTurfHeightAtSameXZ": 0.800000011920929,
+      "roadHeightAboveTurf": 0.04199998807907113,
+      "turfVertexAlphaAtCenter": 1.0,
+      "sampledOriginalTextureAlpha": 1.0,
+      "effectiveTurfAlpha": 1.0,
+      "stoneColorSurvivingWrongLaterTurfDraw": 0.0,
+      "correctRoadCenterAlphaFromOriginalContour": 1.0
+    },
+    {
+      "roadCell": [
+        16,
+        17
+      ],
+      "logicalMask": 15,
+      "worldCenter": [
+        44.8,
+        0.8420000000000001,
+        47.599999999999994
+      ],
+      "sourceTurfHeightAtSameXZ": 0.800000011920929,
+      "roadHeightAboveTurf": 0.04199998807907113,
+      "turfVertexAlphaAtCenter": 1.0,
+      "sampledOriginalTextureAlpha": 1.0,
+      "effectiveTurfAlpha": 1.0,
+      "stoneColorSurvivingWrongLaterTurfDraw": 0.0,
+      "correctRoadCenterAlphaFromOriginalContour": 1.0
+    },
+    {
+      "roadCell": [
+        13,
+        17
+      ],
+      "logicalMask": 5,
+      "worldCenter": [
+        36.4,
+        0.8420000000000001,
+        47.599999999999994
+      ],
+      "sourceTurfHeightAtSameXZ": 0.800000011920929,
+      "roadHeightAboveTurf": 0.04199998807907113,
+      "turfVertexAlphaAtCenter": 1.0,
+      "sampledOriginalTextureAlpha": 1.0,
+      "effectiveTurfAlpha": 1.0,
+      "stoneColorSurvivingWrongLaterTurfDraw": 0.0,
+      "correctRoadCenterAlphaFromOriginalContour": 1.0
+    },
+    {
+      "roadCell": [
+        17,
+        17
+      ],
+      "logicalMask": 15,
+      "worldCenter": [
+        47.599999999999994,
+        0.8420000000000001,
+        47.599999999999994
+      ],
+      "sourceTurfHeightAtSameXZ": 0.800000011920929,
+      "roadHeightAboveTurf": 0.04199998807907113,
+      "turfVertexAlphaAtCenter": 1.0,
+      "sampledOriginalTextureAlpha": 1.0,
+      "effectiveTurfAlpha": 1.0,
+      "stoneColorSurvivingWrongLaterTurfDraw": 0.0,
+      "correctRoadCenterAlphaFromOriginalContour": 1.0
+    },
+    {
+      "roadCell": [
+        15,
+        18
+      ],
+      "logicalMask": 7,
+      "worldCenter": [
+        42.0,
+        0.8420000000000001,
+        50.4
+      ],
+      "sourceTurfHeightAtSameXZ": 0.8000000119209288,
+      "roadHeightAboveTurf": 0.04199998807907124,
+      "turfVertexAlphaAtCenter": 0.9999999999999999,
+      "sampledOriginalTextureAlpha": 1.0,
+      "effectiveTurfAlpha": 0.9999999999999999,
+      "stoneColorSurvivingWrongLaterTurfDraw": 1.1102230246251565e-16,
+      "correctRoadCenterAlphaFromOriginalContour": 1.0
+    },
+    {
+      "roadCell": [
+        16,
+        18
+      ],
+      "logicalMask": 15,
+      "worldCenter": [
+        44.8,
+        0.8420000000000001,
+        50.4
+      ],
+      "sourceTurfHeightAtSameXZ": 0.800000011920929,
+      "roadHeightAboveTurf": 0.04199998807907113,
+      "turfVertexAlphaAtCenter": 1.0,
+      "sampledOriginalTextureAlpha": 1.0,
+      "effectiveTurfAlpha": 1.0,
+      "stoneColorSurvivingWrongLaterTurfDraw": 0.0,
+      "correctRoadCenterAlphaFromOriginalContour": 1.0
+    },
+    {
+      "roadCell": [
+        12,
+        16
+      ],
+      "logicalMask": 10,
+      "worldCenter": [
+        33.599999999999994,
+        0.8420000000000001,
+        44.8
+      ],
+      "sourceTurfHeightAtSameXZ": 0.800000011920929,
+      "roadHeightAboveTurf": 0.04199998807907113,
+      "turfVertexAlphaAtCenter": 0.9960784348119214,
+      "sampledOriginalTextureAlpha": 1.0,
+      "effectiveTurfAlpha": 0.9960784348119214,
+      "stoneColorSurvivingWrongLaterTurfDraw": 0.003921565188078624,
+      "correctRoadCenterAlphaFromOriginalContour": 1.0
+    }
+  ],
+  "confirmedUnityOrderBeforeRepair": {
+    "road": 3000,
+    "turf": 3001,
+    "roadDepthWrite": false,
+    "turfDepthWrite": false,
+    "sourceDefaultRenderOrder": 128,
+    "sourceTurfExplicitRenderOrder": 1,
+    "actualSdkEvidence": "sdk-evidence.json"
+  },
+  "minimalFix": "Map every transparent/custom surface effective original renderOrder to3000+order, including absent=128. Keep explicit1=3001; missing/default=3128. Do not change geometry, heights, textures, opacity or shader contour equations.",
+  "sourceRuleChanged": false,
+  "authorityChanged": false,
+  "visualAcceptance": "Root GPU confirmation pending; CPU identifies definite relative-order inversion.",
+  "exactSdkStaticProof": {
+    "exactInstalledRuntime": "/Users/juandanluo/.taptap-maker/runtime/runtime-86a0ccb4-9484-40dc-981f-28218dd82eee/UrhoXRuntime",
+    "sha256": "470e7e6b9e1c9d0afc42f3509195e54ccfec2be9be8131e36a42cd1718cf5e31",
+    "arch": "arm64",
+    "renderOrderFieldOffset": "0x1c4",
+    "defaultStoredValueHex": "0x80",
+    "defaultRenderOrder": 128,
+    "GPUStarted": false,
+    "programExecuted": false,
+    "evidence": {
+      "constructor": "sdk-constructor.asm.txt",
+      "reset-defaults": "sdk-reset-defaults.asm.txt",
+      "set-render-order": "sdk-set-render-order.asm.txt",
+      "lua-get-render-order": "sdk-lua-get-render-order.asm.txt",
+      "set-surface-shader": "sdk-set-surface-shader.asm.txt"
+    }
+  },
+  "rootExactSdkDynamicProbe": {
+    "file": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-evidence/material-order-native-probe/runtime-rerun.log",
+    "sha256": "7deb43d3ce8f29dd4b18977cf66b1c24c824c550e6172f384edd6e7d58d0eed1",
+    "lines": {
+      "125": "[2026-12-08 09_50_53_796][3][Script] EXACT_MATERIAL_ORDER    scheme1/environment/kam-road/StoneSurface.xml    true    128.0    true    128.0",
+      "126": "[2026-12-08 09_50_53_809][3][Script] EXACT_MATERIAL_ORDER    river-meadow-v2/MeadowTurf.xml    true    1.0    true    1.0",
+      "127": "[2026-12-08 09_50_53_810][3][Script] EXACT_MATERIAL_ORDER    environment-atmosphere-v1/ValleyRain.xml    true    128.0    true    128.0"
+    },
+    "result": {
+      "StoneSurface": 128,
+      "MeadowTurf": 1,
+      "ValleyRain": 128
+    },
+    "initialImportedShaderAliasFailureRetained": "runtime.log"
+  },
+  "roadShaderCenterAlphaProof": {
+    "centerLocalPosition": [
+      0.5,
+      0.5
+    ],
+    "minimumContourAllMasksBeforeNoise": 0.19289321881345245,
+    "maximumNegativeDriftPlusGrit": 0.0385,
+    "minimumFinalContourAtCenter": 0.15439321881345244,
+    "fragmentAlphaOneBranchThreshold": 0.14,
+    "centerAlwaysOpaqueAtOriginalCompleteTile": true
+  },
+  "chainFindings": [
+    {
+      "file": "LegacyPublish/scripts/scheme1/KamStoneRoad.lua",
+      "line": 73,
+      "finding": "Original actual native heights+0.042m, same float32 recorded vertices in source and product."
+    },
+    {
+      "file": "Tools/graphics_recording.lua",
+      "line": 177,
+      "finding": "Actual unchanged source road generator called, all47chunks/5772vertices exported."
+    },
+    {
+      "file": "UnityProject/Assets/Game/Core/LuaAuthority.cs",
+      "line": 181,
+      "finding": "TerrainGeometry forwards __mk_session.view to graphics.Terrain."
+    },
+    {
+      "file": "UnityProject/Assets/Game/Runtime/TownTerrainView.cs",
+      "line": 68,
+      "finding": "Procedural road UV retained, same triangle indices, zero added layer offset."
+    },
+    {
+      "file": "UnityProject/Assets/Game/Editor/UrhoXmlAssets.cs",
+      "line": 59,
+      "finding": "Custom surface branch assigned correct StoneRoad shader+WeatheredSetts texture, but did not apply original default renderOrder128."
+    },
+    {
+      "file": "UnityProject/Assets/Game/Editor/UrhoXmlAssets.cs",
+      "line": 128,
+      "finding": "Regular alpha defaults missing XML renderorder to0 rather than128; explicit turf1 becomes3001, after current road3000."
+    },
+    {
+      "file": "UnityProject/Assets/Game/Runtime/StoneRoad.shader",
+      "line": 5,
+      "finding": "Transparent/Blend SrcAlpha OneMinusSrcAlpha/ZWriteOff; contour and texture sampler present, defaultRoadLight1. Sorting inversion fully replaces road color with opaque turf at concrete examples."
+    }
+  ],
+  "recommendedRegressions": [
+    "Importer explicit order0/1/128/255 and absent: exact queues3000/3001/3128/3255/3128 for every alpha/custom surface branch, independent of previous serialized material override.",
+    "Actual source road/turf/rain material triple must be128/1/128 and migrated queues3128/3001/3128; assert ordering and exact original texture/shader dependencies.",
+    "Runtime-created night-rain and meadow custom materials must reuse the identical parsed effective-order helper.",
+    "Keep physical road+terrain MKG all exact triangle/UV/color/normal hash comparisons and original0.042m layer unchanged.",
+    "Root GPU same-camera/same577000snapshot before-after shows retained road contour and unchanged grass/texture;583000 actualQA branch tests real original night-rain."
+  ]
+}

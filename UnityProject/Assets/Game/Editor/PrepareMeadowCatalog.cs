@@ -30,7 +30,7 @@ namespace MerchantKnights.Editor
      var shader=Shader.Find(shaderName);if(!shader||!shader.isSupported)throw new InvalidOperationException("Missing original meadow shader "+shaderName);
      string target=Root+"/"+Digest(Encoding.UTF8.GetBytes(source)).Substring(0,24)+".mat";material=AssetDatabase.LoadAssetAtPath<Material>(target);if(!material){material=new Material(shader);AssetDatabase.CreateAsset(material,target);}else material.shader=shader;
      var texture=xml.Element("surfacetexture");string texturePath=UrhoXmlAssets.TownRoot+"/"+(string)texture.Attribute("texture");var image=AssetDatabase.LoadAssetAtPath<Texture2D>(texturePath);if(!image)throw new FileNotFoundException("Missing original meadow texture "+texturePath);material.SetTexture("_MainTex",image);
-     if(material.HasProperty("_grass_light"))material.SetVector("_grass_light",Vector4.one);if(material.HasProperty("_meadow_light"))material.SetVector("_meadow_light",Vector4.one);if(material.HasProperty("_distance_fade"))material.SetFloat("_distance_fade",1);EditorUtility.SetDirty(material);
+     if(material.HasProperty("_grass_light"))material.SetVector("_grass_light",Vector4.one);if(material.HasProperty("_meadow_light"))material.SetVector("_meadow_light",Vector4.one);if(material.HasProperty("_distance_fade"))material.SetFloat("_distance_fade",1);UrhoXmlAssets.ApplyTransparentOrder(material,xml);EditorUtility.SetDirty(material);
     }
     else material=converter.Material(source);
     rows.Add(new TownResource{LegacyPath=source,Resource=Resource(AssetDatabase.GetAssetPath(material))});

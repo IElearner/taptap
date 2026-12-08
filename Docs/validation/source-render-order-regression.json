@@ -1,0 +1,12 @@
+{
+  "schema": "source-render-order-regression-1",
+  "passedAssertions": 7,
+  "total": 7,
+  "finalXml": "editor-evidence/source-render-order-seven.xml",
+  "firstFailure": "Managed wrapper reference identity after AssetDatabase save/reload; replaced with same persisted asset path assertion; no production failure",
+  "originalFirstXml": "editor-evidence/source-render-order-first.xml",
+  "firstRerunAttempt": "Refused by Unity project lock while completed first test process was still shutting down; no tests executed",
+  "editorExit": "Final XML reports7/7. Editor remained in shutdown loop after tests; exact native stack captured, own completed process terminated with SIGTERM(143). This is not a clean CLI exit0 claim.",
+  "actualPlayerImageValidation": "pending new full build",
+  "sourceDefaults": "Actual frozen SDK road128/turf1/rain128 (property and method readback); precise binary agrees"
+}

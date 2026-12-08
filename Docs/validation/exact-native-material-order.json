@@ -1,0 +1,18 @@
+{
+  "schema": "exact-native-material-order-probe-1",
+  "sdk": "/Users/juandanluo/.taptap-maker/runtime/runtime-86a0ccb4-9484-40dc-981f-28218dd82eee/UrhoXRuntime",
+  "method": "Actual frozen native SDK cache:GetResource Material .renderOrder and GetRenderOrder()",
+  "results": {
+    "scheme1/environment/kam-road/StoneSurface.xml": 128,
+    "river-meadow-v2/MeadowTurf.xml": 1,
+    "environment-atmosphere-v1/ValleyRain.xml": 128
+  },
+  "scriptSHA256": "f44fcee80e3d452d0f31705eab5ffc58054148e08590b3af749fb81cc9874aac",
+  "actualLogSHA256": "7deb43d3ce8f29dd4b18977cf66b1c24c824c550e6172f384edd6e7d58d0eed1",
+  "exitCode": 0,
+  "imageRenderedOrCompared": false,
+  "initialFailedProbeRetained": "runtime.log: Unity-staged original shader names have .bytes suffix and cannot serve as original SDK shader paths",
+  "nonBlockingStartupDiagnostic": "Original SDK reports absent quality-low cube before probe; no lighting/pixel acceptance inferred",
+  "repair": "Unified original unsigned default128 for all transparent/custom source materials; explicit1 remains1. Shader equations, source geometry and .042m road offset unchanged",
+  "visualValidation": "pending regenerated actual Player"
+}

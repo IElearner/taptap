@@ -39,6 +39,12 @@ namespace MerchantKnights.Runtime
             }
             Application.Quit(0);
         }
+        private static double Duration(string option,double fallback)
+        {
+            string value=Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith(option,StringComparison.Ordinal));
+            double result=value==null?fallback:double.Parse(value.Substring(option.Length),System.Globalization.CultureInfo.InvariantCulture);
+            if(double.IsNaN(result)||result<1||result>600)throw new ArgumentOutOfRangeException(option);return result;
+        }
         private int VisibleBuildings()=>session.PoseFrame.Table("buildings").Values.Cast<LuaTable>().Count(row=>
         {
             if((row.Get("team")as string??"player")!="player"||!(row.Get("visual")is LuaTable visual)||!(visual.Get("visible")is bool visible)||!visible)return false;
@@ -56,7 +62,15 @@ namespace MerchantKnights.Runtime
         }
         private IEnumerator Run()
         {
-            yield return session.Initialize();session.SetSpeed(1);session.SetPaused(false);long initialTick=session.Tick;
+            yield return session.Initialize();
+            string snapshotOption=Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith("--town-acceptance-snapshot=",StringComparison.Ordinal));
+            if(snapshotOption!=null)
+            {
+                string source=snapshotOption.Substring("--town-acceptance-snapshot=".Length);File.Copy(source,Path.Combine(output,"qa-input-snapshot.exact2.json"),true);
+                var data=(LuaTable)ExactSaveCodec.Decode(File.ReadAllText(source)).Data;data["version"]=1L;yield return session.LoadSnapshot(ExactSaveCodec.Encode(data,1));
+            }
+            double captureSeconds=Duration("--town-acceptance-capture-seconds=",120),performanceSeconds=Duration("--town-acceptance-performance-seconds=",30);
+            session.SetSpeed(1);session.SetPaused(false);long initialTick=session.Tick;
             var candidates=session.PoseFrame.Table("buildings").Values.Cast<LuaTable>().Where(row=>(row.Get("team")as string??"player")=="player").ToArray();
             var home=candidates.OrderByDescending(row=>candidates.Count(other=>(TownValues.Vector(row.Table("position"))-TownValues.Vector(other.Table("position"))).sqrMagnitude<400)).First();
             session.CameraRig.Focus=TownValues.Vector(home.Table("position"))+Vector3.up*.7f;session.CameraRig.Yaw=30;session.CameraRig.Pitch=40;
@@ -66,20 +80,20 @@ namespace MerchantKnights.Runtime
             while(Time.realtimeSinceStartupAsDouble-warm<10){session.Advance(Time.unscaledDeltaTime);TownOffscreenCapture.Render(session,target);yield return null;}
             var phases=new Dictionary<string,List<double>>();session.PerformanceSample=(name,ms)=>{if(!phases.TryGetValue(name,out var list))phases[name]=list=new List<double>();list.Add(ms);};
             var timing=new List<double>();double start=Time.realtimeSinceStartupAsDouble,previous=start;
-            while(Time.realtimeSinceStartupAsDouble-start<30)
+            while(Time.realtimeSinceStartupAsDouble-start<performanceSeconds)
             {
                 double now=Time.realtimeSinceStartupAsDouble;timing.Add((now-previous)*1000);previous=now;var cpu=System.Diagnostics.Stopwatch.StartNew();session.Advance(Time.unscaledDeltaTime);double advanceMs=cpu.Elapsed.TotalMilliseconds;session.PerformanceSample("advance-total",advanceMs);cpu.Restart();TownOffscreenCapture.Render(session,target);session.PerformanceSample("explicit-render-submit",cpu.Elapsed.TotalMilliseconds);yield return null;
             }
             session.PerformanceSample=null;var phaseSummary=phases.ToDictionary(x=>x.Key,x=>new{samples=x.Value.Count,averageMs=x.Value.Average(),p95Ms=x.Value.OrderBy(v=>v).ElementAt(Math.Min(x.Value.Count-1,(int)(x.Value.Count*.95))),maxMs=x.Value.Max()});
             timing.Sort();double p95=timing[Math.Min(timing.Count-1,(int)(timing.Count*.95))],p99=timing[Math.Min(timing.Count-1,(int)(timing.Count*.99))];
-            File.WriteAllText(Path.Combine(output,"performance.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{uncapturedSeconds=30,width,height,virtualDisplayForLockedCapture=true,explicitOffscreenRendering=true,phases=phaseSummary,frames=timing.Count,p95Milliseconds=p95,p99Milliseconds=p99,maxMilliseconds=timing[timing.Count-1],averageFps=1000/timing.Average(),managedBytes=GC.GetTotalMemory(false),residentBytes=ResidentBytes(),residentBytesFallback="external OS process sampling when unsupported",medianMilliseconds=timing[timing.Count/2],sourceDisplaySpeed=session.DisplaySpeed,smallSpan=small,largeSpan=large,platform=Application.platform.ToString(),device=SystemInfo.graphicsDeviceName},Newtonsoft.Json.Formatting.Indented));
+            File.WriteAllText(Path.Combine(output,"performance.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{uncapturedSeconds=performanceSeconds,width,height,virtualDisplayForLockedCapture=true,explicitOffscreenRendering=true,phases=phaseSummary,frames=timing.Count,p95Milliseconds=p95,p99Milliseconds=p99,maxMilliseconds=timing[timing.Count-1],averageFps=1000/timing.Average(),managedBytes=GC.GetTotalMemory(false),residentBytes=ResidentBytes(),residentBytesFallback="external OS process sampling when unsupported",medianMilliseconds=timing[timing.Count/2],sourceDisplaySpeed=session.DisplaySpeed,smallSpan=small,largeSpan=large,platform=Application.platform.ToString(),device=SystemInfo.graphicsDeviceName},Newtonsoft.Json.Formatting.Indented));
             long captureStartTick=session.Tick;double videoStart=Time.realtimeSinceStartupAsDouble,next=videoStart;int count=0;bool wide=false;
             try
             {
-                while(Time.realtimeSinceStartupAsDouble-videoStart<120)
+                while(Time.realtimeSinceStartupAsDouble-videoStart<captureSeconds)
                 {
                     double now=Time.realtimeSinceStartupAsDouble;
-                    if(!wide&&now-videoStart>=60){wide=true;session.CameraRig.Span=large;session.CameraRig.Apply();}
+                    if(!wide&&now-videoStart>=captureSeconds*.5){wide=true;session.CameraRig.Span=large;session.CameraRig.Apply();}
                     session.Advance(Time.unscaledDeltaTime);TownOffscreenCapture.Render(session,target);yield return new WaitForEndOfFrame();
                     now=Time.realtimeSinceStartupAsDouble;if(now<next)continue;next=now+1d/15;
                     RenderTexture.active=target;image.ReadPixels(new Rect(0,0,width,height),0,0);image.Apply();
@@ -90,7 +104,7 @@ namespace MerchantKnights.Runtime
             }
             finally{session.PerformanceSample=null;session.InterfaceView.SetViewport(width,height,null);RenderTexture.active=old;target.Release();Destroy(target);Destroy(image);}
             session.Authority.Check();File.WriteAllText(Path.Combine(output,"final-snapshot.exact2.json"),session.Authority.Snapshot());File.WriteAllText(Path.Combine(output,"index.json"),Newtonsoft.Json.JsonConvert.SerializeObject(captures));
-            File.WriteAllText(Path.Combine(output,"result.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{passed=false,renderCapturePassed=true,ordinarySkinRefresh=true,sourceStateExact=false,externalSourceComparisonPending=true,capturedSeconds=Time.realtimeSinceStartupAsDouble-videoStart,count,initialTick,captureStartTick,finalTick=session.Tick,ordinaryHud=true,explicitOffscreenSceneAndHud=true,targetCaptureRate=15,captureFormat="JPEG95",ordinaryQualitySelection=true,sourceDisplaySpeed=session.DisplaySpeed,p95UncapturedMilliseconds=p95,fullMigrationAccepted=false},Newtonsoft.Json.Formatting.Indented));
+            File.WriteAllText(Path.Combine(output,"result.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{passed=false,renderCapturePassed=true,ordinarySkinRefresh=true,sourceStateExact=false,externalSourceComparisonPending=true,capturedSeconds=Time.realtimeSinceStartupAsDouble-videoStart,count,initialTick,captureStartTick,finalTick=session.Tick,ordinaryHud=true,qaSnapshotProvided=snapshotOption!=null,requestedCaptureSeconds=captureSeconds,explicitOffscreenSceneAndHud=true,targetCaptureRate=15,captureFormat="JPEG95",ordinaryQualitySelection=true,sourceDisplaySpeed=session.DisplaySpeed,p95UncapturedMilliseconds=p95,fullMigrationAccepted=false},Newtonsoft.Json.Formatting.Indented));
         }
     }
 }

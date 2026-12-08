@@ -22,6 +22,7 @@ namespace MerchantKnights.Editor
     Material material;if(row.Name=="environment-atmosphere-v1/ValleyRain.xml")
     {
      string path=Root+"/ValleyRain.mat";material=AssetDatabase.LoadAssetAtPath<Material>(path);if(!material){material=new Material(Shader.Find("MerchantKnights/ValleyRain"));AssetDatabase.CreateAsset(material,path);}
+     UrhoXmlAssets.ApplyTransparentOrder(material,System.Xml.Linq.XDocument.Load(UrhoXmlAssets.TownRoot+"/"+row.Name).Root);EditorUtility.SetDirty(material);
     }
     else material=converter.Material(row.Name);
     materials.Add(new TownResource{LegacyPath=row.Name,Resource=Resource(AssetDatabase.GetAssetPath(material))});

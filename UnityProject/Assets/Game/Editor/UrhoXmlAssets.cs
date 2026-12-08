@@ -43,6 +43,16 @@ namespace MerchantKnights.Editor
             string path = output + "/" + Path.ChangeExtension(relative, extension).Replace('\\', '/');
             Directory.CreateDirectory(Path.GetDirectoryName(path)); return path;
         }
+        // Exact frozen UrhoX Material::ResetToDefaults uses unsigned order 128.
+        // Meadow turf explicitly uses 1. Defaulting to zero reverses their
+        // alpha ordering and paints turf over stone roads and near-field rain.
+        public static void ApplyTransparentOrder(Material material,XElement source)
+        {
+            if(material.GetTag("RenderType",false,"")!="Transparent")return;
+            int order=int.Parse((string)source.Element("renderorder")?.Attribute("value")??"128",CultureInfo.InvariantCulture);
+            if(order<0||order>255)throw new FormatException("Frozen UrhoX render order must fit unsigned byte.");
+            material.renderQueue=3000+order;
+        }
         public Material Material(string relative)
         {
             if (materials.TryGetValue(relative, out var existing)) return existing;
@@ -75,7 +85,7 @@ namespace MerchantKnights.Editor
                         default:throw new NotSupportedException("River parameter changed.");
                     }
                 }
-                EditorUtility.SetDirty(custom);materials.Add(relative,custom);return custom;
+                ApplyTransparentOrder(custom,source);EditorUtility.SetDirty(custom);materials.Add(relative,custom);return custom;
             }
             string technique = (string)source.Elements("technique").First().Attribute("name");
             string name = Path.GetFileNameWithoutExtension(technique);
@@ -125,7 +135,7 @@ namespace MerchantKnights.Editor
             string cull = (string)source.Element("cull")?.Attribute("value") ?? "ccw";
             if (!pbr) result.SetVector("_SpecColor", result.GetVector("_MatSpecColor"));
             result.SetFloat("_Cull", cull == "none" ? 0 : cull == "cw" ? 1 : cull == "ccw" ? 2 : throw new NotSupportedException("Cull mode: " + cull));
-            if(alpha)result.renderQueue=3000+int.Parse((string)source.Element("renderorder")?.Attribute("value")??"0",CultureInfo.InvariantCulture);
+            ApplyTransparentOrder(result,source);
             EditorUtility.SetDirty(result); materials.Add(relative, result); return result;
         }
         public void AssignMaterials(GameObject model, string[] relativePaths, bool castShadows = true)
