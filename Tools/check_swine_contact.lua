@@ -13,7 +13,7 @@ for age=0,3 do
  local actors={fixtureActor={id=1,mode='work',timer=0}};local cargo={fixtureCargo={ware='wtCorn',amount=3}}
  local scene=SDK.CreateNode('CombinedContact'..age);local view={definition=require('scheme1.World').Definition(b),container=scene:CreateChild('Container'),detail=scene:CreateChild('Detail'),nearLoaded=true,animals={},distantAnimals={}}
  local frames,owners,loops,held,delayed,moved=0,0,0,0,0,0;local sourceBefore=Codec.Encode({b=b,actors=actors,cargo=cargo},7)
- for tick=1,500 do
+ for tick=1,1000 do
   if tick>=35 and(tick-35)%65==0 then Pens.CommitCorn(b,1)end
   if tick>1 then Pens.Tick(b)end
   for f=0,2 do
@@ -46,7 +46,7 @@ for age=0,3 do
 
  assert(view.safeSwineContact.events>0 and view.safeSwineContact.completed>0,'Source eat events were never shown/completed')
  assert(loops>0 and held>0 and moved>5,'No real navigation/contact loop')
- local time=500*.1+2/30;local before=Codec.Encode({b=b,actors=actors,cargo=cargo},7);local frozen=Codec.Encode(Contact.Snapshot(view),1)
+ local time=1000*.1+2/30;local before=Codec.Encode({b=b,actors=actors,cargo=cargo},7);local frozen=Codec.Encode(Contact.Snapshot(view),1)
  SDK.WithSDK(function()for k=1,5 do Pen.Update(view,scene,b,time,false,true);Contact.Apply(view,b,time,false)end end)
  assert(frozen==Codec.Encode(Contact.Snapshot(view),1),'Paused contact progressed')
  assert(before==Codec.Encode({b=b,actors=actors,cargo=cargo},7))
@@ -57,13 +57,13 @@ for age=0,3 do
   SDK.WithSDK(function()Pen.Update(view,scene,b,time+.01,false,false);Contact.Apply(view,b,time+.01,false)end)
   assert(not(view.safeSwineContact.owner and view.safeSwineContact.owner.i==i));assert(not view.safeSwineContact.pending[i]);assert(view.animals[i].root.enabled==false);assert(before==Codec.Encode({b=b,actors=actors,cargo=cargo},7))
  end
- reports[#reports+1]={age=age,sourcePensTicks=500,projectionFrames=frames,sourceFixtureExactEveryFrame=true,allFiveRetainedAtOriginalScale=true,nearFarSwitches=20,navDistance=moved,ownerFrames=owners,loopFrames=loops,heldFrames=held,state=Contact.Snapshot(view),pauseExact=true,removalCancellationChecked=o~=nil}
+ reports[#reports+1]={age=age,sourcePensTicks=1000,projectionFrames=frames,sourceFixtureExactEveryFrame=true,allFiveRetainedAtOriginalScale=true,nearFarSwitches=40,navDistance=moved,ownerFrames=owners,loopFrames=loops,heldFrames=held,state=Contact.Snapshot(view),pauseExact=true,removalCancellationChecked=o~=nil}
  print('COMBINED_AGE_PASS',age,frames,loops,view.safeSwineContact.completed)
 end
 -- Continuous old-save size remains original, with no unverified feeding morph.
 local fractional={type='htSwine'};Pens.Tick(fractional);for i=1,5 do fractional.beasts[i].age=.5 end;Pens.CommitCorn(fractional,1)
 local sc=SDK.CreateNode('FractionalOldSave');local v={definition=require('scheme1.World').Definition(fractional),container=sc:CreateChild('Container'),detail=sc:CreateChild('Detail'),nearLoaded=true,animals={},distantAnimals={}}
-for tick=1,150 do
+for tick=1,1000 do
  if tick>1 then Pens.Tick(fractional)end
  local before=Codec.Encode(fractional,7)
  SDK.WithSDK(function()Pen.Update(v,sc,fractional,tick*.1,false,false);Contact.Apply(v,fractional,tick*.1,false)end)

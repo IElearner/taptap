@@ -1,0 +1,4181 @@
+{
+  "schema": "swine-merged-static-main-boundary-explanation-1",
+  "scope": "16 fixed candidate poses only; unchanged original generator equations and source obstacle components",
+  "originalCourtBoundsXZ": [
+    -2.85,
+    -3.5,
+    1.06,
+    1.75
+  ],
+  "originalMergedBodyLegsAndHeadProxyBoxes": [
+    [
+      -0.3302331474423409,
+      0.023544463543706314,
+      -0.6749135452508926,
+      0.32453043043613433,
+      0.9418889229893685,
+      0.6232345227605627
+    ],
+    [
+      -0.3193625704944134,
+      0.24235211321279843,
+      0.13079105910457198,
+      0.30252197161316874,
+      0.9346374358003704,
+      0.7662288605350636
+    ]
+  ],
+  "originalMarginM": 0.018,
+  "rows": [
+    {
+      "pose": [
+        -2.4,
+        0.8,
+        0.0
+      ],
+      "graphId": 26273,
+      "presentInCurrentMain": false,
+      "originalStaticPoseSafe": false,
+      "originalRejections": [
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 327,
+          "componentBounds": [
+            -2.6500001335144043,
+            0.2849999964237213,
+            -0.045000259468841564,
+            -2.0300001287460328,
+            0.7850000262260437,
+            0.10999977152557372
+          ],
+          "componentHeightM": [
+            0.2849999964237213,
+            0.7850000262260437
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        }
+      ],
+      "turnPlus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -2.9633738779250636,
+            0.052268770301850176,
+            -1.8616714513045465,
+            1.5021683738768856
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 310,
+          "componentBounds": [
+            -3.005000092983246,
+            0.009999999776482582,
+            0.5549998239776611,
+            -2.8750000977516175,
+            1.1200000047683716,
+            0.6849998192092895
+          ],
+          "componentHeightM": [
+            0.009999999776482582,
+            1.1200000047683716
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 313,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.27000001072883606,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.39000004529953003,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.27000001072883606,
+            0.39000004529953003
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 315,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.5699999928474426,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.6899999976158142,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.5699999928474426,
+            0.6899999976158142
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 317,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.8500000238418579,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.9700000286102295,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.8500000238418579,
+            0.9700000286102295
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 327,
+          "componentBounds": [
+            -2.6500001335144043,
+            0.2849999964237213,
+            -0.045000259468841564,
+            -2.0300001287460328,
+            0.7850000262260437,
+            0.10999977152557372
+          ],
+          "componentHeightM": [
+            0.2849999964237213,
+            0.7850000262260437
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 329,
+          "componentBounds": [
+            -2.6084001445770264,
+            0.029999999329447746,
+            -2.075000171253967,
+            -2.468399920463562,
+            0.2800000011920929,
+            0.09499978583068847
+          ],
+          "componentHeightM": [
+            0.029999999329447746,
+            0.2800000011920929
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        }
+      ],
+      "turnMinus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -2.9435971722171916,
+            0.05008643498410825,
+            -1.8418947455966745,
+            1.4999860385591437
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 327,
+          "componentBounds": [
+            -2.6500001335144043,
+            0.2849999964237213,
+            -0.045000259468841564,
+            -2.0300001287460328,
+            0.7850000262260437,
+            0.10999977152557372
+          ],
+          "componentHeightM": [
+            0.2849999964237213,
+            0.7850000262260437
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 329,
+          "componentBounds": [
+            -2.6084001445770264,
+            0.029999999329447746,
+            -2.075000171253967,
+            -2.468399920463562,
+            0.2800000011920929,
+            0.09499978583068847
+          ],
+          "componentHeightM": [
+            0.029999999329447746,
+            0.2800000011920929
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            -2.9882756326567312,
+            0.798620417896448,
+            -2.1705577137124354,
+            1.623673307930572
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 311,
+          "componentBounds": [
+            -3.0050001525878907,
+            0.009999999776482582,
+            1.4549996809265138,
+            -2.8750001573562622,
+            1.1200000047683716,
+            1.5849997953674317
+          ],
+          "componentHeightM": [
+            0.009999999776482582,
+            1.1200000047683716
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ]
+    },
+    {
+      "pose": [
+        -2.4,
+        0.8,
+        3.141592653589793
+      ],
+      "graphId": 26281,
+      "presentInCurrentMain": false,
+      "originalStaticPoseSafe": false,
+      "originalRejections": [
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 327,
+          "componentBounds": [
+            -2.6500001335144043,
+            0.2849999964237213,
+            -0.045000259468841564,
+            -2.0300001287460328,
+            0.7850000262260437,
+            0.10999977152557372
+          ],
+          "componentHeightM": [
+            0.2849999964237213,
+            0.7850000262260437
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 328,
+          "componentBounds": [
+            -2.6475000762939453,
+            0.2800000011920929,
+            -2.0075001760223388,
+            -2.57249990940094,
+            0.7699999809265137,
+            0.027499790599060048
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.7699999809265137
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 329,
+          "componentBounds": [
+            -2.6084001445770264,
+            0.029999999329447746,
+            -2.075000171253967,
+            -2.468399920463562,
+            0.2800000011920929,
+            0.09499978583068847
+          ],
+          "componentHeightM": [
+            0.029999999329447746,
+            0.2800000011920929
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 340,
+          "componentBounds": [
+            -2.211600103378296,
+            0.029999999329447746,
+            -2.075000171253967,
+            -2.0715998792648316,
+            0.2800000011920929,
+            0.09499978583068847
+          ],
+          "componentHeightM": [
+            0.029999999329447746,
+            0.2800000011920929
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 341,
+          "componentBounds": [
+            -2.107500114440918,
+            0.2800000011920929,
+            -2.0075001760223388,
+            -2.032499828338623,
+            0.7699999809265137,
+            0.027499790599060048
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.7699999809265137
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ],
+      "turnPlus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -2.9383285486954533,
+            0.09783162612311469,
+            -1.8366261220749363,
+            1.5477312296981498
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 310,
+          "componentBounds": [
+            -3.005000092983246,
+            0.009999999776482582,
+            0.5549998239776611,
+            -2.8750000977516175,
+            1.1200000047683716,
+            0.6849998192092895
+          ],
+          "componentHeightM": [
+            0.009999999776482582,
+            1.1200000047683716
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 313,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.27000001072883606,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.39000004529953003,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.27000001072883606,
+            0.39000004529953003
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 315,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.5699999928474426,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.6899999976158142,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.5699999928474426,
+            0.6899999976158142
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 317,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.8500000238418579,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.9700000286102295,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.8500000238418579,
+            0.9700000286102295
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 327,
+          "componentBounds": [
+            -2.6500001335144043,
+            0.2849999964237213,
+            -0.045000259468841564,
+            -2.0300001287460328,
+            0.7850000262260437,
+            0.10999977152557372
+          ],
+          "componentHeightM": [
+            0.2849999964237213,
+            0.7850000262260437
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            -2.972716948035117,
+            -0.03011792611353059,
+            -2.1549990290908214,
+            0.7949349639205936
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 313,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.27000001072883606,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.39000004529953003,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.27000001072883606,
+            0.39000004529953003
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 315,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.5699999928474426,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.6899999976158142,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.5699999928474426,
+            0.6899999976158142
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 317,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.8500000238418579,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.9700000286102295,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.8500000238418579,
+            0.9700000286102295
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 327,
+          "componentBounds": [
+            -2.6500001335144043,
+            0.2849999964237213,
+            -0.045000259468841564,
+            -2.0300001287460328,
+            0.7850000262260437,
+            0.10999977152557372
+          ],
+          "componentHeightM": [
+            0.2849999964237213,
+            0.7850000262260437
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 328,
+          "componentBounds": [
+            -2.6475000762939453,
+            0.2800000011920929,
+            -2.0075001760223388,
+            -2.57249990940094,
+            0.7699999809265137,
+            0.027499790599060048
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.7699999809265137
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 329,
+          "componentBounds": [
+            -2.6084001445770264,
+            0.029999999329447746,
+            -2.075000171253967,
+            -2.468399920463562,
+            0.2800000011920929,
+            0.09499978583068847
+          ],
+          "componentHeightM": [
+            0.029999999329447746,
+            0.2800000011920929
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 330,
+          "componentBounds": [
+            -2.6050001764297486,
+            0.2475000023841858,
+            -1.9650001569488524,
+            -2.0749998474121094,
+            0.3425000011920929,
+            -0.015000168869781505
+          ],
+          "componentHeightM": [
+            0.2475000023841858,
+            0.3425000011920929
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ],
+      "turnMinus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -2.9581052544033253,
+            0.1000139614408565,
+            -1.8564028277828082,
+            1.549913565015892
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 327,
+          "componentBounds": [
+            -2.6500001335144043,
+            0.2849999964237213,
+            -0.045000259468841564,
+            -2.0300001287460328,
+            0.7850000262260437,
+            0.10999977152557372
+          ],
+          "componentHeightM": [
+            0.2849999964237213,
+            0.7850000262260437
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 329,
+          "componentBounds": [
+            -2.6084001445770264,
+            0.029999999329447746,
+            -2.075000171253967,
+            -2.468399920463562,
+            0.2800000011920929,
+            0.09499978583068847
+          ],
+          "componentHeightM": [
+            0.029999999329447746,
+            0.2800000011920929
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 327,
+          "componentBounds": [
+            -2.6500001335144043,
+            0.2849999964237213,
+            -0.045000259468841564,
+            -2.0300001287460328,
+            0.7850000262260437,
+            0.10999977152557372
+          ],
+          "componentHeightM": [
+            0.2849999964237213,
+            0.7850000262260437
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 330,
+          "componentBounds": [
+            -2.6050001764297486,
+            0.2475000023841858,
+            -1.9650001569488524,
+            -2.0749998474121094,
+            0.3425000011920929,
+            -0.015000168869781505
+          ],
+          "componentHeightM": [
+            0.2475000023841858,
+            0.3425000011920929
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 340,
+          "componentBounds": [
+            -2.211600103378296,
+            0.029999999329447746,
+            -2.075000171253967,
+            -2.0715998792648316,
+            0.2800000011920929,
+            0.09499978583068847
+          ],
+          "componentHeightM": [
+            0.029999999329447746,
+            0.2800000011920929
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ]
+    },
+    {
+      "pose": [
+        -2.4,
+        1.0,
+        0.0
+      ],
+      "graphId": 27521,
+      "presentInCurrentMain": false,
+      "originalStaticPoseSafe": false,
+      "originalRejections": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            -2.7193625704944133,
+            1.1307910591045722,
+            -2.097478028386831,
+            1.7662288605350636
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 246,
+          "componentBounds": [
+            -4.700000264644623,
+            0.0,
+            1.7799997286102296,
+            -2.63000027179718,
+            0.8500000238418579,
+            2.0599997
+          ],
+          "componentHeightM": [
+            0.0,
+            0.8500000238418579
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 323,
+          "componentBounds": [
+            -2.775000252723694,
+            0.006000000052154064,
+            1.7734997228881837,
+            -2.4650001907348633,
+            0.3440000116825104,
+            2.066499705722046
+          ],
+          "componentHeightM": [
+            0.006000000052154064,
+            0.3440000116825104
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 324,
+          "componentBounds": [
+            -2.775000252723694,
+            0.7059999704360962,
+            1.7734997228881837,
+            -2.4650001907348633,
+            1.0440000295639038,
+            2.066499705722046
+          ],
+          "componentHeightM": [
+            0.7059999704360962,
+            1.0440000295639038
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 325,
+          "componentBounds": [
+            -2.768000283241272,
+            0.35600000619888306,
+            1.7649996237060548,
+            -2.4720002794265747,
+            0.6940000057220459,
+            2.074999804904175
+          ],
+          "componentHeightM": [
+            0.35600000619888306,
+            0.6940000057220459
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ],
+      "turnPlus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -2.9633738779250636,
+            0.25226877030185013,
+            -1.8616714513045465,
+            1.7021683738768854
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 310,
+          "componentBounds": [
+            -3.005000092983246,
+            0.009999999776482582,
+            0.5549998239776611,
+            -2.8750000977516175,
+            1.1200000047683716,
+            0.6849998192092895
+          ],
+          "componentHeightM": [
+            0.009999999776482582,
+            1.1200000047683716
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 313,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.27000001072883606,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.39000004529953003,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.27000001072883606,
+            0.39000004529953003
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 315,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.5699999928474426,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.6899999976158142,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.5699999928474426,
+            0.6899999976158142
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 317,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.8500000238418579,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.9700000286102295,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.8500000238418579,
+            0.9700000286102295
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            -2.6450009709091784,
+            1.0050650360794062,
+            -1.8272830519648828,
+            1.8301179261135303
+          ]
+        }
+      ],
+      "turnMinus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -2.9435971722171916,
+            0.2500864349841082,
+            -1.8418947455966745,
+            1.6999860385591434
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 311,
+          "componentBounds": [
+            -3.0050001525878907,
+            0.009999999776482582,
+            1.4549996809265138,
+            -2.8750001573562622,
+            1.1200000047683716,
+            1.5849997953674317
+          ],
+          "componentHeightM": [
+            0.009999999776482582,
+            1.1200000047683716
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            -2.9882756326567312,
+            0.998620417896448,
+            -2.1705577137124354,
+            1.823673307930572
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 311,
+          "componentBounds": [
+            -3.0050001525878907,
+            0.009999999776482582,
+            1.4549996809265138,
+            -2.8750001573562622,
+            1.1200000047683716,
+            1.5849997953674317
+          ],
+          "componentHeightM": [
+            0.009999999776482582,
+            1.1200000047683716
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 314,
+          "componentBounds": [
+            -3.0025002145767212,
+            0.27000001072883606,
+            1.5199997381469728,
+            -2.8775001549720765,
+            0.39000001549720764,
+            1.8399996713897706
+          ],
+          "componentHeightM": [
+            0.27000001072883606,
+            0.39000001549720764
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 316,
+          "componentBounds": [
+            -3.0025002145767212,
+            0.5699999928474426,
+            1.5199997381469728,
+            -2.8775001549720765,
+            0.6899999976158142,
+            1.8399996713897706
+          ],
+          "componentHeightM": [
+            0.5699999928474426,
+            0.6899999976158142
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 318,
+          "componentBounds": [
+            -3.0025002145767212,
+            0.8500000238418579,
+            1.5199997381469728,
+            -2.8775001549720765,
+            0.9700000286102295,
+            1.8399996713897706
+          ],
+          "componentHeightM": [
+            0.8500000238418579,
+            0.9700000286102295
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 323,
+          "componentBounds": [
+            -2.775000252723694,
+            0.006000000052154064,
+            1.7734997228881837,
+            -2.4650001907348633,
+            0.3440000116825104,
+            2.066499705722046
+          ],
+          "componentHeightM": [
+            0.006000000052154064,
+            0.3440000116825104
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 324,
+          "componentBounds": [
+            -2.775000252723694,
+            0.7059999704360962,
+            1.7734997228881837,
+            -2.4650001907348633,
+            1.0440000295639038,
+            2.066499705722046
+          ],
+          "componentHeightM": [
+            0.7059999704360962,
+            1.0440000295639038
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 325,
+          "componentBounds": [
+            -2.768000283241272,
+            0.35600000619888306,
+            1.7649996237060548,
+            -2.4720002794265747,
+            0.6940000057220459,
+            2.074999804904175
+          ],
+          "componentHeightM": [
+            0.35600000619888306,
+            0.6940000057220459
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ]
+    },
+    {
+      "pose": [
+        -2.4,
+        1.0,
+        3.141592653589793
+      ],
+      "graphId": 27529,
+      "presentInCurrentMain": false,
+      "originalStaticPoseSafe": true,
+      "originalRejections": [],
+      "turnPlus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -2.9383285486954533,
+            0.29783162612311465,
+            -1.8366261220749363,
+            1.7477312296981498
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 310,
+          "componentBounds": [
+            -3.005000092983246,
+            0.009999999776482582,
+            0.5549998239776611,
+            -2.8750000977516175,
+            1.1200000047683716,
+            0.6849998192092895
+          ],
+          "componentHeightM": [
+            0.009999999776482582,
+            1.1200000047683716
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 313,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.27000001072883606,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.39000004529953003,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.27000001072883606,
+            0.39000004529953003
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 315,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.5699999928474426,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.6899999976158142,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.5699999928474426,
+            0.6899999976158142
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 317,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.8500000238418579,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.9700000286102295,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.8500000238418579,
+            0.9700000286102295
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            -2.972716948035117,
+            0.16988207388646942,
+            -2.1549990290908214,
+            0.9949349639205936
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 310,
+          "componentBounds": [
+            -3.005000092983246,
+            0.009999999776482582,
+            0.5549998239776611,
+            -2.8750000977516175,
+            1.1200000047683716,
+            0.6849998192092895
+          ],
+          "componentHeightM": [
+            0.009999999776482582,
+            1.1200000047683716
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 313,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.27000001072883606,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.39000004529953003,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.27000001072883606,
+            0.39000004529953003
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 315,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.5699999928474426,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.6899999976158142,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.5699999928474426,
+            0.6899999976158142
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 317,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.8500000238418579,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.9700000286102295,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.8500000238418579,
+            0.9700000286102295
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ],
+      "turnMinus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -2.9581052544033253,
+            0.30001396144085646,
+            -1.8564028277828082,
+            1.7499135650158917
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 311,
+          "componentBounds": [
+            -3.0050001525878907,
+            0.009999999776482582,
+            1.4549996809265138,
+            -2.8750001573562622,
+            1.1200000047683716,
+            1.5849997953674317
+          ],
+          "componentHeightM": [
+            0.009999999776482582,
+            1.1200000047683716
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 314,
+          "componentBounds": [
+            -3.0025002145767212,
+            0.27000001072883606,
+            1.5199997381469728,
+            -2.8775001549720765,
+            0.39000001549720764,
+            1.8399996713897706
+          ],
+          "componentHeightM": [
+            0.27000001072883606,
+            0.39000001549720764
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 316,
+          "componentBounds": [
+            -3.0025002145767212,
+            0.5699999928474426,
+            1.5199997381469728,
+            -2.8775001549720765,
+            0.6899999976158142,
+            1.8399996713897706
+          ],
+          "componentHeightM": [
+            0.5699999928474426,
+            0.6899999976158142
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 318,
+          "componentBounds": [
+            -3.0025002145767212,
+            0.8500000238418579,
+            1.5199997381469728,
+            -2.8775001549720765,
+            0.9700000286102295,
+            1.8399996713897706
+          ],
+          "componentHeightM": [
+            0.8500000238418579,
+            0.9700000286102295
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        }
+      ]
+    },
+    {
+      "pose": [
+        -2.3,
+        0.8,
+        0.0
+      ],
+      "graphId": 26289,
+      "presentInCurrentMain": false,
+      "originalStaticPoseSafe": false,
+      "originalRejections": [
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 327,
+          "componentBounds": [
+            -2.6500001335144043,
+            0.2849999964237213,
+            -0.045000259468841564,
+            -2.0300001287460328,
+            0.7850000262260437,
+            0.10999977152557372
+          ],
+          "componentHeightM": [
+            0.2849999964237213,
+            0.7850000262260437
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        }
+      ],
+      "turnPlus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -2.8633738779250635,
+            0.052268770301850176,
+            -1.7616714513045464,
+            1.5021683738768856
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 313,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.27000001072883606,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.39000004529953003,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.27000001072883606,
+            0.39000004529953003
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 315,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.5699999928474426,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.6899999976158142,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.5699999928474426,
+            0.6899999976158142
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 317,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.8500000238418579,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.9700000286102295,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.8500000238418579,
+            0.9700000286102295
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 327,
+          "componentBounds": [
+            -2.6500001335144043,
+            0.2849999964237213,
+            -0.045000259468841564,
+            -2.0300001287460328,
+            0.7850000262260437,
+            0.10999977152557372
+          ],
+          "componentHeightM": [
+            0.2849999964237213,
+            0.7850000262260437
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        }
+      ],
+      "turnMinus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -2.8435971722171915,
+            0.05008643498410825,
+            -1.7418947455966745,
+            1.4999860385591437
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 327,
+          "componentBounds": [
+            -2.6500001335144043,
+            0.2849999964237213,
+            -0.045000259468841564,
+            -2.0300001287460328,
+            0.7850000262260437,
+            0.10999977152557372
+          ],
+          "componentHeightM": [
+            0.2849999964237213,
+            0.7850000262260437
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 340,
+          "componentBounds": [
+            -2.211600103378296,
+            0.029999999329447746,
+            -2.075000171253967,
+            -2.0715998792648316,
+            0.2800000011920929,
+            0.09499978583068847
+          ],
+          "componentHeightM": [
+            0.029999999329447746,
+            0.2800000011920929
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            -2.888275632656731,
+            0.798620417896448,
+            -2.0705577137124354,
+            1.623673307930572
+          ]
+        }
+      ]
+    },
+    {
+      "pose": [
+        -2.3,
+        0.8,
+        3.141592653589793
+      ],
+      "graphId": 26297,
+      "presentInCurrentMain": false,
+      "originalStaticPoseSafe": false,
+      "originalRejections": [
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 327,
+          "componentBounds": [
+            -2.6500001335144043,
+            0.2849999964237213,
+            -0.045000259468841564,
+            -2.0300001287460328,
+            0.7850000262260437,
+            0.10999977152557372
+          ],
+          "componentHeightM": [
+            0.2849999964237213,
+            0.7850000262260437
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 328,
+          "componentBounds": [
+            -2.6475000762939453,
+            0.2800000011920929,
+            -2.0075001760223388,
+            -2.57249990940094,
+            0.7699999809265137,
+            0.027499790599060048
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.7699999809265137
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 329,
+          "componentBounds": [
+            -2.6084001445770264,
+            0.029999999329447746,
+            -2.075000171253967,
+            -2.468399920463562,
+            0.2800000011920929,
+            0.09499978583068847
+          ],
+          "componentHeightM": [
+            0.029999999329447746,
+            0.2800000011920929
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 340,
+          "componentBounds": [
+            -2.211600103378296,
+            0.029999999329447746,
+            -2.075000171253967,
+            -2.0715998792648316,
+            0.2800000011920929,
+            0.09499978583068847
+          ],
+          "componentHeightM": [
+            0.029999999329447746,
+            0.2800000011920929
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 341,
+          "componentBounds": [
+            -2.107500114440918,
+            0.2800000011920929,
+            -2.0075001760223388,
+            -2.032499828338623,
+            0.7699999809265137,
+            0.027499790599060048
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.7699999809265137
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ],
+      "turnPlus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -2.8383285486954533,
+            0.09783162612311469,
+            -1.7366261220749362,
+            1.5477312296981498
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 327,
+          "componentBounds": [
+            -2.6500001335144043,
+            0.2849999964237213,
+            -0.045000259468841564,
+            -2.0300001287460328,
+            0.7850000262260437,
+            0.10999977152557372
+          ],
+          "componentHeightM": [
+            0.2849999964237213,
+            0.7850000262260437
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 340,
+          "componentBounds": [
+            -2.211600103378296,
+            0.029999999329447746,
+            -2.075000171253967,
+            -2.0715998792648316,
+            0.2800000011920929,
+            0.09499978583068847
+          ],
+          "componentHeightM": [
+            0.029999999329447746,
+            0.2800000011920929
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            -2.872716948035117,
+            -0.03011792611353059,
+            -2.0549990290908213,
+            0.7949349639205936
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 313,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.27000001072883606,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.39000004529953003,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.27000001072883606,
+            0.39000004529953003
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 315,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.5699999928474426,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.6899999976158142,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.5699999928474426,
+            0.6899999976158142
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 317,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.8500000238418579,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.9700000286102295,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.8500000238418579,
+            0.9700000286102295
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 327,
+          "componentBounds": [
+            -2.6500001335144043,
+            0.2849999964237213,
+            -0.045000259468841564,
+            -2.0300001287460328,
+            0.7850000262260437,
+            0.10999977152557372
+          ],
+          "componentHeightM": [
+            0.2849999964237213,
+            0.7850000262260437
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 329,
+          "componentBounds": [
+            -2.6084001445770264,
+            0.029999999329447746,
+            -2.075000171253967,
+            -2.468399920463562,
+            0.2800000011920929,
+            0.09499978583068847
+          ],
+          "componentHeightM": [
+            0.029999999329447746,
+            0.2800000011920929
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 330,
+          "componentBounds": [
+            -2.6050001764297486,
+            0.2475000023841858,
+            -1.9650001569488524,
+            -2.0749998474121094,
+            0.3425000011920929,
+            -0.015000168869781505
+          ],
+          "componentHeightM": [
+            0.2475000023841858,
+            0.3425000011920929
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ],
+      "turnMinus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -2.858105254403325,
+            0.1000139614408565,
+            -1.756402827782808,
+            1.549913565015892
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 327,
+          "componentBounds": [
+            -2.6500001335144043,
+            0.2849999964237213,
+            -0.045000259468841564,
+            -2.0300001287460328,
+            0.7850000262260437,
+            0.10999977152557372
+          ],
+          "componentHeightM": [
+            0.2849999964237213,
+            0.7850000262260437
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 327,
+          "componentBounds": [
+            -2.6500001335144043,
+            0.2849999964237213,
+            -0.045000259468841564,
+            -2.0300001287460328,
+            0.7850000262260437,
+            0.10999977152557372
+          ],
+          "componentHeightM": [
+            0.2849999964237213,
+            0.7850000262260437
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 330,
+          "componentBounds": [
+            -2.6050001764297486,
+            0.2475000023841858,
+            -1.9650001569488524,
+            -2.0749998474121094,
+            0.3425000011920929,
+            -0.015000168869781505
+          ],
+          "componentHeightM": [
+            0.2475000023841858,
+            0.3425000011920929
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 340,
+          "componentBounds": [
+            -2.211600103378296,
+            0.029999999329447746,
+            -2.075000171253967,
+            -2.0715998792648316,
+            0.2800000011920929,
+            0.09499978583068847
+          ],
+          "componentHeightM": [
+            0.029999999329447746,
+            0.2800000011920929
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 341,
+          "componentBounds": [
+            -2.107500114440918,
+            0.2800000011920929,
+            -2.0075001760223388,
+            -2.032499828338623,
+            0.7699999809265137,
+            0.027499790599060048
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.7699999809265137
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ]
+    },
+    {
+      "pose": [
+        -2.3,
+        1.0,
+        0.0
+      ],
+      "graphId": 27537,
+      "presentInCurrentMain": false,
+      "originalStaticPoseSafe": false,
+      "originalRejections": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            -2.6193625704944132,
+            1.1307910591045722,
+            -1.997478028386831,
+            1.7662288605350636
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 246,
+          "componentBounds": [
+            -4.700000264644623,
+            0.0,
+            1.7799997286102296,
+            -2.63000027179718,
+            0.8500000238418579,
+            2.0599997
+          ],
+          "componentHeightM": [
+            0.0,
+            0.8500000238418579
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 323,
+          "componentBounds": [
+            -2.775000252723694,
+            0.006000000052154064,
+            1.7734997228881837,
+            -2.4650001907348633,
+            0.3440000116825104,
+            2.066499705722046
+          ],
+          "componentHeightM": [
+            0.006000000052154064,
+            0.3440000116825104
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 324,
+          "componentBounds": [
+            -2.775000252723694,
+            0.7059999704360962,
+            1.7734997228881837,
+            -2.4650001907348633,
+            1.0440000295639038,
+            2.066499705722046
+          ],
+          "componentHeightM": [
+            0.7059999704360962,
+            1.0440000295639038
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 325,
+          "componentBounds": [
+            -2.768000283241272,
+            0.35600000619888306,
+            1.7649996237060548,
+            -2.4720002794265747,
+            0.6940000057220459,
+            2.074999804904175
+          ],
+          "componentHeightM": [
+            0.35600000619888306,
+            0.6940000057220459
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ],
+      "turnPlus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -2.8633738779250635,
+            0.25226877030185013,
+            -1.7616714513045464,
+            1.7021683738768854
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 313,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.27000001072883606,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.39000004529953003,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.27000001072883606,
+            0.39000004529953003
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 315,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.5699999928474426,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.6899999976158142,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.5699999928474426,
+            0.6899999976158142
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 317,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.8500000238418579,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.9700000286102295,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.8500000238418579,
+            0.9700000286102295
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            -2.5450009709091783,
+            1.0050650360794062,
+            -1.7272830519648827,
+            1.8301179261135303
+          ]
+        }
+      ],
+      "turnMinus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -2.8435971722171915,
+            0.2500864349841082,
+            -1.7418947455966745,
+            1.6999860385591434
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            -2.888275632656731,
+            0.998620417896448,
+            -2.0705577137124354,
+            1.823673307930572
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 311,
+          "componentBounds": [
+            -3.0050001525878907,
+            0.009999999776482582,
+            1.4549996809265138,
+            -2.8750001573562622,
+            1.1200000047683716,
+            1.5849997953674317
+          ],
+          "componentHeightM": [
+            0.009999999776482582,
+            1.1200000047683716
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 314,
+          "componentBounds": [
+            -3.0025002145767212,
+            0.27000001072883606,
+            1.5199997381469728,
+            -2.8775001549720765,
+            0.39000001549720764,
+            1.8399996713897706
+          ],
+          "componentHeightM": [
+            0.27000001072883606,
+            0.39000001549720764
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 316,
+          "componentBounds": [
+            -3.0025002145767212,
+            0.5699999928474426,
+            1.5199997381469728,
+            -2.8775001549720765,
+            0.6899999976158142,
+            1.8399996713897706
+          ],
+          "componentHeightM": [
+            0.5699999928474426,
+            0.6899999976158142
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 318,
+          "componentBounds": [
+            -3.0025002145767212,
+            0.8500000238418579,
+            1.5199997381469728,
+            -2.8775001549720765,
+            0.9700000286102295,
+            1.8399996713897706
+          ],
+          "componentHeightM": [
+            0.8500000238418579,
+            0.9700000286102295
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 323,
+          "componentBounds": [
+            -2.775000252723694,
+            0.006000000052154064,
+            1.7734997228881837,
+            -2.4650001907348633,
+            0.3440000116825104,
+            2.066499705722046
+          ],
+          "componentHeightM": [
+            0.006000000052154064,
+            0.3440000116825104
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 324,
+          "componentBounds": [
+            -2.775000252723694,
+            0.7059999704360962,
+            1.7734997228881837,
+            -2.4650001907348633,
+            1.0440000295639038,
+            2.066499705722046
+          ],
+          "componentHeightM": [
+            0.7059999704360962,
+            1.0440000295639038
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 325,
+          "componentBounds": [
+            -2.768000283241272,
+            0.35600000619888306,
+            1.7649996237060548,
+            -2.4720002794265747,
+            0.6940000057220459,
+            2.074999804904175
+          ],
+          "componentHeightM": [
+            0.35600000619888306,
+            0.6940000057220459
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ]
+    },
+    {
+      "pose": [
+        -2.3,
+        1.0,
+        3.141592653589793
+      ],
+      "graphId": 27545,
+      "presentInCurrentMain": false,
+      "originalStaticPoseSafe": true,
+      "originalRejections": [],
+      "turnPlus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -2.8383285486954533,
+            0.29783162612311465,
+            -1.7366261220749362,
+            1.7477312296981498
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            -2.872716948035117,
+            0.16988207388646942,
+            -2.0549990290908213,
+            0.9949349639205936
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 313,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.27000001072883606,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.39000004529953003,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.27000001072883606,
+            0.39000004529953003
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 315,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.5699999928474426,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.6899999976158142,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.5699999928474426,
+            0.6899999976158142
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 317,
+          "componentBounds": [
+            -3.0025000953674317,
+            0.8500000238418579,
+            -3.060000185559082,
+            -2.877499797344208,
+            0.9700000286102295,
+            0.6199997619888306
+          ],
+          "componentHeightM": [
+            0.8500000238418579,
+            0.9700000286102295
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ],
+      "turnMinus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -2.858105254403325,
+            0.30001396144085646,
+            -1.756402827782808,
+            1.7499135650158917
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 311,
+          "componentBounds": [
+            -3.0050001525878907,
+            0.009999999776482582,
+            1.4549996809265138,
+            -2.8750001573562622,
+            1.1200000047683716,
+            1.5849997953674317
+          ],
+          "componentHeightM": [
+            0.009999999776482582,
+            1.1200000047683716
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        }
+      ]
+    },
+    {
+      "pose": [
+        0.5,
+        0.8,
+        0.0
+      ],
+      "graphId": 26737,
+      "presentInCurrentMain": false,
+      "originalStaticPoseSafe": true,
+      "originalRejections": [],
+      "turnPlus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            0.25499902909082145,
+            0.8050650360794065,
+            1.0727169480351169,
+            1.6301179261135306
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 397,
+          "componentBounds": [
+            1.087500057220459,
+            0.2800000011920929,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.4000000059604645,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.4000000059604645
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 398,
+          "componentBounds": [
+            1.087500057220459,
+            0.5799999833106995,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.7000000476837158,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.5799999833106995,
+            0.7000000476837158
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 399,
+          "componentBounds": [
+            1.087500057220459,
+            0.8600000143051147,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.9800000190734863,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.8600000143051147,
+            0.9800000190734863
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ],
+      "turnMinus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -0.043597172217191615,
+            0.05008643498410825,
+            1.0581052544033254,
+            1.4999860385591437
+          ]
+        }
+      ]
+    },
+    {
+      "pose": [
+        0.5,
+        0.8,
+        3.141592653589793
+      ],
+      "graphId": 26745,
+      "presentInCurrentMain": false,
+      "originalStaticPoseSafe": true,
+      "originalRejections": [],
+      "turnPlus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -0.038328548695453324,
+            0.09783162612311469,
+            1.0633738779250637,
+            1.5477312296981498
+          ]
+        }
+      ],
+      "turnMinus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -0.05810525440332548,
+            0.1000139614408565,
+            1.0435971722171917,
+            1.549913565015892
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            0.2705577137124359,
+            -0.02367330793057204,
+            1.0882756326567313,
+            0.8013795821035521
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 397,
+          "componentBounds": [
+            1.087500057220459,
+            0.2800000011920929,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.4000000059604645,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.4000000059604645
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 398,
+          "componentBounds": [
+            1.087500057220459,
+            0.5799999833106995,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.7000000476837158,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.5799999833106995,
+            0.7000000476837158
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 399,
+          "componentBounds": [
+            1.087500057220459,
+            0.8600000143051147,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.9800000190734863,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.8600000143051147,
+            0.9800000190734863
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ]
+    },
+    {
+      "pose": [
+        0.5,
+        1.0,
+        0.0
+      ],
+      "graphId": 27985,
+      "presentInCurrentMain": false,
+      "originalStaticPoseSafe": false,
+      "originalRejections": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            0.1806374295055866,
+            1.1307910591045722,
+            0.8025219716131687,
+            1.7662288605350636
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 377,
+          "componentBounds": [
+            -0.09000019073486332,
+            0.0,
+            1.7799999670288087,
+            1.199999771118164,
+            0.8500000238418579,
+            2.0600001768371583
+          ],
+          "componentHeightM": [
+            0.0,
+            0.8500000238418579
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ],
+      "turnPlus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            0.25499902909082145,
+            1.0050650360794062,
+            1.0727169480351169,
+            1.8301179261135303
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 377,
+          "componentBounds": [
+            -0.09000019073486332,
+            0.0,
+            1.7799999670288087,
+            1.199999771118164,
+            0.8500000238418579,
+            2.0600001768371583
+          ],
+          "componentHeightM": [
+            0.0,
+            0.8500000238418579
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 397,
+          "componentBounds": [
+            1.087500057220459,
+            0.2800000011920929,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.4000000059604645,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.4000000059604645
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 398,
+          "componentBounds": [
+            1.087500057220459,
+            0.5799999833106995,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.7000000476837158,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.5799999833106995,
+            0.7000000476837158
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 399,
+          "componentBounds": [
+            1.087500057220459,
+            0.8600000143051147,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.9800000190734863,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.8600000143051147,
+            0.9800000190734863
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ],
+      "turnMinus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -0.043597172217191615,
+            0.2500864349841082,
+            1.0581052544033254,
+            1.6999860385591434
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            -0.08827563265673133,
+            0.998620417896448,
+            0.7294422862875641,
+            1.823673307930572
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 377,
+          "componentBounds": [
+            -0.09000019073486332,
+            0.0,
+            1.7799999670288087,
+            1.199999771118164,
+            0.8500000238418579,
+            2.0600001768371583
+          ],
+          "componentHeightM": [
+            0.0,
+            0.8500000238418579
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ]
+    },
+    {
+      "pose": [
+        0.5,
+        1.0,
+        3.141592653589793
+      ],
+      "graphId": 27993,
+      "presentInCurrentMain": false,
+      "originalStaticPoseSafe": true,
+      "originalRejections": [],
+      "turnPlus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -0.038328548695453324,
+            0.29783162612311465,
+            1.0633738779250637,
+            1.7477312296981498
+          ]
+        }
+      ],
+      "turnMinus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            -0.05810525440332548,
+            0.30001396144085646,
+            1.0435971722171917,
+            1.7499135650158917
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            0.2705577137124359,
+            0.1763266920694278,
+            1.0882756326567313,
+            1.001379582103552
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 397,
+          "componentBounds": [
+            1.087500057220459,
+            0.2800000011920929,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.4000000059604645,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.4000000059604645
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 398,
+          "componentBounds": [
+            1.087500057220459,
+            0.5799999833106995,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.7000000476837158,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.5799999833106995,
+            0.7000000476837158
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 399,
+          "componentBounds": [
+            1.087500057220459,
+            0.8600000143051147,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.9800000190734863,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.8600000143051147,
+            0.9800000190734863
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ]
+    },
+    {
+      "pose": [
+        0.6,
+        0.8,
+        0.0
+      ],
+      "graphId": 26753,
+      "presentInCurrentMain": false,
+      "originalStaticPoseSafe": true,
+      "originalRejections": [],
+      "turnPlus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            0.03662612207493621,
+            0.052268770301850176,
+            1.1383285486954533,
+            1.5021683738768856
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 397,
+          "componentBounds": [
+            1.087500057220459,
+            0.2800000011920929,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.4000000059604645,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.4000000059604645
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 398,
+          "componentBounds": [
+            1.087500057220459,
+            0.5799999833106995,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.7000000476837158,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.5799999833106995,
+            0.7000000476837158
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 399,
+          "componentBounds": [
+            1.087500057220459,
+            0.8600000143051147,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.9800000190734863,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.8600000143051147,
+            0.9800000190734863
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            0.3549990290908213,
+            0.8050650360794065,
+            1.1727169480351167,
+            1.6301179261135306
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 397,
+          "componentBounds": [
+            1.087500057220459,
+            0.2800000011920929,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.4000000059604645,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.4000000059604645
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 398,
+          "componentBounds": [
+            1.087500057220459,
+            0.5799999833106995,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.7000000476837158,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.5799999833106995,
+            0.7000000476837158
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 399,
+          "componentBounds": [
+            1.087500057220459,
+            0.8600000143051147,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.9800000190734863,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.8600000143051147,
+            0.9800000190734863
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ],
+      "turnMinus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            0.05640282778280836,
+            0.05008643498410825,
+            1.1581052544033255,
+            1.4999860385591437
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 397,
+          "componentBounds": [
+            1.087500057220459,
+            0.2800000011920929,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.4000000059604645,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.4000000059604645
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 398,
+          "componentBounds": [
+            1.087500057220459,
+            0.5799999833106995,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.7000000476837158,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.5799999833106995,
+            0.7000000476837158
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 399,
+          "componentBounds": [
+            1.087500057220459,
+            0.8600000143051147,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.9800000190734863,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.8600000143051147,
+            0.9800000190734863
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        }
+      ]
+    },
+    {
+      "pose": [
+        0.6,
+        0.8,
+        3.141592653589793
+      ],
+      "graphId": 26761,
+      "presentInCurrentMain": false,
+      "originalStaticPoseSafe": true,
+      "originalRejections": [],
+      "turnPlus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            0.061671451304546654,
+            0.09783162612311469,
+            1.1633738779250637,
+            1.5477312296981498
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 397,
+          "componentBounds": [
+            1.087500057220459,
+            0.2800000011920929,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.4000000059604645,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.4000000059604645
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 398,
+          "componentBounds": [
+            1.087500057220459,
+            0.5799999833106995,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.7000000476837158,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.5799999833106995,
+            0.7000000476837158
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 399,
+          "componentBounds": [
+            1.087500057220459,
+            0.8600000143051147,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.9800000190734863,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.8600000143051147,
+            0.9800000190734863
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        }
+      ],
+      "turnMinus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            0.0418947455966745,
+            0.1000139614408565,
+            1.1435971722171916,
+            1.549913565015892
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 397,
+          "componentBounds": [
+            1.087500057220459,
+            0.2800000011920929,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.4000000059604645,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.4000000059604645
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 398,
+          "componentBounds": [
+            1.087500057220459,
+            0.5799999833106995,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.7000000476837158,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.5799999833106995,
+            0.7000000476837158
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 399,
+          "componentBounds": [
+            1.087500057220459,
+            0.8600000143051147,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.9800000190734863,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.8600000143051147,
+            0.9800000190734863
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            0.3705577137124359,
+            -0.02367330793057204,
+            1.1882756326567314,
+            0.8013795821035521
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 397,
+          "componentBounds": [
+            1.087500057220459,
+            0.2800000011920929,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.4000000059604645,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.4000000059604645
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 398,
+          "componentBounds": [
+            1.087500057220459,
+            0.5799999833106995,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.7000000476837158,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.5799999833106995,
+            0.7000000476837158
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 399,
+          "componentBounds": [
+            1.087500057220459,
+            0.8600000143051147,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.9800000190734863,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.8600000143051147,
+            0.9800000190734863
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ]
+    },
+    {
+      "pose": [
+        0.6,
+        1.0,
+        0.0
+      ],
+      "graphId": 28001,
+      "presentInCurrentMain": false,
+      "originalStaticPoseSafe": false,
+      "originalRejections": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            0.2806374295055866,
+            1.1307910591045722,
+            0.9025219716131687,
+            1.7662288605350636
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 377,
+          "componentBounds": [
+            -0.09000019073486332,
+            0.0,
+            1.7799999670288087,
+            1.199999771118164,
+            0.8500000238418579,
+            2.0600001768371583
+          ],
+          "componentHeightM": [
+            0.0,
+            0.8500000238418579
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ],
+      "turnPlus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            0.03662612207493621,
+            0.25226877030185013,
+            1.1383285486954533,
+            1.7021683738768854
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 397,
+          "componentBounds": [
+            1.087500057220459,
+            0.2800000011920929,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.4000000059604645,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.4000000059604645
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 398,
+          "componentBounds": [
+            1.087500057220459,
+            0.5799999833106995,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.7000000476837158,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.5799999833106995,
+            0.7000000476837158
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 399,
+          "componentBounds": [
+            1.087500057220459,
+            0.8600000143051147,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.9800000190734863,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.8600000143051147,
+            0.9800000190734863
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            0.3549990290908213,
+            1.0050650360794062,
+            1.1727169480351167,
+            1.8301179261135303
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 377,
+          "componentBounds": [
+            -0.09000019073486332,
+            0.0,
+            1.7799999670288087,
+            1.199999771118164,
+            0.8500000238418579,
+            2.0600001768371583
+          ],
+          "componentHeightM": [
+            0.0,
+            0.8500000238418579
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 397,
+          "componentBounds": [
+            1.087500057220459,
+            0.2800000011920929,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.4000000059604645,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.4000000059604645
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 398,
+          "componentBounds": [
+            1.087500057220459,
+            0.5799999833106995,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.7000000476837158,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.5799999833106995,
+            0.7000000476837158
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 399,
+          "componentBounds": [
+            1.087500057220459,
+            0.8600000143051147,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.9800000190734863,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.8600000143051147,
+            0.9800000190734863
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ],
+      "turnMinus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            0.05640282778280836,
+            0.2500864349841082,
+            1.1581052544033255,
+            1.6999860385591434
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 395,
+          "componentBounds": [
+            1.085,
+            0.019999999552965164,
+            0.569000001361084,
+            1.215000114440918,
+            1.1799999475479126,
+            0.6990001158020019
+          ],
+          "componentHeightM": [
+            0.019999999552965164,
+            1.1799999475479126
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 397,
+          "componentBounds": [
+            1.087500057220459,
+            0.2800000011920929,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.4000000059604645,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.4000000059604645
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 398,
+          "componentBounds": [
+            1.087500057220459,
+            0.5799999833106995,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.7000000476837158,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.5799999833106995,
+            0.7000000476837158
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 399,
+          "componentBounds": [
+            1.087500057220459,
+            0.8600000143051147,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.9800000190734863,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.8600000143051147,
+            0.9800000190734863
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            0.011724367343268649,
+            0.998620417896448,
+            0.8294422862875641,
+            1.823673307930572
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 377,
+          "componentBounds": [
+            -0.09000019073486332,
+            0.0,
+            1.7799999670288087,
+            1.199999771118164,
+            0.8500000238418579,
+            2.0600001768371583
+          ],
+          "componentHeightM": [
+            0.0,
+            0.8500000238418579
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ]
+    },
+    {
+      "pose": [
+        0.6,
+        1.0,
+        3.141592653589793
+      ],
+      "graphId": 28009,
+      "presentInCurrentMain": false,
+      "originalStaticPoseSafe": true,
+      "originalRejections": [],
+      "turnPlus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            0.061671451304546654,
+            0.29783162612311465,
+            1.1633738779250637,
+            1.7477312296981498
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 397,
+          "componentBounds": [
+            1.087500057220459,
+            0.2800000011920929,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.4000000059604645,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.4000000059604645
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 398,
+          "componentBounds": [
+            1.087500057220459,
+            0.5799999833106995,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.7000000476837158,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.5799999833106995,
+            0.7000000476837158
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 399,
+          "componentBounds": [
+            1.087500057220459,
+            0.8600000143051147,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.9800000190734863,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.8600000143051147,
+            0.9800000190734863
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        }
+      ],
+      "turnMinus22p5Blockers": [
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 0,
+          "boundsXZ": [
+            0.0418947455966745,
+            0.30001396144085646,
+            1.1435971722171916,
+            1.7499135650158917
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 395,
+          "componentBounds": [
+            1.085,
+            0.019999999552965164,
+            0.569000001361084,
+            1.215000114440918,
+            1.1799999475479126,
+            0.6990001158020019
+          ],
+          "componentHeightM": [
+            0.019999999552965164,
+            1.1799999475479126
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 397,
+          "componentBounds": [
+            1.087500057220459,
+            0.2800000011920929,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.4000000059604645,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.4000000059604645
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 398,
+          "componentBounds": [
+            1.087500057220459,
+            0.5799999833106995,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.7000000476837158,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.5799999833106995,
+            0.7000000476837158
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 0,
+          "component": 399,
+          "componentBounds": [
+            1.087500057220459,
+            0.8600000143051147,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.9800000190734863,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.8600000143051147,
+            0.9800000190734863
+          ],
+          "proxyHeightM": [
+            0.023544463543706314,
+            0.9418889229893685
+          ]
+        },
+        {
+          "kind": "merged-proxy outside fixed physical court envelope",
+          "proxy": 1,
+          "boundsXZ": [
+            0.3705577137124359,
+            0.1763266920694278,
+            1.1882756326567314,
+            1.001379582103552
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 395,
+          "componentBounds": [
+            1.085,
+            0.019999999552965164,
+            0.569000001361084,
+            1.215000114440918,
+            1.1799999475479126,
+            0.6990001158020019
+          ],
+          "componentHeightM": [
+            0.019999999552965164,
+            1.1799999475479126
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 397,
+          "componentBounds": [
+            1.087500057220459,
+            0.2800000011920929,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.4000000059604645,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.2800000011920929,
+            0.4000000059604645
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 398,
+          "componentBounds": [
+            1.087500057220459,
+            0.5799999833106995,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.7000000476837158,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.5799999833106995,
+            0.7000000476837158
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        },
+        {
+          "kind": "merged proxy intersects original component AABB",
+          "proxy": 1,
+          "component": 399,
+          "componentBounds": [
+            1.087500057220459,
+            0.8600000143051147,
+            -4.149999861309815,
+            1.2125005340576172,
+            0.9800000190734863,
+            1.830000157763672
+          ],
+          "componentHeightM": [
+            0.8600000143051147,
+            0.9800000190734863
+          ],
+          "proxyHeightM": [
+            0.24235211321279843,
+            0.9346374358003704
+          ]
+        }
+      ]
+    }
+  ],
+  "formalToolsAssetsOrSourceModified": false,
+  "GPUUsed": false
+}

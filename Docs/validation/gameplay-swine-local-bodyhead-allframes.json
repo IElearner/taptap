@@ -1,0 +1,46 @@
+{
+  "schema": "swine-actual-sdk-all-frames-body-head-hull-audit-1",
+  "stagingOnly": true,
+  "recordedFrames": 12000,
+  "actualPigPairFrames": 120000,
+  "sourceTrajectorySha256": "f0dc38c4feaec66312d4d6ee36ebcc8a2113b0d1e991427dcd778f31a6277587",
+  "independentActualTransforms": true,
+  "method": "Original near Body/Head convex hull of every source vertex, actual captured root xyz/scale/stride/contact pose. Conservative convex separation, 6mm Minkowski per pig. Positive means inconclusive geometry; no positive result is ignored.",
+  "allPairsBodyHeadAtLeast12mmSeparated": true,
+  "possibleIntersections": 0,
+  "examples": [],
+  "actualContactShownPigIDsByAge": {
+    "0": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "1": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "2": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "3": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "originalModelsDimensionsUnchanged": true,
+  "sixPartLegPairGuaranteeClaimed": false,
+  "runtimeSeconds": 1.74431925,
+  "GPUUsed": false
+}

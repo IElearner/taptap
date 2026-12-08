@@ -1,0 +1,1413 @@
+{
+  "schema": "swine-stage-age3-residual-depth-1",
+  "stagingOnly": true,
+  "age": 3,
+  "fixtureVisualSeconds": 32.233333333333,
+  "sourceFixtureTick": 322,
+  "trajectoryLineOneBased": 9965,
+  "pigs": [
+    2,
+    3
+  ],
+  "sourcePoses": [
+    {
+      "farX": -1.2999999523163,
+      "farY": 0.051294270902872,
+      "farZ": -0.20226821303368,
+      "graphAt": 20210,
+      "graphNext": 19586,
+      "i": 2,
+      "navX": -1.3,
+      "navYaw": 0.39269908169872,
+      "navZ": -0.20226821881345,
+      "owner": true,
+      "phase": 34.650099186104,
+      "scale": 1.1849999427795,
+      "stride": -0.092447801895758,
+      "x": -1.2999999523163,
+      "y": 0.051294270902872,
+      "z": -0.20226821303368
+    },
+    {
+      "farX": -0.40000000596046,
+      "farY": 0.050000000745058,
+      "farZ": 4.4408920985006e-16,
+      "graphAt": 21605,
+      "i": 3,
+      "navX": -0.4,
+      "navYaw": 1.5707963267949,
+      "navZ": 4.4408920985006e-16,
+      "owner": false,
+      "phase": 18.313708498985,
+      "scale": 1.1849999427795,
+      "stride": 0,
+      "x": -0.40000000596046,
+      "y": 0.050000000745058,
+      "z": 4.4408920985006e-16
+    }
+  ],
+  "results": [
+    {
+      "direction": "pig2.Body into pig3.Body",
+      "actualSourceSurfaceSamples": 1337,
+      "sampling": "All relevant original source vertices, edge midpoints and triangle centroids inside target AABB",
+      "classificationChecks": [
+        {
+          "surfacePoint": [
+            -1.0596113536836334,
+            0.3982447131828074,
+            -0.31545257178073416
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.16434563611216335,
+          "absoluteGeneralizedWinding": 0.029046406879548126,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 1,
+              "insideOddParity": true
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 2,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 1
+        },
+        {
+          "surfacePoint": [
+            -1.0589043179865687,
+            0.39751830351439066,
+            -0.31582955911404936
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.16424259262375898,
+          "absoluteGeneralizedWinding": 0.029042989956409453,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 1,
+              "insideOddParity": true
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 2,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 1
+        },
+        {
+          "surfacePoint": [
+            -1.0650896570635018,
+            0.3864223243149308,
+            -0.29501293329880945
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.16226417245303237,
+          "absoluteGeneralizedWinding": 0.029160272845137204,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 1,
+              "insideOddParity": true
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 1
+        },
+        {
+          "surfacePoint": [
+            -1.0647361392149697,
+            0.3860591194807224,
+            -0.29520142696546703
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.16218363765804691,
+          "absoluteGeneralizedWinding": 0.02915744279736932,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 1,
+              "insideOddParity": true
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 1
+        },
+        {
+          "surfacePoint": [
+            -1.0662044150626333,
+            0.726652832649568,
+            -0.315419361067137
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.16070261543782097,
+          "absoluteGeneralizedWinding": 0.027724823240398107,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 1,
+              "insideOddParity": true
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 1
+        },
+        {
+          "surfacePoint": [
+            -1.0705679604433704,
+            0.37459993544705417,
+            -0.27457329481688475
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.16057872170183846,
+          "absoluteGeneralizedWinding": 0.02902632166061858,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 1,
+              "insideOddParity": true
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 1
+        },
+        {
+          "surfacePoint": [
+            -1.0665847823848722,
+            0.7263126713424461,
+            -0.31472225493414574
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.16050825912029243,
+          "absoluteGeneralizedWinding": 0.02773694011098864,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 1,
+              "insideOddParity": true
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 1
+        },
+        {
+          "surfacePoint": [
+            -1.0559668523894308,
+            0.7122230995931371,
+            -0.320218189656525
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.1514507158751052,
+          "absoluteGeneralizedWinding": 0.02837827590153649,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 1,
+              "insideOddParity": true
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 1
+        },
+        {
+          "surfacePoint": [
+            -1.0679979962834045,
+            0.743251400108737,
+            -0.28597898123009147
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.15006252391946248,
+          "absoluteGeneralizedWinding": 0.02818035296035118,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 1,
+              "insideOddParity": true
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 1
+        },
+        {
+          "surfacePoint": [
+            -1.060068353481931,
+            0.38442473009955586,
+            -0.2746864033065251
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.14895141668652348,
+          "absoluteGeneralizedWinding": 0.030941518177065194,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 1,
+              "insideOddParity": true
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 1,
+              "insideOddParity": true
+            }
+          ],
+          "oddRayCount": 2
+        }
+      ],
+      "classificationChecksCount": 10,
+      "deepestObservedInsideSurfaceSample": {
+        "surfacePoint": [
+          -1.060068353481931,
+          0.38442473009955586,
+          -0.2746864033065251
+        ],
+        "minimumDistanceToActualTargetTrianglesM": 0.14895141668652348,
+        "absoluteGeneralizedWinding": 0.030941518177065194,
+        "threeRayParities": [
+          {
+            "ray": [
+              1,
+              0.127,
+              0.321
+            ],
+            "uniqueCrossings": 1,
+            "insideOddParity": true
+          },
+          {
+            "ray": [
+              0.217,
+              1,
+              0.419
+            ],
+            "uniqueCrossings": 0,
+            "insideOddParity": false
+          },
+          {
+            "ray": [
+              0.133,
+              0.511,
+              1
+            ],
+            "uniqueCrossings": 1,
+            "insideOddParity": true
+          }
+        ],
+        "oddRayCount": 2
+      },
+      "deepestSampleSearchExhausted": false,
+      "maximumRelevantSourceTriangleEdgeM": 0.13418101212317443,
+      "surfaceIntersectionPointCount": 56,
+      "intersectionCurveBoundsWorld": [
+        -0.9891515512681214,
+        0.40864450354344306,
+        -0.1999201198632841,
+        -0.9050034253491378,
+        0.7586795021759738,
+        0.032683169427477204
+      ],
+      "intersectionCurveExtentM": [
+        0.08414812591898357,
+        0.35003499863253074,
+        0.2326032892907613
+      ]
+    },
+    {
+      "direction": "pig3.Body into pig2.Body",
+      "actualSourceSurfaceSamples": 1332,
+      "sampling": "All relevant original source vertices, edge midpoints and triangle centroids inside target AABB",
+      "classificationChecks": [
+        {
+          "surfacePoint": [
+            -0.9020973070405262,
+            0.7140400999512106,
+            0.23847363005912672
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.27486090443790456,
+          "absoluteGeneralizedWinding": 0.12827204459483155,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -0.9284184182830918,
+            0.6637791596508505,
+            0.24097501816777117
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.27122127871034424,
+          "absoluteGeneralizedWinding": 0.1497049555312305,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -0.9333480026078338,
+            0.6288464086390004,
+            0.24766760889338085
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.2704875209739165,
+          "absoluteGeneralizedWinding": 0.15422271427157122,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -0.931998246402363,
+            0.6609910871100126,
+            0.23920745603511162
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.26936247313796047,
+          "absoluteGeneralizedWinding": 0.1527546500442115,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -0.9234888339583498,
+            0.6987119106627007,
+            0.2342824274421615
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.26868843091713807,
+          "absoluteGeneralizedWinding": 0.14316713858963645,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -0.9362982980477855,
+            0.6421298630714112,
+            0.24171720514764522
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.2681926820212975,
+          "absoluteGeneralizedWinding": 0.15677889954351804,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -0.9362529526243694,
+            0.6421306753336686,
+            0.24166997033158671
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.2681408433807761,
+          "absoluteGeneralizedWinding": 0.15677640504923693,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -0.9313233682996274,
+            0.6770634263455187,
+            0.23497737960597703
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.26780699900301697,
+          "absoluteGeneralizedWinding": 0.15129637996125983,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -0.9222893344985914,
+            0.6980411939325452,
+            0.23258170919592788
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.26697060664819044,
+          "absoluteGeneralizedWinding": 0.1433265815987889,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -0.9307689639931643,
+            0.6767272557181836,
+            0.23417425529891872
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.2669092153325845,
+          "absoluteGeneralizedWinding": 0.15140293510574004,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        }
+      ],
+      "classificationChecksCount": 864,
+      "deepestObservedInsideSurfaceSample": {
+        "surfacePoint": [
+          -1.0089361865332227,
+          0.5884192802793916,
+          -0.11032039444901968
+        ],
+        "minimumDistanceToActualTargetTrianglesM": 0.0684131912847691,
+        "absoluteGeneralizedWinding": 0.7446664594122411,
+        "threeRayParities": [
+          {
+            "ray": [
+              1,
+              0.127,
+              0.321
+            ],
+            "uniqueCrossings": 1,
+            "insideOddParity": true
+          },
+          {
+            "ray": [
+              0.217,
+              1,
+              0.419
+            ],
+            "uniqueCrossings": 1,
+            "insideOddParity": true
+          },
+          {
+            "ray": [
+              0.133,
+              0.511,
+              1
+            ],
+            "uniqueCrossings": 0,
+            "insideOddParity": false
+          }
+        ],
+        "oddRayCount": 2
+      },
+      "deepestSampleSearchExhausted": false,
+      "maximumRelevantSourceTriangleEdgeM": 0.14794336216243495,
+      "surfaceIntersectionPointCount": 57,
+      "intersectionCurveBoundsWorld": [
+        -0.9891515512681214,
+        0.40864450354344306,
+        -0.1999201198632841,
+        -0.9050034253491378,
+        0.7586795021759738,
+        0.027988783105315277
+      ],
+      "intersectionCurveExtentM": [
+        0.08414812591898357,
+        0.35003499863253074,
+        0.22790890296859936
+      ]
+    },
+    {
+      "direction": "pig2.Head into pig3.Body",
+      "actualSourceSurfaceSamples": 1922,
+      "sampling": "All relevant original source vertices, edge midpoints and triangle centroids inside target AABB",
+      "classificationChecks": [
+        {
+          "surfacePoint": [
+            -1.071110717784197,
+            0.7528152741011567,
+            0.3246624994885938
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.1764365970992591,
+          "absoluteGeneralizedWinding": 0.026680164036641498,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -1.0707374767093,
+            0.41477960226701693,
+            0.32479296717995404
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.17379492273983943,
+          "absoluteGeneralizedWinding": 0.028592696333509943,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -1.0743436974098164,
+            0.7841341976135119,
+            0.3053163244147304
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.17339879697245755,
+          "absoluteGeneralizedWinding": 0.02632363804606351,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -1.0605355335997655,
+            0.7422392376681433,
+            0.3301519053018498
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.16946373693058359,
+          "absoluteGeneralizedWinding": 0.027243406284452612,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -1.0653258687058926,
+            0.7891647358544737,
+            0.2979423395308491
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.16417043775196746,
+          "absoluteGeneralizedWinding": 0.026784600736659978,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -1.0683710027453348,
+            0.4122917710116031,
+            0.3065761634995813
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.16146080294691503,
+          "absoluteGeneralizedWinding": 0.03004588885113123,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -1.0503653312820842,
+            0.7595260874307023,
+            0.3126182026679324
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.15687292544256212,
+          "absoluteGeneralizedWinding": 0.027831284675607377,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -1.0744901834392488,
+            0.4022598054611577,
+            0.2801664333805119
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.15593537082917322,
+          "absoluteGeneralizedWinding": 0.030961143689577145,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -1.072806137417797,
+            0.8039840600663593,
+            0.29060440796230746
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.15550490234164316,
+          "absoluteGeneralizedWinding": 0.02625731790867802,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        },
+        {
+          "surfacePoint": [
+            -1.0533568125978001,
+            0.41505565906522196,
+            0.313970854962694
+          ],
+          "minimumDistanceToActualTargetTrianglesM": 0.15416848289084722,
+          "absoluteGeneralizedWinding": 0.031006551490618,
+          "threeRayParities": [
+            {
+              "ray": [
+                1,
+                0.127,
+                0.321
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.217,
+                1,
+                0.419
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            },
+            {
+              "ray": [
+                0.133,
+                0.511,
+                1
+              ],
+              "uniqueCrossings": 0,
+              "insideOddParity": false
+            }
+          ],
+          "oddRayCount": 0
+        }
+      ],
+      "classificationChecksCount": 364,
+      "deepestObservedInsideSurfaceSample": {
+        "surfacePoint": [
+          -0.854876463166881,
+          0.6533234869411486,
+          0.19019773425986566
+        ],
+        "minimumDistanceToActualTargetTrianglesM": 0.08246137477269869,
+        "absoluteGeneralizedWinding": 0.9483728257911359,
+        "threeRayParities": [
+          {
+            "ray": [
+              1,
+              0.127,
+              0.321
+            ],
+            "uniqueCrossings": 1,
+            "insideOddParity": true
+          },
+          {
+            "ray": [
+              0.217,
+              1,
+              0.419
+            ],
+            "uniqueCrossings": 1,
+            "insideOddParity": true
+          },
+          {
+            "ray": [
+              0.133,
+              0.511,
+              1
+            ],
+            "uniqueCrossings": 1,
+            "insideOddParity": true
+          }
+        ],
+        "oddRayCount": 3
+      },
+      "deepestSampleSearchExhausted": false,
+      "maximumRelevantSourceTriangleEdgeM": 0.13323001543666496,
+      "surfaceIntersectionPointCount": 157,
+      "intersectionCurveBoundsWorld": [
+        -1.067582605522773,
+        0.4174227551862333,
+        -0.09050580176114036,
+        -0.8035700234844655,
+        0.8554224946305078,
+        0.2802625669628917
+      ],
+      "intersectionCurveExtentM": [
+        0.2640125820383076,
+        0.4379997394442745,
+        0.37076836872403207
+      ]
+    }
+  ],
+  "depthMeaning": "Exact closest-point distance to all actual target triangles, at sampled original source surface points whose ray parity is odd in at least two of three non-axis directions. Generalized winding is retained only as inconclusive auxiliary data because the source Body has authored openings and inconsistent orientation. Meshes have authored openings; winding is a classification heuristic, not a watertight-volume proof. Reported maximum is over these bounded samples, not an analytic maximum over every source triangle interior. Intersection-curve extent is not penetration depth.",
+  "formalToolsAssetsOrModelDimensionsChanged": false,
+  "GPUUsed": false
+}

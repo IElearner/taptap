@@ -1,7 +1,7 @@
 {
-  "schema": "swine-static-se2-nav-prototype-1",
-  "nodes": 5798,
-  "edges": 7976,
+  "schema": "swine-cooperative-display-adoption-2",
+  "nodes": 6437,
+  "edges": 16221,
   "step": 0.1,
   "yawBins": 16,
   "minimumContinuousStaticProxyClearanceM": 0.013999999999999999,
@@ -800,5 +800,71 @@
     "native GPU view"
   ],
   "mainArea": "left aisle union south court; isolated L interior excluded; original initial pig2 explicitly remapped at initialization only",
-  "dataSHA256": "ce423017b5be1da0859586ed9a719b3342e849b7e23841477d316a12c8517731"
+  "dataSHA256": "5475cb1c3755c2263c02a3b322ea67be60bab6c9761098d7fe1c516dd01dd07e",
+  "classification": "User-authorized presentation improvement for original swine fence and mutual body/head collisions; not frozen original navigation or simulation rules",
+  "status": "Candidate adopted for build; actual Player/GPU acceptance pending",
+  "baselineGraphCounts": {
+    "nodes": 5798,
+    "edges": 7976
+  },
+  "moduleSHA256": {
+    "Tools/swine_navigation_data.lua": "5475cb1c3755c2263c02a3b322ea67be60bab6c9761098d7fe1c516dd01dd07e",
+    "Tools/swine_navigation_base.lua": "7f19a491283dc2200997ccc4462cd48ef56d4bc110d3faf2125d96a31fe412c0",
+    "Tools/swine_navigation_factory.lua": "a2ea0a93072802e872cb47866e3dcfb6352b50ac43a45a0ce9662c15a7fd8fae",
+    "Tools/swine_cooperative_data.lua": "70ab685cc488ac4139267af627288bfdf03fb8833a2d38f30f9f0f2dd8093276",
+    "Tools/swine_navigation.lua": "374a2994122895503bfe2e396930fa310f05afa765d64d7e841b279977a51dc3",
+    "Tools/swine_contact.lua": "eefec7467d699dd09a71d9977ce679582f611a164b407853afe604dbf9a0533c"
+  },
+  "producerCodeSHA256": {
+    "Tools/prepare_swine_cooperative.py": "67acf117e60769968861632b7902003e9a85952e8cb4e0d23f303ed1b96b2a51",
+    "Tools/prepare_swine_navigation.py": "cd927a24639b1e65b97b2dc2412856ed4e82ef5545a4951f009365c881d37f4d",
+    "Tools/delivery_swine_geometry.py": "ad95b1025a9fc6c367998d49f8915f44d64f24365e5777a3e9033bfcfa95e5e0",
+    "Tools/gameplay_swine_curved_edges.py": "bc92eb9c0bd048df614b400998ae8c1f1747e0eb02cf68aadfde1552d438878b",
+    "Tools/gameplay_swine_convex.py": "a15ed6bd271f04ce99ee70246565199c46212ef34744c1e4b084b2071f024ed0",
+    "Tools/gameplay_swine_static_convex.py": "6fa13719b7e40f5c072c338e9d0906cc705a91e40bfd841c4ba6dca9b12234e8",
+    "Tools/gameplay_swine_local_refine.py": "b718e43e10c15b8be5973a88c34c6840f7a74a62d518ab10cb0576efebde0256",
+    "Tools/gameplay_swine_local_plan.py": "e58db9291a5f424d4db0e919cff68bd5558af8074bd49e70e0344d4a5468037d",
+    "Tools/gameplay_swine_gjk.cpp": "dda17957f0c7c5755c54b1fee0648d8b3230ccdf860a0419611d198310d6e9e4",
+    "Tools/gameplay_swine_navigation_factory.lua": "a2ea0a93072802e872cb47866e3dcfb6352b50ac43a45a0ce9662c15a7fd8fae"
+  },
+  "rebuildInputSHA256": {
+    "Tools/swine_navigation_original_data.lua": "ce423017b5be1da0859586ed9a719b3342e849b7e23841477d316a12c8517731",
+    "Docs/validation/gameplay-swine-floor-classification.json": "4d0006fd0a14c351c31bcd252bff3565dc8bf58ecf241d501f09f9df83f76ecc"
+  },
+  "supportSurface": {
+    "component": 322,
+    "classificationFile": "Docs/validation/gameplay-swine-floor-classification.json",
+    "sourceStructureSHA256": "ff87c21c204b8d342c2431957351c9bf5933bed09e7c9b9562efb1d4855643c5",
+    "bounds": [
+      -2.7850002431869507,
+      0.0,
+      -3.6900003,
+      1.1049999809265136,
+      0.05000000074505806,
+      1.830000157763672
+    ],
+    "meaning": "single horizontal original floor support slab; not a vertical rail/trough",
+    "retainedOriginalMaximumFootPenetrationM": 0.016216757816264547,
+    "otherLowWood": "All other original low wooden components remain obstacles; no blanket low-height omission",
+    "clearanceBoundary": "Support floor is not claimed14mm clear; original mesh/gait/scale/height retained"
+  },
+  "producerEnvironment": {
+    "numpyScipy": [
+      "2.0.2",
+      "1.13.1"
+    ],
+    "command": "../Toolchain/numeric-oracle/bin/python Tools/prepare_swine_cooperative.py --prepare --output .local-fixtures/swine-cooperative-rebuild",
+    "freshRegenerationExecutedInThisPackagingTask": false,
+    "failurePolicy": "Isolated fresh caches; verify exact two output hashes, fail on mismatch; never copy Game Imported/Resources/Library or prior fixtures"
+  },
+  "baselineProxyMetadataScope": "Existing proxyBoxes/obstacles fields are baseline provenance; refined graph uses original six-part motion hull/static refinements and separately classified support322.",
+  "validationScope": {
+    "allFiveReachability": "290 configurations/1450 owner goals, gameplay report passed",
+    "sourceStateSDK1000TicksPerAge": "Gameplay report passed; delivery check observation extended to1000 without weakening assertions",
+    "fractional1000Ticks": "Gameplay report passed; old short-horizon failure retained",
+    "recordedBodyHead12000Frames": "Gameplay independent original vertices plus6mm per pig,0 overlap; not every interframe phase proof",
+    "sixPartActualTriangleProbes": 8,
+    "GPUAccepted": false,
+    "sourceContactUnchanged": true
+  }
 }

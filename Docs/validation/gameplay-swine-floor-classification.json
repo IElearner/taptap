@@ -1,0 +1,629 @@
+{
+  "schema": "original-swine-floor-support-classification-1",
+  "sourceStructureSha256": "ff87c21c204b8d342c2431957351c9bf5933bed09e7c9b9562efb1d4855643c5",
+  "component": 322,
+  "bounds": [
+    -2.7850002431869507,
+    0.0,
+    -3.6900003,
+    1.1049999809265136,
+    0.05000000074505806,
+    1.830000157763672
+  ],
+  "sourceTriangles": 44,
+  "horizontalTopTriangles": 12,
+  "topTriangleXZ": [
+    [
+      [
+        -1.5137918376922608,
+        1.8299999193450929
+      ],
+      [
+        1.1049999809265136,
+        -0.7887915267446518
+      ],
+      [
+        -1.5137915992736817,
+        -0.7887917204597473
+      ]
+    ],
+    [
+      [
+        -2.7850002431869507,
+        1.8299996809265138
+      ],
+      [
+        -1.5137915992736817,
+        -0.7887917204597473
+      ],
+      [
+        -2.7850000047683716,
+        -0.7887918247678757
+      ]
+    ],
+    [
+      [
+        1.1049999809265136,
+        -3.4085829301574706
+      ],
+      [
+        -1.5137915992736817,
+        -0.7887917204597473
+      ],
+      [
+        1.1049999809265136,
+        -0.7887915267446518
+      ]
+    ],
+    [
+      [
+        -1.5137913608551026,
+        -3.4085831685760497
+      ],
+      [
+        -2.7850000047683716,
+        -0.7887918247678757
+      ],
+      [
+        -1.5137915992736817,
+        -0.7887917204597473
+      ]
+    ],
+    [
+      [
+        1.1049999809265136,
+        -3.6899998231628417
+      ],
+      [
+        -1.5137913608551026,
+        -3.408583406994629
+      ],
+      [
+        1.1049999809265136,
+        -3.4085831685760497
+      ]
+    ],
+    [
+      [
+        -1.5137913608551026,
+        -3.690000061581421
+      ],
+      [
+        -2.7849997663497925,
+        -3.408583645413208
+      ],
+      [
+        -1.5137913608551026,
+        -3.408583406994629
+      ]
+    ],
+    [
+      [
+        -1.5137918376922608,
+        1.8299999193450929
+      ],
+      [
+        1.1049999809265136,
+        1.830000157763672
+      ],
+      [
+        1.1049999809265136,
+        -0.7887915267446518
+      ]
+    ],
+    [
+      [
+        -2.7850002431869507,
+        1.8299996809265138
+      ],
+      [
+        -1.5137918376922608,
+        1.8299999193450929
+      ],
+      [
+        -1.5137915992736817,
+        -0.7887917204597473
+      ]
+    ],
+    [
+      [
+        1.1049999809265136,
+        -3.4085829301574706
+      ],
+      [
+        -1.5137913608551026,
+        -3.4085831685760497
+      ],
+      [
+        -1.5137915992736817,
+        -0.7887917204597473
+      ]
+    ],
+    [
+      [
+        -1.5137913608551026,
+        -3.4085831685760497
+      ],
+      [
+        -2.7849997663497925,
+        -3.408583406994629
+      ],
+      [
+        -2.7850000047683716,
+        -0.7887918247678757
+      ]
+    ],
+    [
+      [
+        1.1049999809265136,
+        -3.6899998231628417
+      ],
+      [
+        -1.5137913608551026,
+        -3.690000061581421
+      ],
+      [
+        -1.5137913608551026,
+        -3.408583406994629
+      ]
+    ],
+    [
+      [
+        -1.5137913608551026,
+        -3.690000061581421
+      ],
+      [
+        -2.7849997663497925,
+        -3.6900003
+      ],
+      [
+        -2.7849997663497925,
+        -3.408583645413208
+      ]
+    ]
+  ],
+  "materials": [
+    0
+  ],
+  "classification": "single horizontal original floor support slab; not a vertical rail/trough",
+  "classificationEvidence": "all 12 top triangles coplanar y=.050000000745; source rest foot y=.05; original static generator explicitly excludes components top<=.06",
+  "originalGaitEvidence": [
+    {
+      "part": "LegFrontL",
+      "age": 0,
+      "scale": 0.93,
+      "sourceSha256": "4ca95d9e83cf5b43c5170cd2f1272b931ed7e08fd7fef158e20697788fe9b7fb",
+      "sourceVertex": [
+        -0.005849748849868774,
+        -0.375,
+        0.12346848845481873
+      ],
+      "originalLegPitchDegrees": 13.001332084135568,
+      "sourceRootBobM": 0.007584110382412414,
+      "exactMinimumSurfaceY": 0.040691612150438705,
+      "belowOriginalFloorTopM": 0.009308387849561298,
+      "exampleOriginalRoot": [
+        0.6,
+        0.05,
+        0.8
+      ],
+      "rootYawDegrees": 180,
+      "worldVertex": [
+        0.756100266430378,
+        0.040691612150438705,
+        0.532217461950702
+      ],
+      "insideFloorXZ": true
+    },
+    {
+      "part": "LegFrontL",
+      "age": 1,
+      "scale": 1.0150000000000001,
+      "sourceSha256": "4ca95d9e83cf5b43c5170cd2f1272b931ed7e08fd7fef158e20697788fe9b7fb",
+      "sourceVertex": [
+        -0.005849748849868774,
+        -0.375,
+        0.12346848845481873
+      ],
+      "originalLegPitchDegrees": 13.439772570051186,
+      "sourceRootBobM": 0.007839867332529858,
+      "exactMinimumSurfaceY": 0.03913598501731368,
+      "belowOriginalFloorTopM": 0.01086401498268632,
+      "exampleOriginalRoot": [
+        0.6,
+        0.05,
+        0.8
+      ],
+      "rootYawDegrees": 180,
+      "worldVertex": [
+        0.7703674950826168,
+        0.03913598501731368,
+        0.5107974619507021
+      ],
+      "insideFloorXZ": true
+    },
+    {
+      "part": "LegFrontL",
+      "age": 2,
+      "scale": 1.1,
+      "sourceSha256": "4ca95d9e83cf5b43c5170cd2f1272b931ed7e08fd7fef158e20697788fe9b7fb",
+      "sourceVertex": [
+        -0.005849748849868774,
+        -0.375,
+        0.12346848845481873
+      ],
+      "originalLegPitchDegrees": 13.81023409142816,
+      "sourceRootBobM": 0.008055969886666427,
+      "exactMinimumSurfaceY": 0.03756060063159271,
+      "belowOriginalFloorTopM": 0.012439399368407295,
+      "exampleOriginalRoot": [
+        0.6,
+        0.05,
+        0.8
+      ],
+      "rootYawDegrees": 180,
+      "worldVertex": [
+        0.7846347237348557,
+        0.03756060063159271,
+        0.489377461950702
+      ],
+      "insideFloorXZ": true
+    },
+    {
+      "part": "LegFrontL",
+      "age": 3,
+      "scale": 1.185,
+      "sourceSha256": "4ca95d9e83cf5b43c5170cd2f1272b931ed7e08fd7fef158e20697788fe9b7fb",
+      "sourceVertex": [
+        -0.005849748849868774,
+        -0.375,
+        0.12346848845481873
+      ],
+      "originalLegPitchDegrees": 14.127401698316453,
+      "sourceRootBobM": 0.00824098432401793,
+      "exactMinimumSurfaceY": 0.03596971877700582,
+      "belowOriginalFloorTopM": 0.014030281222994184,
+      "exampleOriginalRoot": [
+        0.6,
+        0.05,
+        0.8
+      ],
+      "rootYawDegrees": 180,
+      "worldVertex": [
+        0.7989019523870945,
+        0.03596971877700582,
+        0.46795746195070204
+      ],
+      "insideFloorXZ": true
+    },
+    {
+      "part": "LegFrontR",
+      "age": 0,
+      "scale": 0.93,
+      "sourceSha256": "69b50bd9a35458083b0eee9e9605d701586ad73935dd0b5a765921183d1f2f4b",
+      "sourceVertex": [
+        -0.041663266718387604,
+        -0.37433433532714844,
+        0.13319623470306396
+      ],
+      "originalLegPitchDegrees": 14.397140766613306,
+      "sourceRootBobM": 0.008398332113857761,
+      "exactMinimumSurfaceY": 0.03915040346118834,
+      "belowOriginalFloorTopM": 0.010849596538811665,
+      "exampleOriginalRoot": [
+        0.6,
+        0.05,
+        0.8
+      ],
+      "rootYawDegrees": 180,
+      "worldVertex": [
+        0.48808683804810044,
+        0.03915040346118834,
+        0.532217461950702
+      ],
+      "insideFloorXZ": true
+    },
+    {
+      "part": "LegFrontR",
+      "age": 1,
+      "scale": 1.0150000000000001,
+      "sourceSha256": "69b50bd9a35458083b0eee9e9605d701586ad73935dd0b5a765921183d1f2f4b",
+      "sourceVertex": [
+        -0.041663266718387604,
+        -0.37433433532714844,
+        0.13319623470306396
+      ],
+      "originalLegPitchDegrees": 14.832776831708376,
+      "sourceRootBobM": 0.008652453151829886,
+      "exactMinimumSurfaceY": 0.037379569837362715,
+      "belowOriginalFloorTopM": 0.012620430162637288,
+      "exampleOriginalRoot": [
+        0.6,
+        0.05,
+        0.8
+      ],
+      "rootYawDegrees": 180,
+      "worldVertex": [
+        0.47785821571916337,
+        0.037379569837362715,
+        0.5107974619507021
+      ],
+      "insideFloorXZ": true
+    },
+    {
+      "part": "LegFrontR",
+      "age": 2,
+      "scale": 1.1,
+      "sourceSha256": "69b50bd9a35458083b0eee9e9605d701586ad73935dd0b5a765921183d1f2f4b",
+      "sourceVertex": [
+        -0.041663266718387604,
+        -0.37433433532714844,
+        0.13319623470306396
+      ],
+      "originalLegPitchDegrees": 15.200871534683616,
+      "sourceRootBobM": 0.008867175061898774,
+      "exactMinimumSurfaceY": 0.03558910526208403,
+      "belowOriginalFloorTopM": 0.014410894737915972,
+      "exampleOriginalRoot": [
+        0.6,
+        0.05,
+        0.8
+      ],
+      "rootYawDegrees": 180,
+      "worldVertex": [
+        0.46762959339022636,
+        0.03558910526208403,
+        0.48937746195070203
+      ],
+      "insideFloorXZ": true
+    },
+    {
+      "part": "LegFrontR",
+      "age": 3,
+      "scale": 1.185,
+      "sourceSha256": "69b50bd9a35458083b0eee9e9605d701586ad73935dd0b5a765921183d1f2f4b",
+      "sourceVertex": [
+        -0.041663266718387604,
+        -0.37433433532714844,
+        0.13319623470306396
+      ],
+      "originalLegPitchDegrees": 15.516014675223804,
+      "sourceRootBobM": 0.009051008560547219,
+      "exactMinimumSurfaceY": 0.033783242183735455,
+      "belowOriginalFloorTopM": 0.016216757816264547,
+      "exampleOriginalRoot": [
+        0.6,
+        0.05,
+        0.8
+      ],
+      "rootYawDegrees": 180,
+      "worldVertex": [
+        0.4574009710612893,
+        0.033783242183735455,
+        0.46795746195070204
+      ],
+      "insideFloorXZ": true
+    },
+    {
+      "part": "LegHindL",
+      "age": 0,
+      "scale": 0.93,
+      "sourceSha256": "05de7909af2bff66590c5bdae03ea7f94a0fdbbe418a74e7827dde16c1ed1906",
+      "sourceVertex": [
+        0.04907606542110443,
+        -0.37465792894363403,
+        -0.07817801833152771
+      ],
+      "originalLegPitchDegrees": -6.398477427929897,
+      "sourceRootBobM": 0.003732445166292439,
+      "exactMinimumSurfaceY": 0.04811850408626952,
+      "belowOriginalFloorTopM": 0.001881495913730484,
+      "exampleOriginalRoot": [
+        0.6,
+        0.05,
+        0.8
+      ],
+      "rootYawDegrees": 180,
+      "worldVertex": [
+        0.7050192591583728,
+        0.04811850408626952,
+        1.110562538049298
+      ],
+      "insideFloorXZ": true
+    },
+    {
+      "part": "LegHindL",
+      "age": 1,
+      "scale": 1.0150000000000001,
+      "sourceSha256": "05de7909af2bff66590c5bdae03ea7f94a0fdbbe418a74e7827dde16c1ed1906",
+      "sourceVertex": [
+        0.04907606542110443,
+        -0.37465792894363403,
+        -0.07817801833152771
+      ],
+      "originalLegPitchDegrees": -6.850862487410003,
+      "sourceRootBobM": 0.003996336450989168,
+      "exactMinimumSurfaceY": 0.04759334096300222,
+      "belowOriginalFloorTopM": 0.0024066590369977853,
+      "exampleOriginalRoot": [
+        0.6,
+        0.05,
+        0.8
+      ],
+      "rootYawDegrees": 180,
+      "worldVertex": [
+        0.714617793597579,
+        0.04759334096300222,
+        1.1358925380492981
+      ],
+      "insideFloorXZ": true
+    },
+    {
+      "part": "LegHindL",
+      "age": 2,
+      "scale": 1.1,
+      "sourceSha256": "05de7909af2bff66590c5bdae03ea7f94a0fdbbe418a74e7827dde16c1ed1906",
+      "sourceVertex": [
+        0.04907606542110443,
+        -0.37465792894363403,
+        -0.07817801833152771
+      ],
+      "originalLegPitchDegrees": -7.233091861173235,
+      "sourceRootBobM": 0.004219303585684386,
+      "exactMinimumSurfaceY": 0.047047792594358734,
+      "belowOriginalFloorTopM": 0.002952207405641269,
+      "exampleOriginalRoot": [
+        0.6,
+        0.05,
+        0.8
+      ],
+      "rootYawDegrees": 180,
+      "worldVertex": [
+        0.7242163280367852,
+        0.047047792594358734,
+        1.161222538049298
+      ],
+      "insideFloorXZ": true
+    },
+    {
+      "part": "LegHindL",
+      "age": 3,
+      "scale": 1.185,
+      "sourceSha256": "05de7909af2bff66590c5bdae03ea7f94a0fdbbe418a74e7827dde16c1ed1906",
+      "sourceVertex": [
+        0.04907606542110443,
+        -0.37465792894363403,
+        -0.07817801833152771
+      ],
+      "originalLegPitchDegrees": -7.560324601406237,
+      "sourceRootBobM": 0.004410189350820305,
+      "exactMinimumSurfaceY": 0.04648625471063637,
+      "belowOriginalFloorTopM": 0.003513745289363636,
+      "exampleOriginalRoot": [
+        0.6,
+        0.05,
+        0.8
+      ],
+      "rootYawDegrees": 180,
+      "worldVertex": [
+        0.7338148624759913,
+        0.04648625471063637,
+        1.186552538049298
+      ],
+      "insideFloorXZ": true
+    },
+    {
+      "part": "LegHindR",
+      "age": 0,
+      "scale": 0.93,
+      "sourceSha256": "b8231c7c510cff3e5ac695cae1cf134b4b05db76ffd1512c20a651907eeb9c86",
+      "sourceVertex": [
+        -0.016455858945846558,
+        -0.37323740124702454,
+        -0.0727178156375885
+      ],
+      "originalLegPitchDegrees": -5.601659109729494,
+      "sourceRootBobM": 0.0032676344806755377,
+      "exactMinimumSurfaceY": 0.049963210047266844,
+      "belowOriginalFloorTopM": 3.6789952733158604e-05,
+      "exampleOriginalRoot": [
+        0.6,
+        0.05,
+        0.8
+      ],
+      "rootYawDegrees": 180,
+      "worldVertex": [
+        0.4646439488196373,
+        0.049963210047266844,
+        1.110562538049298
+      ],
+      "insideFloorXZ": true
+    },
+    {
+      "part": "LegHindR",
+      "age": 1,
+      "scale": 1.0150000000000001,
+      "sourceSha256": "b8231c7c510cff3e5ac695cae1cf134b4b05db76ffd1512c20a651907eeb9c86",
+      "sourceVertex": [
+        -0.016455858945846558,
+        -0.37323740124702454,
+        -0.0727178156375885
+      ],
+      "originalLegPitchDegrees": -6.057009698172943,
+      "sourceRootBobM": 0.0035332556572675498,
+      "exactMinimumSurfaceY": 0.0496490526962199,
+      "belowOriginalFloorTopM": 0.0003509473037801025,
+      "exampleOriginalRoot": [
+        0.6,
+        0.05,
+        0.8
+      ],
+      "rootYawDegrees": 180,
+      "worldVertex": [
+        0.45227269683003424,
+        0.0496490526962199,
+        1.1358925380492981
+      ],
+      "insideFloorXZ": true
+    },
+    {
+      "part": "LegHindR",
+      "age": 2,
+      "scale": 1.1,
+      "sourceSha256": "b8231c7c510cff3e5ac695cae1cf134b4b05db76ffd1512c20a651907eeb9c86",
+      "sourceVertex": [
+        -0.016455858945846558,
+        -0.37323740124702454,
+        -0.0727178156375885
+      ],
+      "originalLegPitchDegrees": -6.441741511693828,
+      "sourceRootBobM": 0.003757682548488066,
+      "exactMinimumSurfaceY": 0.049314376552058614,
+      "belowOriginalFloorTopM": 0.0006856234479413886,
+      "exampleOriginalRoot": [
+        0.6,
+        0.05,
+        0.8
+      ],
+      "rootYawDegrees": 180,
+      "worldVertex": [
+        0.43990144484043114,
+        0.049314376552058614,
+        1.161222538049298
+      ],
+      "insideFloorXZ": true
+    },
+    {
+      "part": "LegHindR",
+      "age": 3,
+      "scale": 1.185,
+      "sourceSha256": "b8231c7c510cff3e5ac695cae1cf134b4b05db76ffd1512c20a651907eeb9c86",
+      "sourceVertex": [
+        -0.016455858945846558,
+        -0.37323740124702454,
+        -0.0727178156375885
+      ],
+      "originalLegPitchDegrees": -6.7711144899509526,
+      "sourceRootBobM": 0.003949816785804722,
+      "exactMinimumSurfaceY": 0.04896360626178214,
+      "belowOriginalFloorTopM": 0.0010363937382178653,
+      "exampleOriginalRoot": [
+        0.6,
+        0.05,
+        0.8
+      ],
+      "rootYawDegrees": 180,
+      "worldVertex": [
+        0.42753019285082816,
+        0.04896360626178214,
+        1.186552538049298
+      ],
+      "insideFloorXZ": true
+    }
+  ],
+  "maxOriginalBelowFloorTopM": 0.016216757816264547,
+  "footMinimumMethod": "all original near MDL vertices; analytic stationary points and endpoints across continuous leg pitch [-24,+24]; original four ages/root bob",
+  "localRefinementContract": "retain floor geometry and unchanged original foot-ground behavior; classify component322 as support, not clearance obstacle; do not claim >=14mm clearance from floor. All other source low components retained as obstacles. No pose/model/height change.",
+  "formalToolsAssetsSourceModified": false,
+  "GPUUsed": false
+}

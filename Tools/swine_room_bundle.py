@@ -2,7 +2,7 @@
 """Package validated display-only contact modules without host file access in Lua."""
 from pathlib import Path,PurePosixPath
 import hashlib,json,re
-MODULES=('swine_navigation_data','swine_navigation','swine_contact')
+MODULES=('swine_navigation_data','swine_navigation_base','swine_navigation_factory','swine_cooperative_data','swine_navigation','swine_contact')
 
 def validated_manifest(root):
  root=Path(root);manifest=json.loads((root/'Tools/swine_navigation_manifest.json').read_text())
@@ -18,6 +18,14 @@ def validated_manifest(root):
  # actual bytes, not only active.json's reference to an unverified file.
  active=json.loads((assets/'tripo-animals-v1/active.json').read_text())['pens']['pig']
  if manifest['sourceSHA256'].get(active['lodModel'])!=active['farModelSHA256']:raise ValueError('Swine far model is not explicitly pinned by validated manifest')
+ if manifest.get('schema')=='swine-cooperative-display-adoption-2':
+  for group in ('moduleSHA256','producerCodeSHA256','rebuildInputSHA256'):
+   for name,expected in manifest[group].items():
+    relative=PurePosixPath(name)
+    if relative.is_absolute()or '..'in relative.parts or '\\'in name:raise ValueError('Unsafe swine maintained input path')
+    if hashlib.sha256((root/name).read_bytes()).hexdigest()!=expected:raise ValueError('Swine '+group+' changed: '+name)
+  floor=json.loads((root/manifest['supportSurface']['classificationFile']).read_text())
+  if floor.get('component')!=322 or floor.get('sourceStructureSha256')not in manifest['sourceSHA256'].values():raise ValueError('Swine support-surface classification differs from original geometry')
  return manifest
 
 def compose(root):

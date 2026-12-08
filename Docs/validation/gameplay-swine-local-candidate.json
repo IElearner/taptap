@@ -1,0 +1,156 @@
+{
+  "schema": "swine-body-head-local-cooperative-candidate-1",
+  "createdUtc": "2026-12-08T04:44:37.109520+00:00",
+  "status": "bounded-cpu-candidate-passed-awaiting-actual-player-visual",
+  "stagingOnly": true,
+  "formalFilesTouchedByThisAgent": false,
+  "originalFrozenFilesModified": false,
+  "GPUUsed": false,
+  "frozenCandidateInputs": [
+    {
+      "path": "Tools/gameplay_swine_navigation_factory.lua",
+      "sha256": "a2ea0a93072802e872cb47866e3dcfb6352b50ac43a45a0ce9662c15a7fd8fae"
+    },
+    {
+      "path": ".local-fixtures/swine-convex-staging/local-refined-data.lua",
+      "sha256": "5475cb1c3755c2263c02a3b322ea67be60bab6c9761098d7fe1c516dd01dd07e"
+    },
+    {
+      "path": ".local-fixtures/swine-local-cooperative-staging/cooperative-data.lua",
+      "sha256": "70ab685cc488ac4139267af627288bfdf03fb8833a2d38f30f9f0f2dd8093276"
+    }
+  ],
+  "reports": [
+    "Docs/validation/gameplay-swine-pair-body-audit.json",
+    "Docs/validation/gameplay-swine-residual-depth.json",
+    "Docs/validation/gameplay-swine-convex-containment.json",
+    "Docs/validation/gameplay-swine-static-blockers.json",
+    "Docs/validation/gameplay-swine-floor-classification.json",
+    "Docs/validation/gameplay-swine-local-refinement.json",
+    "Docs/validation/gameplay-swine-south-row-refined.json",
+    ".local-fixtures/swine-local-cooperative-staging/plan-report.json",
+    ".local-fixtures/gameplay-swine-local-long-tests/runtime-test.json",
+    "Docs/validation/gameplay-swine-local-six-part-probes.json",
+    "Docs/validation/gameplay-swine-local-bodyhead-allframes.json"
+  ],
+  "rootCause": {
+    "originalNewDisplayBug": "formal presentation nav had no pig-pig reservation; original near Body surfaces had1587 intersections at age3 time38, pig3/4 roots7.1068mm apart",
+    "rejectedFirstCandidate": "Hand-fitted cores missed actual original shoulders/head; actual original Head2 inside Body3 by82.461mm at age3 time32.2333. Preserved rejection evidence; not sent to GPU.",
+    "oldMainWidth": "court envelope3.91m, but old SE2 graph retained only2.3m N/S-root span near south. Some west/east standing poses passed unchanged static predicate; in-place merged Body+legs rectangular corners and source component AABBs blocked turn edges, discarding disconnected poses. Root span is not physical court width.",
+    "actualWoodBlockers": [
+      {
+        "component": 327,
+        "kind": "trough endcap",
+        "heightM": [
+          0.285,
+          0.785
+        ]
+      },
+      {
+        "component": 310,
+        "kind": "west post",
+        "heightM": [
+          0.01,
+          1.12
+        ]
+      },
+      {
+        "components": [
+          313,
+          315,
+          317
+        ],
+        "kind": "west rails",
+        "heightsM": [
+          [
+            0.27,
+            0.39
+          ],
+          [
+            0.57,
+            0.69
+          ],
+          [
+            0.85,
+            0.97
+          ]
+        ]
+      },
+      {
+        "components": [
+          397,
+          398,
+          399
+        ],
+        "kind": "east rails",
+        "heightsM": [
+          [
+            0.28,
+            0.4
+          ],
+          [
+            0.58,
+            0.7
+          ],
+          [
+            0.86,
+            0.98
+          ]
+        ]
+      }
+    ]
+  },
+  "sourceSupportClassification": {
+    "component": 322,
+    "type": "actual entire horizontal original ground slab",
+    "boundsXZ": [
+      -2.785,
+      -3.69,
+      1.105,
+      1.83
+    ],
+    "boundsY": [
+      0,
+      0.05
+    ],
+    "horizontalTopTriangleCount": 12,
+    "originalFootGaitPenetrationM": 0.016216757816264547,
+    "resolution": "retain slab and original gait contact, explicitly separate support from clearance obstacles, no lift/model shrink; preserve all other low wood as obstacles",
+    "notAClaimOfFloorSeparation": true
+  },
+  "fix": {
+    "mutual": "Body/Head convex envelopes contain every original source near vertex, all original ages, continuous head motion and root bob; unchanged source models, no manual underfit cores. Finite station reservation schedules one route at a time while all five original pigs remain visible at original scales.",
+    "localStatic": "Only two finite west/east strips,3040 source-pose checks. Actual six-part containing hulls vs all non-support source wood convex components. Restore639 connected poses and3216 swept edges; retain5798 original main nodes. Preserve14mm continuous non-support clearance.",
+    "newLayout": "South row x[-2.4,-1.6,-.9,-.1,.6],z1,S now source-safe and seed-reachable. Initial runtime jointly chooses original five identities into a verified winning layout; no source actor/age/pen/event mutation.",
+    "boundedPlanning": "16 waiting slots,290 valid5-occupancy masks,1450owner goals,0 unreachable, maximum5 macro moves.",
+    "movement": "Original .75m/s and120deg/s caps; combined translation/turn uses max duration to preserve both caps. Waiting stride0, pause frozen, source event/contact producer unchanged."
+  },
+  "validation": {
+    "sourceRuntime": "1000 unmodified Pens ticks x4 original ages,12000 actual SDK render poses. Source b/actors/cargo strict same before/after each projection.15 original feed events per age conserved. Every original pig moved3.86..10.54m and each1..5 actually entered source-contact pose. Pause, near/far, removal, fractional-age fallback unchanged.",
+    "geometry": "All120000 actual Body/Head pig-pair frames independent source-vertex convex audit no intersection after6mm/pig inflation;>=12mm in recorded frames.8 most concerning actual six-part exact triangle probes had0 noncoplanar surface intersections. Original minimum7mm body overlap and82mm head-body rejection are not ignored.",
+    "hullSanity": "Original all-vertex containment max face violation<=2.3e-16,50 independent LP/GJK feasibility comparisons0 disagreements.",
+    "fractionalHorizon": "First extra fractional fallback observation used150ticks and failed before safe route arrived. Preserved failure log. Same assertions with bounded1000tick observation passed, no rule changes.",
+    "actualPlayer": "Pending Root build/visual review; CPU evidence does not substitute for image approval."
+  },
+  "limits": [
+    "Mutual Body/Head protection is the deliberate bounded target; no arbitrary five-agent pathfinding completeness claimed.",
+    "Six-part static safety includes all six meshes, but mutual leg/leg crossing at arbitrary unsampled times is not claimed absent.",
+    "Original foot/support penetration remains explicitly visible evidence, no gait/height changes.",
+    "SDK isolated unmodified Pens fixture proves display nonmutation for source building/immutable actor-cargo sentinels, not a new full NativeSession lineage run."
+  ],
+  "replayProducers": [
+    "Tools/gameplay_swine_curved_edges.py",
+    "Tools/gameplay_swine_convex.py",
+    "Tools/gameplay_swine_static_convex.py",
+    "Tools/gameplay_swine_floor_classification.py",
+    "Tools/gameplay_swine_local_refine.py",
+    "Tools/gameplay_swine_local_plan.py",
+    "Tools/gameplay_swine_local_long_test.lua",
+    "Tools/gameplay_swine_local_geometry.py",
+    "Tools/gameplay_swine_local_bodyhead_audit.py"
+  ],
+  "producerDependencies": [
+    ".local-fixtures/swine-convex-python numpy/scipy; local clang++ builds gameplay_swine_gjk.cpp to ignored dylib for acceleration; original frozen MDL/prefab read-only.",
+    "Existing original static generator/helper and earlier curved-data input; reusable producer packaging is handled separately by reproducible_delivery."
+  ]
+}

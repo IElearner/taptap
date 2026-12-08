@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CPU-only source-derived conservative static navigation. Writes reproducible derived data to .local-fixtures."""
+"""Baseline conservative graph producer. Current cooperative adoption uses prepare_swine_cooperative.py; writes review fixtures only."""
 import sys,math,json,heapq,hashlib
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]

@@ -1,0 +1,27 @@
+{
+  "schema": "swine-fractional-observation-boundary-1",
+  "oldObservationTicks": 150,
+  "oldFailurePreserved": true,
+  "oldFailureLog": ".local-fixtures/swine-convex-staging/local-runtime-first-fractional-horizon-failure.log",
+  "oldFailureSHA256": "2348ab1af732603f1b5f5a96227df48b3194b703ca59035022768c7a9b7bc307",
+  "causeBoundary": "Cooperative route can require longer than150source ticks before neutral station is reached; original unsupported-fractional feeding branch must be observed after arrival. No assertion relaxed.",
+  "newObservationTicks": 1000,
+  "newFormalCheckPassed": true,
+  "newFractionalFallback": {
+    "activeEvents": 0,
+    "ageRetargets": 0,
+    "cancelled": 0,
+    "cancelledEvents": 0,
+    "claims": 1,
+    "completed": 0,
+    "emptyFeedFrames": 0,
+    "events": 1,
+    "fractionalAgeFallbacks": 1,
+    "pendingEvents": 0,
+    "queue": {},
+    "unverifiedEvents": 1
+  },
+  "naturalAgeProofSeparate": true,
+  "fullFractionalFeedingMorphAccepted": false,
+  "GPUUsed": false
+}

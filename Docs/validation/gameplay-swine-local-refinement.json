@@ -1,0 +1,468 @@
+{
+  "schema": "swine-bounded-local-six-part-refinement-1",
+  "candidateNodeCount": 3040,
+  "regionsGrid": {
+    "west": {
+      "x": [
+        -2.5,
+        -1.6
+      ],
+      "z": [
+        0.3,
+        1.1
+      ]
+    },
+    "east": {
+      "x": [
+        0.3,
+        0.7
+      ],
+      "z": [
+        -0.8,
+        1.1
+      ]
+    }
+  },
+  "sourceSafeNewNodes": 681,
+  "restoredReachableNodes": 639,
+  "originalMainNodesRetained": 5798,
+  "totalNodes": 6437,
+  "edgeSweepChecks": 3300,
+  "newEdges": 3253,
+  "retainedNewEdges": 3216,
+  "allSixOriginalNearPartsChecked": true,
+  "bodyHeadContainingHullsUnchanged": true,
+  "sourceModelsDimensionsAndWoodUnchanged": true,
+  "soleSupportComponent322Separate": true,
+  "supportContactEvidence": "Docs/validation/gameplay-swine-floor-classification.json",
+  "allOtherLowWoodRetained": true,
+  "minimumNonSupportContinuousClearanceM": 0.014,
+  "continuousRootSweep": "endpoint convex union + bounded root arc sagitta inflation; continuous original leg/head gait containing hulls",
+  "seconds": 9.314798042,
+  "dataSha256": "5475cb1c3755c2263c02a3b322ea67be60bab6c9761098d7fe1c516dd01dd07e",
+  "rows": [
+    {
+      "pose": [
+        -2.4,
+        0.8000000000000003,
+        0.0
+      ],
+      "key": 26273,
+      "oldMain": false,
+      "sixPartStaticSafe": true,
+      "restoredReachable": true,
+      "pathFromSeed": [
+        16509,
+        16510,
+        16511,
+        17119,
+        17120,
+        17728,
+        18336,
+        18960,
+        19584,
+        20192,
+        20816,
+        21424,
+        22048,
+        22672,
+        22671,
+        23279,
+        23887,
+        23870,
+        24478,
+        25087,
+        25695,
+        26304,
+        26897,
+        26273
+      ]
+    },
+    {
+      "pose": [
+        -2.4,
+        0.8000000000000003,
+        3.141592653589793
+      ],
+      "key": 26281,
+      "oldMain": false,
+      "sixPartStaticSafe": false,
+      "restoredReachable": false,
+      "pathFromSeed": null
+    },
+    {
+      "pose": [
+        -2.4,
+        1.0000000000000004,
+        0.0
+      ],
+      "key": 27521,
+      "oldMain": false,
+      "sixPartStaticSafe": false,
+      "restoredReachable": false,
+      "pathFromSeed": null
+    },
+    {
+      "pose": [
+        -2.4,
+        1.0000000000000004,
+        3.141592653589793
+      ],
+      "key": 27529,
+      "oldMain": false,
+      "sixPartStaticSafe": true,
+      "restoredReachable": true,
+      "pathFromSeed": [
+        16509,
+        16508,
+        16507,
+        16506,
+        17130,
+        17129,
+        17128,
+        17736,
+        18344,
+        18952,
+        19576,
+        20184,
+        20808,
+        21416,
+        22040,
+        22664,
+        23272,
+        23880,
+        24487,
+        25095,
+        25702,
+        26311,
+        26920,
+        27529
+      ]
+    },
+    {
+      "pose": [
+        -2.3,
+        0.8000000000000003,
+        0.0
+      ],
+      "key": 26289,
+      "oldMain": false,
+      "sixPartStaticSafe": true,
+      "restoredReachable": true,
+      "pathFromSeed": [
+        16509,
+        16510,
+        16511,
+        17119,
+        17120,
+        17728,
+        18336,
+        18960,
+        19584,
+        20192,
+        20816,
+        21424,
+        22048,
+        22672,
+        22671,
+        23279,
+        23887,
+        24495,
+        25103,
+        25711,
+        26320,
+        26913,
+        26289
+      ]
+    },
+    {
+      "pose": [
+        -2.3,
+        0.8000000000000003,
+        3.141592653589793
+      ],
+      "key": 26297,
+      "oldMain": false,
+      "sixPartStaticSafe": false,
+      "restoredReachable": false,
+      "pathFromSeed": null
+    },
+    {
+      "pose": [
+        -2.3,
+        1.0000000000000004,
+        0.0
+      ],
+      "key": 27537,
+      "oldMain": false,
+      "sixPartStaticSafe": false,
+      "restoredReachable": false,
+      "pathFromSeed": null
+    },
+    {
+      "pose": [
+        -2.3,
+        1.0000000000000004,
+        3.141592653589793
+      ],
+      "key": 27545,
+      "oldMain": false,
+      "sixPartStaticSafe": true,
+      "restoredReachable": true,
+      "pathFromSeed": [
+        16509,
+        16508,
+        16507,
+        16506,
+        17130,
+        17129,
+        17128,
+        17736,
+        18344,
+        18952,
+        19576,
+        20184,
+        20808,
+        21416,
+        22040,
+        22664,
+        23272,
+        23880,
+        24487,
+        25095,
+        25702,
+        26311,
+        26920,
+        27545
+      ]
+    },
+    {
+      "pose": [
+        0.5000000000000004,
+        0.8000000000000003,
+        0.0
+      ],
+      "key": 26737,
+      "oldMain": false,
+      "sixPartStaticSafe": true,
+      "restoredReachable": true,
+      "pathFromSeed": [
+        16509,
+        16508,
+        16524,
+        17164,
+        17804,
+        18444,
+        19084,
+        19724,
+        20364,
+        21004,
+        21644,
+        22284,
+        22924,
+        23564,
+        24204,
+        24205,
+        24222,
+        24239,
+        24864,
+        25457,
+        26098,
+        26737
+      ]
+    },
+    {
+      "pose": [
+        0.5000000000000004,
+        0.8000000000000003,
+        3.141592653589793
+      ],
+      "key": 26745,
+      "oldMain": false,
+      "sixPartStaticSafe": true,
+      "restoredReachable": true,
+      "pathFromSeed": [
+        16509,
+        16508,
+        16507,
+        17147,
+        17787,
+        18427,
+        19067,
+        19707,
+        20347,
+        20987,
+        21627,
+        22267,
+        22907,
+        23547,
+        24187,
+        24827,
+        25467,
+        26106,
+        26745
+      ]
+    },
+    {
+      "pose": [
+        0.5000000000000004,
+        1.0000000000000004,
+        0.0
+      ],
+      "key": 27985,
+      "oldMain": false,
+      "sixPartStaticSafe": false,
+      "restoredReachable": false,
+      "pathFromSeed": null
+    },
+    {
+      "pose": [
+        0.5000000000000004,
+        1.0000000000000004,
+        3.141592653589793
+      ],
+      "key": 27993,
+      "oldMain": false,
+      "sixPartStaticSafe": true,
+      "restoredReachable": true,
+      "pathFromSeed": [
+        16509,
+        16508,
+        17148,
+        17788,
+        18428,
+        19068,
+        19708,
+        20348,
+        20988,
+        21628,
+        22268,
+        22908,
+        23548,
+        24188,
+        24828,
+        25468,
+        26107,
+        26730,
+        27354,
+        27993
+      ]
+    },
+    {
+      "pose": [
+        0.6000000000000005,
+        0.8000000000000003,
+        0.0
+      ],
+      "key": 26753,
+      "oldMain": false,
+      "sixPartStaticSafe": true,
+      "restoredReachable": true,
+      "pathFromSeed": [
+        16509,
+        16508,
+        16524,
+        17164,
+        17804,
+        18444,
+        19084,
+        19724,
+        20364,
+        21004,
+        21644,
+        22284,
+        22924,
+        23564,
+        24204,
+        24205,
+        24222,
+        24239,
+        24864,
+        25473,
+        26114,
+        26753
+      ]
+    },
+    {
+      "pose": [
+        0.6000000000000005,
+        0.8000000000000003,
+        3.141592653589793
+      ],
+      "key": 26761,
+      "oldMain": false,
+      "sixPartStaticSafe": true,
+      "restoredReachable": true,
+      "pathFromSeed": [
+        16509,
+        16508,
+        16524,
+        17164,
+        17804,
+        18444,
+        19084,
+        19724,
+        20364,
+        21004,
+        21644,
+        22284,
+        22924,
+        23564,
+        24204,
+        24844,
+        25483,
+        26122,
+        26761
+      ]
+    },
+    {
+      "pose": [
+        0.6000000000000005,
+        1.0000000000000004,
+        0.0
+      ],
+      "key": 28001,
+      "oldMain": false,
+      "sixPartStaticSafe": false,
+      "restoredReachable": false,
+      "pathFromSeed": null
+    },
+    {
+      "pose": [
+        0.6000000000000005,
+        1.0000000000000004,
+        3.141592653589793
+      ],
+      "key": 28009,
+      "oldMain": false,
+      "sixPartStaticSafe": true,
+      "restoredReachable": true,
+      "pathFromSeed": [
+        16509,
+        16508,
+        17148,
+        17788,
+        18428,
+        19068,
+        19708,
+        20348,
+        20988,
+        21628,
+        22268,
+        22908,
+        23548,
+        24188,
+        24828,
+        25468,
+        26107,
+        26730,
+        27370,
+        28009
+      ]
+    }
+  ],
+  "stagingOnly": true,
+  "formalFilesModified": false,
+  "GPUUsed": false,
+  "harnessInitialFailure": "First serialized graph omitted nx/ny/origin metadata; loader failed before any frames. Added original unchanged metadata; topology and planner unchanged."
+}
