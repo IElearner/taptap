@@ -3,7 +3,7 @@
   "status": "in-progress",
   "baseline": "v1.2.29 · 20261206.02",
   "baselineBuildPublished": false,
-  "localUnityCommit": "886d32c (actual locally built and verified ARM64 IL2CPP candidate)",
+  "localUnityCommit": "edcd142 (local ARM64 IL2CPP retest)",
   "remoteUnityCommit": null,
   "machineReport": "../../Reports/environment.json",
   "editorVersion": "2022.3.62f1c1",
@@ -102,7 +102,7 @@
     }
   },
   "blockers": [
-    "Actual ARM64 IL2CPP Release p95 frame interval is 50.50 ms against the 33.3 ms initial local engineering target.",
+    "Latest ARM64 IL2CPP p95 is 45.71 ms in the 20-second active retest against the initial 33.3 ms local engineering target.",
     "Remaining source-quality coverage includes near-range mist, complete profession interaction coverage, and platform-specific device checks."
   ],
   "differences": [
@@ -173,12 +173,13 @@
     "M6B": "Formal New0→300(240/60), zero deaths,203920 stable ticks and every person two meals passed; actual119MB Native two-generation save/fallback/+250tick source/product byte-exact. Strict raw events order exception retained with24 original VM natural proof.",
     "sourceRebuild": "Independent clone regenerated the authority and deposit resources, verified 27 Lua bundles and four original bound shells, then built the current ARM64 IL2CPP release.",
     "M5Novice": "Formal New0 parent→391900 actual NativeSave/Read→victory586070→postwar596070. Source/default-bundle5complete artifacts byte-exact; two-generation/fallback/restore-reference/+250to5963216artifacts byte-exact. Unrestored read has2original derived-field changes retained as rawfalse.",
-    "performance": "Actual Apple M6 release, 28.035 FPS average, 32.27 ms median, 50.50 ms p95, 102.55 ms p99 at 1280×720. Initial p95 target is 33.3 ms.",
+    "performance": "Visible-room filtering active retest on Apple M6: average 32.16 FPS, median 25.85 ms, p95 45.71 ms, p99 110.79 ms. Earlier two-minute visual checkpoint remains separately recorded. The 33.3 ms p95 target remains open.",
     "animationCoverage": "388case/3880PNG actual Editor Camera.Render with explicit original UANI load; original first178 attempt retained as invalid(147cases phase-invariant due missing fixture loads). Old35collectOutput captures invalid Scene-mode context. Corrected source-queue78transfer renders and85full-resolution reviewed images do not cover all780frames, all endpoint handoffs, grooming or live post-bone effects/lines.",
     "coldClone": "Independent clone 45-step prepare completed on 39dc950. The candidate at 886d32c rebuilt from its own prepared inputs and passed verification of generated inputs.",
     "conquestScope": "Normal/master completion removed from acceptance by explicit user instruction2026-12-08; features retained and no false victory claim.",
-    "latestMineReview": "Local Mac frames for quarry 330, coal 120, iron 120, and two gold shots of 180 and 240. All 330 original ticks exact. See mining-live-contact-audit.json.",
-    "latestFocusedEditorSuite": "../../Reports/39-current-focused-metal.xml"
+    "latestMineReview": "Five local Mac mine shots totaling 990 frames match 330 original ticks. An additional modern coal terrace capture replayed 40 original ticks exactly. See mining-live-contact-audit.json.",
+    "latestFocusedEditorSuite": "../../Reports/39-current-focused-metal.xml",
+    "frameCostBreakdown": "validation/mac-300-frame-costs.json"
   },
   "acceptanceScopeUpdate": {
     "date": "2026-12-08",

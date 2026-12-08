@@ -284,5 +284,30 @@
       "omittedRooms": 8111
     },
     "note": "The room comparison is byte-exact in the trial but adds roughly 1 ms to Lua CPU. The selected optimization omits only rooms that the live Unity view already skips."
+  },
+  "testedVisibleRoomsOnly": {
+    "commit": "edcd142",
+    "actualPlayerFrames": 643,
+    "measuredSeconds": 20.0,
+    "averageFps": 32.16189031678202,
+    "p95Ms": 45.70829099999685,
+    "p99Ms": 110.78641699999991,
+    "luaFrameEncodingMeanMs": 10.287066096423022,
+    "managedFrameDecodeMeanMs": 2.3160740279937757,
+    "sourceExactTicks": 331,
+    "shortVideoFrames": 34,
+    "visualViews": [
+      7,
+      12
+    ],
+    "visibleRowsProof": {
+      "frames": 156,
+      "onlyHiddenRoomsRemoved": 17011,
+      "passed": true,
+      "sourceTicks": 52,
+      "visibleRoomRowsPreserved": 1397
+    },
+    "rawReport": "../../../Captures/PlayerVisibleRoomsTiming/performance.json",
+    "limits": "Twenty-second active retest. The earlier separate two-minute recording is still the long visual run. The 33.3 ms p95 budget remains open."
   }
 }
