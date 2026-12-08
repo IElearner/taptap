@@ -1,0 +1,56 @@
+{
+  "schema": "mobile-road-deferral-source-parity-1",
+  "world": "Original peace-population-300 demonstration save",
+  "initialTick": 577000,
+  "ticks": 600,
+  "frozenSources": {
+    "sim/Navigation.lua": "8759de39a17edf2113da403a9add377690269f583f1c34d9caddf2dd82b0758b",
+    "sim/logistics/Matcher.lua": "d5ab2c367923bd11d0d6e832ae5df6ac582daa874c29f1eaf2e1345c7915a1e2"
+  },
+  "adapterSHA256": "302ee65361c622445505029f3d99f92f1c4c26df007695963cffe15ae5a49c8d",
+  "authorityBundleSHA256": "7e3d39e3ec45696c3597aec97dbc26158d1189085f465608ab557cae39957947",
+  "completeExactWorldActorCargoCheckpointsSHA256": {
+    "577166": "b9787c4fff3833b368b3d2ce89c1a91ae9d5298b8ab813a8c8bce4ebecb1d3cf",
+    "577600": "648dbfe0507af98f98b05c8f98ea6a344de9e6620a54a1c96b4182e7c89dd72c"
+  },
+  "certifiedRoutesAlsoCheckedByFrozenPathfinder": 122,
+  "geometryCases": [
+    "Centre-to-centre on dry sand in both directions including float-valued grid centres",
+    "Fractional start and off-road destination use the original route calculation",
+    "Removed road and submerged sand invalidate the certificate",
+    "Completed bridge restores connectivity and destruction invalidates it"
+  ],
+  "timingScope": "Sequential Lua CPU replay with identical save and commands; no Unity or GPU timings.",
+  "source": {
+    "stepTime": {
+      "meanMs": 14.486505000000022,
+      "p95Ms": 26.904999999999,
+      "maxMs": 104.445,
+      "tick577080Ms": 76.105999999998,
+      "tick577166Ms": 95.776000000002
+    },
+    "logistics": {
+      "meanMs": 6.153516666666748,
+      "p95Ms": 12.407999999999,
+      "maxMs": 88.427,
+      "tick577080Ms": 68.022000000003,
+      "tick577166Ms": 87.991
+    }
+  },
+  "bundle": {
+    "stepTime": {
+      "meanMs": 13.965585000000099,
+      "p95Ms": 24.212,
+      "maxMs": 90.795,
+      "tick577080Ms": 21.052,
+      "tick577166Ms": 23.696999999998
+    },
+    "logistics": {
+      "meanMs": 5.558344999999929,
+      "p95Ms": 11.448,
+      "maxMs": 22.571,
+      "tick577080Ms": 13.105,
+      "tick577166Ms": 17.020999999999
+    }
+  }
+}

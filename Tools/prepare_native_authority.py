@@ -60,6 +60,17 @@ cache={
 -- own readback. Use its public configuration field; frozen source stays intact.
 require('platform.Codec').maxPayloadBytes=256*1024*1024
 ''')
+# Install the matched road proof and deferred costing before requiring simulation modules.
+road_deferral = (game / 'Tools/gameplay_mobile_road_deferral.lua').read_text()
+road_inputs = []
+for path in ('scripts/sim/Navigation.lua', 'scripts/sim/logistics/Matcher.lua'):
+    text = (legacy / path).read_text()
+    delimiter = '='
+    while ']' + delimiter + ']' in text:
+        delimiter += '='
+    road_inputs.append('[' + delimiter + '[' + text + ']' + delimiter + ']')
+parts.append('local roadDeferral=(function()\n' + road_deferral +
+             '\nend)();roadDeferral.InstallSource(' + ','.join(road_inputs) + ')\n')
 # Confirmed original conquest defect: annexed civilians keep campId; after
 # lawful military training the enemy guard branch dereferences missing guardX/Y.
 # Preserve all frozen modules, then install only the independently audited loader.
