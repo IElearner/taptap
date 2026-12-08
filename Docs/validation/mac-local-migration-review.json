@@ -1,0 +1,138 @@
+{
+  "builtCommit": "113c7a4",
+  "renderedFrames": 1198,
+  "initialTick": 577000,
+  "finalTick": 578602,
+  "exactAgainstIndependentOriginal": true,
+  "reviewedFrames": [
+    "00000",
+    "00900"
+  ],
+  "resultSHA256": "d0662d534764cff21a2079db85ef8c841fcac01cb3cebb57a2ab54b868ac8f52",
+  "video": "/Users/juandanluo/Project/\u6e38\u620f\u5f00\u53d1/\u5546\u4eba\u4e0e\u9a91\u58eb\u65b0\u751f/Captures/PlayerMigrationFinalHud/ordinary-hud-120s.mp4",
+  "videoSHA256": "5cbb6e36bf9093eb752ce677ce72ef9f70cfabccd96dd87d1053baf5151cca19",
+  "scope": "Ordinary HUD and quality at 1280x720 on Apple M6; two camera spans. Offscreen render for locked Mac. Performance measured separately without camera readback.",
+  "schema": "mac-local-migration-review-1",
+  "captureSeconds": 122.69136675,
+  "performance": {
+    "averageFps": 23.966678317088807,
+    "medianMilliseconds": 35.23512499999981,
+    "p95Milliseconds": 58.32520900000304,
+    "p99Milliseconds": 119.75158400000652,
+    "maxMilliseconds": 127.7664999999999,
+    "uncapturedSeconds": 30.0,
+    "phases": {
+      "simulation": {
+        "samples": 716,
+        "averageMs": 5.147942737430171,
+        "p95Ms": 15.9969,
+        "maxMs": 86.1499
+      },
+      "lua-frame-and-binary-encode": {
+        "samples": 716,
+        "averageMs": 12.856721368715077,
+        "p95Ms": 12.5484,
+        "maxMs": 91.4818
+      },
+      "managed-frame-binary-decode": {
+        "samples": 716,
+        "averageMs": 4.318501815642452,
+        "p95Ms": 7.0305,
+        "maxMs": 7.4572
+      },
+      "read-frame-total": {
+        "samples": 716,
+        "averageMs": 17.254179469273762,
+        "p95Ms": 19.2736,
+        "maxMs": 95.2965
+      },
+      "environment-record-and-decode": {
+        "samples": 716,
+        "averageMs": 0.7278400837988841,
+        "p95Ms": 3.0011,
+        "maxMs": 5.0481
+      },
+      "auxiliary-record-and-decode": {
+        "samples": 716,
+        "averageMs": 5.302352932960893,
+        "p95Ms": 6.0135,
+        "maxMs": 80.0958
+      },
+      "resource-lookups": {
+        "samples": 716,
+        "averageMs": 0.31641256983240257,
+        "p95Ms": 0.3562,
+        "maxMs": 1.6459
+      },
+      "apply-frame-total": {
+        "samples": 716,
+        "averageMs": 3.0697297486033492,
+        "p95Ms": 4.556,
+        "maxMs": 38.2375
+      },
+      "apply-environment-and-terrain": {
+        "samples": 716,
+        "averageMs": 0.32698715083798907,
+        "p95Ms": 0.4501,
+        "maxMs": 4.011
+      },
+      "apply-auxiliary": {
+        "samples": 716,
+        "averageMs": 0.12405223463687144,
+        "p95Ms": 0.1281,
+        "maxMs": 1.8564
+      },
+      "advance-total": {
+        "samples": 716,
+        "averageMs": 32.27752039106143,
+        "p95Ms": 46.7781,
+        "maxMs": 118.4944
+      },
+      "explicit-render-submit": {
+        "samples": 716,
+        "averageMs": 3.3219555865921806,
+        "p95Ms": 8.192300000000001,
+        "maxMs": 10.7082
+      },
+      "ui-thoughts-input": {
+        "samples": 716,
+        "averageMs": 0.16262569832402224,
+        "p95Ms": 0.1546,
+        "maxMs": 3.5957
+      },
+      "ui-thoughts-bridge": {
+        "samples": 716,
+        "averageMs": 1.4419062849161983,
+        "p95Ms": 2.8726,
+        "maxMs": 17.035
+      },
+      "ui-thoughts-apply": {
+        "samples": 716,
+        "averageMs": 0.4030068435754187,
+        "p95Ms": 0.4161,
+        "maxMs": 3.7392
+      },
+      "ui-refresh-bridge": {
+        "samples": 293,
+        "averageMs": 0.8525242320819115,
+        "p95Ms": 2.3766,
+        "maxMs": 6.5063
+      },
+      "ui-refresh-apply": {
+        "samples": 293,
+        "averageMs": 0.3709798634812285,
+        "p95Ms": 0.3753,
+        "maxMs": 3.6229
+      }
+    }
+  },
+  "initialP95BudgetMs": 33.3,
+  "performancePassed": false,
+  "externalPeakRssKiB": 5151136,
+  "externalRssSamples": 200,
+  "visibleBuildingCounts": [
+    7,
+    12
+  ],
+  "completeMigrationAccepted": false
+}

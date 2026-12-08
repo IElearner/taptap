@@ -1,0 +1,8 @@
+{
+  "testedCommit": "113c7a4",
+  "test": "MerchantKnights.Tests.RoomRecordingTests",
+  "passed": 1,
+  "failed": 0,
+  "exitCode": 0,
+  "xmlSHA256": "29ded81d4f733e5f66d43d9215015deb500d4f640054060eac45a89f2f5ff845"
+}

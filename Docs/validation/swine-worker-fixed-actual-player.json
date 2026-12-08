@@ -1,0 +1,21 @@
+{
+  "builtCommit": "113c7a4",
+  "renderedFrames": 600,
+  "initialTick": 577000,
+  "finalTick": 577560,
+  "exactAgainstIndependentOriginal": true,
+  "reviewedFrames": [
+    "0000",
+    "0090",
+    "0180",
+    "0300",
+    "0450",
+    "0585"
+  ],
+  "resultSHA256": "4f5e6869b0c8d339e75a203eb32371d068d4ce5964a08c6e9f31a1a4814f2912",
+  "video": "/Users/juandanluo/Project/\u6e38\u620f\u5f00\u53d1/\u5546\u4eba\u4e0e\u9a91\u58eb\u65b0\u751f/Captures/PlayerSwineWorkerFinal/swine-worker-clearance.mp4",
+  "videoSHA256": "68b649a4e7e69c7ed4f74b8c751fe8fe549dc6044cd2e1983792576469364f8a",
+  "scope": "600 1280x720 Player frames. Six sampled frames include both prior worker intersections; no recurrence observed. Geometry limits are documented separately.",
+  "schema": "swine-worker-fixed-actual-player-1",
+  "priorNativeGeometry": "gameplay-swine-worker-contact-candidate.json"
+}
