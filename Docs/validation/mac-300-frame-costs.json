@@ -1,0 +1,242 @@
+{
+  "schema": "merchant-knights-300-frame-costs-1",
+  "localBuild": "e6b64c2",
+  "platform": "Apple M6 Mac ARM64 IL2CPP Metal 1280x720",
+  "town": {
+    "buildings": 118,
+    "people": 300,
+    "displaySpeed": 1
+  },
+  "traces": {
+    "active": {
+      "measuredSeconds": 20.0,
+      "vSyncCount": 1,
+      "averageFps": 27.97323742707446,
+      "p95Ms": 50.657166999997116,
+      "p99Ms": 105.20508400000494,
+      "framesAfterDiscardingBoundaryIntervals": {
+        "frames": 557,
+        "framesWithSimulation": 200,
+        "meanIntervalMs": 35.81922965170556,
+        "meanPhaseMs": {
+          "simulation": 4.453782585278277,
+          "lua-frame-and-binary-encode": 11.578223877917415,
+          "managed-frame-binary-decode": 3.4605174147217235,
+          "auxiliary-record-and-decode": 1.7345432675044883,
+          "apply-frame-total": 3.189691023339318,
+          "advance-total": 25.91786947935368,
+          "explicit-render-submit": 3.725627468581688,
+          "ui-thoughts-bridge": 1.7032116696588868,
+          "ui-refresh-bridge": 0.296716157989228
+        }
+      },
+      "slowestFivePercent": {
+        "frames": 28,
+        "framesWithSimulation": 20,
+        "meanIntervalMs": 75.27396139285665,
+        "meanPhaseMs": {
+          "simulation": 15.346371428571429,
+          "lua-frame-and-binary-encode": 30.98240357142857,
+          "managed-frame-binary-decode": 3.847585714285714,
+          "auxiliary-record-and-decode": 3.6435464285714287,
+          "apply-frame-total": 5.235232142857143,
+          "advance-total": 61.518753571428576,
+          "explicit-render-submit": 4.531721428571429,
+          "ui-thoughts-bridge": 3.167957142857143,
+          "ui-refresh-bridge": 1.1956392857142857
+        }
+      },
+      "slowestOnePercent": {
+        "frames": 6,
+        "framesWithSimulation": 4,
+        "meanIntervalMs": 109.99328483333315,
+        "meanPhaseMs": {
+          "simulation": 20.716083333333334,
+          "lua-frame-and-binary-encode": 56.760783333333336,
+          "managed-frame-binary-decode": 3.3731,
+          "auxiliary-record-and-decode": 2.5762,
+          "apply-frame-total": 4.3523,
+          "advance-total": 90.29246666666667,
+          "explicit-render-submit": 4.634083333333334,
+          "ui-thoughts-bridge": 5.6303833333333335,
+          "ui-refresh-bridge": 3.209166666666667
+        }
+      },
+      "slowestFrame": {
+        "IntervalMs": 116.79129199999494,
+        "StartTick": 577179,
+        "Steps": 1,
+        "Phases": {
+          "simulation": 10.953,
+          "lua-frame-and-binary-encode": 18.6499,
+          "managed-frame-binary-decode": 3.3444,
+          "read-frame-total": 22.0851,
+          "environment-record-and-decode": 5.2535,
+          "auxiliary-record-and-decode": 7.7941,
+          "resource-lookups": 0.3528,
+          "apply-frame-total": 8.3858,
+          "apply-environment-and-terrain": 0.4009,
+          "apply-auxiliary": 0.1127,
+          "advance-total": 55.3401,
+          "explicit-render-submit": 1.4824000000000002,
+          "ui-thoughts-input": 0.116,
+          "ui-thoughts-bridge": 27.4204,
+          "ui-thoughts-apply": 0.3985,
+          "ui-refresh-bridge": 17.0741,
+          "ui-refresh-apply": 0.4572
+        }
+      },
+      "exactSourceTicks": 321,
+      "rawTimings": "../../../Captures/PlayerFrameTimingLive/frame-timing.json"
+    },
+    "paused": {
+      "measuredSeconds": 20.0,
+      "vSyncCount": 1,
+      "averageFps": 32.36880971763198,
+      "p95Ms": 35.28924999999816,
+      "p99Ms": 98.76779199998964,
+      "framesAfterDiscardingBoundaryIntervals": {
+        "frames": 645,
+        "framesWithSimulation": 0,
+        "meanIntervalMs": 30.932898255813946,
+        "meanPhaseMs": {
+          "simulation": 0.0003181395348837209,
+          "lua-frame-and-binary-encode": 12.479557209302326,
+          "managed-frame-binary-decode": 3.670522480620155,
+          "auxiliary-record-and-decode": 1.6592167441860466,
+          "apply-frame-total": 2.6688748837209304,
+          "advance-total": 21.24203069767442,
+          "explicit-render-submit": 3.2595603100775197,
+          "ui-thoughts-bridge": 1.8236217054263566,
+          "ui-refresh-bridge": 0
+        }
+      },
+      "slowestFivePercent": {
+        "frames": 33,
+        "framesWithSimulation": 0,
+        "meanIntervalMs": 62.689616181817236,
+        "meanPhaseMs": {
+          "simulation": 0.00031515151515151515,
+          "lua-frame-and-binary-encode": 35.108518181818184,
+          "managed-frame-binary-decode": 3.5731454545454544,
+          "auxiliary-record-and-decode": 3.1477666666666666,
+          "apply-frame-total": 3.560751515151515,
+          "advance-total": 46.18182424242424,
+          "explicit-render-submit": 4.6713545454545455,
+          "ui-thoughts-bridge": 3.2102454545454546,
+          "ui-refresh-bridge": 0
+        }
+      },
+      "slowestOnePercent": {
+        "frames": 7,
+        "framesWithSimulation": 0,
+        "meanIntervalMs": 104.42142285714239,
+        "meanPhaseMs": {
+          "simulation": 0.00032857142857142856,
+          "lua-frame-and-binary-encode": 70.35325714285715,
+          "managed-frame-binary-decode": 3.2575857142857143,
+          "auxiliary-record-and-decode": 2.4327428571428573,
+          "apply-frame-total": 5.099385714285714,
+          "advance-total": 81.92530000000001,
+          "explicit-render-submit": 1.4441428571428572,
+          "ui-thoughts-bridge": 8.022371428571429,
+          "ui-refresh-bridge": 0
+        }
+      },
+      "slowestFrame": {
+        "IntervalMs": 108.63483300000354,
+        "StartTick": 577100,
+        "Steps": 0,
+        "Phases": {
+          "simulation": 0.0003,
+          "lua-frame-and-binary-encode": 93.2836,
+          "managed-frame-binary-decode": 3.9972,
+          "read-frame-total": 97.3667,
+          "environment-record-and-decode": 0.0017,
+          "auxiliary-record-and-decode": 1.6665,
+          "resource-lookups": 0.3549,
+          "apply-frame-total": 2.296,
+          "apply-environment-and-terrain": 0.2237,
+          "apply-auxiliary": 0.1175,
+          "advance-total": 102.0291,
+          "explicit-render-submit": 1.4022000000000001,
+          "ui-thoughts-input": 0.1161,
+          "ui-thoughts-bridge": 1.2434,
+          "ui-thoughts-apply": 0.3552
+        }
+      },
+      "exactSourceTicks": 120,
+      "rawTimings": "../../../Captures/PlayerFrameTimingPaused/frame-timing.json"
+    }
+  },
+  "isolatedLuaCPU": {
+    "wireBytes": 904773,
+    "steadyFrameBaseline": {
+      "mean": 12.770699999999,
+      "median": 10.527000000003,
+      "p95": 11.323999999995
+    },
+    "meanSectionMilliseconds": {
+      "far.Actor": 0.38866666667043,
+      "far.Begin": 0.0035000000004004,
+      "far.Frame": 0.052233333333381,
+      "meadow.Frame": 0.065699999999443,
+      "money.Frame": 0.0011000000000649,
+      "money.Update": 0.021633333333663,
+      "mounted.AttachPose": 0.08780000000191,
+      "mounted.BeginFrame": 0.00056666666665706,
+      "mounted.Frame": 0.00089999999938565,
+      "mounted.UpdateActor": 0.11736666666167,
+      "native.Encode": 2.7432333333332,
+      "near.Begin": 0.00086666666589963,
+      "near.Frame": 0.00090000000033304,
+      "near.Probe": 0.23926666667033,
+      "night.Update": 0.29493333333335,
+      "objects.Actor": 0.041466666668792,
+      "objects.Frame": 0.067333333332916,
+      "objects.Prepare": 0.67379999999891,
+      "presentation.animate": 0.15556666666541,
+      "production.Actor": 0.0092666666655343,
+      "production.Frame": 0.034799999999772,
+      "production.Nodes": 0.13836666666904,
+      "production.Prepare": 0.4030333333328,
+      "production.Roofs": 0.19256666666791,
+      "quality.TownVisualSelection": 1.9463333333334,
+      "rooms.AfterActors": 0.015366666666239,
+      "rooms.AttachPose": 0.084933333341534,
+      "rooms.BeforeActors": 0.33616666666632,
+      "rooms.Frame": 1.1133000000001,
+      "source.Scene.pose": 0.43593333333618,
+      "transition.Layers": 0.035666666666619,
+      "transition.Update": 0.010166666663973
+    },
+    "nearActors": 16,
+    "farActors": 20,
+    "scope": "Private native Lua profiler at span 30. Includes Lua projection and binary encoder. Display, GPU, and managed decode are measured separately in the Player."
+  },
+  "roomWireStudy": {
+    "adjacentFramePairs": 50,
+    "averageFullFrameBytes": 906998.46,
+    "averageRoomBytes": 420818.24,
+    "averageByteIdenticalRoomRows": 389613.38,
+    "unchangedRoomShare": 0.9258471781,
+    "unchangedFullFrameShare": 0.4295634416,
+    "roomGraphCacheImplemented": false
+  },
+  "kamReference": {
+    "commit": "c24539fd4a992850c83cf1d0c78ea0fb5a532bb5",
+    "sources": {
+      "separateTickRenderSchedule": "src/KM_Main.pas",
+      "visibleEntityPaint": "src/render/KM_RenderPool.pas",
+      "bidShortlistCache": "src/hands/KM_HandLogistics.pas",
+      "distributionOfLogisticsByPlayer": "src/hands/KM_Hand.pas",
+      "pathSearchState": "src/pathfinding/KM_PathFindingAStarNew.pas"
+    }
+  },
+  "limits": [
+    "The explicit render timer is CPU submission, not GPU device time.",
+    "Phase timers are nested. The named phase averages cannot all be added.",
+    "The paused run isolates frames without simulation ticks. No paused result is counted toward migration acceptance.",
+    "Repeat-byte percentage is a transport opportunity, not a measured speed-up."
+  ]
+}

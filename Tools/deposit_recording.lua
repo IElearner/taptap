@@ -211,11 +211,15 @@ local function export(state,binary)
  table.sort(chunks);stream='MKG2'..string.pack('<I4',#chunks)..table.concat(chunks);lastGeometry=geometry
  return encodedProjection({models=models,audit=state.audit},binary)
 end
--- The original gold groundwork can leave the authored mining terrace inside
--- an uncut deposit cell. Rebuild only the displayed bank at that cell so the
--- original procedural builder supplies its own wall and neighbouring slopes.
+-- The original groundwork can leave a bank cell against an occupied mining
+-- terrace. Rebuild the displayed bank so the source builder supplies its own
+-- wall and neighbouring slopes, independently of the excavation ledger.
 local World = require('scheme1.World')
 local Ground = require('sim.DepositGround')
+local terraceExtent = {
+ htCoalMine = {-.55, 0},
+ htGoldMine = {0, .55},
+}
 local function depositWorld(state, world)
  local authority = rawget(world, '_navigationWorld') or world
  local ground = authority.depositGround
@@ -223,14 +227,15 @@ local function depositWorld(state, world)
 
  local cells = {}
  for _, building in pairs(world.buildings) do
-  if building.type == 'htGoldMine' and building.state == 'complete' and building.boundDepositId then
+  local extent = terraceExtent[building.type]
+  if extent and building.state == 'complete' and building.boundDepositId then
    local group = Ground.Group(world, building.boundDepositId)
    if group then
     local x, z = World.Center(building)
     local feet = World.Definition(building).anchors.work
     local tx = math.floor((x + feet[1]) / World.cell + .5)
-    local first = math.floor((z + feet[3]) / World.cell + .5)
-    local last = math.floor((z + feet[3] + .55) / World.cell + .5)
+    local first = math.floor((z + feet[3] + extent[1]) / World.cell + .5)
+    local last = math.floor((z + feet[3] + extent[2]) / World.cell + .5)
     -- The crouch and the end of the pick swing can extend past the work tile.
     for tz = first, last do
      local key = tx .. ',' .. tz
