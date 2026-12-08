@@ -211,6 +211,53 @@ local function export(state,binary)
  table.sort(chunks);stream='MKG2'..string.pack('<I4',#chunks)..table.concat(chunks);lastGeometry=geometry
  return encodedProjection({models=models,audit=state.audit},binary)
 end
+-- The original gold groundwork can leave the authored mining terrace inside
+-- an uncut deposit cell. Rebuild only the displayed bank at that cell so the
+-- original procedural builder supplies its own wall and neighbouring slopes.
+local World = require('scheme1.World')
+local Ground = require('sim.DepositGround')
+local function depositWorld(state, world)
+ local authority = rawget(world, '_navigationWorld') or world
+ local ground = authority.depositGround
+ if not ground then return world end
+
+ local cells = {}
+ for _, building in pairs(world.buildings) do
+  if building.type == 'htGoldMine' and building.state == 'complete' and building.boundDepositId then
+   local group = Ground.Group(world, building.boundDepositId)
+   if group then
+    local x, z = World.Center(building)
+    local feet = World.Definition(building).anchors.work
+    local tx = math.floor((x + feet[1]) / World.cell + .5)
+    local first = math.floor((z + feet[3]) / World.cell + .5)
+    local last = math.floor((z + feet[3] + .55) / World.cell + .5)
+    -- The crouch and the end of the pick swing can extend past the work tile.
+    for tz = first, last do
+     local key = tx .. ',' .. tz
+     if group.ownerByCell[key] and not ground.excavated[key] then cells[#cells + 1] = key end
+    end
+   end
+  end
+ end
+ table.sort(cells)
+ local signature = table.concat(cells, ';')
+ if not state.displayWorld then
+  state.displayAuthority = setmetatable({}, {__index = authority})
+  state.displayWorld = setmetatable({_navigationWorld = state.displayAuthority}, {__index = world})
+ end
+ if ground ~= state.groundSource or ground.revision ~= state.groundRevision or signature ~= state.terraceSignature then
+  local excavated = {}
+  for key, value in pairs(ground.excavated) do excavated[key] = value end
+  for _, key in ipairs(cells) do excavated[key] = true end
+  state.displayGroundRevision = (state.displayGroundRevision or 0) + 1
+  local display = setmetatable({excavated = excavated, revision = state.displayGroundRevision}, {__index = ground})
+  state.displayAuthority.depositGround = display
+  state.displayWorld.depositGround = display
+  state.groundSource, state.groundRevision, state.terraceSignature = ground, ground.revision, signature
+ end
+ return state.displayWorld
+end
+
 function M.Frame(world,options,binary)
  assert(xmlData,'Configure original parsed XML first');options=options or{}
  return scoped(function()
@@ -219,6 +266,7 @@ function M.Frame(world,options,binary)
   local roadView=originalUpvalue(updateRoads,'roadView')
   local state=states[world]
   if not state then state={world=world,scene=node('OriginalDeposits'),resources={},roads={},audit={}};states[world]=state end
+  state.world=depositWorld(state,world)
   state.distant=options.distant==true;state.cutawayId=options.cutawayId
   state.audit={deposits={},roads={}}
   for id,r in pairs(world.resources)do if world.nativeFlow and r.depositGeometryVersion==1 and D.Profile(r)then

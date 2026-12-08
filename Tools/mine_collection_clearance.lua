@@ -13,7 +13,19 @@ local layouts = {
     },
 }
 local gold = layouts.htGoldMine
+-- Pivot the entire gold swing around the authored pick impact. This clears
+-- the miner's arm while preserving both tool contact points on the rock.
+local goldWork = {
+    feet = {-.79, .06, 3.805},
+    pivot = {-.650202, 3.269204},
+    yawOffset = 40,
+}
+local turn = math.rad(goldWork.yawOffset)
+local pivotX, pivotZ = goldWork.feet[1] - goldWork.pivot[1], goldWork.feet[3] - goldWork.pivot[2]
+goldWork.dx = math.cos(turn) * pivotX + math.sin(turn) * pivotZ - pivotX
+goldWork.dz = math.cos(turn) * pivotZ - math.sin(turn) * pivotX - pivotZ
 local blendRadius = .58
+local goldBlendRadius = .50
 local goldClip = 'collectOutput_htGoldMine_wtGoldOre_1'
 local ironClip = 'collectOutput_htIronMine_wtIronOre_1'
 local goldDefinition
@@ -30,6 +42,15 @@ function M.PieceOrigin(building, part)
     return {at[1], at[2], at[3] + layout.dz}
 end
 
+local function blend(layout, x, y, z, radius)
+    local feet = layout.feet
+    local dx, dy = x - feet[1], y - feet[2]
+    local dz = math.abs(z - feet[3])
+    if layout.secondZ then dz = math.min(dz, math.abs(z - layout.secondZ)) end
+    local near = math.max(0, 1 - math.sqrt(dx * dx + 4 * dy * dy + dz * dz) / radius)
+    return near * near * (3 - 2 * near)
+end
+
 function M.ApplyPose(world, unit, pose)
     local layout = layouts[pose.buildingKind]
     local actor = unit.nativeActor
@@ -37,25 +58,34 @@ function M.ApplyPose(world, unit, pose)
     local room = unit.inBuildingId and world.buildings[unit.inBuildingId]
     if not room or not room.boundDepositId or actor.house ~= room.id or room.type ~= pose.buildingKind then return end
 
-    local weight = 0
+    local actorShift = layout
+    local weight, workWeight = 0, 0
     if actor.mode == 'collectOutput' and pose.transferSlot and pose.transferSlot.group == 'bench' then
         weight = 1
         pose.nativeYaw = layout.yaw or pose.nativeYaw
-    elseif actor.mode == 'walk' and actor.key and actor.key:match('^finish:') then
-        local x, z = World.Center(room)
-        local y = World.BaseY(world, room)
-        local feet, at = layout.feet, pose.position
-        local dx, dy = at[1] - x - feet[1], at[2] - y - feet[2]
-        local localZ = at[3] - z
-        local dz = math.abs(localZ - feet[3])
-        if layout.secondZ then dz = math.min(dz, math.abs(localZ - layout.secondZ)) end
-        local near = math.max(0, 1 - math.sqrt(dx * dx + 4 * dy * dy + dz * dz) / blendRadius)
-        weight = near * near * (3 - 2 * near)
+    elseif layout == gold and actor.mode == 'work' and pose.mode == 'work' then
+        actorShift, weight = goldWork, 1
+        pose.nativeYaw = (pose.nativeYaw or 180) + goldWork.yawOffset
+    elseif actor.mode == 'walk' and actor.key then
+        local finish = actor.key:match('^finish:')
+        if finish or layout == gold then
+            local x, z = World.Center(room)
+            local y = World.BaseY(world, room)
+            local at = pose.position
+            if finish then
+                weight = blend(layout, at[1] - x, at[2] - y, at[3] - z, layout == gold and goldBlendRadius or blendRadius)
+            end
+            if layout == gold then
+                workWeight = blend(goldWork, at[1] - x, at[2] - y, at[3] - z, goldBlendRadius)
+            end
+        end
     end
 
-    if weight > 0 then
+    if weight > 0 or workWeight > 0 then
         local at = pose.position
-        pose.position = {at[1] + weight * (layout.dx or 0), at[2], at[3] + weight * layout.dz}
+        local x = at[1] + weight * (actorShift.dx or 0) + workWeight * goldWork.dx
+        local z = at[3] + weight * actorShift.dz + workWeight * goldWork.dz
+        pose.position = {x, at[2], z}
     end
     return layout == gold and unit.type == 'utMiner'
 end
