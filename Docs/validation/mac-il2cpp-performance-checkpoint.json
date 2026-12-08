@@ -1,0 +1,16 @@
+{
+  "schema": "mac-il2cpp-performance-checkpoint-1",
+  "actualRun": "Captures/PlayerIl2CppReleaseAcceptanceRerun",
+  "buildCommit": "476cfbd",
+  "previousActualRun": "Captures/PlayerUiFastDecoderAcceptance",
+  "averageFps": 25.76757127818965,
+  "previousAverageFps": 12.298747180014042,
+  "fpsRatio": 2.0951378950258435,
+  "p95Milliseconds": 54.34037499999533,
+  "p95BudgetMilliseconds": 33.3,
+  "performanceAccepted": false,
+  "videoRecordingPending": true,
+  "sourceComparisonPending": true,
+  "wholeMigrationAccepted": false,
+  "measurement": "Actual ARM64 IL2CPP release Player on Apple M6;1280x720 normal HUD, uncaptured30s; separate external macOS RSS sampler"
+}

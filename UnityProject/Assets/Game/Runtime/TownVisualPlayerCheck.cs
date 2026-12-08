@@ -58,7 +58,13 @@ namespace MerchantKnights.Runtime
             if(professions)
             {
                 var cases=session.PoseFrame.Table("units").GroupBy(x=>{var row=(LuaTable)x.Value;return row.Get("role")+"|"+row.Get("buildingKind")+"|"+row.Get("mode")+"|"+row.Table("animation").Get("clip");})
-                    .OrderBy(x=>x.Key.Contains("|dine|")?0:x.Key.Contains("|work|")?1:x.Key.Contains("|rest|")?2:3).ThenBy(x=>x.Key,StringComparer.Ordinal).Select(x=>new{Key=x.Key,Id=(long)x.First().Key}).ToArray();
+                    .OrderBy(x=>x.Key.Contains("|dine|")?0:x.Key.Contains("|work|")?1:x.Key.Contains("|rest|")?2:3).ThenBy(x=>x.Key,StringComparer.Ordinal).SelectMany(group=>
+                    {
+                        // An explicit id must select that actual live unit even when
+                        // it is not the first actor sharing role/mode/clip.
+                        var exact=group.Where(entry=>selection!=null&&selection.Split(';').Contains(entry.Key.ToString())).ToArray();
+                        return (exact.Length>0?exact:group.Take(1)).Select(entry=>new{Key=group.Key,Id=(long)entry.Key});
+                    }).ToArray();
                 foreach(var item in cases)
                 {
                     if(selection!=null&&!selection.Split(';').Any(part=>item.Key.IndexOf(part,StringComparison.OrdinalIgnoreCase)>=0||item.Id.ToString()==part))continue;

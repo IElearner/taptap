@@ -1,0 +1,50 @@
+{
+  "schema": "cold-clone-il2cpp-build-1",
+  "fullBuild": {
+    "commit": "1c2be30",
+    "exitCode": 0,
+    "log": "../../CleanRebuild-latest-422tfe91/06-mac-release-il2cpp.log",
+    "sourceAndAssets": "independent clone; own frozen archive restored and all preparation/import performed locally"
+  },
+  "scriptUpdate": {
+    "commit": "476cfbd",
+    "exitCode": 0,
+    "log": "../../CleanRebuild-latest-422tfe91/07-mac-release-qa-scripts.log",
+    "changes": [
+      "QA-only nullable Process.WorkingSet64",
+      "official Mac platform Architecture ARM64 setting"
+    ],
+    "unchangedFullDataReused": true
+  },
+  "artifacts": [
+    {
+      "path": "Contents/MacOS/MerchantKnightsReborn",
+      "architectures": "arm64",
+      "sha256": "1465eba81eedce5bbb5ffd9050c0b59dcc9f8e191698e7a0bdcf19eb3e1c20f7"
+    },
+    {
+      "path": "Contents/Frameworks/UnityPlayer.dylib",
+      "architectures": "arm64",
+      "sha256": "ce7ca8285c75c2091a30be83dc53f803aa9f0572fb4bdc793a5724d7fd00d71d"
+    },
+    {
+      "path": "Contents/Frameworks/GameAssembly.dylib",
+      "architectures": "arm64",
+      "sha256": "620299e1ff2159ce78ec1f4c116e55d364ff5e146cc53c5eef775cfa563a9e2e"
+    },
+    {
+      "path": "Contents/Plugins/libmk_lua54.dylib",
+      "architectures": "arm64",
+      "sha256": "e7fd119d3ee2588bdb8f05ce4a41109e7d2db0296d001db2d6946b380a97a38d"
+    }
+  ],
+  "pluginMatchesActualCloneBuildInput": true,
+  "legalFiles": [
+    "LICENSE",
+    "FusionPixel-OFL.txt",
+    "LEGACY_THIRD_PARTY_NOTICES.md"
+  ],
+  "runtimeAcceptance": "second actual ARM64 Player run in progress; first QA memory-probe failure preserved",
+  "wholeMigrationAccepted": false,
+  "intelMacSupported": false
+}

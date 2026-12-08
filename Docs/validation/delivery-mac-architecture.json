@@ -1,0 +1,116 @@
+{
+  "schema": "delivery-official-mac-architecture-1",
+  "capturedUTC": "2026-12-08T00:50:02.390170+00:00",
+  "editor": "2022.3.62f1c1",
+  "officialAssemblies": {
+    "Managed/UnityEngine/UnityEditor.CoreModule.dll": {
+      "sha256": "bd1d888f86c502d362f208c143ed36a029c03b4edb2c5bc1383c78b546d24725",
+      "bytes": 9835520
+    },
+    "PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll": {
+      "sha256": "bfa49a68e219101dd8419fdcc02728c1a11b34a85bd339fe37ee624185536df1",
+      "bytes": 23040
+    }
+  },
+  "enumProbe": {
+    "method": "Read installed official managed enum constants with Unity Mono reflection; no Unity Editor launched",
+    "exitCode": 0,
+    "UnityEditor.Build.OSArchitecture": {
+      "x64": 0,
+      "ARM64": 1,
+      "x64ARM64": 2,
+      "x86": 3
+    },
+    "UnityEditor.OSXStandalone.MacOSArchitecture": {
+      "x64": 0,
+      "ARM64": 1,
+      "x64ARM64": 2
+    }
+  },
+  "officialModuleManagedILDiagnosis": {
+    "probeExitCode": 0,
+    "probeOutputSHA256": "cca05c1f89cca95f1ef4ccf4ce814763373d64c09d145ebf19e0218faa5d7cfe",
+    "guiClass": "UnityEditor.OSXStandalone.OSXStandaloneBuildWindowExtension",
+    "uiEnumAndLabels": {
+      "0": "Intel 64-bit",
+      "1": "Apple silicon",
+      "2": "Intel 64-bit + Apple silicon"
+    },
+    "guiAndPostprocessorRead": "UnityEditor.OSXStandalone.UserBuildSettings.architecture",
+    "actualStorage": "EditorUserBuildSettings.GetPlatformSettings(BuildPipeline.GetBuildTargetName(BuildTarget.StandaloneOSX), \"Architecture\")",
+    "acceptedStringMapping": {
+      "x64": 0,
+      "arm64": 1,
+      "x64arm64": 2
+    },
+    "getterComparesLowercase": true,
+    "unknownOrEmptyDefaultOnInstalledEditor": "x64ARM64 (2)",
+    "setter": "EditorUserBuildSettings.SetPlatformSettings(BuildPipeline.GetBuildTargetName(BuildTarget.StandaloneOSX), \"Architecture\", OSArchitecture.ToString())",
+    "buildTargetNameDerivedByOfficialModule": "BuildPipeline.GetBuildTargetName((BuildTarget)2), corresponding to StandaloneOSX",
+    "postprocessorArchitecture": "Uses the same UserBuildSettings.architecture, ToString().ToLower()"
+  },
+  "oldBuilder": {
+    "commit": "15634cc",
+    "path": "UnityProject/Assets/Game/Editor/BuildTownPlayer.cs",
+    "sourceSHA256": "bbfb96cdbcaedef240347cce6d08c1bb85867c102c433b1acf10595cd8d22984",
+    "observedCall": "PlayerSettings.SetArchitecture(BuildTargetGroup.Standalone,1)",
+    "rootCause": "The legacy PlayerSettings numeric architecture write did not specify the separate current Mac platform Architecture string consumed by the installed official GUI/postprocessor. The official enum value1 is ARM64; changing1to2 would select Universal, not fix this."
+  },
+  "actualCompletedBuild": {
+    "relativeLocation": "CleanRebuild-latest-422tfe91/Builds/MacTownRelease.app",
+    "IL2CPPBuildPassed": true,
+    "appScope": "Unity launcher/UnityPlayer/GameAssembly are Universal; required Lua native plugin is arm64 only. Intel support is not established and is not advertised.",
+    "files": [
+      {
+        "path": "Contents/MacOS/MerchantKnightsReborn",
+        "bytes": 115643,
+        "sha256": "858040f790cdd6647c5293e74413c9ff8a3d507cbc32e7dbc0da0b3c200b6306",
+        "architectures": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/UnityPlayer.dylib",
+        "bytes": 56602592,
+        "sha256": "a9ad4b8890f6346c365953072ed7dcaea0f7bf2201d91db85f7127fd9d2cd264",
+        "architectures": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/GameAssembly.dylib",
+        "bytes": 60410630,
+        "sha256": "3f981ee13c175496d8c0b4da2573ad624927f7ff13e1370e487b45068401ffae",
+        "architectures": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Plugins/libmk_lua54.dylib",
+        "bytes": 275952,
+        "sha256": "e7fd119d3ee2588bdb8f05ce4a41109e7d2db0296d001db2d6946b380a97a38d",
+        "architectures": [
+          "arm64"
+        ]
+      }
+    ],
+    "sourcePluginSHA256": "e7fd119d3ee2588bdb8f05ce4a41109e7d2db0296d001db2d6946b380a97a38d",
+    "bundledPluginMatchesSource": true,
+    "sourcePluginLocation": "Same independent clone used by the actual build: Game/UnityProject/Assets/Game/Plugins/macOS/libmk_lua54.dylib"
+  },
+  "minimalRecommendedCorrection": {
+    "setting": "EditorUserBuildSettings.SetPlatformSettings(BuildPipeline.GetBuildTargetName(BuildTarget.StandaloneOSX), \"Architecture\", \"ARM64\")",
+    "preserveAndRestore": "Save the previous platform Architecture string and restore it in finally, independently of existing PlayerSettings backend/compiler/architecture restoration.",
+    "verification": "After the Root ARM64 rebuild, run lipo -archs on executable, UnityPlayer, GameAssembly and libmk_lua54; require arm64 only for the advertised arm64 package.",
+    "owner": "Root implementing; no duplicate patch written by this agent"
+  },
+  "CLTOutcome": "Actual IL2CPP Mac build completed successfully; earlier default SDK-locator uncertainty is resolved for this installed editor/CLT by the real build.",
+  "runtimeAcceptance": "Separate in progress. Current IL2CPP QA hit Process.WorkingSet64 unsupported API; nullable resident-byte reporting/external ps repair and repeat are Root-owned, not a simulation-rule failure. No performance pass inferred.",
+  "mainBuilderModifiedByThisAgent": false,
+  "UnityOrGPULaunchedByThisAgent": false,
+  "runningBuildInterrupted": false,
+  "oldAcceptanceChecklistModified": false
+}
