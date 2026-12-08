@@ -20,6 +20,19 @@ namespace MerchantKnights.Core
  {
   private static readonly UTF8Encoding Utf8=new UTF8Encoding(false,true);
   private static readonly object False=false,True=true;
+  // Reuse immutable boxes for frequent wire values and vector keys. Signed
+  // zero and the original Int64/Double distinction survive decoding.
+  private const int FirstCachedInteger=-16;
+  private const int LastCachedInteger=1024;
+  private static readonly object[] Integers=BoxIntegers();
+  private static readonly object PositiveZero=0d, NegativeZero=BitConverter.Int64BitsToDouble(long.MinValue), One=1d;
+  private static object[] BoxIntegers()
+  {
+   var result=new object[LastCachedInteger-FirstCachedInteger+1];
+   for(int value=FirstCachedInteger;value<=LastCachedInteger;value++)result[value-FirstCachedInteger]=(long)value;
+   return result;
+  }
+  private static object BoxInteger(long value)=>value>=FirstCachedInteger&&value<=LastCachedInteger?Integers[(int)value-FirstCachedInteger]:(object)value;
   public static object Decode(byte[] bytes,PresentationBinaryLimits limits=null,PresentationBinaryStringPool stringPool=null)
   {
    var reader=new Reader(bytes,limits??PresentationBinaryLimits.Default,stringPool);return reader.Decode();
@@ -45,8 +58,13 @@ namespace MerchantKnights.Core
     if(depth>=limits.MaxDepth||++nodes>limits.MaxNodes)throw new FormatException("Presentation binary complexity limit");
     byte tag=U8();switch(tag)
     {
-     case 0:return null;case 1:return False;case 2:return True;case 3:return unchecked((long)U64());
-     case 4:double value=BitConverter.Int64BitsToDouble(unchecked((long)U64()));if(double.IsNaN(value)||double.IsInfinity(value))throw new FormatException("Nonfinite presentation number");return value;
+     case 0:return null;case 1:return False;case 2:return True;case 3:return BoxInteger(unchecked((long)U64()));
+     case 4:
+      long bits=unchecked((long)U64());
+      if(bits==0)return PositiveZero;
+      if(bits==long.MinValue)return NegativeZero;
+      if(bits==0x3ff0000000000000L)return One;
+      double value=BitConverter.Int64BitsToDouble(bits);if(double.IsNaN(value)||double.IsInfinity(value))throw new FormatException("Nonfinite presentation number");return value;
      case 5:
       uint size=U32();if(size>limits.MaxStringBytes||size>(uint)(data.Length-at))throw new FormatException("Invalid presentation string size");
       try{string text=strings==null?Utf8.GetString(data,at,(int)size):strings.Read(data,at,(int)size,Utf8);at+=(int)size;return text;}catch(DecoderFallbackException e){throw new FormatException("Invalid presentation UTF-8",e);}
