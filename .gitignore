@@ -63,6 +63,9 @@ UnityProject/Assets/Game/Resources/LegacyDepositsData.json
 UnityProject/Assets/Game/Resources/LegacyProductionObjects.lua.txt
 UnityProject/Assets/Game/Resources/LegacyProductionObjectsData.json
 UnityProject/Assets/Game/Resources/LegacyRooms.lua.txt
+UnityProject/Assets/Game/Resources/LegacyStablesLeadContact.lua.txt
+UnityProject/Assets/Game/Resources/LegacyStablesLeadPaths.lua.txt
+UnityProject/Assets/Game/Resources/LegacyStablesContactContext.lua.txt
 UnityProject/Assets/Game/Resources/LegacyMounted.lua.txt
 UnityProject/Assets/Game/Resources/LegacyActorLines.lua.txt
 UnityProject/Assets/Game/Resources/LegacyDistantActors.lua.txt
