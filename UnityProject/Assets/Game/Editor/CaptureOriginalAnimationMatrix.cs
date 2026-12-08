@@ -43,7 +43,9 @@ namespace MerchantKnights.Editor
        var buildingViews=new Dictionary<long,TownBuildingView>();var actorViews=new Dictionary<long,TownRigView>();var workpieces=root.AddComponent<TownWorkpieces>();var props=new GameObject("OriginalObjectGraphs").AddComponent<TownProductionObjectView>();props.transform.SetParent(root.transform,false);props.Bind(objects,store);props.BeginFrame();
        foreach(var pair in frame.Table("buildings"))
        {
-        long building=(long)pair.Key;var row=(LuaTable)pair.Value;var definition=catalog.Building((string)row.Get("kind"));store.Load<GameObject>(definition.Exterior);store.Load<GameObject>(definition.InteriorFor(row.Integer("recipeIndex")).Resource);
+        long building=(long)pair.Key;var row=(LuaTable)pair.Value;var definition=catalog.Building((string)row.Get("kind"));
+        bool bound=row.Get("boundDeposit")is bool hasDeposit&&hasDeposit;
+        store.Load<GameObject>(definition.ExteriorFor(bound));store.Load<GameObject>(definition.InteriorFor(row.Integer("recipeIndex"),bound).Resource);
         var view=new GameObject("OriginalBuilding-"+building).AddComponent<TownBuildingView>();view.transform.SetParent(root.transform,false);view.Bind(definition);view.transform.localPosition=TownValues.Vector(row.Table("position"));view.Apply(row,true,store);buildingViews.Add(building,view);
        }
        foreach(var pair in frame.Table("units"))

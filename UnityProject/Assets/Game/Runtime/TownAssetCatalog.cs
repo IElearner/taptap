@@ -8,9 +8,12 @@ namespace MerchantKnights.Runtime
     [Serializable] public sealed class TownBuildingInterior { public int RecipeIndex;public string LegacyPath,Resource;public string[] RoofNodes; }
     [Serializable] public sealed class TownBuildingAsset
     {
-        public string Kind, Exterior, Interior; public string[] RoofNodes;public TownBuildingInterior[] Interiors;
-        public TownBuildingInterior InteriorFor(long recipe)
+        public string Kind, Exterior, Interior, BoundExterior; public string[] RoofNodes;public TownBuildingInterior[] Interiors;
+        public TownBuildingInterior BoundInterior;
+        public string ExteriorFor(bool bound)=>bound?BoundExterior:Exterior;
+        public TownBuildingInterior InteriorFor(long recipe,bool bound=false)
         {
+            if(bound)return BoundInterior??throw new InvalidOperationException("Unresolved original deposit shell "+Kind);
             foreach(var entry in Interiors)if(entry.RecipeIndex==recipe)return entry;
             throw new InvalidOperationException("Unresolved original interior "+Kind+" recipe "+recipe);
         }

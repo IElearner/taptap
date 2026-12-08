@@ -54,6 +54,12 @@ for kind, definition in catalog['buildings'].items():
     record['interiors'] = [dict(recipeIndex=row['recipeIndex'], prefab=resource(row['prefab']), roofNodes=row.get('roofNodes', [])) for row in resolved]
     for row in resolved:
         prefab_transforms(row['prefab'])
+    geology = catalog['deposits'].get(kind)
+    if geology:
+        shell = resource(geology['buildingPrefab'])
+        prefab_transforms(shell)
+        record['boundInterior'] = shell
+        record['boundExterior'] = model_record(kind + 'Bound', catalog['exteriors'][kind + 'Bound'])
     record['interiorReplacements'] = catalog['production'].get(kind, {}).get('interiorReplacements', {})
     for path in record['interiorReplacements'].values():
         resource(path)

@@ -114,7 +114,7 @@ namespace MerchantKnights.Runtime
                 {
                     session.Advance(1d/30);var row=(LuaTable)session.PoseFrame.Table("units")[unit];rig.Focus=TownValues.Vector(row.Table("position"))+Vector3.up*.85f;rig.Apply();
                     yield return null;renderedFrames++;
-                    camera.Render();RenderTexture.active=target;image.ReadPixels(new Rect(0,0,1280,720),0,0);image.Apply();File.WriteAllBytes(Path.Combine(directory,i.ToString("D4")+".png"),image.EncodeToPNG());
+                    session.DistantView.DrawForCamera(camera);camera.Render();RenderTexture.active=target;image.ReadPixels(new Rect(0,0,1280,720),0,0);image.Apply();File.WriteAllBytes(Path.Combine(directory,i.ToString("D4")+".png"),image.EncodeToPNG());
                     if(i%15==0)
                     {
                         var actorRigRoot=session.transform.Find("Unit-"+unit+"/OriginalRig");var model=actorRigRoot?actorRigRoot.GetComponent<UrhoImportedModel>():null;

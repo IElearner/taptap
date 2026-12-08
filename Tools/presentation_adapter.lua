@@ -16,6 +16,7 @@ package.preload['urhox-libs/UI/Core/Widget']=function()return{Extend=function()r
 local Scene=require('scheme1.Scene')
 local Native=require('scheme1.NativeSession')
 local World=require('scheme1.World')
+local Deposits=require('data.DepositsV1')
 local Game=require('reborn.Game')
 local Codec=require('platform.Codec')
 local function upvalue(fn,wanted)
@@ -174,8 +175,10 @@ function api.Frame(alpha,paused,engineDelta,frameToken,binary)
   local definition=World.Definition(b)
   s.buildings[id]=s.buildings[id]or{building=b,definition=definition};seen[id]=true
   local x,z=World.Center(b)
+  local geology=b.boundDepositId and Deposits[b.type]
   frame.buildings[id]={id=id,kind=b.type,state=b.state,position={x,World.BaseY(s.world,b),z},
-   prefab=definition.prefab,recipeIndex=b.recipeIndex or 1,progress=b.progress,team=b.team}
+   prefab=geology and geology.buildingPrefab or definition.prefab,boundDeposit=geology and true or nil,
+   recipeIndex=b.recipeIndex or 1,progress=b.progress,team=b.team}
   frame.buildings[id].bounds=definition.bounds
  end
  for id in pairs(s.buildings)do if not seen[id]then s.buildings[id]=nil end end
@@ -207,13 +210,17 @@ function api.Frame(alpha,paused,engineDelta,frameToken,binary)
    if skeletons then
    local wantsNear=p.inView and(not s.visualSelection or s.visualSelection.detailActors[id]==true)
    local nearReady=wantsNear and(not readiness or readiness.Probe(id,definition,p))
-   local far=distantActors and distantActors.Actor(u,p,definition,p.inView and not nearReady)or{handled=false,ready=false}
-   row.wantsNear=wantsNear;row.nearVisible=false
    local current=animationActors and animationActors[id]
+   -- Scene.Update keeps an already drawn detail rig while its next pose
+   -- loads. A ready distant instance must not displace it in this window.
+   local hasNear=current and current.visible and p.inView
+   local holdNear=wantsNear and not nearReady and hasNear
+   local far=distantActors and distantActors.Actor(u,p,definition,p.inView and not nearReady and not holdNear)or{handled=false,ready=false}
+   row.wantsNear=wantsNear;row.nearVisible=false
    if nearReady then
     row.animation=animate(id,u.type,p);row.nearVisible=p.inView
-   elseif current and current.visible and p.inView and not far.ready then
-    row.animation=current.lastAnimation;row.nearVisible=true
+   elseif hasNear and(holdNear or not far.ready)then
+    row.animation=current.lastAnimation;row.nearVisible=true;row.heldForReady=true
    else
     if current then if productionObjects then productionObjects.ReleaseActor(current)end;current.visible=false end
     row.animation=current and current.lastAnimation or{model=definition.model,clip='',layers={},attachments={}}
@@ -231,11 +238,11 @@ function api.Frame(alpha,paused,engineDelta,frameToken,binary)
  if readiness then frame.actorReadiness=readiness.Frame()end
  if mounted then frame.mounted=mounted.Frame()end
  if rooms then rooms.AfterActors(s,animationActors)end
- if transitions then for id,actor in pairs(animationActors or{})do if actor.visible and frame.units[id]then
+ if transitions then for id,actor in pairs(animationActors or{})do if actor.visible and frame.units[id]and not frame.units[id].heldForReady then
   transitions.Update(actor,engineDelta or 0,frameToken)
   local animation=frame.units[id].animation;animation.layers=transitions.Layers(actor);actor.lastAnimation=Codec.Clone(animation)
  end end end
- if not transitions then for id,actor in pairs(animationActors or{})do if actor.visible and frame.units[id]then actor.lastAnimation=Codec.Clone(frame.units[id].animation)end end end
+ if not transitions then for id,actor in pairs(animationActors or{})do if actor.visible and frame.units[id]and not frame.units[id].heldForReady then actor.lastAnimation=Codec.Clone(frame.units[id].animation)end end end
  if production then
   frame.workpieces=production.Frame(s)
   for id,b in pairs(s.world.buildings)do frame.buildings[id].roofVisibility=production.Roofs(s,b);frame.buildings[id].nodes=production.Nodes(s.buildings[id])end

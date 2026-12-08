@@ -62,8 +62,18 @@ namespace MerchantKnights.Editor
                 converter.ModelOverrides=((JObject)row["interiorReplacements"]).Properties().ToDictionary(x=>x.Name,x=>(string)x.Value);
                 foreach(var variant in row["interiors"])
                     variants.Add(new TownBuildingInterior{RecipeIndex=(int)variant["recipeIndex"],LegacyPath=(string)variant["prefab"],Resource=ResourcePath(AssetDatabase.GetAssetPath(converter.Prefab((string)variant["prefab"]))),RoofNodes=variant["roofNodes"].Values<string>().ToArray()});
+                var roofNodes=row["roofNodes"].Values<string>().ToArray();
+                TownBuildingInterior boundInterior=null;
+                if(row["boundInterior"] is JValue shell)
+                {
+                    string path=(string)shell;
+                    boundInterior=new TownBuildingInterior{LegacyPath=path,Resource=ResourcePath(AssetDatabase.GetAssetPath(converter.Prefab(path))),RoofNodes=roofNodes};
+                }
                 converter.ModelOverrides=null;
-                buildings.Add(new TownBuildingAsset{Kind=(string)row["key"],Exterior=Model(row),Interior=ResourcePath(interior),RoofNodes=row["roofNodes"].Values<string>().ToArray(),Interiors=variants.ToArray()});
+                buildings.Add(new TownBuildingAsset{
+                    Kind=(string)row["key"],Exterior=Model(row),Interior=ResourcePath(interior),RoofNodes=roofNodes,Interiors=variants.ToArray(),
+                    BoundExterior=row["boundExterior"]!=null?Model(row["boundExterior"]):null,BoundInterior=boundInterior,
+                });
             }
             var actors=new List<TownActorAsset>();
             foreach(var row in data["actors"])actors.Add(new TownActorAsset{Key=(string)row["key"],Role=(string)row["role"],SimulationRole=(string)row["simulationRole"],Model=(string)row["model"],Resource=Model(row)});

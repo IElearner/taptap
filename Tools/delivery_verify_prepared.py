@@ -153,6 +153,15 @@ def main():
  if town_path.is_file() and catalog_path.is_file():
   town=json.loads(town_path.read_text());catalog=json.loads(catalog_path.read_text())
   staged_checks.append(staged(town_path.relative_to(ROOT).as_posix(),((r['legacyPath'],r) for r in town['files'])))
+  buildings={row['key']:row for row in town['buildings']}
+  bound_count=0
+  for kind,source in catalog['deposits'].items():
+   if not isinstance(source,dict) or 'buildingPrefab' not in source:continue
+   row=buildings.get(kind,{})
+   exterior=catalog['exteriors'][kind+'Bound']
+   if row.get('boundInterior')!=source['buildingPrefab'] or (row.get('boundExterior')or{}).get('model')!=exterior['model']:
+    failures.append({'file':kind,'type':'missing-or-different-bound-deposit-building-shell'})
+   else:bound_count+=1
   expected={}
   for profile in catalog['construction'].values():
    for label in ('near','boundNear'):
@@ -168,7 +177,7 @@ def main():
    for row in interactions.get('contexts',[]):
     if row.get('file')and row['file']not in adopted:failures.append({'file':row['file'],'type':'missing-selected-dynamic-actor-animation'})
   construction={'activeNearOrBoundNearProfiles':len(expected),'preparedProfiles':len(actual),'mismatch':mismatch,
-                'inactiveFarVariantsNotRequired':True,'nodeTransformMetadataPresent':bool(town.get('nodeTransforms'))}
+                'inactiveFarVariantsNotRequired':True,'boundDepositBuildingShells':bound_count,'nodeTransformMetadataPresent':bool(town.get('nodeTransforms'))}
   if not construction['nodeTransformMetadataPresent']:failures.append({'file':str(town_path.relative_to(ROOT)),'type':'missing-building-node-transform-metadata'})
   environment=catalog.get('environmentLOD');props={row['key']:row for row in town.get('props',[])}
   if not isinstance(environment,dict)or not environment:failures.append({'file':'.local-fixtures/runtime-catalog.json','type':'missing-original-environment-lod-precedence'})

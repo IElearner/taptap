@@ -213,8 +213,10 @@ namespace MerchantKnights.Runtime
         {
             foreach(var entry in value.Table("buildings"))
             {
-                var row=(LuaTable)entry.Value;if((string)row.Get("state")!="complete")continue;var asset=catalog.Building((string)row.Get("kind"));yield return asset.Exterior;
-                if(row.Get("visual")is LuaTable visual?visual.Get("wantsDetail")is bool detail&&detail:inspectedBuilding==(long)entry.Key)yield return asset.InteriorFor(row.Integer("recipeIndex")).Resource;
+                var row=(LuaTable)entry.Value;if((string)row.Get("state")!="complete")continue;var asset=catalog.Building((string)row.Get("kind"));
+                bool bound=row.Get("boundDeposit")is bool hasDeposit&&hasDeposit;
+                yield return asset.ExteriorFor(bound);
+                if(row.Get("visual")is LuaTable visual?visual.Get("wantsDetail")is bool detail&&detail:inspectedBuilding==(long)entry.Key)yield return asset.InteriorFor(row.Integer("recipeIndex"),bound).Resource;
             }
             if(value.Get("workpieces")is LuaTable pieces)foreach(LuaTable piece in pieces.Values)if(inspectedBuilding==piece.Integer("building"))yield return catalog.Prop((string)piece.Get("prop"));
             foreach(LuaTable row in value.Table("units").Values)
@@ -279,13 +281,14 @@ namespace MerchantKnights.Runtime
                 actors.TryGetValue(id,out var actor);
                 if(row.Get("nearVisible")is bool near&&!near){if(actor)(actor.UnitRoot?actor.UnitRoot:actor.transform).gameObject.SetActive(false);continue;}
                 var asset=ActorAsset(row);
+                bool retainPose=actor&&actor.ModelPath==asset.Model&&row.Get("heldForReady")is bool held&&held;
                 if(!actor||actor.ModelPath!=asset.Model)
                 {
                     var prefab=store.Get<GameObject>(asset.Resource);if(!prefab)continue;
                     if(actor)Remove((actor.UnitRoot?actor.UnitRoot:actor.transform).gameObject);
                     var anchor=new GameObject("Unit-"+id);anchor.transform.SetParent(transform,false);var instance=Instantiate(prefab,anchor.transform);instance.name="OriginalRig";actor=instance.AddComponent<TownRigView>();actor.UnitRoot=anchor.transform;actor.Bind(asset.Model);actors[id]=actor;
                 }
-                actor.Apply(row,catalog,store);
+                if(!retainPose)actor.Apply(row,catalog,store);
                 if(row.Table("animation").Get("objectGraphs")is LuaTable graphs)foreach(var pair in graphs)
                 {
                     var graph=(LuaTable)pair.Value;ProductionObjects.ApplyGraph("attachment:"+id+":"+pair.Key,graph.Table("graph"),(string)graph.Get("nodeKey"),actor.AttachmentNode((string)pair.Key));

@@ -8,6 +8,7 @@ local A=require('scheme1.Assets')
 local Catalog=require('reborn.Catalog')
 local Library=require('scheme1.Library')
 local Machine=require('scheme1.ProductionMachineMotion')
+local Deposits=require('data.DepositsV1')
 local P={};local serial=0;local transforms;local machines={};local buildingMotion;local distantMachines
 function P.Configure(data)transforms=data.nodeTransforms end
 function P.BuildingMotion(callback)buildingMotion=callback end
@@ -43,6 +44,8 @@ function P.Prepare(state)
  machines={}
  for id,b in pairs(state.world.buildings)do
   local view=state.buildings[id];view.definition=W.Definition(b);view.building=b
+  local geology=b.boundDepositId and Deposits[b.type]
+  if geology then view.definition=setmetatable({prefab=geology.buildingPrefab},{__index=view.definition})end
   if view.recipeIndex~=(b.recipeIndex or 1)then view.originalPiece=nil;view.recordedParts={};view.phaseNodes=nil;view.recipeIndex=b.recipeIndex or 1 end
   machineView(view);view.nearLoaded=true;view.renderVisible=true;view.renderDistant=false
   view.recordedParts=view.recordedParts or{};view.workpiece=nil;view.workpieceProp=nil

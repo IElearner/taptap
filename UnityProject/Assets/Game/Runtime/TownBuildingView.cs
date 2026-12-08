@@ -9,7 +9,7 @@ namespace MerchantKnights.Runtime
 {
     public sealed class TownBuildingView:MonoBehaviour
     {
-        private TownBuildingAsset definition;private GameObject exterior,interior;private string interiorPath;
+        private TownBuildingAsset definition;private GameObject exterior,interior;private string exteriorPath,interiorPath;
         private readonly Dictionary<string,Transform[]> names=new Dictionary<string,Transform[]>();
         public bool Detailed=>interior&&interior.activeSelf;
         public Transform DetailRoot=>interior?interior.transform:null;
@@ -17,8 +17,18 @@ namespace MerchantKnights.Runtime
         public string RequiredInterior(long recipe)=>definition.InteriorFor(recipe).Resource;
         public void Apply(LuaTable row,bool detailed,TownAssetStore store)
         {
-            if(!exterior){var prefab=store.Get<GameObject>(definition.Exterior);if(prefab)exterior=Instantiate(prefab,transform);}
-            var variant=definition.InteriorFor(row.Integer("recipeIndex"));
+            bool bound=row.Get("boundDeposit")is bool hasDeposit&&hasDeposit;
+            string shellPath=definition.ExteriorFor(bound);
+            if(!exterior||exteriorPath!=shellPath)
+            {
+                var prefab=store.Get<GameObject>(shellPath);
+                if(prefab)
+                {
+                    if(exterior)Remove(exterior);
+                    exterior=Instantiate(prefab,transform);exteriorPath=shellPath;
+                }
+            }
+            var variant=definition.InteriorFor(row.Integer("recipeIndex"),bound);
             if(detailed&&(!interior||interiorPath!=variant.Resource))
             {
                 var prefab=store.Get<GameObject>(variant.Resource);
