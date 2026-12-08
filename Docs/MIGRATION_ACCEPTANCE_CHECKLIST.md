@@ -1,6 +1,6 @@
 # Unity 迁移最终验收清单
 
-本清单保留历史检查及 2026-12-08 的本地运行证据。**整体验收未通过，不可据此发布或推送。** 后续构建结果必须用新报告补充；历史失败记录保留。这里没有启动 Unity、GPU 或新的性能基准。
+本清单保留历史检查及 2026-12-08 的本地运行证据。**整体验收未通过，不可据此发布或推送。** 后续构建结果必须用新报告补充；历史失败记录保留。每份报告的版本和实测范围见对应条目。
 
 ## 已通过或已完成的有限范围
 
@@ -44,16 +44,17 @@
 - 最终仓库内容、许可证/外部SDK边界、一次性GitHub推送和初代发布仍待本地必需项收尾。
 
 
-## 最新本地复查
+## 2026-12-08 本地复查
 
-- 编辑器完整回归 99/99 通过，覆盖到猪与猪的避让。之后合入的工位修正通过了房间专项回归、12,000 帧 CPU 检查和 Mac 实录。独立克隆在工位修正前跑完 45 步，更新后的资源校验还对照了新的八模块组合资源。[完整回归](validation/editmode-99-pre-worker-clearance.json) · [专项回归](validation/editmode-worker-clearance-focused.json) · [克隆准备](validation/stables-clean-clone-preparation-45.json)
+- 编辑器完整回归 99/99 通过，覆盖到猪与猪的避让。之后合入的工位修正通过了房间专项回归、12,000 帧 CPU 检查和 Mac 实录。独立克隆在工位修正后和显示缓存更新后重跑 45 步，已通过。新版完整 Editor 回归仍在进行。[完整回归](validation/editmode-99-pre-worker-clearance.json) · [专项回归](validation/editmode-worker-clearance-focused.json) · [旧版克隆准备](validation/stables-clean-clone-preparation-45.json) · [本轮克隆准备](validation/mac-deposit-cache-review.json)
 - 猪栏先对照原版几何确认了木栏相交，再修正路线。实际回放发现新增工位交叉后，避让覆盖了原喂食工作区和槽边动作。更新后的 600 帧录制抽查原问题帧，完整世界与原版推进 560 步一致。两份导航输出已从原模型独立重生。[运行证据](validation/swine-worker-fixed-actual-player.json) · [生成核对](validation/swine-worker-reproduction.json)
 - 马厩牵出路线的原版门板相交已在 Mac 复拍检查；120 步独立回放完整世界一致。栏内刷洗的是原年龄 0 的幼马，体型系数 0.5，外面牵出的成年马系数 1。原成年马的鼻口与牵引者后脑接触仍有单独记录。[过门实录](validation/stables-fixed-actual-player-review.json) · [体型](validation/stables-size-source-check.json) · [原接触](validation/stables-own-handler-head-contact-cpu.json)
 - 冻结 SDK 的材质默认排序为 128，修正迁移排序后 Mac 已看到石路、雨线、窗灯和门灯。雾天场景的完整状态对照已过，近景雾感的画面对照仍有限。[石路和环境](validation/source-order-live-player-review.json)
-- 300 人正常 HUD 的两分钟录像有 1,198 帧，涵盖 7 与 12 栋建筑两个镜头范围。完整世界与原版推进 1,602 步一致。独立无录制测量平均约 24 FPS，p95 为 58.33 毫秒，尚未达到 33.3 毫秒初始目标。随后的矿点、桥和施工道路显示缓存已通过二进制输出对照，正在重测 Mac 帧率。[Mac 基线](validation/mac-local-migration-review.json) · [缓存对照](validation/deposit-transform-exact-regression.json)
+- 300 人正常 HUD 的两分钟录像有 1,198 帧，涵盖 7 与 12 栋建筑两个镜头范围。完整世界与原版推进 1,602 步一致。矿点、桥和施工道路显示缓存更新后，同条件无录制测量平均从 23.97 提升至 29.68 FPS，p95 从 58.33 降至 47.38 毫秒。更新后的 Mac 版本完成 480 步独立原版世界对照。p95 仍高于 33.3 毫秒初始目标。[Mac 基线](validation/mac-local-migration-review.json) · [缓存对照](validation/deposit-transform-exact-regression.json) · [更新后实测](validation/mac-deposit-cache-review.json)
+- Mac 版复拍面包娘揉面和搬运工提桶行走，两段各 180 帧。抽查画面可见面包娘站在台边和搬运工摆腿，两段合计 120 步完整世界对照通过。[实录与源对照](validation/mac-deposit-cache-review.json)
 
 ## 建议暂存与排除
 
 精确文件及快照SHA见 [delivery-final-stage-candidates.json](validation/delivery-final-stage-candidates.json)。分为本轮合同/清单、稳定可复核的QA工具与证据；这是建议清单，没有执行git add/commit/push。其他代理的战役实验、生成场景与原生SDK素材由Root按各自报告另审，不使用通配符全量暂存。
 
-**严禁纳入正式代码/素材：** `Tools/delivery_deposit_transform_recording.lua` 未证实world-TRS缓存候选、`.local-evidence/deposit-transform-staging`、私测固定hashseed wrapper、原cube/SDK私有缓存、旧Library/Imported/Resources复制品。失败证据可明确标记后保留，候选代码不能借诊断报告进入正式运行链。
+**严禁纳入正式代码/素材：** 早期未证实的 `Tools/delivery_deposit_transform_recording.lua` 缓存候选、`.local-evidence/deposit-transform-staging`、私测固定hashseed wrapper、原cube/SDK私有缓存、旧Library/Imported/Resources复制品。失败证据可明确标记后保留，候选代码不能借诊断报告进入正式运行链。

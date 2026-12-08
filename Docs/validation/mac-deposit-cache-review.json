@@ -1,0 +1,180 @@
+{
+  "schema": "mac-deposit-cache-review-1",
+  "builtCommit": "7b7a3bf",
+  "sourceWorldActorCargoComparison": {
+    "initialTick": 577000,
+    "finalTick": 577480,
+    "sourceStateExact": true
+  },
+  "benchmarkArtifact": {
+    "directory": "/Users/juandanluo/Project/\u6e38\u620f\u5f00\u53d1/\u5546\u4eba\u4e0e\u9a91\u58eb\u65b0\u751f/Captures/PlayerDepositTransformBenchmark",
+    "resultSHA256": "e8efd6fe99624105ad7ac356d48320d16de17805f2eeb246ff655aac2835a5ae",
+    "performanceSHA256": "3413b04a4a52c244ed05fea93fa97aa224a3f970421942ac094a1651fd9f5017"
+  },
+  "comparisonBaseline": {
+    "commit": "113c7a4",
+    "report": "mac-local-migration-review.json"
+  },
+  "performance": {
+    "uncapturedSeconds": 30.0,
+    "width": 1280,
+    "height": 720,
+    "virtualDisplayForLockedCapture": true,
+    "explicitOffscreenRendering": true,
+    "phases": {
+      "simulation": {
+        "samples": 890,
+        "averageMs": 4.173086741573043,
+        "p95Ms": 13.8238,
+        "maxMs": 96.073
+      },
+      "lua-frame-and-binary-encode": {
+        "samples": 890,
+        "averageMs": 12.725694494382047,
+        "p95Ms": 11.9953,
+        "maxMs": 87.4813
+      },
+      "managed-frame-binary-decode": {
+        "samples": 890,
+        "averageMs": 4.202793932584269,
+        "p95Ms": 6.9716,
+        "maxMs": 7.5441
+      },
+      "read-frame-total": {
+        "samples": 890,
+        "averageMs": 16.997955393258437,
+        "p95Ms": 18.6494,
+        "maxMs": 91.6244
+      },
+      "environment-record-and-decode": {
+        "samples": 890,
+        "averageMs": 0.5889550561797751,
+        "p95Ms": 1.5439,
+        "maxMs": 16.2254
+      },
+      "auxiliary-record-and-decode": {
+        "samples": 890,
+        "averageMs": 1.5397751685393237,
+        "p95Ms": 2.7825,
+        "maxMs": 17.1642
+      },
+      "resource-lookups": {
+        "samples": 890,
+        "averageMs": 0.2911766292134827,
+        "p95Ms": 0.316,
+        "maxMs": 2.0822
+      },
+      "apply-frame-total": {
+        "samples": 890,
+        "averageMs": 2.8330153932584246,
+        "p95Ms": 4.3753,
+        "maxMs": 7.0462
+      },
+      "apply-environment-and-terrain": {
+        "samples": 890,
+        "averageMs": 0.28996696629213514,
+        "p95Ms": 0.4119,
+        "maxMs": 3.6813
+      },
+      "apply-auxiliary": {
+        "samples": 890,
+        "averageMs": 0.11346303370786517,
+        "p95Ms": 0.115,
+        "maxMs": 1.7031
+      },
+      "advance-total": {
+        "samples": 890,
+        "averageMs": 26.834588314606727,
+        "p95Ms": 39.2551,
+        "maxMs": 117.5574
+      },
+      "explicit-render-submit": {
+        "samples": 890,
+        "averageMs": 1.390065955056179,
+        "p95Ms": 1.5108000000000001,
+        "maxMs": 6.913600000000001
+      },
+      "ui-thoughts-input": {
+        "samples": 890,
+        "averageMs": 0.15122337078651704,
+        "p95Ms": 0.1706,
+        "maxMs": 3.3342
+      },
+      "ui-thoughts-bridge": {
+        "samples": 890,
+        "averageMs": 1.2741661797752786,
+        "p95Ms": 2.5328,
+        "maxMs": 7.5942
+      },
+      "ui-thoughts-apply": {
+        "samples": 890,
+        "averageMs": 0.3707642696629214,
+        "p95Ms": 0.3668,
+        "maxMs": 3.6994
+      },
+      "ui-refresh-bridge": {
+        "samples": 300,
+        "averageMs": 0.7747159999999996,
+        "p95Ms": 2.201,
+        "maxMs": 2.6985
+      },
+      "ui-refresh-apply": {
+        "samples": 300,
+        "averageMs": 0.3278773333333332,
+        "p95Ms": 0.3389,
+        "maxMs": 2.4491
+      }
+    },
+    "frames": 890,
+    "p95Milliseconds": 47.380749999994975,
+    "p99Milliseconds": 108.63416699999817,
+    "maxMilliseconds": 124.48812499999917,
+    "averageFps": 29.6759951089864,
+    "managedBytes": 61247488,
+    "residentBytes": null,
+    "residentBytesFallback": "external OS process sampling when unsupported",
+    "medianMilliseconds": 28.431541999999865,
+    "sourceDisplaySpeed": 1,
+    "smallSpan": 26.0,
+    "largeSpan": 40.0,
+    "platform": "OSXPlayer",
+    "device": "Apple M6"
+  },
+  "initialP95TargetMs": 33.3,
+  "initialP95TargetPassed": false,
+  "cleanClonePreparation": {
+    "stepsPassed": 45,
+    "preparedReportSHA256": "46263313c97615fb973e412435da70fb1bcf0911a4936ae0fe0e2febfe455a7f"
+  },
+  "bakerAndCarrier": {
+    "sourceWorldActorCargoExact": true,
+    "originalTicks": 120,
+    "resultSHA256": "0431422535b28ae9de1d841945095361586767aaea244a577294426b8b42f2a5",
+    "cases": [
+      {
+        "role": "baker",
+        "unit": 1731,
+        "frames": 180,
+        "originalAction": "knead_bread_v2",
+        "reviewedFrames": [
+          45
+        ],
+        "video": "/Users/juandanluo/Project/\u6e38\u620f\u5f00\u53d1/\u5546\u4eba\u4e0e\u9a91\u58eb\u65b0\u751f/Captures/PlayerFinalBakeryCarrier/baker.mp4",
+        "videoSHA256": "d318bf4b3cfc10056f59fc5af5aae7db8ee15e8c2cdbfef27dd831e2fa80f5d2"
+      },
+      {
+        "role": "carrier",
+        "unit": 635,
+        "frames": 180,
+        "originalAction": "carry_brine-770b8",
+        "reviewedFrames": [
+          0,
+          45
+        ],
+        "video": "/Users/juandanluo/Project/\u6e38\u620f\u5f00\u53d1/\u5546\u4eba\u4e0e\u9a91\u58eb\u65b0\u751f/Captures/PlayerFinalBakeryCarrier/carrier.mp4",
+        "videoSHA256": "b45afb92a5447eb30f61dba07708371e24e40c8213d330c4d6ebb4c42498c150"
+      }
+    ],
+    "scope": "Kneading beside the worktable and a loaded barrel walk on original stone paving. Visual samples do not cover every phase."
+  }
+}
