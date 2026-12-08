@@ -1,0 +1,125 @@
+{
+  "schema": "fishing-render-pure-geometry-audit-1",
+  "sourceTick": 534514,
+  "sampleIndex": 30,
+  "sourceIndexSHA256": "87b87f81e87c59360ad1f12b9bb6acd03df66860ef1bae420b4cbe58f0ac517e",
+  "imageSHA256": "ab52f998b8c581618d217b2b6e0ef86904aecfae3b60919d3bff0bc165d01909",
+  "originalWaterY": 0.4,
+  "floatWorldFloat32": [
+    109.19999694824219,
+    0.4000000059604645,
+    94.58331298828125
+  ],
+  "sourceLineTipWorld": [
+    109.0693359375,
+    1.410767543554306,
+    94.34901428222656
+  ],
+  "attachmentOriginReconstructed": [
+    109.32822751191284,
+    1.2096789934330512,
+    93.56427340882271
+  ],
+  "originMatchesRecordedToolSocketRMaxErrorM": 3.5119128369842656e-06,
+  "models": {
+    "tripo-props-models-v1/fishingrod/8ed199d1b184-lod1/fishingrod/fishingrod.mdl": {
+      "sha256": "7436c2c82d236a06a9b565028eebd6e2c9f81a0ae69e4aa18e4358cb05a2fbd9",
+      "triangles": 2800,
+      "bounds": [
+        -0.023798029869794846,
+        -0.2413800060749054,
+        -0.13916000723838806,
+        0.02070000022649765,
+        0.10591000318527222,
+        0.9483039379119873
+      ]
+    },
+    "fishing-line-v1/Rod.mdl": {
+      "sha256": "66cbf952f1f868ede63811afff71e24919640f5d3a8e4f0af51cd94cd8fa452a",
+      "triangles": 2421,
+      "bounds": [
+        -0.023798029869794846,
+        -0.05174415558576584,
+        -0.13916000723838806,
+        0.02070000022649765,
+        0.10591000318527222,
+        0.8879159688949585
+      ]
+    },
+    "fishing-line-v1/Float.mdl": {
+      "sha256": "ead5a2e6c54344fad846a2ca619e0ca2864f3d824846e9de5942903feb8f05d9",
+      "triangles": 124,
+      "bounds": [
+        -0.0024236298631876707,
+        -0.019145235419273376,
+        -0.012594223022460938,
+        0.002423629630357027,
+        0.01914525032043457,
+        0.012594223022460938
+      ]
+    }
+  },
+  "oldWholeFloatTranslationJoin": {
+    "matchingTriangles": 124,
+    "newFloatTriangleCount": 124,
+    "localCenterInOriginalWhole": [
+      0.003604,
+      -0.199668,
+      0.920665
+    ],
+    "method": "All124Float triangles matched to original2800triangle whole by translation-invariant ordered edge vectors rounded to1micrometre; one shared translation."
+  },
+  "oldWholeFloatCounterfactualWorld": [
+    109.03552995159264,
+    1.145982750661385,
+    94.4574560785081
+  ],
+  "cameraProjectionAssumption": {
+    "yaw": 150,
+    "pitch": 35,
+    "orthographicSpanM": 3,
+    "imageHeight": 720,
+    "pixelsPerMetre": 240,
+    "actualCameraFieldsPresentInThisOldFishSample": false,
+    "scope": "CLI/requested camera basis; no direct camera capture claimed here. Root separately verified newly instrumented camera CLI in groom recording."
+  },
+  "predictedDeltaPixelsFromSourceTip": {
+    "originalWholeCounterfactualFloat": [
+      5.9865733308033295,
+      36.800966658679
+    ],
+    "newSourceWaterFloat": [
+      55.2732258274151,
+      179.77457361749222
+    ]
+  },
+  "manuallyInspectedScreenshotPixelsApproximate": {
+    "rodTip": [
+      736,
+      192
+    ],
+    "redFloat": [
+      790,
+      377
+    ],
+    "delta": [
+      54,
+      185
+    ]
+  },
+  "deltaErrorPixels": {
+    "newSourceWaterFloat": 5.378306879177235,
+    "oldWholeCounterfactualFloat": 155.78267754734577
+  },
+  "conclusion": "Observed red Float position agrees with new source water Float projection and is far from old whole-model Float projection. Apparent suspension in an oblique view is not evidence of duplicate whole prop. No migration or camera bug confirmed.",
+  "codeReview": {
+    "sharedAttachmentBinding": "actor line overrides use the same attachment:id:tool1 binding as production objects",
+    "anchorHandling": "attachment graph root is anchored to actual socket; world extras use unanchored zero-TRS SDK root under town world",
+    "baseRenderers": "Captured and disabled on first attachment binding; existing graph is updated in place and cleaned through Begin/EndFrame",
+    "catalog": "Rod/Float resolve distinct SHA-named prefab paths; Float source GUID points to Float.mdl",
+    "boundary": "No actual Unity renderer enabled state was captured in this CPU audit; no unconditional renderer-lifecycle proof claimed."
+  },
+  "formalSourceOrAssetsChanged": false,
+  "GPUUsed": false,
+  "runtimeLogicFixMade": false
+}

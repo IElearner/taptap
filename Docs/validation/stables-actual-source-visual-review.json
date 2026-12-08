@@ -18,6 +18,14 @@
       "renderCapturePassed": true,
       "sourceStateExact": true,
       "resultSHA256": "45a67291a8b635a906bda21afc7b13bd60209dda423a60c4ab130ebd4fba449c"
+    },
+    {
+      "capture": "PlayerStablesGroomOverhead",
+      "initialTick": 600575,
+      "finalTick": 600635,
+      "renderCapturePassed": true,
+      "sourceStateExact": true,
+      "resultSHA256": "4a92a75776c71531784eaf7d7344aaa76309af4e8a98a4d5a22c132be62d27c1"
     }
   ],
   "leading": {
@@ -42,7 +50,19 @@
       "0180"
     ],
     "currentViewObscuredBySourceWall": true,
-    "needOppositeCameraForContactAcceptance": true
+    "needOppositeCameraForContactAcceptance": false,
+    "overheadReview": {
+      "capture": "PlayerStablesGroomOverhead",
+      "cameraYaw": 90.0,
+      "cameraPitch": 75.0,
+      "framesViewed": [
+        "0000",
+        "0045",
+        "0090"
+      ],
+      "visibleAction": "Brush raised and lowered beside original horse; no hard-rail/body intersection observed in these frames.",
+      "scope": "One actual early-age station work interval only; not whole horse cycle/all ages or concealed hand contacts acceptance."
+    }
   },
   "fullMigrationAccepted": false
 }

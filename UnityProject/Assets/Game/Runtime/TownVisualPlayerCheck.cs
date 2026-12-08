@@ -99,7 +99,11 @@ namespace MerchantKnights.Runtime
         }
         private IEnumerator Record(long unit,string label,float yaw,float pitch,int count)
         {
-            var camera=session.CameraRig.Camera;var rig=session.CameraRig;rig.Span=3;rig.SideInset=0;rig.Yaw=yaw;rig.Pitch=pitch;
+            var camera=session.CameraRig.Camera;var rig=session.CameraRig;
+            string spanOption=Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith("--town-visual-span=",StringComparison.Ordinal));
+            float span=spanOption==null?3:float.Parse(spanOption.Substring("--town-visual-span=".Length),System.Globalization.CultureInfo.InvariantCulture);
+            if(float.IsNaN(span)||float.IsInfinity(span)||span<3||span>250)throw new ArgumentOutOfRangeException("--town-visual-span");
+            rig.Span=span;rig.SideInset=0;rig.Yaw=yaw;rig.Pitch=pitch;
             string directory=Path.Combine(output,label+"-frames");Directory.CreateDirectory(directory);
             var target=RenderTexture.GetTemporary(1280,720,24,RenderTextureFormat.ARGB32,RenderTextureReadWrite.sRGB);var previous=RenderTexture.active;var image=new Texture2D(1280,720,TextureFormat.RGB24,false);
             try

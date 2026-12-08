@@ -1,12 +1,12 @@
 # Unity 迁移最终验收清单
 
-本清单是 2026-12-08 本地 checkpoint `1c2be30` 的证据快照。**整体验收未通过，不可据此发布或推送。** 后续构建结果必须用新报告补充；历史失败记录保留。这里没有启动 Unity、GPU 或新的性能基准。
+本清单保留历史检查及 2026-12-08 本地 checkpoint `7fccf48` 的追加证据。**整体验收未通过，不可据此发布或推送。** 后续构建结果必须用新报告补充；历史失败记录保留。这里没有启动 Unity、GPU 或新的性能基准。
 
 ## 已通过或已完成的有限范围
 
 | 项目 | 实际证据 | 验收边界 |
 |---|---|---|
-| Git/LFS 冷恢复 | [latest-clean-clone.json](validation/latest-clean-clone.json)：3616 LFS 对象实物 SHA 无误；自含冻结输入恢复、原源读取被 OS 拒绝、未复制主工程生成素材/Library。后续 Git 同步及自身重新生成见 [latest-clean-clone-ui.json](validation/latest-clean-clone-ui.json)、[latest-cold-test-checkpoint.json](validation/latest-cold-test-checkpoint.json)。 | 历史 M7 `0c78ac3` 的42步结果只适用于该版本；当前合同为43生成/校验命令加最终 verifier，共44步，不能用旧42步替代当前验收。官方工具/SDK、Unity 包注册表或缓存仍是显式前置。 |
+| Git/LFS 冷恢复 | [latest-clean-clone.json](validation/latest-clean-clone.json)：3616 LFS 对象实物 SHA 无误；自含冻结输入恢复、原源读取被 OS 拒绝、未复制主工程生成素材/Library。后续 Git 同步及自身重新生成见 [latest-clean-clone-ui.json](validation/latest-clean-clone-ui.json)、[latest-cold-test-checkpoint.json](validation/latest-cold-test-checkpoint.json)。 | 历史 M7 `0c78ac3` 的42步结果只适用于该版本；当前合同为44生成/校验命令加最终 verifier，共45步，不能用旧42步替代当前验收。官方工具/SDK、Unity 包注册表或缓存仍是显式前置。 |
 | 冷 Editor 回归 | 初次无 Library 导入后，仅 Git 同步至当前代码。session28771 的 `04-all-editmode.xml`：92总、91过、1失败、0跳过，1095.65秒；缺 `Tools/held_tool_visibility_fixture.lua`。checkpoint `1c2be30` 补纳后 session67918 单项1/1通过，39.69秒。见 [latest-cold-suite-resolved.json](validation/latest-cold-suite-resolved.json)。 | **92项跨两轮通过**；没有一次完整92/92成功运行。原XML已逐字节归档为 [full92](validation/editor-evidence/cold-clone-full92.xml) 与 [held rerun](validation/editor-evidence/cold-clone-held-tool-rerun.xml)。修复为交付输入补纳，没有为此改运行行为。 |
 | Editor 测试源输入合同 | [delivery-editor-fixture-contract.json](validation/delivery-editor-fixture-contract.json)：静态 Tool 文件读取必须声明、存在且已受 Git 跟踪；缺件、仅本机未跟踪、新未声明引用反例通过。 | 只扫描字面量 Tool 路径；动态生成 fixture 由现有 preparation manifest 管理，不宣称任意动态文件读取都能静态发现。 |
 | 冻结重建输入包 | [delivery-frozen-input-plan.json](validation/delivery-frozen-input-plan.json)：42748运行素材、311冻结 Lua、必要 JSON adapter/许可证/过滤清单，共43063项、2943426304原始字节；[delivery-frozen-input-negative.json](validation/delivery-frozen-input-negative.json) 负向恢复通过。 | 重建输入不是最终 Unity 包内容；不含632历史 blend、私密设计或凭据。官方 SDK 资源仍按单独公开下载/本机校验合同处理，不冒称项目原创。 |
@@ -14,7 +14,7 @@
 | 正式300人挑战 M6B | [gameplay-formal300-final-audit.json](validation/gameplay-formal300-final-audit.json)：实际 New0→300，240平民/60民兵、零历史人类死亡、五组12人4×3、稳定203920 ticks、每人两次真实餐食、实际两代119MB存档/恢复及+250tick。 | 原始严格 raw 比较仍有原同tick拆除退款两条记录顺序差异；物理状态/RNG/actors/cargo等相等。明确是带原记录顺序非确定性说明的通过。Unity 性能/UI/平台另验。 |
 | 新手征服 | [gameplay-conquest-novice-final-audit.json](validation/gameplay-conquest-novice-final-audit.json)：真实 New0血缘、391900tick NativeSave/Read续行、586070胜利、596070战后终态；source/bundle产物严格字节相同。 | 不是未间断单VM声明；原Read衍生字段差异仍保留。原确认缺陷适配器、Codec容量、仓库marker均明确登记。不能推出普通/大师胜利通过。 |
 | 展示传输/数值回归 | [delivery-projection-binary-unity-regression.json](validation/delivery-projection-binary-unity-regression.json)、[delivery-presentation-binary-fast.json](validation/delivery-presentation-binary-fast.json)、[delivery-native-float32-contract.json](validation/delivery-native-float32-contract.json)。真实表逐位、MKG2、边界拒绝及正式源码哈希有证据；当前冷套件覆盖相关 Editor 测试。 | 未裁字段/降频；保存 ExactCodec 和冻结规则不改。CPU微基准不等于新 Player FPS。私测固定 hashseed 不属于生产。 |
-| Mac IL2CPP 前置 | [delivery-il2cpp-preflight.json](validation/delivery-il2cpp-preflight.json)：精确版本 arm64 CLI、模板齐全；真实 C++17/IL2CPP头文件/CoreFoundation 编译链接执行通过。 | Bee 默认 locator 为空，IL2CPP自身 SDK getter能识别CLT；**完整MacRelease仍待实际构建结果**。不能把最小C++成功写成IL2CPP Player已通过。 |
+| Mac IL2CPP 前置 | [delivery-il2cpp-preflight.json](validation/delivery-il2cpp-preflight.json)：精确版本 arm64 CLI、模板齐全；真实 C++17/IL2CPP头文件/CoreFoundation 编译链接执行通过。 | Bee 默认 locator 为空，IL2CPP自身 SDK getter能识别CLT；随后独立克隆完整ARM64 IL2CPP Release已实际成功，见 `cold-clone-il2cpp-build.json`；此行的最小C++检查仍仅是前置证据。不能把最小C++成功写成IL2CPP Player已通过。 |
 
 ## 动画与画面：实际完成量及未通过范围
 
@@ -42,6 +42,15 @@
 - 真实工作完整循环、groom接触、骨骼后处理弓弦/钓线等仍在实录核验。图片总数或源函数已执行不能替代视觉验收。
 - TapTap/微信/Steam及非Mac真机尚未实测，作为后续平台工作明确列出；本轮基础交付要求为Unity和本地Mac可玩。
 - 最终仓库内容、许可证/外部SDK边界、一次性GitHub推送和初代发布仍待本地必需项收尾。
+
+
+## 最新局部复查（整体仍未通过）
+
+- 石路缺失已定位为迁移材质默认排序错误：精确冻结SDK默认128，原turf显式1。修正后实际石路可见；雨夜可见雨线、窗灯和门灯。石路/雨夜/雾天分别完成202/199/200原版tick的完整world、actors、cargo独立对照，均一致。[实际报告](validation/source-order-live-player-review.json)。雾天近景效果较弱，尚不宣称全天候视觉完全等价。
+- 猪栏原版成长体积与固定路线存在真实木栏/食槽相交，已加入显示路线和进食接触修正，保持原饲料、成长、领走和五头猪。不过追加检查发现新路线中猪之间存在严重重叠，正在修正，未验收。
+- 马厩已从真实合法原生流程取得驯养及牵马状态。实际原版牵马录像120ticks、驯养80ticks均完整状态独立一致；原版牵出时可见左右门叶与马身相交已几何确认，修正在覆盖完整门廊路线。[范围与问题](validation/stables-actual-source-visual-review.json)。静态栏内马尚未发现硬栏碰撞，不因此随意改动原站位。
+- 回收策略候选在同一实际IL2CPP运行版作30秒对照：默认incremental约23.2FPS/p9559.08ms，generational约22.4FPS/p9568.49ms；均完整状态独立一致。候选没有提速，默认仍incremental。这不是新的两分钟正式性能通过。[测量记录](validation/mac-gc-player-comparison.json)。
+- 组合LegacyRooms准备/校验已补齐，原近/远猪模型、结构及派生导航SHA钉扎；轻量负向检查10/10通过。完整45步和最终Editor套件仍须在最终修正后重新验证。
 
 ## 建议暂存与排除
 
