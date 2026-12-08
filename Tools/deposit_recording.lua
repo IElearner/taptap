@@ -1,4 +1,5 @@
 -- SPDX-License-Identifier: AGPL-3.0-only
+local nativeFloat32=rawget(_G,'__mk_float32');if type(nativeFloat32)~='function'then nativeFloat32=nil end
 -- SDK command recording only. All selection, coordinates and geometry builders
 -- run from the unchanged frozen Environment/DepositView/ConstructionView modules.
 local M={};local binaryEncoder
@@ -9,6 +10,7 @@ local function encodedProjection(value,binary)
 end
 local xmlData;local states=setmetatable({},{__mode='k'})
 local function f(v)return(string.unpack('<f',string.pack('<f',v or 0)))end
+if nativeFloat32 then f=function(v)return nativeFloat32(v or 0)end end
 local V={};V.__index=function(a,k)if k=='lengthSquared'then return f(f(f(a.x*a.x)+f(a.y*a.y))+f(a.z*a.z))end;return V[k]end
 local function vec(x,y,z)return setmetatable({x=f(x),y=f(y),z=f(z)},V)end
 V.__add=function(a,b)return vec(a.x+b.x,a.y+b.y,a.z+b.z)end

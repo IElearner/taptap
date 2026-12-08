@@ -1,0 +1,117 @@
+{
+  "schema": "native-float32-source-proof-1",
+  "passed": true,
+  "scalar": {
+    "randomDoublePatterns": 250000,
+    "edgePatterns": 24,
+    "old500kMilliseconds": 41.931,
+    "native500kMilliseconds": 5.584,
+    "allDoubleResultBitsEqual": true
+  },
+  "streams": [
+    {
+      "case": "math",
+      "variant": "baseline",
+      "frames": 1,
+      "bytes": 940013,
+      "allBytesEqual": true
+    },
+    {
+      "case": "math",
+      "variant": "native",
+      "frames": 1,
+      "bytes": 940013,
+      "allBytesEqual": true
+    },
+    {
+      "case": "transition",
+      "variant": "baseline",
+      "frames": 17,
+      "bytes": 3561,
+      "allBytesEqual": true
+    },
+    {
+      "case": "transition",
+      "variant": "native",
+      "frames": 17,
+      "bytes": 3561,
+      "allBytesEqual": true
+    },
+    {
+      "case": "deposit",
+      "variant": "baseline",
+      "frames": 8,
+      "bytes": 18922565,
+      "allBytesEqual": true
+    },
+    {
+      "case": "deposit",
+      "variant": "native",
+      "frames": 8,
+      "bytes": 18922565,
+      "allBytesEqual": true
+    },
+    {
+      "case": "complete",
+      "variant": "baseline",
+      "frames": 30,
+      "bytes": 27141930,
+      "allBytesEqual": true
+    },
+    {
+      "case": "complete",
+      "variant": "native",
+      "frames": 30,
+      "bytes": 27141930,
+      "allBytesEqual": true
+    }
+  ],
+  "headerSHA256": "6acc34744168b1abb8cbabe820a6ef296aee8d9f2bbb2a021179be08d05f7326",
+  "librarySHA256": "0caaec924bbb326db770f6321f7adb9cd9f61fade364e8db418208fd19728433",
+  "fixedLuaHashSeedOnlyForIndependentTestVmComparability": true,
+  "originalExportedABIUnchanged": true,
+  "AssetsModified": false,
+  "productionToolsModified": false,
+  "frozenRulesModified": false,
+  "UnityLaunched": false,
+  "GPU": false,
+  "adapterManifest": {
+    "modules": [
+      {
+        "name": "spatial_math.lua",
+        "sourceSHA256": "69dee0205d04a7d8e08c76152f5c26c096c75c550333752ea31f8e41385a9dc9",
+        "stagedSHA256": "05c1fb0251999fab0d23e57ec02e0c287964b0e65998b1672e5c23d147e1d687"
+      },
+      {
+        "name": "deposit_recording.lua",
+        "sourceSHA256": "f5947839580d2b77e8c436adfacf33c2c3801075ba516b418fdbd6f0bc61bb0f",
+        "stagedSHA256": "2b7bf5a6c7666f37e5fb1ed6910ea5e7ade931f233e4ee15a05c55ec68eb0082"
+      },
+      {
+        "name": "graphics_recording.lua",
+        "sourceSHA256": "4b81f8d5f3eb343cfd76a593dfc5adfe0fb29a20cebcf9704ffcfe3babbc2eff",
+        "stagedSHA256": "fa721ccff4a848d976927f2049e83ee8c2e1f389208e21b2593efd82a475b3e9"
+      },
+      {
+        "name": "money_house_recording.lua",
+        "sourceSHA256": "a351ca24737a8801b5aaca2532b7f9bb7dfd5578d82f4b185b62706b1f10c8e6",
+        "stagedSHA256": "0bd7a170d8c414c21b70f3af091110f0e5dab7f1280e8870f770fb759a9a0676"
+      },
+      {
+        "name": "original_pose_transition.lua",
+        "sourceSHA256": "d3dead573cb743273b42ba1df062a739eb0c470fb6be61af10251be04aa41835",
+        "stagedSHA256": "9086352a58dc2bec64c3a87dd4fdc7a55c231b9c724b438161f82ba90ca987f4"
+      },
+      {
+        "name": "production_object_recording.lua",
+        "sourceSHA256": "054f418e9b51e2be11dd312add7a27b4ce00504a22b78b7f63ebaa682b880c78",
+        "stagedSHA256": "f6b5924d670f600f78c647ff92efa966595a6d23866df3b105336d3d9916d1ef"
+      }
+    ],
+    "AssetsModified": false,
+    "productionToolsModified": false
+  },
+  "depotCacheAdopted": false,
+  "productionCandidateStable": true,
+  "managedOrGpuTestsExecutedByThisAgent": false
+}

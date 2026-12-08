@@ -37,6 +37,14 @@ namespace MerchantKnights.Tests
         }
 
         [Test]
+        public void InstalledNativeFloat32MatchesOriginalPackUnpackBits()
+        {
+            using var vm=new NativeLuaState();
+            string proof="assert(type(__mk_float32)=='function','Native rounding helper was not installed');local function old(x)return(string.unpack('<f',string.pack('<f',x)))end;math.randomseed(17);for i=1,10000 do local x=(math.random()*2-1)*2^math.random(-1074,1023);assert(string.pack('<d',old(x))==string.pack('<d',__mk_float32(x)))end;return 'same-bits'";
+            Assert.That(vm.Execute(proof),Is.EqualTo("same-bits"));
+        }
+
+        [Test]
         public void CompleteNativeSessionPreservesWorldActorsAndCargo()
         {
             var source = Resources.Load<TextAsset>("LegacyAuthority.lua");

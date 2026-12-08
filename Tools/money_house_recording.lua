@@ -1,8 +1,10 @@
 -- SPDX-License-Identifier: AGPL-3.0-only
+local nativeFloat32=rawget(_G,'__mk_float32');if type(nativeFloat32)~='function'then nativeFloat32=nil end
 -- Run the original exchange-event presentation, including its exact route/ownership.
 local M={};local SDK;local scene,bound;local views={}
 local Visual=require('scheme1.MoneyHouseVisual')
 local function f(n)return(string.unpack('<f',string.pack('<f',n)))end
+if nativeFloat32 then f=nativeFloat32 end
 local function copy(t)local v={};for k,x in pairs(t or{})do v[k]=x end;return v end
 local function scope(fn)
  return SDK.WithSDK(function()

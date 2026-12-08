@@ -1,4 +1,6 @@
 -- SPDX-License-Identifier: AGPL-3.0-only
+local nativeFloat32=rawget(_G,'__mk_float32');if type(nativeFloat32)~='function'then nativeFloat32=nil end
+local colorFloat32=nativeFloat32 or function(n)return(string.unpack('<f',string.pack('<f',n)))end
 -- Shared read-only node/resource SDK for original production/dining/fixture calls.
 -- All production phase/tool/model decisions execute the frozen original modules.
 local M={};local data;local models,materials={},{};local serial=0;local registry=setmetatable({},{__mode="v"})
@@ -73,9 +75,9 @@ function Geometry:DefineTexCoord(p)self.vertex[11],self.vertex[12]=p.x,p.y end
 local function vertexColor(channel)
  -- Original CustomGeometry::DefineColor -> Color::ToUInt -> UBYTE4_NORM.
  -- Both the incoming channel and the product use native float32 precision.
- local value=string.unpack('<f',string.pack('<f',channel));value=string.unpack('<f',string.pack('<f',value*255))
+ local value=colorFloat32(channel);value=colorFloat32(value*255)
  local byte=math.max(0,math.min(255,math.floor(value)))
- return(string.unpack('<f',string.pack('<f',byte/255)))
+ return(colorFloat32(byte/255))
 end
 function Geometry:DefineColor(p)self.vertex[7],self.vertex[8],self.vertex[9],self.vertex[10]=vertexColor(p.r),vertexColor(p.g),vertexColor(p.b),vertexColor(p.a)end
 function Geometry:DefineTangent(p)self.vertex[13],self.vertex[14],self.vertex[15],self.vertex[16]=p.x,p.y,p.z,p.w end

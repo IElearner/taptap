@@ -1,4 +1,5 @@
 -- SPDX-License-Identifier: AGPL-3.0-only
+local nativeFloat32=rawget(_G,'__mk_float32');if type(nativeFloat32)~='function'then nativeFloat32=nil end
 --[[ Urho3D algorithm attribution (MIT)
 The MIT License (MIT)
 
@@ -29,6 +30,7 @@ DEALINGS IN THE SOFTWARE.
 -- Reference: https://github.com/urho3d/Urho3D/tree/1.7.1/Source/Urho3D/Graphics
 local M={};local SDK
 local function f(n)return(string.unpack('<f',string.pack('<f',n)))end
+if nativeFloat32 then f=nativeFloat32 end
 local function remove(list,item)for i,value in ipairs(list)do if value==item then table.remove(list,i);return end end end
 local function less(a,b)return a.layer<b.layer end
 -- Exact Container/Sort.h hybrid (including its equal-layer ordering above 16).

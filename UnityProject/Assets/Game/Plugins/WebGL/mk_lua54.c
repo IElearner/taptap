@@ -7,6 +7,7 @@
 #include "Lua54/lauxlib.h"
 #include "Lua54/lualib.h"
 #include "mk_presentation_binary.h"
+#include "mk_float32.h"
 
 #if defined(_WIN32)
 #define MK_EXPORT __declspec(dllexport)
@@ -16,7 +17,7 @@
 
 MK_EXPORT lua_State *mk_lua_create(void) {
     lua_State *state = luaL_newstate();
-    if (state) { luaL_openlibs(state); mk_install_presentation_binary(state); }
+    if (state) { luaL_openlibs(state); mk_install_float32(state); mk_install_presentation_binary(state); }
     return state;
 }
 

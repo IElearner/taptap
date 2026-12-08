@@ -1,0 +1,9 @@
+{
+  "schema": "native-float32-deployment-1",
+  "deployedActualDylib10000BitsExact": true,
+  "exportedAbiChanged": false,
+  "fixedHashSeedUsed": false,
+  "headerSha256": "6acc34744168b1abb8cbabe820a6ef296aee8d9f2bbb2a021179be08d05f7326",
+  "dylibSha256": "fa0f2b96764c14caa3bd0515826f016586c29f425e477aad2824589bf7b999ea",
+  "fullEditorAndPlayerPending": true
+}

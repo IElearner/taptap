@@ -1,4 +1,6 @@
 -- SPDX-License-Identifier: AGPL-3.0-only
+local nativeFloat32=rawget(_G,'__mk_float32');if type(nativeFloat32)~='function'then nativeFloat32=nil end
+local colorFloat32=nativeFloat32 or function(n)return(string.unpack('<f',string.pack('<f',n)))end
 -- Record the original procedural terrain into a binary vertex stream for Unity.
 -- This is a command recorder, not an implementation of the old GPU or SDK.
 local G={};local binaryEncoder
@@ -8,6 +10,7 @@ local function encodedProjection(value,binary)
  return require('platform.Codec').Encode(value,1)
 end
 local f32=function(v)return(string.unpack('<f',string.pack('<f',v or 0)))end
+if nativeFloat32 then f32=function(v)return nativeFloat32(v or 0)end end
 local V={}
 V.__index=V
 local function vector(x,y,z)return setmetatable({x=f32(x),y=f32(y),z=f32(z)},V)end
@@ -93,8 +96,8 @@ function Geometry:DefineVertex(p)
 end
 function Geometry:DefineNormal(n)local v=self.vertex;v[4],v[5],v[6]=n.x,n.y,n.z end
 local function vertexColor(channel)
- local value=string.unpack('<f',string.pack('<f',channel));value=string.unpack('<f',string.pack('<f',value*255))
- return(string.unpack('<f',string.pack('<f',math.max(0,math.min(255,math.floor(value)))/255)))
+ local value=colorFloat32(channel);value=colorFloat32(value*255)
+ return(colorFloat32(math.max(0,math.min(255,math.floor(value)))/255))
 end
 function Geometry:DefineColor(c)local v=self.vertex;v[7],v[8],v[9],v[10]=vertexColor(c.r or c[1]),vertexColor(c.g or c[2]),vertexColor(c.b or c[3]),vertexColor(c.a or c[4]or 1)end
 function Geometry:DefineTexCoord(uv)local v=self.vertex;v[11],v[12]=uv.x,uv.y end
