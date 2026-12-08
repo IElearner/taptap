@@ -1,0 +1,33 @@
+{
+  "schema": "actual-player-gc-comparison-1",
+  "buildCommit": "23ab487",
+  "sameBuiltPlayer": true,
+  "results": [
+    {
+      "capture": "PlayerGcIncrementalComparison",
+      "mode": "incremental",
+      "averageFps": 23.20870529524742,
+      "medianMilliseconds": 36.19495899999947,
+      "p95Milliseconds": 59.08383299999542,
+      "p99Milliseconds": 129.170957999996,
+      "uncapturedSeconds": 30.0,
+      "sourceStateExact": true,
+      "ticks": 482
+    },
+    {
+      "capture": "PlayerGcGenerationalCandidate",
+      "mode": "generational",
+      "averageFps": 22.42368433190571,
+      "medianMilliseconds": 45.52466600000571,
+      "p95Milliseconds": 68.48970899999784,
+      "p99Milliseconds": 77.19379099999912,
+      "uncapturedSeconds": 30.0,
+      "sourceStateExact": true,
+      "ticks": 480
+    }
+  ],
+  "decision": "Keep default incremental; generational candidate did not improve this measured run.",
+  "performanceBudgetPassed": false,
+  "final120SecondAcceptance": false,
+  "scope": "30-second uncaptured same-player runs with8-second functional capture. Concurrent pure CPU team checks were active; not a controlled isolated hardware benchmark."
+}
