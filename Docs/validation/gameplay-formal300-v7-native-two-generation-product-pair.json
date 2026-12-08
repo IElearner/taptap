@@ -1,0 +1,177 @@
+{
+  "schema": "actual-formal300-native-save-source-product-bundle-pair-1",
+  "capturedUnixSeconds": 1796682594.818532,
+  "inputActualFormalTerminal": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-6w38cqr0/source-run/failure-native-state.json",
+  "inputActualFormalTerminalSha256": "7fc550e4064119149b87a08246b58b4a756979250f3f551d3ccab9ceb60fa139",
+  "actualProductBundle": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-6w38cqr0/actual-product-storage.bundle.lua",
+  "actualProductBundleSha256": "b080e6ba993e1fd51f3c20e50dab554c4c4da9f02fc755e00e923ee73991bb45",
+  "source": {
+    "actualGenerationFilesNeverCorrupted": true,
+    "allOriginalHistoryAndDataRetained": true,
+    "backend": "source",
+    "configuredCapacityBytes": 268435456,
+    "continuedActualNativeTicks": 250,
+    "continuedCounts": {
+      "actors": 104,
+      "buildings": 133,
+      "cargo": 38,
+      "deliveries": 83242,
+      "events": 492478,
+      "tick": 1486171,
+      "units": 300
+    },
+    "continuedFromTick": 1485921,
+    "continuedToTick": 1486171,
+    "continuedWholeWorldActorsCargoStrictExactToOriginalRestoreReference": true,
+    "firstRawActorReadbackByteExact": true,
+    "firstReadLimitation": "The actual unmarked legacy-export actors use the intact original RestoreSlots compatibility migration; this is explicitly not an uninterrupted/raw actor fidelity claim. Product-created modern rows carry the repaired marker, separately tested.",
+    "firstReadStrictlyEqualsOriginalGameRestoreReference": true,
+    "formalStartingInput": false,
+    "generations": [
+      {
+        "actualTick": 1485920,
+        "generation": 1,
+        "wholeWorldActorsCargoSavedExactly": true
+      },
+      {
+        "actualTick": 1485921,
+        "generation": 2,
+        "wholeWorldActorsCargoSavedExactly": true
+      }
+    ],
+    "initialCounts": {
+      "actors": 103,
+      "buildings": 133,
+      "cargo": 36,
+      "deliveries": 83226,
+      "events": 492350,
+      "tick": 1485920,
+      "units": 300
+    },
+    "inputRoundtripByteExact": true,
+    "inputWasActualFormalTerminal": true,
+    "knownOriginalDerivedNavigationAfter": 7565,
+    "knownOriginalDerivedNavigationBefore": 7564,
+    "nativeCheckAfter": true,
+    "nativeCheckBefore": true,
+    "newerCorruptReadFallsBackToActualFirstGeneration": true,
+    "passed": true,
+    "preSaveRestoreOrAttachUsed": false,
+    "rulesResourcesPeopleOrDeathFieldsChanged": false,
+    "schema": "actual-formal300-two-generation-storage-1",
+    "scope": "Full real1485920 terminal persistence and continued existing-save recovery; not a formal challenge starting input.",
+    "secondGenerationCounts": {
+      "actors": 103,
+      "buildings": 133,
+      "cargo": 36,
+      "deliveries": 83226,
+      "events": 492350,
+      "tick": 1485921,
+      "units": 300
+    },
+    "secondReadStrictlyEqualsOriginalGameRestoreReference": true
+  },
+  "bundle": {
+    "actualGenerationFilesNeverCorrupted": true,
+    "allOriginalHistoryAndDataRetained": true,
+    "backend": "bundle",
+    "configuredCapacityBytes": 268435456,
+    "continuedActualNativeTicks": 250,
+    "continuedCounts": {
+      "actors": 104,
+      "buildings": 133,
+      "cargo": 38,
+      "deliveries": 83242,
+      "events": 492478,
+      "tick": 1486171,
+      "units": 300
+    },
+    "continuedFromTick": 1485921,
+    "continuedToTick": 1486171,
+    "continuedWholeWorldActorsCargoStrictExactToOriginalRestoreReference": true,
+    "firstRawActorReadbackByteExact": true,
+    "firstReadLimitation": "The actual unmarked legacy-export actors use the intact original RestoreSlots compatibility migration; this is explicitly not an uninterrupted/raw actor fidelity claim. Product-created modern rows carry the repaired marker, separately tested.",
+    "firstReadStrictlyEqualsOriginalGameRestoreReference": true,
+    "formalStartingInput": false,
+    "generations": [
+      {
+        "actualTick": 1485920,
+        "generation": 1,
+        "wholeWorldActorsCargoSavedExactly": true
+      },
+      {
+        "actualTick": 1485921,
+        "generation": 2,
+        "wholeWorldActorsCargoSavedExactly": true
+      }
+    ],
+    "initialCounts": {
+      "actors": 103,
+      "buildings": 133,
+      "cargo": 36,
+      "deliveries": 83226,
+      "events": 492350,
+      "tick": 1485920,
+      "units": 300
+    },
+    "inputRoundtripByteExact": true,
+    "inputWasActualFormalTerminal": true,
+    "knownOriginalDerivedNavigationAfter": 7565,
+    "knownOriginalDerivedNavigationBefore": 7564,
+    "nativeCheckAfter": true,
+    "nativeCheckBefore": true,
+    "newerCorruptReadFallsBackToActualFirstGeneration": true,
+    "passed": true,
+    "preSaveRestoreOrAttachUsed": false,
+    "rulesResourcesPeopleOrDeathFieldsChanged": false,
+    "schema": "actual-formal300-two-generation-storage-1",
+    "scope": "Full real1485920 terminal persistence and continued existing-save recovery; not a formal challenge starting input.",
+    "secondGenerationCounts": {
+      "actors": 103,
+      "buildings": 133,
+      "cargo": 36,
+      "deliveries": 83226,
+      "events": 492350,
+      "tick": 1485921,
+      "units": 300
+    },
+    "secondReadStrictlyEqualsOriginalGameRestoreReference": true
+  },
+  "artifacts": {
+    "original-sim-3d-normal-v1-1.json": {
+      "sourceSha256": "cbee871312a8a45b9ad0964f8dc33eab5c594caeee47cb08532228f9b8c1d8b7",
+      "bundleSha256": "cbee871312a8a45b9ad0964f8dc33eab5c594caeee47cb08532228f9b8c1d8b7",
+      "byteExact": true
+    },
+    "original-sim-3d-normal-v1-2.json": {
+      "sourceSha256": "b4e2aae411e45d31cd11802bca8050302df9097ff7218eb92a36f30e6a42c753",
+      "bundleSha256": "b4e2aae411e45d31cd11802bca8050302df9097ff7218eb92a36f30e6a42c753",
+      "byteExact": true
+    },
+    "first-original-restore-reference.json": {
+      "sourceSha256": "ea1472169f01908e0ffddca601fea775910c992d36b4c273ae6d7956750fc8e3",
+      "bundleSha256": "ea1472169f01908e0ffddca601fea775910c992d36b4c273ae6d7956750fc8e3",
+      "byteExact": true
+    },
+    "fallback-after-corrupt-newer-read.json": {
+      "sourceSha256": "ea1472169f01908e0ffddca601fea775910c992d36b4c273ae6d7956750fc8e3",
+      "bundleSha256": "ea1472169f01908e0ffddca601fea775910c992d36b4c273ae6d7956750fc8e3",
+      "byteExact": true
+    },
+    "continued-world-actors-cargo.json": {
+      "sourceSha256": "5e5fa7fdfad0b3801548e565e2fa353accb5dc815e25af266a2aa2b6a053435c",
+      "bundleSha256": "5e5fa7fdfad0b3801548e565e2fa353accb5dc815e25af266a2aa2b6a053435c",
+      "byteExact": true
+    }
+  },
+  "firstGenerationFallbackMatchesActualOriginalRestoreReferenceBoth": true,
+  "formalSnapshotNeverUsedAsNewChallengeStartingInput": true,
+  "preSaveNoRestoreOrFieldEdits": true,
+  "uninterruptedActorFidelityClaimed": false,
+  "legacyCompatibilityAndDerivedRestoreEffectsExplicit": true,
+  "frozenSourceChanged": false,
+  "passed": true,
+  "continuedPopulation": 300,
+  "continuedCumulativeHumanDeaths": 0,
+  "continuedPopulation300AndZeroDeaths": true
+}

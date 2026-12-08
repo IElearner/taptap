@@ -1,0 +1,1954 @@
+{
+  "schema": "formal300-v7-current-new0-source-bundle-terminal-pair-1",
+  "capturedUnixSeconds": 1796681921.6780338,
+  "sourceRun": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-6w38cqr0/source-run",
+  "bundleRun": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-7vb1sg0q/bundle-run",
+  "fromNativeNewTick0BothAuthorities": true,
+  "snapshotLoadedAsFormalInput": false,
+  "actualTerminalTick": 1485920,
+  "actualCompleteSourceCommands": 7992,
+  "actualCompleteBundleCommands": 7992,
+  "sourceTerminalNativeCheck": true,
+  "bundleFollowTerminal": {
+    "actualFollowerTick": 1485920,
+    "allCommandsApplied": true,
+    "commandsApplied": 7992,
+    "fromNativeNewTick0": true,
+    "snapshotLoadedAsInput": false,
+    "sourceCommands": 7992,
+    "sourceTick": 1485920
+  },
+  "bundleOriginalHelperReport": {
+    "difficulty": "normal",
+    "final": {
+      "activeFreight": {
+        "wtBread": 16,
+        "wtBrine": 2,
+        "wtCorn": 11,
+        "wtFish": 1,
+        "wtFlour": 12,
+        "wtRawMeat": 1,
+        "wtSalt": 5,
+        "wtSaltFish": 1,
+        "wtWine": 1
+      },
+      "activeHaulerFraction": 0.38167938931298,
+      "activeHaulers": 50,
+      "buildings": {
+        "htBakery": 28,
+        "htBarracks": 1,
+        "htBrewery": 2,
+        "htButchers": 2,
+        "htFarm": 20,
+        "htFishermans": 3,
+        "htForesters": 2,
+        "htGoldMine": 1,
+        "htInn": 22,
+        "htMill": 16,
+        "htMoneyHouse": 2,
+        "htQuarry": 1,
+        "htSaltWell": 1,
+        "htSaltWorks": 3,
+        "htSawmill": 3,
+        "htSchool": 4,
+        "htStoneWorks": 3,
+        "htStore": 1,
+        "htSwine": 2,
+        "htVineyard": 2,
+        "htWeaponWorkshop": 1,
+        "htWoodcutters": 5
+      },
+      "civilians": 240,
+      "condition": {
+        "civilian": {
+          "atOrBelow600": 46,
+          "count": 240,
+          "meanCondition": 1021.6708333333,
+          "totalCondition": 245201.0
+        },
+        "military": {
+          "atOrBelow600": 0,
+          "count": 60,
+          "meanCondition": 2063.7833333333,
+          "totalCondition": 123827
+        }
+      },
+      "deliveries": 63705,
+      "formations": 5,
+      "hungerDeaths": 0,
+      "ingredientStock": {
+        "wtBrine": 0,
+        "wtCorn": 124,
+        "wtFish": 1,
+        "wtFlour": 85,
+        "wtGrapes": 12,
+        "wtPig": 13,
+        "wtRawMeat": 11,
+        "wtSalt": 1242
+      },
+      "military": 60,
+      "paidSchoolCopper": 2910,
+      "peopleWithTwoMeals": 300,
+      "periodFood": {
+        "actualRestored": {
+          "civilian": 31423.0,
+          "military": 5380
+        },
+        "consumed": 35775.0,
+        "consumedByRole": {
+          "civilian": {
+            "wtBread": 26,
+            "wtCuredMeat": 1,
+            "wtWine": 3
+          },
+          "military": {
+            "wtBread": 4
+          }
+        },
+        "produced": 30105.0,
+        "producedByWare": {
+          "wtBread": 24,
+          "wtCuredMeat": 1,
+          "wtSaltFish": 2,
+          "wtWine": 1
+        }
+      },
+      "population": 300,
+      "productions": 44871,
+      "realBirths": 291,
+      "realEquips": 60,
+      "recentFood": {
+        "consumed": 357885.0,
+        "produced": 368010.0
+      },
+      "roles": {
+        "utAnimalBreeder": 2,
+        "utBaker": 44,
+        "utBrewer": 2,
+        "utBuilder": 14,
+        "utButcher": 2,
+        "utCarpenter": 4,
+        "utFarmer": 22,
+        "utFisher": 3,
+        "utForester": 2,
+        "utMilitia": 60,
+        "utMiner": 1,
+        "utSaltWorker": 4,
+        "utSerf": 131,
+        "utStonecutter": 3,
+        "utStonemason": 1,
+        "utWoodcutter": 5
+      },
+      "serfs": 131,
+      "southConnector": {
+        "completed": 26,
+        "planned": 0,
+        "total": 26,
+        "westernConnected": true
+      },
+      "stableFrom": 1282000,
+      "staffedBuildings": {
+        "htBakery": 27,
+        "htBrewery": 2,
+        "htButchers": 2,
+        "htFarm": 20,
+        "htFishermans": 3,
+        "htForesters": 2,
+        "htGoldMine": 1,
+        "htMill": 16,
+        "htQuarry": 1,
+        "htSaltWell": 1,
+        "htSaltWorks": 3,
+        "htSawmill": 3,
+        "htStoneWorks": 3,
+        "htSwine": 2,
+        "htVineyard": 2,
+        "htWeaponWorkshop": 1,
+        "htWoodcutters": 5
+      },
+      "stock": {
+        "wtBread": 269,
+        "wtCuredMeat": 5,
+        "wtSaltFish": 3,
+        "wtWine": 2
+      },
+      "tick": 1485920
+    },
+    "fromTick": 0,
+    "gameplayPassed": false,
+    "humanDeaths": 0,
+    "initial": {
+      "buildings": {
+        "htInn": 1,
+        "htMoneyHouse": 1,
+        "htSchool": 1,
+        "htStore": 1
+      },
+      "civilians": 9,
+      "enemy": 0,
+      "military": 0,
+      "population": 9,
+      "roles": {
+        "utBuilder": 3,
+        "utSerf": 6
+      },
+      "serfs": 6
+    },
+    "mode": "peace",
+    "nativeCheckPassed": true,
+    "passed": false,
+    "scope": "formal peaceful native zero-death challenge",
+    "seed": 17,
+    "stable": {
+      "actualRestored": {
+        "civilian": 5992025.0,
+        "military": 1529296
+      },
+      "consumed": {
+        "wtBread": 5883,
+        "wtCuredMeat": 383,
+        "wtSaltFish": 55,
+        "wtWine": 443
+      },
+      "consumedByRole": {
+        "civilian": {
+          "wtBread": 4760,
+          "wtCuredMeat": 380,
+          "wtSaltFish": 54,
+          "wtWine": 441
+        },
+        "military": {
+          "wtBread": 1123,
+          "wtCuredMeat": 3,
+          "wtSaltFish": 1,
+          "wtWine": 2
+        }
+      },
+      "consumedPortions": 6764,
+      "delivered": {
+        "wtBread": 5890,
+        "wtCuredMeat": 623,
+        "wtSaltFish": 74,
+        "wtWine": 443
+      },
+      "formations": [
+        {
+          "facing": "S",
+          "squadId": 2,
+          "unitIds": [
+            26319,
+            26359,
+            26381,
+            26474,
+            26896,
+            26909,
+            26929,
+            27021,
+            27032,
+            27047,
+            26288,
+            26337
+          ],
+          "width": 4,
+          "x": 41,
+          "y": 15
+        },
+        {
+          "facing": "S",
+          "squadId": 7,
+          "unitIds": [
+            37510,
+            37551,
+            38178,
+            38222,
+            38276,
+            38322,
+            38382,
+            38715,
+            37197,
+            37392,
+            37416,
+            37448
+          ],
+          "width": 4,
+          "x": 32,
+          "y": 8
+        },
+        {
+          "facing": "S",
+          "squadId": 14,
+          "unitIds": [
+            64029,
+            64187,
+            64260,
+            65026,
+            65047,
+            65077,
+            65303,
+            65326,
+            65349,
+            62403,
+            63941,
+            63969
+          ],
+          "width": 4,
+          "x": 53,
+          "y": 24
+        },
+        {
+          "facing": "S",
+          "squadId": 15,
+          "unitIds": [
+            20920,
+            20936,
+            20947,
+            20964,
+            20983,
+            20998,
+            21175,
+            21192,
+            21210,
+            21231,
+            21244,
+            21266
+          ],
+          "width": 4,
+          "x": 41,
+          "y": 27
+        },
+        {
+          "facing": "S",
+          "squadId": 16,
+          "unitIds": [
+            62464,
+            62669,
+            62688,
+            63215,
+            63241,
+            63268,
+            63330,
+            63627,
+            63643,
+            62314,
+            63661,
+            62372
+          ],
+          "width": 4,
+          "x": 44,
+          "y": 19
+        }
+      ],
+      "hungerDeaths": 0,
+      "hungerDeathsAtStart": 0,
+      "members": [
+        {
+          "count": 20,
+          "id": 5,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 6,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 7,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 8,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 9,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 10,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 11,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 12,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 13,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 178,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 184,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 203,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 217,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 239,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 311,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 346,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 395,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 405,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 414,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 436,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 478,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 504,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 515,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 550,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 559,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 572,
+          "military": false
+        },
+        {
+          "count": 12,
+          "id": 578,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 593,
+          "military": false
+        },
+        {
+          "count": 14,
+          "id": 601,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 613,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 633,
+          "military": false
+        },
+        {
+          "count": 11,
+          "id": 751,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 775,
+          "military": false
+        },
+        {
+          "count": 11,
+          "id": 800,
+          "military": false
+        },
+        {
+          "count": 12,
+          "id": 827,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 857,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 881,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 915,
+          "military": false
+        },
+        {
+          "count": 10,
+          "id": 1011,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 1037,
+          "military": false
+        },
+        {
+          "count": 11,
+          "id": 1094,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 1108,
+          "military": false
+        },
+        {
+          "count": 15,
+          "id": 1124,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 2164,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 2779,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 4099,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 4141,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 4217,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 4231,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 4251,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 4263,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 4272,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 4390,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 4417,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 4435,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 4443,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 4575,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 4585,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 4754,
+          "military": false
+        },
+        {
+          "count": 10,
+          "id": 4969,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 4988,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 5049,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 5058,
+          "military": false
+        },
+        {
+          "count": 14,
+          "id": 5078,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 5123,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 5175,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 5210,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 5452,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 5542,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 5576,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 5615,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 5671,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 5692,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 5743,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 5894,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 5941,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 5964,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 6079,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 6096,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 6436,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 6457,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 6478,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 6549,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 6624,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 6864,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 6882,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 6926,
+          "military": false
+        },
+        {
+          "count": 13,
+          "id": 7158,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 7305,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 7335,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 7383,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 7494,
+          "military": false
+        },
+        {
+          "count": 13,
+          "id": 7649,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 7759,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 7777,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 7815,
+          "military": false
+        },
+        {
+          "count": 13,
+          "id": 7937,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 8076,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 8099,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 8162,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 8234,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 8386,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 8519,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 8546,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 8603,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 8910,
+          "military": false
+        },
+        {
+          "count": 11,
+          "id": 9037,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 9069,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 9124,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 9181,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 9302,
+          "military": false
+        },
+        {
+          "count": 11,
+          "id": 9417,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 9454,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 9520,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 9598,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 9662,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 9727,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 9790,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 10044,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 10157,
+          "military": false
+        },
+        {
+          "count": 24,
+          "id": 10848,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 10900,
+          "military": false
+        },
+        {
+          "count": 17,
+          "id": 10986,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 11847,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 12659,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 12679,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 12847,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 13904,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 13949,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 13960,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 13996,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 14007,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 14011,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 14023,
+          "military": false
+        },
+        {
+          "count": 24,
+          "id": 14155,
+          "military": false
+        },
+        {
+          "count": 14,
+          "id": 14461,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 15608,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 18204,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 18355,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 19249,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 19266,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 19279,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 19297,
+          "military": false
+        },
+        {
+          "count": 17,
+          "id": 19314,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 19323,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 19529,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 20920,
+          "military": true
+        },
+        {
+          "count": 20,
+          "id": 20936,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 20947,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 20964,
+          "military": true
+        },
+        {
+          "count": 20,
+          "id": 20983,
+          "military": true
+        },
+        {
+          "count": 20,
+          "id": 20998,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 21021,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 21175,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 21192,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 21210,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 21231,
+          "military": true
+        },
+        {
+          "count": 18,
+          "id": 21244,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 21266,
+          "military": true
+        },
+        {
+          "count": 20,
+          "id": 21304,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 21364,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 21424,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 21635,
+          "military": false
+        },
+        {
+          "count": 12,
+          "id": 21700,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 21740,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 21772,
+          "military": false
+        },
+        {
+          "count": 12,
+          "id": 21840,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 22835,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 22859,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 22869,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 22952,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 22963,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 22978,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 23864,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 23878,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 23891,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 23960,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 23965,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 23973,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 23995,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 24829,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 24840,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 24853,
+          "military": false
+        },
+        {
+          "count": 17,
+          "id": 24878,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 24892,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 24917,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 26062,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 26075,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 26099,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 26108,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 26132,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 26214,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 26288,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 26319,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 26337,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 26359,
+          "military": true
+        },
+        {
+          "count": 18,
+          "id": 26381,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 26474,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 26896,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 26909,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 26929,
+          "military": true
+        },
+        {
+          "count": 21,
+          "id": 26981,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 27021,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 27032,
+          "military": true
+        },
+        {
+          "count": 18,
+          "id": 27047,
+          "military": true
+        },
+        {
+          "count": 20,
+          "id": 28751,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 28768,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 28786,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 28873,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 28885,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 28909,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 29885,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 29902,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 29920,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 30012,
+          "military": false
+        },
+        {
+          "count": 17,
+          "id": 30025,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 30040,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 31280,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 32517,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 32580,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 32913,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 33226,
+          "military": false
+        },
+        {
+          "count": 12,
+          "id": 33525,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 33970,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 34080,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 34180,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 34358,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 34495,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 34773,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 34915,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 35222,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 35806,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 37197,
+          "military": true
+        },
+        {
+          "count": 18,
+          "id": 37392,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 37416,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 37448,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 37510,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 37551,
+          "military": true
+        },
+        {
+          "count": 23,
+          "id": 37826,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 38178,
+          "military": true
+        },
+        {
+          "count": 18,
+          "id": 38222,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 38276,
+          "military": true
+        },
+        {
+          "count": 18,
+          "id": 38322,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 38382,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 38715,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 42696,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 42736,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 42877,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 43038,
+          "military": false
+        },
+        {
+          "count": 24,
+          "id": 43207,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 43220,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 43310,
+          "military": false
+        },
+        {
+          "count": 23,
+          "id": 43451,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 43544,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 43626,
+          "military": false
+        },
+        {
+          "count": 22,
+          "id": 61108,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 61170,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 61200,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 61260,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 61547,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 61733,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 62314,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 62372,
+          "military": true
+        },
+        {
+          "count": 18,
+          "id": 62403,
+          "military": true
+        },
+        {
+          "count": 18,
+          "id": 62464,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 62669,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 62688,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 63215,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 63241,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 63268,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 63330,
+          "military": true
+        },
+        {
+          "count": 20,
+          "id": 63446,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 63484,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 63627,
+          "military": true
+        },
+        {
+          "count": 18,
+          "id": 63643,
+          "military": true
+        },
+        {
+          "count": 18,
+          "id": 63661,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 63928,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 63941,
+          "military": true
+        },
+        {
+          "count": 21,
+          "id": 63966,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 63969,
+          "military": true
+        },
+        {
+          "count": 18,
+          "id": 64029,
+          "military": true
+        },
+        {
+          "count": 18,
+          "id": 64074,
+          "military": false
+        },
+        {
+          "count": 18,
+          "id": 64135,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 64163,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 64187,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 64192,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 64254,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 64260,
+          "military": true
+        },
+        {
+          "count": 20,
+          "id": 65026,
+          "military": true
+        },
+        {
+          "count": 18,
+          "id": 65047,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 65077,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 65153,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 65247,
+          "military": false
+        },
+        {
+          "count": 20,
+          "id": 65273,
+          "military": false
+        },
+        {
+          "count": 19,
+          "id": 65303,
+          "military": true
+        },
+        {
+          "count": 20,
+          "id": 65326,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 65349,
+          "military": true
+        },
+        {
+          "count": 19,
+          "id": 65413,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 65429,
+          "military": false
+        },
+        {
+          "count": 21,
+          "id": 65434,
+          "military": false
+        }
+      ],
+      "noFoodImports": true,
+      "produced": {
+        "wtBread": 5876,
+        "wtCuredMeat": 322,
+        "wtSaltFish": 58,
+        "wtWine": 441
+      },
+      "producedPortions": 6697,
+      "steps": 203920,
+      "stock": {
+        "wtBread": 276,
+        "wtCuredMeat": 66,
+        "wtSaltFish": 0,
+        "wtWine": 4
+      },
+      "tick": 1282000
+    },
+    "stableFailures": {},
+    "tick": 1485920
+  },
+  "sourceHardAudit": "gameplay-formal300-v7-source-terminal-hard-audit.json",
+  "oldV6ReferenceRawComparisonStillFalse": true,
+  "oldReferenceDifferenceCause": "The prior SIGSTOP v6 snapshot includes the actual1485750 controller resume decision, flushed separately in strategy-changes, but its accepted-command row was still buffered. Current v7 source and bundle actually execute the same complete7992 persisted-command tape; no row is guessed or appended.",
+  "artifacts": {
+    "initial": {
+      "sourceSha256": "aa6f22e2b861fc4f8648f93e6da21e366fee29bd762fe2661ca5e3f58a14b54c",
+      "bundleSha256": "aa6f22e2b861fc4f8648f93e6da21e366fee29bd762fe2661ca5e3f58a14b54c",
+      "byteExact": true,
+      "sourceBytes": 469593,
+      "bundleBytes": 469593
+    },
+    "terminal": {
+      "sourceSha256": "7fc550e4064119149b87a08246b58b4a756979250f3f551d3ccab9ceb60fa139",
+      "bundleSha256": "fa43734a588cc0a1f6c8752d41563be0c59369aa22d222bd9f5a5aa3597691ed",
+      "byteExact": false,
+      "sourceBytes": 118732544,
+      "bundleBytes": 118732544
+    },
+    "commands": {
+      "sourceSha256": "da56298507e68c42a9bce5eea23211ba0596e06748dce4618e99bef8b72563a1",
+      "bundleSha256": "da56298507e68c42a9bce5eea23211ba0596e06748dce4618e99bef8b72563a1",
+      "byteExact": true,
+      "sourceBytes": 1057860,
+      "bundleBytes": 1057860
+    },
+    "events": {
+      "sourceSha256": "3a87c659d47dd95a6f1f47b98ff649ca1dbfa110d6d79e54600b9a93a8006ab6",
+      "bundleSha256": "c903ff1ec7ca77419fe7198c3c23f198fae7a6320837a90d815384eea1882382",
+      "byteExact": false,
+      "sourceBytes": 62894859,
+      "bundleBytes": 62894859
+    }
+  },
+  "fieldsIgnored": [],
+  "gameplayMigrationExact": false,
+  "storageEvidenceSeparate": "actual terminal native two-generation save/read/continued-reference regression",
+  "M6Complete": false,
+  "strictRaw": false,
+  "sameTickOriginalRefundTransactionEventMultisetExact": true,
+  "allOtherEventsAtIdenticalIndicesByteExact": true,
+  "actualOriginalSequenceDifferences": [
+    {
+      "journalLine": 453700,
+      "source": {
+        "destId": 1,
+        "kind": "refund",
+        "quantity": 2,
+        "reason": "demolition material salvage 50%",
+        "sourceId": 14316,
+        "tick": 1413120,
+        "ware": "wtTimber"
+      },
+      "bundle": {
+        "destId": 1,
+        "kind": "refund",
+        "quantity": 1,
+        "reason": "demolition material salvage 50%",
+        "sourceId": 14316,
+        "tick": 1413120,
+        "ware": "wtStone"
+      }
+    },
+    {
+      "journalLine": 453701,
+      "source": {
+        "destId": 1,
+        "kind": "refund",
+        "quantity": 1,
+        "reason": "demolition material salvage 50%",
+        "sourceId": 14316,
+        "tick": 1413120,
+        "ware": "wtStone"
+      },
+      "bundle": {
+        "destId": 1,
+        "kind": "refund",
+        "quantity": 2,
+        "reason": "demolition material salvage 50%",
+        "sourceId": 14316,
+        "tick": 1413120,
+        "ware": "wtTimber"
+      }
+    }
+  ],
+  "wholeStateStrictDifferenceAudit": "gameplay-formal300-v7-source-bundle-strict-differences.json",
+  "allPhysicalStateRngActorsCargoAndEveryOtherFieldExact": true,
+  "originalNondeterminismReproduction": "gameplay-original-refund-event-order-nondeterminism.json",
+  "semanticMigrationParityWithPreciselyListedOriginalRefundPermutation": true,
+  "eventsNeverRewrittenOrSorted": true
+}

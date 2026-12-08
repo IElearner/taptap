@@ -53,6 +53,8 @@
 - 300 人正常 HUD 的两分钟录像有 1,198 帧，涵盖 7 与 12 栋建筑两个镜头范围。完整世界与原版推进 1,602 步一致。矿点、桥和施工道路显示缓存更新后，同条件无录制测量平均从 23.97 提升至 29.68 FPS，p95 从 58.33 降至 47.38 毫秒。更新后的 Mac 版本完成 480 步独立原版世界对照。p95 仍高于 33.3 毫秒初始目标。[Mac 基线](validation/mac-local-migration-review.json) · [缓存对照](validation/deposit-transform-exact-regression.json) · [更新后实测](validation/mac-deposit-cache-review.json)
 - Mac 版复拍面包娘揉面和搬运工提桶行走，两段各 180 帧。抽查画面可见面包娘站在台边和搬运工摆腿，两段合计 120 步完整世界对照通过。[实录与源对照](validation/mac-deposit-cache-review.json)
 
+- 调度优化只对源寻路已证明双向连通的道路中心点延迟路线计算。600 步回放的完整世界、角色、货物逐字节一致，122 条延迟路线另由原寻路独立确认。300 人展示档、存档恢复及七个正式开局探针通过。四项历史机制夹具在原版和迁移版复现了相同错误。[路线与状态对照](validation/gameplay-mobile-road-deferral.json) · [正式开局和历史夹具](validation/gameplay-mobile-road-deferral-regression.json)
+
 ## 建议暂存与排除
 
 精确文件及快照SHA见 [delivery-final-stage-candidates.json](validation/delivery-final-stage-candidates.json)。分为本轮合同/清单、稳定可复核的QA工具与证据；这是建议清单，没有执行git add/commit/push。其他代理的战役实验、生成场景与原生SDK素材由Root按各自报告另审，不使用通配符全量暂存。

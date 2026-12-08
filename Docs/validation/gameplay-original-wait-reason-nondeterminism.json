@@ -1,0 +1,430 @@
+{
+  "schema": "original-wait-reason-natural-cross-vm-evidence-1",
+  "actualInputSlice": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-conquest-formal-auagc2lm/actual-missing-equipment-slice.json",
+  "actualInputSliceSha256": "7d575db3f717ec29f58dc4b329187cb411c0dc6de5ac2f3027906871f0a07603",
+  "originalSourceSha256": "e058425bba8c3d1de883229517aeba951e467dfcea8f7bc4e96cf4a5d288fec4",
+  "fixtureSha256": "1b263244ac0ff0107b41eb2fae28f7d88701c0ec0507664af5e7c19dacbaa410",
+  "independentUnmodifiedLuaVms": 24,
+  "naturalOriginalReasonCounts": {
+    "waiting for wtCrossbow": 10,
+    "waiting for wtIronArmor": 14
+  },
+  "twoDifferentNaturalOriginalOutputsObserved": true,
+  "allOtherExtractedWorldAndBuildingFieldsExact": true,
+  "samples": [
+    {
+      "actualOriginalDisplayReason": "waiting for wtCrossbow",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtIronArmor",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtCrossbow",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtIronArmor",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtIronArmor",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtIronArmor",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtIronArmor",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtCrossbow",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtCrossbow",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtIronArmor",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtIronArmor",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtCrossbow",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtIronArmor",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtCrossbow",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtIronArmor",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtCrossbow",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtIronArmor",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtIronArmor",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtCrossbow",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtCrossbow",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtIronArmor",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtIronArmor",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtCrossbow",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    },
+    {
+      "actualOriginalDisplayReason": "waiting for wtIronArmor",
+      "allWorldFieldsAndEventsExact": true,
+      "bothActuallyMissingWares": [
+        "wtCrossbow",
+        "wtIronArmor"
+      ],
+      "buildingId": 1297,
+      "extractedActualFunctionArgumentsOnly": true,
+      "formalStartingInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inputTick": 391901,
+      "inventoryQueueReservationsAndAllOtherBuildingFieldsExact": true,
+      "originalAuthorityFunctionUnmodified": true,
+      "schema": "original-barracks-wait-reason-pairs-natural-vm-1",
+      "unitType": "utCrossbowman"
+    }
+  ],
+  "classification": "Display-only selection between two simultaneously true blocking shortages in People.Barracks: its pairs(equipment) returns before any inventory, reservation, queue, unit, RNG, event or clock action. Actual successful equipment consumption separately iterates R.Keys(def.equipment). No supplied original current-profile conquest player/helper reads building.waitReason. This does not classify every other unit.waitReason field as display-only.",
+  "wholeFormalObservedChainEvidence": "gameplay-conquest-original-guard-failure-pair.json",
+  "strictWholeStateStillFalse": true,
+  "formalStartingInput": false,
+  "authorityOrLuaHashSeedChanged": false,
+  "passed": true
+}

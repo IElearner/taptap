@@ -1,0 +1,44 @@
+{
+  "schema": "strict-actual-state-field-differences-1",
+  "capturedUnixSeconds": 1796681951.9596858,
+  "left": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-6w38cqr0/source-run/failure-native-state.json",
+  "right": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-7vb1sg0q/bundle-run/last-native-state.json",
+  "leftSha256": "7fc550e4064119149b87a08246b58b4a756979250f3f551d3ccab9ceb60fa139",
+  "rightSha256": "fa43734a588cc0a1f6c8752d41563be0c59369aa22d222bd9f5a5aa3597691ed",
+  "strictWholeStateByteExact": false,
+  "totalDifferingFields": 4,
+  "allFieldsComparedWithoutExclusion": true,
+  "allDifferencesListed": true,
+  "differences": [
+    {
+      "path": "state.data.world.events.453710.quantity",
+      "left": 2,
+      "right": 1,
+      "leftExactTag": "i2",
+      "rightExactTag": "i1"
+    },
+    {
+      "path": "state.data.world.events.453710.ware",
+      "left": "wtTimber",
+      "right": "wtStone",
+      "leftExactTag": "swtTimber",
+      "rightExactTag": "swtStone"
+    },
+    {
+      "path": "state.data.world.events.453711.quantity",
+      "left": 1,
+      "right": 2,
+      "leftExactTag": "i1",
+      "rightExactTag": "i2"
+    },
+    {
+      "path": "state.data.world.events.453711.ware",
+      "left": "wtStone",
+      "right": "wtTimber",
+      "leftExactTag": "swtStone",
+      "rightExactTag": "swtTimber"
+    }
+  ],
+  "fieldsIgnored": [],
+  "authorityOrRulesChanged": false
+}

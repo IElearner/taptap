@@ -1,0 +1,58 @@
+{
+  "schema": "formal300-new-v7-source-terminal-preservation-1",
+  "capturedUnixSeconds": 1796681002.063145,
+  "runDirectory": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-6w38cqr0/source-run",
+  "actualNativeNew0": true,
+  "snapshotLoadedAsFormalInput": false,
+  "actualTerminalTick": 1485920,
+  "nativeCheckAtTerminal": true,
+  "terminationKind": "host expected-reference mismatch; no authority simulation error",
+  "originalUnflushedV6ReferenceMismatchRetained": true,
+  "originalV6VmStillSigstop": 42370,
+  "files": {
+    "initial.json": {
+      "bytes": 469593,
+      "sha256": "aa6f22e2b861fc4f8648f93e6da21e366fee29bd762fe2661ca5e3f58a14b54c"
+    },
+    "commands.jsonl": {
+      "bytes": 1057860,
+      "sha256": "da56298507e68c42a9bce5eea23211ba0596e06748dce4618e99bef8b72563a1"
+    },
+    "events.jsonl": {
+      "bytes": 62894859,
+      "sha256": "3a87c659d47dd95a6f1f47b98ff649ca1dbfa110d6d79e54600b9a93a8006ab6"
+    },
+    "progress.jsonl": {
+      "bytes": 2803433,
+      "sha256": "c7d295e47469a2bd5bd7f982bfaa3c3da64412e3d6b7e593d0227fc2ea027a2b"
+    },
+    "steering.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "failure-native-state.json": {
+      "bytes": 118732544,
+      "sha256": "7fc550e4064119149b87a08246b58b4a756979250f3f551d3ccab9ceb60fa139"
+    },
+    "failure.json": {
+      "bytes": 647,
+      "sha256": "f2a42522f4e191baa6dde135141ba6070134626555b8713282659f17007a51db"
+    },
+    "prefix-verification.json": {
+      "bytes": 89,
+      "sha256": "2c7b406cc68f22e533152e51f2ae6db1bafd945f61a1b127c1416c960e781266"
+    },
+    "fresh-v7-anchor-1300000.json": {
+      "bytes": 96138681,
+      "sha256": "941930805df7cdddaae7a7a12443cdfde0446185be5f8523e0fbb32fc3e1543c"
+    },
+    "fresh-v7-stable-1350000.json": {
+      "bytes": 102191315,
+      "sha256": "e34919116e117cbc212ea03055776acfd0ffdc38c734b7002fc9b47fd96dea6b"
+    }
+  },
+  "actualPersistedCommands": 7992,
+  "actualPersistedNativeEvents": 492340,
+  "currentSupportWorkerStoppedAfterAuthorityExited": 87502,
+  "rulesOrAuthorityFieldsChanged": false
+}

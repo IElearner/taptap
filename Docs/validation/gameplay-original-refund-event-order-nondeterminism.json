@@ -1,0 +1,1725 @@
+{
+  "schema": "original-refund-order-natural-cross-vm-evidence-1",
+  "capturedUnixSeconds": 1796682163.941992,
+  "actualArgumentSlice": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-6w38cqr0/actual-demolition-refund-args.json",
+  "actualArgumentSha256": "15665648c8d023ddd636472434494f19a6219f61f7bf5dbe7e59e156fa5e7a8b",
+  "frozenCommandsSourceSha256": "33b50530e078892f58f940a429fba0d401943a8aa3c401cd5b25f05801c3ee5f",
+  "independentUnmodifiedLuaVms": 24,
+  "naturalOriginalOrderCounts": {
+    "wtTimber then wtStone": 10,
+    "wtStone then wtTimber": 14
+  },
+  "twoNaturalOrdersObserved": true,
+  "allFinalInventoryFieldsExactAcrossAllVms": true,
+  "sameTickOriginalRefundEventMultisetExactAcrossAllVms": true,
+  "originalLogsSortedOrRewritten": false,
+  "globalLuaHashSeedChanged": false,
+  "classification": "The original refund transaction uses pairs(refund) to independently add real salvaged materials to different inventory keys and append same-tick records. R.Event only appends its event table. The actual complete New0 simulations differ in precisely this adjacent event permutation; every other world field, all physical inventories, RNG, actors and cargo remain equal. Raw sequence equality remains false.",
+  "samples": [
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtTimber",
+        "wtStone"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtTimber",
+        "wtStone"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtTimber",
+        "wtStone"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtStone",
+        "wtTimber"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtStone",
+        "wtTimber"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtTimber",
+        "wtStone"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtTimber",
+        "wtStone"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtStone",
+        "wtTimber"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtStone",
+        "wtTimber"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtStone",
+        "wtTimber"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtStone",
+        "wtTimber"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtStone",
+        "wtTimber"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtStone",
+        "wtTimber"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtTimber",
+        "wtStone"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtTimber",
+        "wtStone"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtTimber",
+        "wtStone"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtTimber",
+        "wtStone"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtStone",
+        "wtTimber"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtStone",
+        "wtTimber"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtStone",
+        "wtTimber"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtStone",
+        "wtTimber"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtStone",
+        "wtTimber"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtStone",
+        "wtTimber"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    },
+    {
+      "actualBuildingId": 14316,
+      "actualEvents": [
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 2,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtTimber"
+        },
+        {
+          "destId": 1,
+          "kind": "refund",
+          "quantity": 1,
+          "reason": "demolition material salvage 50%",
+          "sourceId": 14316,
+          "tick": 1413120,
+          "ware": "wtStone"
+        }
+      ],
+      "actualMaterialInvestment": {
+        "wtStone": 3,
+        "wtTimber": 4
+      },
+      "actualRefund": {
+        "wtStone": 1,
+        "wtTimber": 2
+      },
+      "allUnrelatedInventoryFieldsExact": true,
+      "extractedActualArgumentsOnly": true,
+      "formalAuthorityInput": false,
+      "globalLuaHashSeedChanged": false,
+      "inventoryAfter": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 11,
+        "wtTimber": 14,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "inventoryBefore": {
+        "wtAxe": 0,
+        "wtBread": 0,
+        "wtCopper": 6,
+        "wtCuredMeat": 29,
+        "wtRawStone": 3,
+        "wtSalt": 1180,
+        "wtSaltFish": 0,
+        "wtSkin": 285,
+        "wtStone": 10,
+        "wtTimber": 12,
+        "wtTrunk": 3,
+        "wtWine": 0
+      },
+      "originalRefundLoopVerbatim": "  for ware,n in pairs(refund)do store.inventory[ware]=(store.inventory[ware]or 0)+n;R.Event(w,'refund',ware,n,b.id,store.id,nil,'demolition material salvage 50%')end",
+      "randomDrawsInTransaction": 0,
+      "refundEventOrder": [
+        "wtTimber",
+        "wtStone"
+      ],
+      "schema": "original-refund-order-natural-vm-1",
+      "worldClockDoesNotAdvanceDuringTransaction": true
+    }
+  ],
+  "passed": true
+}

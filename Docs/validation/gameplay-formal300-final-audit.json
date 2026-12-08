@@ -1,0 +1,97 @@
+{
+  "schema": "formal300-m6b-final-pure-code-audit-1",
+  "capturedUnixSeconds": 1796682841.4052532,
+  "scope": "M6B formal New0 zero-death300 challenge: actual source and migrated bundle execution, physical/nutrition curves, native terminal saves and continued original recovery. Unity UI/performance/platform and demonstration-A acceptance remain the root separate evidence.",
+  "status": "passed-with-explicit-original-record-order-nondeterminism",
+  "documentedHardChecks": {
+    "formalNativeNew0WithFourBasicBuildingsAndNinePeople": true,
+    "bothActual300With240Civilians60Militia": true,
+    "bothAllHistoricalHumanDeathsZero": true,
+    "bothStableActualFive12Person4By3": true,
+    "bothEveryActualPersonTwoDistinctRealMeals": true,
+    "bothMaterialAndNutritionConservation": true,
+    "bothNoFoodOrIngredientImports": true,
+    "completeActual7992PublicCommandJournalsByteExact": true,
+    "allPhysicalStateRngActorsCargoAndOtherFieldsExact": true,
+    "sameTickRefundTransactionMultisetExact": true,
+    "actualTerminalTwoGenerationSaveRecoveryAnd250TickContinue": true,
+    "continuedRealPopulation300AndCumulativeDeathsZero": true,
+    "all311FrozenRuntimeFilesUnchanged": true
+  },
+  "M6BFormalGameplayAndNativeStorageComplete": true,
+  "sourceAndBundleActualTerminalTick": 1485920,
+  "firstActual300Tick": 1264004,
+  "continuousActual300Ticks": 221916,
+  "fiveFormationStableFromTick": 1282000,
+  "actualStableTicks": 203920,
+  "actualEveryPersonTwoMealsByTick": 1321000,
+  "nutritionWitness": {
+    "anchor": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-replay300-6w38cqr0/source-run/fresh-v7-anchor-1300000.json",
+    "anchorSha256": "941930805df7cdddaae7a7a12443cdfde0446185be5f8523e0fbb32fc3e1543c",
+    "fromTick": 1300000,
+    "toTick": 1485920,
+    "actualPriorSnapshotEventHistoryIsExactPrefix": true,
+    "same300LivingPeople": true,
+    "birthDeathOrEquipmentResets": [],
+    "initialTotalCondition": 363022.0,
+    "actualRestoredCondition": 6874553.0,
+    "actualRecordedConditionConsumption": 6868547,
+    "actualFinalTotalCondition": 369028.0,
+    "expectedFinalTotalCondition": 369028.0,
+    "conserved": true
+  },
+  "sourceNativeCpuSeconds": 13458.223421,
+  "bundleNativeCpuSeconds": 13724.423066,
+  "simulatedPlayerSecondsAtOriginal100msTick": 148592,
+  "simulationTimingOrRulesChanged": false,
+  "strictRawEquality": false,
+  "strictRawFailure": "Exactly four fields in world.events[453710/453711]: the same original1413120 demolition transaction records Timber2 and Stone1 in opposite adjacent order. No record is removed, sorted or rewritten. All other world fields, physical inventories, RNG, actors and cargo are exactly equal.",
+  "sourceNaturalNondeterminisms": [
+    {
+      "kind": "building waitReason selects one of multiple true shortages with pairs(equipment)",
+      "evidence": "gameplay-original-wait-reason-nondeterminism.json",
+      "currentM6FinalDifference": false
+    },
+    {
+      "kind": "same-tick demolition refund pairs(refund) append order",
+      "evidence": "gameplay-original-refund-event-order-nondeterminism.json",
+      "currentM6FinalDifference": true
+    }
+  ],
+  "unrequiredOldInventoryProxiesRetained": {
+    "source": {
+      "actualProductionCoversConsumption": false,
+      "actualEndingStockAtLeastStartingStock": false
+    },
+    "bundle": {
+      "actualProductionCoversConsumption": false,
+      "actualEndingStockAtLeastStartingStock": false
+    }
+  },
+  "earlierV6ExpectedReferenceStillRawFalse": true,
+  "earlierV6ReferenceExplanation": "The earlier paused VM executed and separately flushed its1485750 controller resume decision, but its command stream was not yet flushed after1485000. New source and bundle faithfully executed the same complete persisted7992-command tape, never a guessed appended row. Prior raw mismatch and old snapshot remain intact; PID42370 remains untouched.",
+  "original64MiBCapacityFailureRetained": "gameplay-formal300-native-save-capacity.json",
+  "boundedPublicCapacityRepairBytes": 268435456,
+  "nativeStorageProductBundleSha256": "b080e6ba993e1fd51f3c20e50dab554c4c4da9f02fc755e00e923ee73991bb45",
+  "nativeStorageExistingSnapshotPreWriteNeverRestoredOrEdited": true,
+  "nativeStorageUninterruptedRawRestoreFidelityClaimed": false,
+  "nativeStorageRestoreReference": "Original Game.Restore+Native.Attach; known derived navigation/legacy marker behavior explicitly retained. Both physical generation files and250tick continuation Source/product-bundle outputs are byte-exact.",
+  "nativeStorageGenerationTicks": [
+    1485920,
+    1485921
+  ],
+  "nativeStorageContinuedToTick": 1486171,
+  "evidence": [
+    "gameplay-formal300-v7-source-preservation.json",
+    "gameplay-formal300-v7-source-terminal-hard-audit.json",
+    "gameplay-formal300-v7-bundle-terminal-hard-audit.json",
+    "gameplay-formal300-v7-source-terminal-food-cycles.json",
+    "gameplay-formal300-v7-bundle-terminal-food-cycles.json",
+    "gameplay-formal300-v7-source-bundle-terminal-pair.json",
+    "gameplay-formal300-v7-source-bundle-strict-differences.json",
+    "gameplay-formal300-v7-source-held-strict-differences.json",
+    "gameplay-formal300-v7-native-two-generation-product-pair.json",
+    "gameplay-original-wait-reason-nondeterminism.json",
+    "gameplay-original-refund-event-order-nondeterminism.json"
+  ]
+}
