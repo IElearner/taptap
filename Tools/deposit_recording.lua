@@ -158,6 +158,27 @@ local function geometryVertices(g)
  end
  g.recordedVertices=rows;return rows
 end
+-- Private render-node cache only. Local TRS remains engine float32; the exact
+-- input-number comparisons also invalidate an unusual direct float64 mutation.
+local worldRevision=0
+local function worldTRS(n,p,q,s,parentRevision)
+ local a,b,c=n.position,n.rotation,n.scale
+ local signature=string.pack('<ffffffffff',a.x,a.y,a.z,b.x,b.y,b.z,b.w,c.x,c.y,c.z)
+ local old=n.exportTransform
+ if old and old.parentRevision==parentRevision and old.signature==signature
+  and old.ax==a.x and old.ay==a.y and old.az==a.z
+  and old.bx==b.x and old.by==b.y and old.bz==b.z and old.bw==b.w
+  and old.cx==c.x and old.cy==c.y and old.cz==c.z then
+  return old.p,old.q,old.s,old.revision
+ end
+ -- These are precisely the original operations and float32 boundaries. Do not
+ -- normalize, approximate, derive bounds or change multiplication order.
+ p=p+q*vec(n.position.x*s.x,n.position.y*s.y,n.position.z*s.z);q=q*n.rotation;s=vec(s.x*n.scale.x,s.y*n.scale.y,s.z*n.scale.z)
+ worldRevision=worldRevision+1
+ n.exportTransform={signature=signature,parentRevision=parentRevision,revision=worldRevision,p=p,q=q,s=s,
+  ax=a.x,ay=a.y,az=a.z,bx=b.x,by=b.y,bz=b.z,bw=b.w,cx=c.x,cy=c.y,cz=c.z}
+ return p,q,s,worldRevision
+end
 local function export(state,binary)
  local models,geometry={},{}
  local function emit(path,vertices,material,position,rotation,scale,shadow,color)
@@ -171,9 +192,10 @@ local function export(state,binary)
   geometry[path]=text(path)..string.pack('<I4I4',1+(shadow and 2 or 0),1)..text(desc)..string.pack('<I4',#vertices)..table.concat(packed)
   cachedChunks[path]={signature=signature,body=geometry[path]}
  end
- local function visit(n,path,p,q,s,enabled)
-  p=p+q*vec(n.position.x*s.x,n.position.y*s.y,n.position.z*s.z);q=q*n.rotation;s=vec(s.x*n.scale.x,s.y*n.scale.y,s.z*n.scale.z);enabled=enabled and n.enabled~=false and not n.removed
-  path=path..'/'..n.name;if not enabled then return end
+ local function visit(n,path,p,q,s,enabled,parentRevision)
+  if not enabled or n.enabled==false or n.removed then return end
+  local revision;p,q,s,revision=worldTRS(n,p,q,s,parentRevision)
+  path=path..'/'..n.name
   for i,d in ipairs(n.drawables)do if d.enabled~=false then
    if #d.model.shapes>0 then for j,g in ipairs(d.model.shapes)do emit(path..'/Generated'..i..'-'..j,geometryVertices(g),d.material or d.materials[j],p,q,s,d.castShadows,true)end
    else local materials={};for j,m in ipairs(d.materials)do materials[j]=descriptor(m)end;if d.material then materials[1]=descriptor(d.material)end
@@ -181,9 +203,9 @@ local function export(state,binary)
    end
   end end
   for i,g in ipairs(n.geometries)do if g.enabled~=false then for j,group in ipairs(g.groups)do emit(path..'/Custom'..i..'-'..j,group.vertices,group.material or g.material,p,q,s,g.castShadows)end end end
-  for _,c in ipairs(n.children)do visit(c,path,p,q,s,enabled)end
+  for _,c in ipairs(n.children)do visit(c,path,p,q,s,enabled,revision)end
  end
- visit(state.scene,'',vec(),quat(),vec(1,1,1),true)
+ visit(state.scene,'',vec(),quat(),vec(1,1,1),true,0)
  local chunks={};for path,body in pairs(geometry)do if lastGeometry[path]~=body then chunks[#chunks+1]=body end end
  for path in pairs(lastGeometry)do if not geometry[path]then chunks[#chunks+1]=text(path)..string.pack('<I4I4',0,0);cachedChunks[path]=nil end end
  table.sort(chunks);stream='MKG2'..string.pack('<I4',#chunks)..table.concat(chunks);lastGeometry=geometry

@@ -1,0 +1,21 @@
+{
+  "allFrameAndMKG2BytesExact": true,
+  "baseline": {
+    "meanMs": 9.188516129032,
+    "medianMs": 3.7920000000007,
+    "n": 155,
+    "p95Ms": 4.0559999999985
+  },
+  "candidate": {
+    "meanMs": 5.8743290322581,
+    "medianMs": 0.96100000000021,
+    "n": 155,
+    "p95Ms": 1.180999999999
+  },
+  "frames": 168,
+  "nativeF32": true,
+  "nativeWire": true,
+  "sourceTick": 577160,
+  "scope": "Alternating order in one production Lua VM across 160 actual ticks and renderer reset, visibility/detail transitions, bridge, roadwork and removal. Includes the complete model/audit binary and MKG2 streams.",
+  "playerPerformanceMeasured": false
+}
