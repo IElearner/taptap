@@ -165,7 +165,7 @@ function api.Attach(session)
 end
 function api.State()return assert(state)end
 function api.BeforeStep()snapshot(assert(state,'Presentation is not attached'))end
-function api.Frame(alpha,paused,engineDelta,frameToken,binary)
+function api.Frame(alpha,paused,engineDelta,frameToken,binary,onlyVisibleRooms)
  local s=assert(state,'Presentation is not attached')
  s.world.paused=paused;s.accumulator=alpha*Native.wallStepSeconds
  s.time=s.world.tick*Game.stepSeconds+(paused and 0 or alpha*Game.stepSeconds)
@@ -261,7 +261,13 @@ function api.Frame(alpha,paused,engineDelta,frameToken,binary)
   for id,b in pairs(s.world.buildings)do frame.buildings[id].roofVisibility=production.Roofs(s,b);frame.buildings[id].nodes=production.Nodes(s.buildings[id])end
  end
  if productionObjects then frame.productionObjects=productionObjects.Frame(s)end
- if rooms then frame.rooms=rooms.Frame(s,animationActors)end
+ if rooms then
+  frame.rooms=rooms.Frame(s,animationActors)
+  if onlyVisibleRooms then
+   -- Match TownRoomView before encoding; keep the source graph and geometry publication.
+   for id,room in pairs(frame.rooms.rooms)do if room.visible==false then frame.rooms.rooms[id]=nil end end
+  end
+ end
  if money then frame.moneyHouse=money.Frame()end
  frame.visualSelection=s.visualSelection
  if binary then assert(binaryEncoder,'Presentation binary transport is not configured');return binaryEncoder(frame)end

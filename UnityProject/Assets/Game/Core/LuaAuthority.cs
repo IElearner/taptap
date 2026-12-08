@@ -54,11 +54,11 @@ namespace MerchantKnights.Core
             if(!presentationEnabled)throw new InvalidOperationException("Presentation is not enabled.");
             vm.Execute("__mk_presentation_binary=(function()\n"+adapter+"\nend)();__mk_presentation.Binary(__mk_presentation_binary.Encode);return ''");presentationBinaryEnabled=true;
         }
-        public byte[] PresentationFrameBinary(double interpolationFraction,bool paused=false,double engineDelta=0,long frameToken=0)
+        public byte[] PresentationFrameBinary(double interpolationFraction,bool paused=false,double engineDelta=0,long frameToken=0,bool onlyVisibleRooms=false)
         {
             if(!presentationBinaryEnabled)throw new InvalidOperationException("Presentation binary transport is not enabled.");
             if(double.IsNaN(interpolationFraction)||interpolationFraction<0||interpolationFraction>1)throw new ArgumentOutOfRangeException(nameof(interpolationFraction));
-            return vm.ExecuteBytes("return __mk_presentation.Frame("+interpolationFraction.ToString("R",CultureInfo.InvariantCulture)+","+(paused?"true":"false")+","+engineDelta.ToString("R",CultureInfo.InvariantCulture)+","+frameToken.ToString(CultureInfo.InvariantCulture)+",true)");
+            return vm.ExecuteBytes("return __mk_presentation.Frame("+interpolationFraction.ToString("R",CultureInfo.InvariantCulture)+","+(paused?"true":"false")+","+engineDelta.ToString("R",CultureInfo.InvariantCulture)+","+frameToken.ToString(CultureInfo.InvariantCulture)+",true,"+(onlyVisibleRooms?"true":"false")+")");
         }
         public string PresentationFrame(double interpolationFraction, bool paused = false,double engineDelta=0,long frameToken=0)
         {

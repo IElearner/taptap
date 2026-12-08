@@ -99,5 +99,22 @@
   "limits": [
     "Work and pickup are the measured mesh cases. Tool-rack contacts and every arbitrary approach are outside the mesh sweep.",
     "The mine shots are a local visual and authority check. They do not authorize the overall migration release."
-  ]
+  ],
+  "modernCoalBank": {
+    "buildCommit": "6afb5e3",
+    "townSource": "Formally played New0 to 300 and constructed the coal mine through public commands from the original tick 1300000 town.",
+    "originalCoalWorkAnimationBankHitSamples": 63,
+    "originalCoalPickupAnimationBankHitSamplesAfterCanonicalFix": 85,
+    "candidateCoalWorkBankHitSamples": 0,
+    "candidateCoalPickupBankHitSamples": 0,
+    "playerEvidence": "PlayerModernCoalTerrace",
+    "playerFrames": 120,
+    "exactSourceTicks": 40
+  },
+  "modernIronBank": {
+    "candidateWorkSamples": 84,
+    "candidatePickupSamples": 85,
+    "proceduralRockIntersections": 0,
+    "scope": "Native actual modern geological district, original legal construction and staffed collection through public commands."
+  }
 }

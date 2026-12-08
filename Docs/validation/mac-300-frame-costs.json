@@ -238,5 +238,51 @@
     "Phase timers are nested. The named phase averages cannot all be added.",
     "The paused run isolates frames without simulation ticks. No paused result is counted toward migration acceptance.",
     "Repeat-byte percentage is a transport opportunity, not a measured speed-up."
-  ]
+  ],
+  "prototypes": {
+    "compareEveryRoomRow": {
+      "delta1": {
+        "median": 9.516000000005,
+        "p95": 9.7459999999998
+      },
+      "delta2": {
+        "median": 9.5039999999997,
+        "p95": 9.7790000000018
+      },
+      "deltaBytes": 40073821,
+      "direct1": {
+        "median": 8.4450000000018,
+        "p95": 8.6770000000058
+      },
+      "direct2": {
+        "median": 8.4569999999999,
+        "p95": 9.2259999999982
+      },
+      "dynamicFullFramesReconstructedExact": 75,
+      "fullBytes": 68504898
+    },
+    "omitAlreadyHiddenRooms": {
+      "delta1": {
+        "median": 7.7159999999949,
+        "p95": 8.0919999999978
+      },
+      "delta2": {
+        "median": 7.8229999999948,
+        "p95": 10.316000000003
+      },
+      "deltaBytes": 41849911,
+      "direct1": {
+        "median": 8.8420000000013,
+        "p95": 12.521999999997
+      },
+      "direct2": {
+        "median": 8.7800000000016,
+        "p95": 9.9710000000002
+      },
+      "dynamicFrames": 75,
+      "fullBytes": 68504898,
+      "omittedRooms": 8111
+    },
+    "note": "The room comparison is byte-exact in the trial but adds roughly 1 ms to Lua CPU. The selected optimization omits only rooms that the live Unity view already skips."
+  }
 }

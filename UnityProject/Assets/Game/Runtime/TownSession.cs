@@ -206,7 +206,7 @@ namespace MerchantKnights.Runtime
         {
             if(CameraRig){var camera=CameraRig.Snapshot();camera["cameraMoving"]=CameraRig.Moving;camera["displayWidth"]=(double)CameraRig.DisplayWidth;camera["displayHeight"]=(double)CameraRig.DisplayHeight;camera["pixelRatio"]=(double)TownDisplayMetrics.PixelRatio(InterfaceView?InterfaceView.PixelRatio:1);camera["viewClock"]=Time.realtimeSinceStartupAsDouble;Authority.PresentationCamera(camera);}
             double delta=presentationEngineDelta;presentationEngineDelta=0;long timer=TimerStart();
-            byte[] payload=Authority.PresentationFrameBinary(clock.Accumulator/SimulationClock.WallStepSeconds,clock.Paused,delta,++presentationFrameToken);Timed(ref timer,"lua-frame-and-binary-encode");
+            byte[] payload=Authority.PresentationFrameBinary(clock.Accumulator/SimulationClock.WallStepSeconds,clock.Paused,delta,++presentationFrameToken,onlyVisibleRooms:true);Timed(ref timer,"lua-frame-and-binary-encode");
             var result=PresentationBinaryCodec.DecodeTable(payload,stringPool:frameStrings);Timed(ref timer,"managed-frame-binary-decode");return result;
         }
         private IEnumerable<string> RequiredModels(LuaTable value)
