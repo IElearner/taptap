@@ -17,6 +17,7 @@ local Scene=require('scheme1.Scene')
 local Native=require('scheme1.NativeSession')
 local World=require('scheme1.World')
 local Deposits=require('data.DepositsV1')
+local QuarryClearance=require('Tools.quarry_collection_clearance')
 local Game=require('reborn.Game')
 local Codec=require('platform.Codec')
 local function upvalue(fn,wanted)
@@ -196,6 +197,7 @@ function api.Frame(alpha,paused,engineDelta,frameToken,binary)
  for id,u in pairs(s.world.units)do
   if u.alive then
    local p=pose(s,u)
+   QuarryClearance.ApplyPose(s.world,u,p)
    if rooms then rooms.AttachPose(s,id,p)end
    if mounted then mounted.AttachPose(id,p)end
    -- Preserve the upstream phase accumulator shared by near and distant actors.

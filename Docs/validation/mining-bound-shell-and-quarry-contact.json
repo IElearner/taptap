@@ -1,0 +1,139 @@
+{
+  "schema": "bound-deposit-shell-and-quarry-contact-1",
+  "scope": "Frozen geometry, full collection clips and actual legally replayed worlds. Candidate Player recording pending.",
+  "rootCauses": [
+    "Original Buildings.Create uses the deposit building shell and bound exterior after binding. Previous Unity chose the ordinary prefabs and exteriors while rendering the geological core.",
+    "Original Scene holds a previously drawn near pose while the next pose resources load. Previous Unity could immediately switch to the distant renderer; previous manual closeup capture omitted its instanced draw.",
+    "Original assembled bound quarry still has a body/structure intersection during the original collection clips after the duplicate shell is removed."
+  ],
+  "sourceLegalReplay": {
+    "initialTick": 0,
+    "finalTick": 34500,
+    "publicCommandsExact": 187,
+    "quarryActor": 436,
+    "quarryCollectionTick": 30504,
+    "goldActor": 478,
+    "goldCollectionTick": 33942,
+    "quarryInputSHA256": "8de544969c6269be73a8750ab3666b97d785cdfeea36a6fcc9e937bf25960a1b",
+    "goldInputSHA256": "33b616d46b15c1a802bd8ea006ac98adafe66a94d8904457bf6194bd51b4f940"
+  },
+  "shellMeshComparison": [
+    {
+      "kind": "htQuarry",
+      "prefab": "interiors-v1/buildings/htQuarry/Prefab.xml",
+      "usingBoundShell": false,
+      "bodyFrames": 27,
+      "hitFrames": 17,
+      "bodyEdgeTriangleIntersections": 1257
+    },
+    {
+      "kind": "htQuarry",
+      "prefab": "deposits-v1/htQuarry/BuildingShell.xml",
+      "usingBoundShell": true,
+      "bodyFrames": 27,
+      "hitFrames": 17,
+      "bodyEdgeTriangleIntersections": 998
+    },
+    {
+      "kind": "htGoldMine",
+      "prefab": "interiors-v1/buildings/htGoldMine/Prefab.xml",
+      "usingBoundShell": false,
+      "bodyFrames": 9,
+      "hitFrames": 9,
+      "bodyEdgeTriangleIntersections": 804
+    },
+    {
+      "kind": "htGoldMine",
+      "prefab": "deposits-v1/htGoldMine/BuildingShell.xml",
+      "usingBoundShell": true,
+      "bodyFrames": 9,
+      "hitFrames": 9,
+      "bodyEdgeTriangleIntersections": 352
+    }
+  ],
+  "quarryPresentationCorrection": {
+    "renderedTranslationMetres": [
+      0,
+      0,
+      0.22
+    ],
+    "threeOutputWorkpiecesMoveWithWorker": true,
+    "sourceWorldActorsAndCargoBitExact": true,
+    "displayedNearPoseRetainedDuringPendingReadiness": true,
+    "denseSkinnedSamples": [
+      {
+        "clip": "collectOutput_htQuarry_wtRawStone_1",
+        "nearSkinSamples": 85,
+        "position": [
+          -1.18,
+          0.045,
+          0.43
+        ],
+        "hitsByOffset": {
+          "0": {
+            "frames": 64,
+            "points": 9212
+          },
+          "0.22": {
+            "frames": 0,
+            "points": 0
+          },
+          "0.24": {
+            "frames": 0,
+            "points": 0
+          }
+        }
+      },
+      {
+        "clip": "collectOutput_htQuarry_wtRawStone_2",
+        "nearSkinSamples": 85,
+        "position": [
+          -1.18,
+          0.045,
+          0.707
+        ],
+        "hitsByOffset": {
+          "0": {
+            "frames": 14,
+            "points": 3261
+          },
+          "0.22": {
+            "frames": 0,
+            "points": 0
+          },
+          "0.24": {
+            "frames": 0,
+            "points": 0
+          }
+        }
+      },
+      {
+        "clip": "collectOutput_htQuarry_wtRawStone_3",
+        "nearSkinSamples": 85,
+        "position": [
+          -1.18,
+          0.045,
+          0.43
+        ],
+        "hitsByOffset": {
+          "0": {
+            "frames": 66,
+            "points": 8775
+          },
+          "0.22": {
+            "frames": 0,
+            "points": 0
+          },
+          "0.24": {
+            "frames": 0,
+            "points": 0
+          }
+        }
+      }
+    ],
+    "bakedBodyFramesCompared": 27,
+    "bakedBodyFramesCrossingAfterChange": 0
+  },
+  "coalAndIron": "The sampled source work loops, enter/exit and tool stages were checked. The tool rack contact occurs in the source assets. Those phases are outside the quarry collection adjustment.",
+  "goldMine": "The bound shell removes the repeated core surface. Several source collection samples intersect the shelf; a horizontal translation comparable to the quarry shift would move the ore beyond its support."
+}
