@@ -1,0 +1,92 @@
+{
+  "schema": "stables-contact-delivery-contract-smoke-1",
+  "passed": true,
+  "checks": [
+    {
+      "case": "three-resource-baseline",
+      "passed": true,
+      "failureTypes": []
+    },
+    {
+      "case": "reject-stale-contact-resource",
+      "passed": true,
+      "failureTypes": [
+        "stale-render-recording-adapter"
+      ]
+    },
+    {
+      "case": "reject-navigation-data-sha",
+      "passed": true,
+      "failureTypes": [
+        "invalid-stables-contact-input"
+      ]
+    },
+    {
+      "case": "reject-near-model-geometry",
+      "passed": true,
+      "failureTypes": [
+        "invalid-stables-contact-input"
+      ]
+    },
+    {
+      "case": "reject-gait-animation-geometry",
+      "passed": true,
+      "failureTypes": [
+        "invalid-stables-contact-input"
+      ]
+    },
+    {
+      "case": "reject-far-model-geometry",
+      "passed": true,
+      "failureTypes": [
+        "invalid-stables-contact-input"
+      ]
+    },
+    {
+      "case": "reject-unpinned-far-model",
+      "passed": true,
+      "failureTypes": [
+        "invalid-stables-contact-input"
+      ]
+    },
+    {
+      "case": "reject-source-path-traversal",
+      "passed": true,
+      "failureTypes": [
+        "invalid-stables-contact-input"
+      ]
+    },
+    {
+      "case": "reject-missing-context-resource",
+      "passed": true,
+      "failureTypes": [
+        "missing-stables-contact-resource"
+      ]
+    },
+    {
+      "case": "restored-three-resource-baseline",
+      "passed": true,
+      "failureTypes": []
+    }
+  ],
+  "resourceNames": [
+    "LegacyStablesLeadContact.lua.txt",
+    "LegacyStablesLeadPaths.lua.txt",
+    "LegacyStablesContactContext.lua.txt"
+  ],
+  "sourceGeometryAndAnimationFiles": 24,
+  "moduleSHA256": {
+    "Tools/stables_lead_contact.lua": "508a20984fb6811ee58858ff44d2eae98c61a38455db4fa0d5e4bba4dc99fae2",
+    "Tools/stables_contact_context.lua": "a685e52fa375477db6efe1ee800899b06e7382c6fa1bd415a8c011a334fec6f5",
+    "Tools/stables_lead_paths.lua": "8c44f3527d893fb10405a7af4f817be6646e74ab3e35965695ebf44e7102a93a"
+  },
+  "manifestSHA256": "2aa65bbeaaac540b2f4ed1a71cba54d0eec8e21c6701637ef40072907c9c206b",
+  "pathProducerPresentAndHashChecked": true,
+  "pathSearchOrGeometryReplayRerun": false,
+  "formalClassification": "User-authorized original-defect presentation improvement, not frozen original navigation or simulation rules",
+  "AssetsModified": false,
+  "OriginalInputsModified": false,
+  "UnityLaunched": false,
+  "GPUUsed": false,
+  "scope": "Packaging/hash failure checks in disposable filename-whitelisted source view, not validation of portal navigation or GPU contact."
+}

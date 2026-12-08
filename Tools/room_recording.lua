@@ -1,7 +1,7 @@
 -- SPDX-License-Identifier: AGPL-3.0-only
 -- The fixture/dining/nursery/pen projection owns independent SDK views; the
 -- original architecture and production workpieces remain in their existing renderers.
-local R={};local SDK;local bound;local rooms={};local scene
+local R={};local contacts;local SDK;local bound;local rooms={};local scene
 local SwineContact=require('Tools.swine_contact')
 local A=require('scheme1.Assets');local W=require('scheme1.World');local Library=require('scheme1.Library')
 local B=require('scheme1.Buildings');local ServiceStock=require('scheme1.ServiceStock')
@@ -13,6 +13,7 @@ end
 local loadDetail=original(B.Update,'loadDetail');local unloadDetail=original(B.Update,'unloadDetail')
 local groupWares=original(B.Update,'groupWares');local stock=original(B.Update,'stock')
 function R.Configure(sdk)SDK=sdk end
+function R.Contacts(recorder)contacts=recorder end
 function R.Reset()rooms={};bound=nil;scene=nil end
 function R.Bind(buildings)
  assert(SDK,'Configure room recorder with shared production SDK')
@@ -157,6 +158,7 @@ end
 local shared={'tools','nursery','dining','serviceStock','animals','distantAnimals','nearLoaded','cutaway','renderVisible'}
 function R.BeforeActors(state,selection)
  R.Bind(state.buildings);selection=selection or state.visualSelection
+ if contacts then contacts.BeginFrame(state)end
  return SDK.WithSDK(function()
   local live={}
   for id,b in pairs(state.world.buildings)do if b.state=='complete'then
@@ -172,6 +174,7 @@ function R.BeforeActors(state,selection)
    if not far and not view.nearLoaded then loadDetail(scene,state.world,view)end
    A.SetEnabled(view.detail,not far);A.SetEnabled(view.root,not far)
    updateRoom(view,scene,state.world,state.time or 0,far,flowFor(state,b))
+   if contacts then contacts.Doors(state,view)end
    local target=state.buildings[id]
    if target then for _,key in ipairs(shared)do target[key]=view[key]end;target.roomView=view end
   end end

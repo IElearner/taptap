@@ -1,0 +1,14 @@
+{
+  "schema": "stables-size-source-check-1",
+  "actualSnapshotTick": 600575,
+  "targetBeastIndex": 1,
+  "actualAge": 0,
+  "originalStallFormula": ".50 + age * .125",
+  "actualStallScale": 0.5,
+  "nearAndFarUseSameOriginalScale": true,
+  "adultLedHorseScale": 1,
+  "extraMigrationShrinkApplied": false,
+  "originalSource": "scheme1/Buildings.lua:814",
+  "sourceSHA256": "b8e478f1771d204413d25c936a0ba0ebb914c30f4d9425ea8206481f9cb5c7d8",
+  "scope": "Screenshot is actual early-age animal; not a claim that every stall state is already an adult."
+}

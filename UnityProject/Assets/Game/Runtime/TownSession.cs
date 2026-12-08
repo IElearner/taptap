@@ -91,6 +91,7 @@ namespace MerchantKnights.Runtime
             Authority.EnableDeposits(Resources.Load<TextAsset>("LegacyDeposits.lua").text,Resources.Load<TextAsset>("LegacyDepositsData").text);
             Authority.EnableProductionObjects(Resources.Load<TextAsset>("LegacyProductionObjects.lua").text,Resources.Load<TextAsset>("LegacyProductionObjectsData").text,Resources.Load<TextAsset>("LegacyRooms.lua").text);
             Authority.EnableActorRenderers(Resources.Load<TextAsset>("LegacyMounted.lua").text,Resources.Load<TextAsset>("LegacyDistantActors.lua").text,Resources.Load<TextAsset>("LegacyDistantActorsData").text,Resources.Load<TextAsset>("LegacyActorReadiness.lua").text,Resources.Load<TextAsset>("LegacyActorReadinessData").text,Resources.Load<TextAsset>("LegacyActorLines.lua").text);
+            Authority.EnableStablesContact(Resources.Load<TextAsset>("LegacyStablesLeadContact.lua").text,Resources.Load<TextAsset>("LegacyStablesLeadPaths.lua").text,Resources.Load<TextAsset>("LegacyStablesContactContext.lua").text);
             Authority.EnablePoseTransitions(Resources.Load<TextAsset>("LegacyPoseTransitions.lua").text);
             Authority.EnableSourceEffects(Resources.Load<TextAsset>("LegacySourceEffects.lua").text,Resources.Load<TextAsset>("LegacySourceEffectsData").text);
             Authority.EnableNight(Resources.Load<TextAsset>("LegacyNight.lua").text,Resources.Load<TextAsset>("LegacyNightData").text,Resources.Load<TextAsset>("LegacyNightModels.lua").text,Resources.Load<TextAsset>("LegacyNightQuality.lua").text);

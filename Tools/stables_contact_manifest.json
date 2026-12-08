@@ -1,0 +1,63 @@
+{
+  "schema": "stables-contact-display-binding-1",
+  "classification": "User-authorized original-defect presentation improvement, not frozen original navigation or simulation rules",
+  "direction": "outbound horse only",
+  "stablePrefab": "building-roofs-v1/finished/htStables/Prefab.xml",
+  "sourceSHA256": {
+    "building-roofs-v1/finished/htStables/Prefab.xml": "6440b6cd5b4b6e624e821256e70cc12f0df244b05ca18b1ef684eeb496a0d727",
+    "building-roofs-v1/htStables/RoofHayHall.mdl": "c2614ad58c30092d8c3a1767631b06ce4d64f1a942d844a41aefd2d88e7e45c8",
+    "building-roofs-v1/htStables/RoofLoadingDormer.mdl": "9a723b76ccf3dff3f7b9c08204325549c6d69e905239764caa140ede70285803",
+    "interiors-v1/buildings/htStables/Meshes/InteriorsV1.mdl": "b2d2df7939671a3fa3b4a0c29a579529737fabb4f5b32ca7a0cb58a879e771d3",
+    "interiors-v1/buildings/htStables/Meshes/Structure.mdl": "7cc3bba3741e166528ecd7a74252be6dab12ed524beec3e5f1c52a860c955fe8",
+    "scheme1-v5/buildings/htStables/Meshes/Door.mdl": "a50e9952612a61dc581fa0b3a31ac55a1d68ada00c374cdbfb0835d325edcf6e",
+    "scheme1-v5/buildings/htStables/Meshes/DoorRight.mdl": "bbea852814eff5ff24f53705e399eaa0a50b17da6b24e53bebae0eaa2b49c50b",
+    "scheme1-v5/buildings/htStables/Meshes/FlameLantern.mdl": "6400a2c47bf2dd080aaa5941609f10ce6aafc7e172dfbb8115c2b44525e5790f",
+    "scheme1-v5/buildings/htStables/Meshes/MossFootings.mdl": "e8bc2955bba2e4f2352e191864cf94a82a449e0ab473ce6967d7126359ba1ee0",
+    "scheme1-v5/buildings/htStables/Meshes/RoofHorseBanner.mdl": "c9dbd12b396bcb1d821395917849d2af5b4570f4bbc4e0d25a562ec232475888",
+    "scheme1-v5/buildings/htStables/Meshes/RoofStableFront.mdl": "e9c75aec2a55a8205e10ec057860a4480a0947c293440a994b4f6d7a3259c1dc",
+    "scheme1-v5/buildings/htStables/Meshes/RoofStableLoadingGallery.mdl": "32a8cab2f661623e45ff57613ebad62ff06705db01d14cf8e67f279575c2368b",
+    "scheme1-v5/buildings/htStables/Meshes/Stair.mdl": "9d5ce5288eb756d442ee39cb97cebdf9fdd4396198d4a7632d73f50ac002818a",
+    "scheme1-v5/buildings/htStables/Meshes/StallGate1.mdl": "912c75fc78440ec558ce9ef5a1d9994b9e72e644341ca0f65aea51a0e528c381",
+    "scheme1-v5/buildings/htStables/Meshes/StallGate2.mdl": "4f2966d0972bac5c02d745435581995b5eca9fbb5331124ce59f7d50db5321a3",
+    "scheme1-v5/buildings/htStables/Meshes/StallGate3.mdl": "6a2553c7da48f2965c44740ced50035da4bf89d75142fde84aca0b6a1f86b85b",
+    "scheme1-v5/buildings/htStables/Meshes/StallGate4.mdl": "7976bb75f4ca01e1388efaa800de81a0ffb3602023ce2d4d126eca7afdee3d1e",
+    "scheme1-v5/buildings/htStables/Meshes/UpperHayLoft.mdl": "64d70f655fd36a1b28b934e123ef219177775ee23cb78ac6748d4aa634467eef",
+    "scheme1-v5/buildings/htStables/Meshes/UpperLanding.mdl": "6515748dfa45c81386764eca94c453767273b4071a058d4913f81997a3020ff0",
+    "tripo-animals-v1/active.json": "fa65e104ed9c6d5f6adcbae8c43e21d38469a4fbd62d34a7b709554dba48b5e8",
+    "tripo-animals-v1/district/horse/404d0276f17b3d/Distant/Distant.mdl": "491422103845db1cc54dfdf4e1e11cb7e6cd2a36ffb2f8ae17882c0f95c9a687",
+    "tripo-animals-v1/leading/horse/13c9769c95b56b/Prefab.xml": "f2558d394e2c2675c40350679aa01033ae553480c87c2034ef11d564dd4297fc",
+    "tripo-animals-v1/leading/horse/13c9769c95b56b/Walk/Walk.mdl": "eee3e76300a988995d419ff5a83db470229d4d6c09b04f88b3b7e6453fb862cf",
+    "tripo-animals-v1/leading/horse/13c9769c95b56b/Walk/lead_walk.ani": "febcd65e0da20e04296c023a5daa2b0935a650c256203d73e5762a8a7042a15f"
+  },
+  "moduleSHA256": {
+    "Tools/stables_lead_contact.lua": "508a20984fb6811ee58858ff44d2eae98c61a38455db4fa0d5e4bba4dc99fae2",
+    "Tools/stables_contact_context.lua": "a685e52fa375477db6efe1ee800899b06e7382c6fa1bd415a8c011a334fec6f5",
+    "Tools/stables_lead_paths.lua": "8c44f3527d893fb10405a7af4f817be6646e74ab3e35965695ebf44e7102a93a"
+  },
+  "producerCodeSHA256": {
+    "Tools/prepare_stables_lead_paths.py": "33a337d36d6b354707aa72a8ba7af29276b95c7adec0d92999a7b4eccaab0b24",
+    "Tools/delivery_swine_geometry.py": "ad95b1025a9fc6c367998d49f8915f44d64f24365e5777a3e9033bfcfa95e5e0",
+    "ArtSource/Maintained/DerivedEditable/maintenance-tools/original/native_rig.py": "ea4ae585ca43f66ab5fc7a35af977c24083691680b2d05a293ee4f48c63e3e8b"
+  },
+  "producer": "Toolchain/numeric-oracle/bin/python Game/Tools/prepare_stables_lead_paths.py --output Game/.local-fixtures/stables-contact",
+  "producerScope": "Same reviewed staged algorithm;513 gait samples+conservative portal graph. No formal analytic continuous UANI derivative guarantee; does not overwrite adopted paths.",
+  "runtimeGeometryEvidence": "Actual source-door near/far replay separately owned by interaction; packaging hashes do not assert GPU acceptance or neighboring-world clearance",
+  "GPUAccepted": false,
+  "formalModuleDifferencesFromReviewedStaging": {
+    "Tools/stables_lead_contact.lua": "Final reviewed bookkeeping: source elapsed handles low frame rates; no prototype dt<=.1 cap.",
+    "Tools/stables_contact_context.lua": "Final reviewed release/re-entry bookkeeping and Root diagnostic note helper bounded to64 records.",
+    "Tools/stables_lead_paths.lua": "Original reviewed generated outbound path bytes unchanged."
+  },
+  "producerRequirements": {
+    "interpreter": "Project Toolchain/numeric-oracle/bin/python",
+    "pythonPackages": [
+      "numpy",
+      "scipy"
+    ],
+    "regenerationPolicy": "Derived authorized display route; write review output only, require adopted data SHA equality. Changes require new geometry/contact review before manifest adoption."
+  },
+  "integrationSourceSHA256": {
+    "Tools/mounted_recording.lua": "0809f05b5da0a26452afe70defed1fd36c7d4fc012fe63d50be84a10892f314c"
+  },
+  "acceptanceScope": "Packaging binding only. Final normal/low-rate/hidden-reentry/far source replays owned by interaction; actual Player stablefix acceptance remains pending. Swine cooperative QA candidate excluded; no pig acceptance claim."
+}

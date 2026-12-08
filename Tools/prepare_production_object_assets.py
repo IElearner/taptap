@@ -8,6 +8,8 @@ import xml.etree.ElementTree as ET
 from delivery_audit import ROOT,sha
 from delivery_engine_builtin import prepare_box
 parser=argparse.ArgumentParser();parser.add_argument('--stage',action='store_true');args=parser.parse_args()
+from stables_contact_bundle import validate as validate_stables,stage_resources as stage_stables_resources
+validate_stables(ROOT)
 source=ROOT.parent/'LegacyPrivate/LegacyPublish/assets';manifest=json.loads((ROOT.parent/'LegacyPrivate/BackupBundle/TRANSFER_MANIFEST.json').read_text())['files']
 catalog=json.loads((ROOT/'.local-fixtures/runtime-catalog.json').read_text());pending=[];records={};models={};materials={};prefabs={};animations={}
 def reference(name):
@@ -105,6 +107,7 @@ if args.stage:
   if not target.exists():shutil.copyfile(engine_box if name=='Models/Box.mdl'else source/name,target)
  shutil.copyfile(output/'production-object-assets.json',ROOT/'UnityProject/Assets/Game/Imported/production-object-assets.json')
  resources=ROOT/'UnityProject/Assets/Game/Resources';shutil.copyfile(output/'production-object-data.json',resources/'LegacyProductionObjectsData.json');shutil.copyfile(ROOT/'Tools/production_object_recording.lua',resources/'LegacyProductionObjects.lua.txt')
+ stage_stables_resources(ROOT,resources)
  room=ROOT/'Tools/room_recording.lua'
  if room.is_file():
   from swine_room_bundle import compose

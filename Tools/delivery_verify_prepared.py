@@ -71,11 +71,28 @@ def swine_room_contract(root):
  else:hashes[target]=sha(path)
  return failures,hashes
 
+def stables_contact_contract(root):
+ from stables_contact_bundle import validate,RESOURCES
+ failures=[];hashes={}
+ try:
+  manifest=validate(root)
+  for group in ('producerCodeSHA256','moduleSHA256'):hashes.update(manifest[group])
+  hashes['Tools/stables_contact_manifest.json']=sha(root/'Tools/stables_contact_manifest.json')
+ except (ValueError,AssertionError,OSError,KeyError,TypeError)as error:
+  failures.append({'file':'Tools/stables_contact_manifest.json','type':'invalid-stables-contact-input','detail':str(error)});return failures,hashes
+ for source,target in RESOURCES:
+  name='UnityProject/Assets/Game/Resources/'+target+'.lua.txt';path=root/name
+  if not path.is_file():failures.append({'file':name,'type':'missing-stables-contact-resource'})
+  elif sha(path)!=manifest['moduleSHA256']['Tools/'+source+'.lua']:failures.append({'file':name,'type':'stale-render-recording-adapter'})
+  else:hashes[name]=sha(path)
+ return failures,hashes
+
 def main():
  failures=[];required={}
  fixture_failures,fixture_hashes,fixture_refs=editor_fixture_contract(ROOT);failures.extend(fixture_failures);required.update(fixture_hashes)
  native_failures,native_hashes=presentation_native_contract(ROOT);failures.extend(native_failures);required.update(native_hashes)
  direct_failures,direct_hashes=native_pbr_contract(ROOT);failures.extend(direct_failures);required.update(direct_hashes)
+ stable_failures,stable_hashes=stables_contact_contract(ROOT);failures.extend(stable_failures);required.update(stable_hashes)
  def need(name):
   path=ROOT/name
   if not path.is_file() or path.stat().st_size==0:failures.append({'file':name,'type':'missing-or-empty'});return None
@@ -190,7 +207,7 @@ def main():
  mounted=need('UnityProject/Assets/Game/Imported/mounted-animations.json')
  if mounted:
   value=json.loads(mounted.read_text());staged_checks.append(staged(mounted.relative_to(ROOT).as_posix(),value['animations'].items()))
- for source,target in (('delivery_presentation_binary','LegacyPresentationBinary'),('production_object_recording','LegacyProductionObjects'),('room_recording','LegacyRooms'),('mounted_recording','LegacyMounted'),('actor_line_recording','LegacyActorLines'),('distant_actor_recording','LegacyDistantActors'),('actor_readiness_recording','LegacyActorReadiness'),('source_effect_recording','LegacySourceEffects'),('original_pose_transition','LegacyPoseTransitions'),('night_model_recording','LegacyNightModels'),('night_quality_recording','LegacyNightQuality'),('night_recording','LegacyNight'),('money_house_recording','LegacyMoneyHouse'),('meadow_recording','LegacyMeadow')):
+ for source,target in (('stables_lead_contact','LegacyStablesLeadContact'),('stables_lead_paths','LegacyStablesLeadPaths'),('stables_contact_context','LegacyStablesContactContext'),('delivery_presentation_binary','LegacyPresentationBinary'),('production_object_recording','LegacyProductionObjects'),('room_recording','LegacyRooms'),('mounted_recording','LegacyMounted'),('actor_line_recording','LegacyActorLines'),('distant_actor_recording','LegacyDistantActors'),('actor_readiness_recording','LegacyActorReadiness'),('source_effect_recording','LegacySourceEffects'),('original_pose_transition','LegacyPoseTransitions'),('night_model_recording','LegacyNightModels'),('night_quality_recording','LegacyNightQuality'),('night_recording','LegacyNight'),('money_house_recording','LegacyMoneyHouse'),('meadow_recording','LegacyMeadow')):
   source_path=need('Tools/'+source+'.lua');target_path=need('UnityProject/Assets/Game/Resources/'+target+'.lua.txt')
   if source_path and target_path:
    if source=='room_recording':

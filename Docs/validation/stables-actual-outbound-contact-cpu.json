@@ -1,0 +1,51 @@
+{
+  "schema": "actual-stables-outbound-repair-cpu-checkpoint-1",
+  "actualInput": ".local-fixtures/gameplay-stables-qa-780l9_7j/lead-at-stables-native-state.json",
+  "inputSHA256": "9c48248fbf992460c49e1046f73cb887e44c329b74828b549f4c60c44f7d811f",
+  "lineage": "Docs/validation/gameplay-stables-actual-qa.json",
+  "sourceViewOrigin": [
+    65.8,
+    0.8,
+    37.8
+  ],
+  "authorityRawOriginIsNotUsed": [
+    63,
+    0.8,
+    40.6
+  ],
+  "nativeTickRange": [
+    609041,
+    609301
+  ],
+  "nativeTicks": 260,
+  "displaySubframes": 783,
+  "fullWorldActorsCargoExact": true,
+  "everyFrameHandlerActorsCargoExact": true,
+  "alternateAnimalNearFarFullAuthorityExact": true,
+  "fixedHardCollisionFrames": 0,
+  "alternateNearFarHardCollisionFrames": 0,
+  "sourceMaximumSupportErrorM": 2.8610229449444e-08,
+  "contactReleaseTick": 609084,
+  "sourceCargoReleaseTick": 609243,
+  "nativeCheck": true,
+  "originalVisibleDoorHits": "Actual source near once/tick probe found DoorRight at609061 and Door at609067..609074, even in cutaway; original Player0030/0060/0090 full1280 viewed.",
+  "intentionalChanges": [
+    "Adult-volume-safe presentation corridor from actual pickup tail through complete public door segment.",
+    "Display-only lease keeps original door progress targets open through adult horse; original occupancy resumes after handoff.",
+    "Distance-driven original gait follows actual new 3D display path, speed0 controller; original UANI/model/scale retained.",
+    "Exact source Navigation floor plus World.Ground and original Scene.045 road-foot lift.",
+    "Smooth offset handoff over original adult mesh length to actual original ordered-history target; source history itself untouched."
+  ],
+  "staging": ".local-evidence/stables-live-staging",
+  "patch": ".local-evidence/stables-live-staging/minimal-glue.patch",
+  "GPUExecutedByThisAgent": false,
+  "formalFilesModified": false,
+  "inbound": "Not applicable to observed stable production: source inputCorn/outputHorse. No actual inbound horse scenario established; no new generic inbound path.",
+  "limits": [
+    "Root actual Player/Editor visual acceptance of new patch pending.",
+    "Other worker skin contacts not exhaustively checked; nearest actual worker22433 foot/root planar distance .900002m during pickup, not a 3D contact proof.",
+    "Portal hard geometry checks exclude flooring/bedding wholly below.2m and use separately checked support.",
+    "Generic outside-road obstacles and other source/destination buildings are not redesigned.",
+    "Native skin reference normalized-quaternion sampler; live GPU rendering remains Root validation."
+  ]
+}

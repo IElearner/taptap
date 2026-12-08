@@ -1,6 +1,6 @@
 -- SPDX-License-Identifier: AGPL-3.0-only
 -- Original mounted/led animation decisions; no simulation or alternate gait clock.
-local M={};local SDK;local scene;local mounts,followers,seen={},{},{}
+local M={};local contacts;local SDK;local scene;local mounts,followers,seen={},{},{}
 local Skin=require('scheme1.SkinnedActors');local Animals=require('scheme1.AnimalModels')
 local Mount=require('scheme1.MountMotion');local Lead=require('scheme1.LeadingMotion')
 local A=require('scheme1.Assets')
@@ -46,6 +46,7 @@ function M.Reset()
  if scene then scene:RemoveAllChildren()end
  scene=SDK.CreateNode('MountedSource');mounts={};followers={};seen={}
 end
+function M.Contacts(recorder)contacts=recorder end
 function M.BeginFrame()seen={}end
 -- Call before original person animation/attachment selection, just as Scene.renderActors.
 function M.AttachPose(id,p)
@@ -96,7 +97,7 @@ function M.UpdateActor(id,definition,p,close,inView)
     else follower={node=A.Prefab(scene,require('data.Scheme1Characters').animals[kind].prefab,nil,'Livestock-'..id),kind=kind}end
     followers[id]=follower
    end
-   if follower.d then Lead.Update(follower,p,not close)
+   if follower.d then local wasActive=follower.active;Lead.Update(follower,p,not close);if contacts then contacts.Apply(id,follower,p,close,inView,wasActive)end
    else
     A.SetCompositeEnabled(follower.node,p.visible)
     local heading=({S=0,E=90,N=180,W=270})[p.direction]or 0
@@ -107,7 +108,7 @@ function M.UpdateActor(id,definition,p,close,inView)
      if leg then leg.rotation=Quaternion(p.mode=='walk'and math.sin(p.time*9+i%2*math.pi)*22 or 0,0,0)end
     end
    end
-  elseif follower then if follower.d then Lead.Hide(follower)else A.SetCompositeEnabled(follower.node,false)end end
+  elseif follower then if follower.d then Lead.Hide(follower)else A.SetCompositeEnabled(follower.node,false)end;if contacts then contacts.Release(id,'source-hidden-or-released')end end
   return mounted and definition.mount.riderRootOffsetNative or nil
  end)
 end
