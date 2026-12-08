@@ -34,8 +34,8 @@ for path, value in freeze.items():
     module = path[len('scripts/'):-len('.lua')].replace('/', '.')
     parts.append('package.preload[' + json.dumps(module) + ']=function(...)\n' + raw.decode() + '\nend\n')
 # Both the actor and workpiece projectors consume the same clearance.
-clearance = (game / 'Tools/quarry_collection_clearance.lua').read_text()
-parts.append('package.preload["Tools.quarry_collection_clearance"]=function()\n' + clearance + '\nend\n')
+clearance = (game / 'Tools/mine_collection_clearance.lua').read_text()
+parts.append('package.preload["Tools.mine_collection_clearance"]=function()\n' + clearance + '\nend\n')
 # Original test-host JSON adapter; tagged numbers retain their exact saved bits.
 adapter = project / 'LegacyPrivate/BackupBundle/LegacySource/tests/campaign-v1/json.lua'
 parts.append('cjson=(function()\n' + adapter.read_text() + '\nend)()\n')

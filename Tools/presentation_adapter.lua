@@ -17,7 +17,7 @@ local Scene=require('scheme1.Scene')
 local Native=require('scheme1.NativeSession')
 local World=require('scheme1.World')
 local Deposits=require('data.DepositsV1')
-local QuarryClearance=require('Tools.quarry_collection_clearance')
+local MineClearance=require('Tools.mine_collection_clearance')
 local Game=require('reborn.Game')
 local Codec=require('platform.Codec')
 local function upvalue(fn,wanted)
@@ -74,8 +74,8 @@ local groomWindow=upvalue(Skinned.Update,'groomWindow')
 local motionSet=upvalue(Skinned.WalkStride,'motionSet')
 local stairPose=upvalue(Skinned.Update,'stairPose')
 local bodyPose=upvalue(Skinned.Update,'bodyPose')
-local function animationActor(id,role,building)
- local definition=assert(Skinned.Definition(role,building),'Missing original actor definition '..role)
+local function animationActor(id,role,definition)
+ assert(definition,'Missing original actor definition '..role)
  local actor=animationActors[id]
  if not actor or actor.originalDefinition~=definition then
   if actor and productionObjects then productionObjects.ReleaseActor(actor)end
@@ -101,8 +101,8 @@ local function animationActor(id,role,building)
  end
  return actor
 end
-local function animate(id,role,p)
- local a=animationActor(id,role,p.buildingKind)
+local function animate(id,role,p,definition)
+ local a=animationActor(id,role,definition)
  local d=Skinned.InteractionDefinition(a.originalDefinition,p)
  if d~=a.definition then a.controller:StopAll();a.definition=d;a.clip=nil;a.mode=nil;a.rackLibrary=nil;a.bodyArms=nil;a.bodyGait=nil;a.stairFile=nil end
  a.model.skeleton.numBones=#assert(skeletons[d.model])
@@ -197,11 +197,12 @@ function api.Frame(alpha,paused,engineDelta,frameToken,binary)
  for id,u in pairs(s.world.units)do
   if u.alive then
    local p=pose(s,u)
-   QuarryClearance.ApplyPose(s.world,u,p)
+   local goldFloor=MineClearance.ApplyPose(s.world,u,p)
    if rooms then rooms.AttachPose(s,id,p)end
    if mounted then mounted.AttachPose(id,p)end
    -- Preserve the upstream phase accumulator shared by near and distant actors.
    local definition=Skinned.Definition(u.type,p.buildingKind)
+   if goldFloor then definition=MineClearance.GoldFloorDefinition(definition,Skinned.Definition(u.type,"htIronMine"))end
    local stride=p.mode=='walk'and Skinned.WalkStride(definition,p)or nil
    require('scheme1.DistantActors').Distance(s,id,p,stride)
    p.inView=p.visible~=false
@@ -220,7 +221,7 @@ function api.Frame(alpha,paused,engineDelta,frameToken,binary)
    local far=distantActors and distantActors.Actor(u,p,definition,p.inView and not nearReady and not holdNear)or{handled=false,ready=false}
    row.wantsNear=wantsNear;row.nearVisible=false
    if nearReady then
-    row.animation=animate(id,u.type,p);row.nearVisible=p.inView
+    row.animation=animate(id,u.type,p,definition);row.nearVisible=p.inView
    elseif hasNear and(holdNear or not far.ready)then
     row.animation=current.lastAnimation;row.nearVisible=true;row.heldForReady=true
    else

@@ -9,7 +9,7 @@ local Catalog=require('reborn.Catalog')
 local Library=require('scheme1.Library')
 local Machine=require('scheme1.ProductionMachineMotion')
 local Deposits=require('data.DepositsV1')
-local QuarryClearance=require('Tools.quarry_collection_clearance')
+local MineClearance=require('Tools.mine_collection_clearance')
 local P={};local serial=0;local transforms;local machines={};local buildingMotion;local distantMachines
 function P.Configure(data)transforms=data.nodeTransforms end
 function P.BuildingMotion(callback)buildingMotion=callback end
@@ -38,7 +38,7 @@ local function node(view,part)
  local size=part.scale or 1;size=type(size)=='number'and{size,size,size}or size
  serial=serial+1
  old={key=tostring(view.building.id)..':'..serial,parent=true,enabled=false,prop=part.prop,
-  parentNode=part.parentNode,position=vector(QuarryClearance.PieceOrigin(view.building,part)),rotation=Quaternion(table.unpack(part.rotation or{0,0,0})),scale=vector(size)}
+  parentNode=part.parentNode,position=vector(MineClearance.PieceOrigin(view.building,part)),rotation=Quaternion(table.unpack(part.rotation or{0,0,0})),scale=vector(size)}
  view.recordedParts[part]=old;view.phaseNodes[part]={node=old,prop=part.prop};return old
 end
 function P.Prepare(state)
