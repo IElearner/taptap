@@ -103,8 +103,12 @@ end
 function M.Actor(u,p,definition,wantsDistant)
  assert(state,'Begin original distant frame first');seen[u.id]=true
  local decision={handled=false,ready=false,heldForReady=false}
+ if not wantsDistant or p.inView==false then
+  -- Original Hide only releases existing nodes/groups/utensil ownership. It
+  -- performs no resource load and needs none of the scoped SDK cache hooks.
+  D.Hide(state,u.id);decisions[u.id]=decision;return decision
+ end
  scoped(function()
-  if not wantsDistant or p.inView==false then D.Hide(state,u.id);return end
   local projected={};for key,value in pairs(p)do projected[key]=value end
   -- Same livestock projection as Scene.Update: led animals remain the separate
   -- LeadingMotion renderer, never become a ware model attached to the person.

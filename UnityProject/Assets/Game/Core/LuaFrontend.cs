@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 using System;
 using System.Globalization;
+using System.Text;
 
 namespace MerchantKnights.Core
 {
@@ -93,6 +94,26 @@ namespace MerchantKnights.Core
         public LuaTable TownAction(string kind,object value=null)=>Execute("__mk_frontend.TownAction("+Quote(kind)+","+(value==null?"nil":"require('platform.Codec').Decode("+Quote(ExactSaveCodec.Encode(value))+")")+")");
         public LuaTable TownPointer(string kind,double x=0,double y=0,string hitKind=null,long id=0)=>Execute("__mk_frontend.TownPointer("+Quote(kind)+","+x.ToString("R",CultureInfo.InvariantCulture)+","+y.ToString("R",CultureInfo.InvariantCulture)+","+(hitKind==null?"nil":Quote(hitKind))+","+id.ToString(CultureInfo.InvariantCulture)+")");
         public LuaTable TownThoughts(LuaTable poses,LuaTable points,LuaTable camera)=>Execute("__mk_frontend.TownThoughts(require('platform.Codec').Decode("+Quote(ExactSaveCodec.Encode(poses))+"),require('platform.Codec').Decode("+Quote(ExactSaveCodec.Encode(points))+"),require('platform.Codec').Decode("+Quote(ExactSaveCodec.Encode(camera))+"))");
+        // Optional numeric-only inbound transport. The existing public API remains intact.
+        private static string ThoughtDouble(double value)
+        {
+            if(double.IsNaN(value)||double.IsInfinity(value))throw new ArgumentOutOfRangeException(nameof(value),"Thought coordinates must be finite.");
+            if(value==0&&BitConverter.DoubleToInt64Bits(value)<0)return "-0.0";
+            string text=value.ToString("R",CultureInfo.InvariantCulture);
+            return text.IndexOf('.')>=0||text.IndexOf('E')>=0||text.IndexOf('e')>=0?text:text+".0";
+        }
+        private static string ThoughtPoints(LuaTable points)
+        {
+            if(points==null)throw new ArgumentNullException(nameof(points));
+            var text=new StringBuilder(points.Count*64+2);text.Append('{');
+            foreach(var entry in points)
+            {
+                if(!(entry.Key is long id)||!(entry.Value is LuaTable point)||point.Count!=2||!(point.Get("x")is double x)||!(point.Get("y")is double y))throw new ArgumentException("Thought points require Int64 ids and exactly two double coordinates x/y.",nameof(points));
+                text.Append('[').Append(id==long.MinValue?"(-9223372036854775807-1)":id.ToString(CultureInfo.InvariantCulture)).Append("]={x=").Append(ThoughtDouble(x)).Append(",y=").Append(ThoughtDouble(y)).Append("},");
+            }
+            return text.Append('}').ToString();
+        }
+        public LuaTable TownThoughtsFromPresentation(LuaTable points,LuaTable camera)=>Execute("__mk_frontend.TownThoughtsFromPresentation("+ThoughtPoints(points)+",require('platform.Codec').Decode("+Quote(ExactSaveCodec.Encode(camera))+"))");
         public LuaTable TownMinimap()=>(LuaTable)ExactSaveCodec.Decode(vm.Execute("return require('platform.Codec').Encode(__mk_frontend.TownMinimap(),1)")).Data;
         public byte[] TownGeometry()=>vm.ExecuteBytes("return __mk_frontend.TownGeometry()");
         public LuaTable BackTown()=>Execute("__mk_frontend.BackTown()");

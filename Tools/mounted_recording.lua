@@ -59,8 +59,12 @@ end
 -- the actor root, with horse graph attached as its sibling under that same root.
 function M.UpdateActor(id,definition,p,close,inView)
  seen[id]=true;inView=inView~=false;close=close~=false
+ local mounted=Skin.Mounted(definition)
+ -- Retain all original hide/release work when a prior mount/follower exists.
+ -- This branch has no original node, controller or resource operation.
+ if not mounted and not mounts[id]and not p.livestockKind and not followers[id]then return nil end
  return scope(function()
-  local mounted=Skin.Mounted(definition);local view=mounts[id]
+  local view=mounts[id]
   if view and view.definition~=definition then view.root:Remove();mounts[id]=nil;view=nil end
   if mounted and close and inView then
    if not view then

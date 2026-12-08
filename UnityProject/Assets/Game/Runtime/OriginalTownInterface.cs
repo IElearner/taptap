@@ -67,14 +67,13 @@ namespace MerchantKnights.Runtime
         public void UpdateThoughts()
         {
             if(!Session.Ready||!Session.CameraRig||Failure!=null)return;
-            long timer=TimerStart();var poses=new LuaTable();var points=new LuaTable();var camera=Session.CameraRig.Camera;
+            long timer=TimerStart();var points=new LuaTable();var camera=Session.CameraRig.Camera;
             foreach(var entry in Session.PoseFrame.Table("units"))
             {
                 var row=(LuaTable)entry.Value;var at=row.Table("position");var head=new Vector3(TownValues.Number(at[1L]),TownValues.Number(Convert.ToDouble(at[2L],System.Globalization.CultureInfo.InvariantCulture)+1.85),TownValues.Number(at[3L]));var screen=camera.WorldToViewportPoint(head);
-                poses[entry.Key]=new LuaTable{{"position",row.Table("position")},{"mode",row.Get("mode")},{"visible",row.Get("visible")??true}};
                 points[entry.Key]=new LuaTable{{"x",(double)screen.x},{"y",(double)(1-screen.y)}};
             }
-            Timed(ref timer,"ui-thoughts-input");var value=Session.Widgets.TownThoughts(poses,points,CameraState());Timed(ref timer,"ui-thoughts-bridge");Apply(value);Timed(ref timer,"ui-thoughts-apply");
+            Timed(ref timer,"ui-thoughts-input");var value=Session.Widgets.TownThoughtsFromPresentation(points,CameraState());Timed(ref timer,"ui-thoughts-bridge");Apply(value);Timed(ref timer,"ui-thoughts-apply");
         }
         public void LoadedCamera(LuaTable saved=null){Refresh();Apply(Session.Widgets.TownLoadedCamera(saved));}
         public void LoadFailure(string message,bool initial=false)=>Apply(Session.Widgets.TownLoadFailure(message,initial));

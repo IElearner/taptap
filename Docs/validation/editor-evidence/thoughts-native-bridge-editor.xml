@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="2" result="Passed" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-08 00:05:54Z" end-time="2026-12-08 00:07:33Z" duration="99.2687534">
+  <test-suite type="TestSuite" id="1140" name="MerchantKnightsReborn" fullname="MerchantKnightsReborn" runstate="Runnable" testcasecount="91" result="Passed" start-time="2026-12-08 00:05:54Z" end-time="2026-12-08 00:07:33Z" duration="99.268753" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1276" name="MerchantKnights.Core.Tests.dll" fullname="/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/UnityProject/Library/ScriptAssemblies/MerchantKnights.Core.Tests.dll" runstate="Runnable" testcasecount="91" result="Passed" start-time="2026-12-08 00:05:54Z" end-time="2026-12-08 00:07:33Z" duration="99.264795" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="83259" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+      </properties>
+      <test-suite type="TestSuite" id="1277" name="MerchantKnights" fullname="MerchantKnights" runstate="Runnable" testcasecount="91" result="Passed" start-time="2026-12-08 00:05:54Z" end-time="2026-12-08 00:07:33Z" duration="99.263307" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1278" name="Tests" fullname="MerchantKnights.Tests" runstate="Runnable" testcasecount="91" result="Passed" start-time="2026-12-08 00:05:54Z" end-time="2026-12-08 00:07:33Z" duration="99.262799" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1257" name="ThoughtsPresentationBridgeTests" fullname="MerchantKnights.Tests.ThoughtsPresentationBridgeTests" classname="MerchantKnights.Tests.ThoughtsPresentationBridgeTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-08 00:05:54Z" end-time="2026-12-08 00:07:33Z" duration="99.260434" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1260" name="Actual300ThoughtsKeepCompleteUiSnapshotAndWorldActorsCargoExact" fullname="MerchantKnights.Tests.ThoughtsPresentationBridgeTests.Actual300ThoughtsKeepCompleteUiSnapshotAndWorldActorsCargoExact" classname="MerchantKnights.Tests.ThoughtsPresentationBridgeTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-08 00:05:54Z" end-time="2026-12-08 00:07:33Z" duration="99.258414" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1258" name="Actual300ThoughtsKeepCompleteUiSnapshotAndWorldActorsCargoExact(False)" fullname="MerchantKnights.Tests.ThoughtsPresentationBridgeTests.Actual300ThoughtsKeepCompleteUiSnapshotAndWorldActorsCargoExact(False)" methodname="Actual300ThoughtsKeepCompleteUiSnapshotAndWorldActorsCargoExact" classname="MerchantKnights.Tests.ThoughtsPresentationBridgeTests" runstate="Runnable" seed="303641625" result="Passed" start-time="2026-12-08 00:05:54Z" end-time="2026-12-08 00:06:42Z" duration="47.991464" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1259" name="Actual300ThoughtsKeepCompleteUiSnapshotAndWorldActorsCargoExact(True)" fullname="MerchantKnights.Tests.ThoughtsPresentationBridgeTests.Actual300ThoughtsKeepCompleteUiSnapshotAndWorldActorsCargoExact(True)" methodname="Actual300ThoughtsKeepCompleteUiSnapshotAndWorldActorsCargoExact" classname="MerchantKnights.Tests.ThoughtsPresentationBridgeTests" runstate="Runnable" seed="1204231494" result="Passed" start-time="2026-12-08 00:06:42Z" end-time="2026-12-08 00:07:33Z" duration="51.263678" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

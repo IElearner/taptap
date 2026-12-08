@@ -222,6 +222,16 @@ return function(host)
   state.camera=oldCamera
   if not ok then error(why)end
  end
+ -- Thoughts receives private pose records because the original updater writes inView.
+ -- The presentation owns the current Frame poses; do not serialize them through C#.
+ function host.TownThoughtsFromPresentation(points,camera)
+  local poses={}
+  for id,p in pairs(assert(state.poses,'Read presentation Frame before thoughts'))do
+   local visible=p.visible;if visible==nil then visible=true end
+   poses[id]={position=p.position,mode=p.mode,visible=visible}
+  end
+  return host.TownThoughts(poses,points,camera)
+ end
  function host.TownMinimap()
   local rect=ui.minimap:GetAbsoluteLayout()
   local rows,path,color,stroke={}, {},nil,1

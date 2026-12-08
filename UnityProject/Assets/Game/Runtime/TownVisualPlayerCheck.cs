@@ -51,6 +51,9 @@ namespace MerchantKnights.Runtime
             foreach(var skin in session.GetComponentsInChildren<SkinnedMeshRenderer>())
                 if(skin.forceMatrixRecalculationPerRender)throw new InvalidOperationException("Player test must use ordinary skin refresh.");
             long initialTick=session.Tick;
+            string preroll=Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith("--town-visual-preroll-ticks=",StringComparison.Ordinal));
+            int prerollTicks=preroll==null?0:int.Parse(preroll.Substring("--town-visual-preroll-ticks=".Length));if(prerollTicks<0||prerollTicks>10000)throw new ArgumentOutOfRangeException("--town-visual-preroll-ticks");
+            long preTarget=initialTick+prerollTicks;while(session.Tick<preTarget){session.Advance(SimulationClock.WallStepSeconds);yield return null;}
             var world=((LuaTable)ExactSaveCodec.Decode(session.Authority.Snapshot()).Data).Table("world");
             if(professions)
             {
@@ -79,7 +82,7 @@ namespace MerchantKnights.Runtime
             File.WriteAllText(Path.Combine(output,"final-snapshot.exact2.json"),session.Authority.Snapshot());
             // Compare in an external source process after releasing the rendered
             // town, rather than retaining another complete authority VM here.
-            File.WriteAllText(Path.Combine(output,"result.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{passed=false,renderCapturePassed=true,firstFrame,lastFrame,initialTick,finalTick=session.Tick,initialSnapshot="initial-snapshot.exact2.json",qaSnapshotProvided=snapshotPath!=null,cases=records,ordinarySkinRefresh=true,sourceStateExact=false,externalSourceComparisonPending=true,fullMigrationAccepted=false},Newtonsoft.Json.Formatting.Indented));
+            File.WriteAllText(Path.Combine(output,"result.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{passed=false,renderCapturePassed=true,firstFrame,lastFrame,initialTick,finalTick=session.Tick,initialSnapshot="initial-snapshot.exact2.json",qaSnapshotProvided=snapshotPath!=null,prerollTicks,cases=records,ordinarySkinRefresh=true,sourceStateExact=false,externalSourceComparisonPending=true,fullMigrationAccepted=false},Newtonsoft.Json.Formatting.Indented));
             Debug.Log("TOWN_VISUAL_PLAYER_CHECK_PASS "+output);
         }
         private IEnumerator Record(long unit,string label,float yaw,float pitch,int count)
