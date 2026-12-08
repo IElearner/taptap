@@ -13,7 +13,7 @@ namespace MerchantKnights.Runtime
     public sealed class TownAcceptancePlayerCheck:MonoBehaviour
     {
         private TownSession session;private string output;
-        private bool allowAutomaticCameras,renderingExplicitly;
+        private bool allowAutomaticCameras,renderingExplicitly,highDefinition;
         private int automaticSceneRenders,automaticOtherRenders,explicitSceneRenders,startingVSyncCount;
         private sealed class FrameTiming
         {
@@ -41,7 +41,9 @@ namespace MerchantKnights.Runtime
             var option=Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith("--town-acceptance-check=",StringComparison.Ordinal));
             if(option==null){enabled=false;return;}
             output=Path.GetFullPath(option.Substring("--town-acceptance-check=".Length));Directory.CreateDirectory(output);
-            session=GetComponent<TownSession>();session.CameraRig.DisplaySizeOverride=new Vector2Int(1280,720);session.CameraRig.Camera.aspect=1280f/720;session.AutoStart=false;session.BundledReview=true;session.EnableOriginalInterface=true;session.enabled=false;
+            highDefinition=Environment.GetCommandLineArgs().Contains("--town-acceptance-hd");
+            var size=highDefinition?new Vector2Int(1920,1080):new Vector2Int(1280,720);
+            session=GetComponent<TownSession>();session.CameraRig.DisplaySizeOverride=size;session.CameraRig.Camera.aspect=(float)size.x/size.y;session.AutoStart=false;session.BundledReview=true;session.EnableOriginalInterface=true;session.enabled=false;
             allowAutomaticCameras=Environment.GetCommandLineArgs().Contains("--town-acceptance-allow-auto-camera");
             startingVSyncCount=QualitySettings.vSyncCount;
             // Only the opt-in offscreen measurement can change presentation pacing.
@@ -159,6 +161,8 @@ namespace MerchantKnights.Runtime
             timing.Sort();double p95=timing[Math.Min(timing.Count-1,(int)(timing.Count*.95))],p99=timing[Math.Min(timing.Count-1,(int)(timing.Count*.99))];
             File.WriteAllText(Path.Combine(output,"performance.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{uncapturedSeconds=performanceSeconds,width,height,virtualDisplayForLockedCapture=true,explicitOffscreenRendering=true,allowAutomaticCameras,automaticSceneRenders,automaticOtherRenders,explicitSceneRenders,phases=phaseSummary,frames=timing.Count,p95Milliseconds=p95,p99Milliseconds=p99,maxMilliseconds=timing[timing.Count-1],averageFps=1000/timing.Average(),managedBytes=GC.GetTotalMemory(false),residentBytes=ResidentBytes(),residentBytesFallback="external OS process sampling when unsupported",medianMilliseconds=timing[timing.Count/2],sourceDisplaySpeed=session.DisplaySpeed,smallSpan=small,largeSpan=large,startingVSyncCount,vSyncCount=QualitySettings.vSyncCount,targetFrameRate=Application.targetFrameRate,pauseDiagnostic,platform=Application.platform.ToString(),device=SystemInfo.graphicsDeviceName},Newtonsoft.Json.Formatting.Indented));
             long captureStartTick=session.Tick;double videoStart=Time.realtimeSinceStartupAsDouble,next=videoStart;int count=0;bool wide=false;
+            int targetCaptureRate=highDefinition?30:15;
+            bool saveWideReference=highDefinition;
             try
             {
                 while(Time.realtimeSinceStartupAsDouble-videoStart<captureSeconds)
@@ -166,16 +170,22 @@ namespace MerchantKnights.Runtime
                     double now=Time.realtimeSinceStartupAsDouble;
                     if(!wide&&now-videoStart>=captureSeconds*.5){wide=true;session.CameraRig.Span=large;session.CameraRig.Apply();}
                     session.Advance(Time.unscaledDeltaTime);TownOffscreenCapture.Render(session,target);yield return new WaitForEndOfFrame();
-                    now=Time.realtimeSinceStartupAsDouble;if(now<next)continue;next=now+1d/15;
+                    now=Time.realtimeSinceStartupAsDouble;if(now<next)continue;next=now+1d/targetCaptureRate;
                     RenderTexture.active=target;image.ReadPixels(new Rect(0,0,width,height),0,0);image.Apply();
                     if(count==0&&image.GetPixels32().Where((pixel,i)=>i%97==0).Select(pixel=>((int)pixel.r<<16)|((int)pixel.g<<8)|pixel.b).Distinct().Take(9).Count()<9)throw new InvalidOperationException("Offscreen capture is uniform; visual recording is invalid.");
-                    string name=count.ToString("D5")+".jpg";File.WriteAllBytes(Path.Combine(output,name),image.EncodeToJPG(95));captures.Add(new{name,seconds=now-videoStart,tick=session.Tick,span=session.CameraRig.Span,visibleBuildings=VisibleBuildings()});count++;
+                    if(highDefinition&&(count==0||wide&&saveWideReference))
+                    {
+                        File.WriteAllBytes(Path.Combine(output,wide?"overview.png":"town.png"),image.EncodeToPNG());
+                        if(wide)saveWideReference=false;
+                    }
+                    var selection=session.PoseFrame.Table("visualSelection");
+                    string name=count.ToString("D5")+".jpg";File.WriteAllBytes(Path.Combine(output,name),image.EncodeToJPG(95));captures.Add(new{name,seconds=now-videoStart,tick=session.Tick,span=session.CameraRig.Span,visibleBuildings=VisibleBuildings(),renderWidth=selection.Integer("renderWidth"),renderHeight=selection.Integer("renderHeight")});count++;
                     if(count%10==0)File.WriteAllText(Path.Combine(output,"index.json"),Newtonsoft.Json.JsonConvert.SerializeObject(captures));
                 }
             }
             finally{session.PerformanceSample=null;session.InterfaceView.SetViewport(width,height,null);RenderTexture.active=old;target.Release();Destroy(target);Destroy(image);}
             session.Authority.Check();File.WriteAllText(Path.Combine(output,"final-snapshot.exact2.json"),session.Authority.Snapshot());File.WriteAllText(Path.Combine(output,"index.json"),Newtonsoft.Json.JsonConvert.SerializeObject(captures));
-            File.WriteAllText(Path.Combine(output,"result.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{passed=false,renderCapturePassed=true,ordinarySkinRefresh=true,sourceStateExact=false,externalSourceComparisonPending=true,capturedSeconds=Time.realtimeSinceStartupAsDouble-videoStart,count,initialTick,captureStartTick,finalTick=session.Tick,ordinaryHud=true,qaSnapshotProvided=snapshotOption!=null,requestedCaptureSeconds=captureSeconds,explicitOffscreenSceneAndHud=true,targetCaptureRate=15,captureFormat="JPEG95",ordinaryQualitySelection=true,sourceDisplaySpeed=session.DisplaySpeed,p95UncapturedMilliseconds=p95,fullMigrationAccepted=false},Newtonsoft.Json.Formatting.Indented));
+            File.WriteAllText(Path.Combine(output,"result.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{passed=false,renderCapturePassed=true,ordinarySkinRefresh=true,sourceStateExact=false,externalSourceComparisonPending=true,capturedSeconds=Time.realtimeSinceStartupAsDouble-videoStart,count,initialTick,captureStartTick,finalTick=session.Tick,ordinaryHud=true,qaSnapshotProvided=snapshotOption!=null,requestedCaptureSeconds=captureSeconds,explicitOffscreenSceneAndHud=true,targetCaptureRate,captureFormat="JPEG95",ordinaryQualitySelection=true,sourceDisplaySpeed=session.DisplaySpeed,p95UncapturedMilliseconds=p95,fullMigrationAccepted=false},Newtonsoft.Json.Formatting.Indented));
         }
     }
 }

@@ -46,7 +46,12 @@ namespace MerchantKnights.Runtime
         public static bool EntryReady(LuaTable frame)
         {
             if(frame.Get("actorReadiness")is LuaTable ready)foreach(LuaTable row in ready.Table("actors").Values)if(!(row.Get("ready")is bool value)||!value)return false;
-            if(frame.Get("distantActors")is LuaTable distant)foreach(LuaTable row in distant.Table("actors").Values)if(row.Get("handled")is bool handled&&handled&&!(row.Get("ready")is bool visible&&visible))return false;
+            if(frame.Get("distantActors")is LuaTable distant)
+            {
+                if(distant.Get("carrierEntryReady")is bool carrierReady&&!carrierReady)return false;
+                foreach(LuaTable row in distant.Table("actors").Values)
+                    if(row.Get("handled")is bool handled&&handled&&!(row.Get("ready")is bool visible&&visible))return false;
+            }
             return true;
         }
     }

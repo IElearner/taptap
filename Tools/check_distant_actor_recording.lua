@@ -20,10 +20,38 @@ D.Begin(binding);D.Actor(u,p,d,false);D.Frame();assert(not D.State().distantGrou
 -- The original Request/Pump queue executes with deferred claim even though the
 -- offline SDK load callback is synchronous. No fabricated static poses are used.
 D.Configure(SDK,nil,{readyResources={}})
-for i=1,4 do D.Begin(binding);local pending=D.Actor(u,p,d,true);assert(not pending.ready,'Unready external resource must not display carry bind mesh');D.Frame()end
+for i=1,4 do
+ D.Begin(binding);local pending=D.Actor(u,p,d,true)
+ assert(not pending.ready,'Unready external resource must not display carry bind mesh')
+ assert(not D.Frame().carrierEntryReady,'Entry must wait for actual external carrier resources')
+end
 assert(#D.ResourceRequests()>0,'External loader must receive source Pump requests')
-for i=1,8 do local paths={};for _,request in ipairs(D.ResourceRequests())do paths[#paths+1]=request.key end;D.ResourcesReady(paths);D.Begin(binding);D.Actor(u,p,d,true);D.Frame()end
+local loaded={}
+local entryFrame
+for i=1,40 do
+ local paths={};for _,request in ipairs(D.ResourceRequests())do paths[#paths+1]=request.key;loaded[request.key]=true end
+ D.ResourcesReady(paths);D.Begin(binding);D.Actor(u,p,d,true);entryFrame=D.Frame()
+ if entryFrame.carrierEntryReady then break end
+end
+assert(entryFrame.carrierEntryReady,'Original carrier warm set did not complete during entry')
 assert(D.State().distantActors[1]and D.State().distantGroups[D.State().distantActors[1]],'True external completion must unlock original pose')
+for _,carry in ipairs({false,'wtTimber'})do
+ p.carry=carry or nil
+ local _,frames=Skin.LodPose(d,p,0)
+ local poses={}
+ for i=0,19 do
+  p.walkPhase=i/20
+  local expected=assert(Skin.LodPose(d,p,0)).model
+  assert(loaded['Model:'..expected],'Entry skipped an original carrier pose '..expected)
+  D.Begin(binding);D.Actor(u,p,d,true);D.Frame()
+  local node=assert(D.State().distantActors[1])
+  local shown=D.State().distantGroups[node].model.name
+  assert(shown==expected,'Warmed carrier must immediately display the original phase mesh')
+  poses[shown]=true
+ end
+ local count=0;for _ in pairs(poses)do count=count+1 end
+ assert(count==#frames,'Walking must sample all original meshes through one cycle')
+end
 D.Configure(SDK)
 local P=assert(loadfile('Tools/presentation_adapter.lua'))()
 __mk_files['saves/peace-population-300.json']=read('../LegacyPrivate/LegacyPublish/assets/saves/peace-population-300.json')
@@ -47,5 +75,5 @@ for _,g in pairs(frame.groups)do groups=groups+1;for _ in pairs(g.instances)do i
 for _,a in pairs(frame.actors)do if a.ready then ready=ready+1 end end
 for _,parts in pairs(D.State().distantProps)do for _,part in pairs(parts)do if D.State().distantGroups[part.node]then props=props+1 end end end
 assert(ready==total,'Not all original review actors acquired compatible baked/static bodies: '..ready..'/'..total)
-local report={schema='distant-actor-recording-1',actors=total,ready=ready,groups=groups,instances=instances,propInstances=props,distantDiningOwners=dining,roomSharedOwnership=true,resources=frame.resources,originalUpdate=true,originalRequestPump=true,compatibleCarryColdBarrier=true,originalNearDetach=true,externalReadinessBarrier=true,authorityUnchanged=true,originalStaticFramesOnly=true,unityVerified=false,passed=true}
+local report={schema='distant-actor-recording-1',actors=total,ready=ready,groups=groups,instances=instances,propInstances=props,distantDiningOwners=dining,roomSharedOwnership=true,resources=frame.resources,originalUpdate=true,originalRequestPump=true,compatibleCarryColdBarrier=true,originalNearDetach=true,externalReadinessBarrier=true,sourceCarrierEntryWarm=true,sourceCarrierPhaseMeshes=true,authorityUnchanged=true,originalStaticFramesOnly=true,unityVerified=false,passed=true}
 local f=assert(io.open('Docs/validation/delivery-distant-actor-recording.json','wb'));f:write(cjson.encode(report));f:close();print(cjson.encode(report))

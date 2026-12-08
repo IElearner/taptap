@@ -207,6 +207,19 @@ namespace MerchantKnights.Editor
 
     public sealed class UrhoTextureSettings : AssetPostprocessor
     {
+        // These shared maps are overridden at scene entry by VisualQuality.prepareFiltering.
+        private static readonly System.Collections.Generic.HashSet<string> SceneAnisotropicMaps = new System.Collections.Generic.HashSet<string>(StringComparer.Ordinal)
+        {
+            "scheme1/environment/cliff-v1/MeadowTurf-v2.png",
+            "scheme1/environment/cliff-v1/Limestone.png",
+            "scheme1/environment/alluvium-v1/MineralSoil.png",
+            "scheme1/environment/MeadowVergeAtlas.png",
+            "scheme1/environment/kam-road/WeatheredSetts.png",
+            "building-exteriors-v3/diffuse.png",
+            "building-exteriors-v3/normal.png",
+        };
+        public override uint GetVersion() => 2;
+
         private void OnPreprocessTexture()
         {
             if (!assetPath.StartsWith(UrhoXmlAssets.CalibrationRoot + "/", StringComparison.Ordinal)
@@ -226,6 +239,12 @@ namespace MerchantKnights.Editor
             string filter = (string)source.Element("filter")?.Attribute("mode");
             importer.filterMode = filter == "nearest" ? FilterMode.Point : filter == "trilinear" || filter == "anisotropic" ? FilterMode.Trilinear : FilterMode.Bilinear;
             importer.anisoLevel = filter == "anisotropic" ? (int?)source.Element("filter")?.Attribute("anisotropy") ?? 4 : 1;
+            if (assetPath.StartsWith(UrhoXmlAssets.TownRoot + "/", StringComparison.Ordinal) &&
+                SceneAnisotropicMaps.Contains(assetPath.Substring(UrhoXmlAssets.TownRoot.Length + 1)))
+            {
+                importer.filterMode = FilterMode.Trilinear;
+                importer.anisoLevel = 8;
+            }
             foreach (var address in source.Elements("address"))
             {
                 string mode = (string)address.Attribute("mode"), coord = (string)address.Attribute("coord");

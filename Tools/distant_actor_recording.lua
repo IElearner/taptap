@@ -88,17 +88,40 @@ local function scoped(fn,pumping)
   local okay,result=pcall(fn);cache.GetNumBackgroundLoadResources,cache.GetResourceAsync=old,oldAsync;cache.GetResource,cache.GetFile=oldResource,oldFile;assert(okay,result);return result
  end)
 end
+local function carrierEntryModels()
+ local definition=assert(Skin.Definition('utSerf'))
+ local paths,seen={},{}
+ -- ViewResources.BeginEntry warms every authored Serf walking frame before
+ -- play, both hands-empty and with the common timber load.
+ for _,carry in ipairs({false,'wtTimber'})do
+  local _,frames=Skin.LodPose(definition,{mode='walk',carry=carry or nil},0)
+  for _,frame in ipairs(assert(frames))do
+   if not seen[frame.model]then paths[#paths+1]=frame.model;seen[frame.model]=true end
+  end
+ end
+ return paths
+end
 function M.Begin(s)
  assert(SDK,'Configure original distant recorder first')
  if bound~=s.world then
   M.Reset();bound=s.world;state={scene=SDK.CreateNode('OriginalDistantActors'),actorLodGroups={},actorLodUsage={},distantGroups={},distantActors={},distantHorses={},distantProps={},distantPoses={},viewResources=Resources.New()}
+  if readyPaths then state.carrierEntryModels=carrierEntryModels() end
  end
  s.distantProps=state.distantProps;s.distantGroups=state.distantGroups
  -- Scene.viewClock uses unscaled engine time, including while simulation is paused.
  state.viewClock=s.viewClock or s.time or 0;seen={};decisions={}
  -- The source pump starts at most two queued jobs. Offline SDK callbacks finish
  -- synchronously; readiness is claimed by the next original Request call.
- scoped(function()Resources.Pump(state.viewResources,s.cameraMoving==true)end,true)
+ scoped(function()
+  Resources.Pump(state.viewResources,s.cameraMoving==true)
+  if state.carrierEntryModels then
+   local settled=true
+   for _,path in ipairs(state.carrierEntryModels)do
+    if not Resources.Request(state.viewResources,'Model',path,-3)then settled=false end
+   end
+   if settled then state.carrierEntryModels=nil end
+  end
+ end,true)
 end
 function M.Actor(u,p,definition,wantsDistant)
  assert(state,'Begin original distant frame first');seen[u.id]=true
@@ -136,7 +159,7 @@ function M.Frame()
   end
  end)
  local machines={};for id,actor in pairs(state.distantMachinePoses or{})do machines[id]={visible=actor.visible,clip=actor.clip,clipTime=actor.clipTime,workCompletedLoops=actor.workCompletedLoops,workTotalLoops=actor.workTotalLoops}end
- return{groups=groups,actors=decisions,machinePoses=machines,resources={queued=#state.viewResources.queue,started=state.viewResources.started,completed=state.viewResources.completed,active=state.viewResources.active},requests=M.ResourceRequests(),synchronousLocalResources=readyPaths==nil}
+ return{groups=groups,actors=decisions,machinePoses=machines,resources={queued=#state.viewResources.queue,started=state.viewResources.started,completed=state.viewResources.completed,active=state.viewResources.active},requests=M.ResourceRequests(),synchronousLocalResources=readyPaths==nil,carrierEntryReady=state.carrierEntryModels==nil}
 end
 function M.WithResources(fn)return scoped(fn)end
 function M.ResourceState()return assert(state,'Begin the shared original resource stream first').viewResources end
