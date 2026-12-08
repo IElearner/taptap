@@ -1,0 +1,17 @@
+{
+  "schema": "il2cpp-release-qa-first-attempt-1",
+  "buildPassed": true,
+  "actualReady": {
+    "buildings": 118,
+    "actors": 300,
+    "tick": 577000
+  },
+  "performancePassed": false,
+  "result": {
+    "passed": false,
+    "error": "System.NotSupportedException: /Users/juandanluo/Applications/Unity/Hub/Editor/2022.3.62f1c1/Unity.app/Contents/il2cpp/libil2cpp/icalls/System/System.Diagnostics/Process.cpp(47) : Unsupported internal call for IL2CPP:NativeMethods::GetProcessData - \"IL2CPP does not support access to process data\"\n  at System.Diagnostics.Process.get_WorkingSet64 () [0x00000] in <00000000000000000000000000000000>:0 \n  at MerchantKnights.Runtime.TownAcceptancePlayerCheck+<Run>d__7.MoveNext () [0x00000] in <00000000000000000000000000000000>:0 \n  at MerchantKnights.Runtime.TownAcceptancePlayerCheck+<Start>d__4.MoveNext () [0x00000] in <00000000000000000000000000000000>:0 \n  at UnityEngine.SetupCoroutine.InvokeMoveNext (System.Collections.IEnumerator enumerator, System.IntPtr returnValueAddress) [0x00000] in <00000000000000000000000000000000>:0 "
+  },
+  "cause": "QA-only Process.WorkingSet64 unsupported by IL2CPP; no valid performance artifact or video produced",
+  "repair": "Nullable resident memory query; use external OS RSS sampling. No production simulation or presentation changes.",
+  "architectureFollowup": "Official Mac platform Architecture string must be set, PlayerSettings numeric value alone did not select arm64-only"
+}

@@ -36,18 +36,27 @@
     }
   ],
   "definiteNewRuntimeBugFound": false,
-  "unresolved": [
-    {
-      "image": "utVagabond-die-03-yaw150.png",
-      "observation": "Vagabond remains upright/mounted at die-labelled sample",
-      "classification": "source mode and fixture semantics under review; no runtime correction authorized by this observation"
-    }
-  ],
+  "unresolved": [],
   "excluded": [
     "live bow-string/fishing-line post-bone finalizers",
     "actual combat transitions",
     "whole animation sequence acceptance",
     "original-engine paired visual acceptance"
   ],
-  "wholeMigrationAccepted": false
+  "wholeMigrationAccepted": false,
+  "sourceDiagnosedFindings": [
+    {
+      "image": "utVagabond-die-03-yaw150.png",
+      "observation": "Upright mounted pose in die-labelled fixture",
+      "classification": "Invalid visible-dead QA input, no demonstrated runtime omission",
+      "sourceEvidence": [
+        "scheme1.Scene flatPose: mode is walk/idle and visible=u.alive",
+        "Original actor loop hides dead actor and Skinned.Update returns after hide",
+        "presentation_adapter.Frame includes only alive units",
+        "QA matrix.Base fabricates mode=die, visible=true; original mounted choose falls back from absent ride_die to ride_idle"
+      ],
+      "coverage": "Do not count military die-labelled matrix cases as actual death verification",
+      "runtimeChanged": false
+    }
+  ]
 }

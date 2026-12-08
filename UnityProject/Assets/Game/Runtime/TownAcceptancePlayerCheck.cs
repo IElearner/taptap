@@ -13,6 +13,11 @@ namespace MerchantKnights.Runtime
     public sealed class TownAcceptancePlayerCheck:MonoBehaviour
     {
         private TownSession session;private string output;
+        private static long? ResidentBytes()
+        {
+            try{using(var process=System.Diagnostics.Process.GetCurrentProcess())return process.WorkingSet64;}
+            catch(NotSupportedException){return null;}
+        }
         private readonly List<object> captures=new List<object>();
         private void Awake()
         {
@@ -67,7 +72,7 @@ namespace MerchantKnights.Runtime
             }
             session.PerformanceSample=null;var phaseSummary=phases.ToDictionary(x=>x.Key,x=>new{samples=x.Value.Count,averageMs=x.Value.Average(),p95Ms=x.Value.OrderBy(v=>v).ElementAt(Math.Min(x.Value.Count-1,(int)(x.Value.Count*.95))),maxMs=x.Value.Max()});
             timing.Sort();double p95=timing[Math.Min(timing.Count-1,(int)(timing.Count*.95))],p99=timing[Math.Min(timing.Count-1,(int)(timing.Count*.99))];
-            File.WriteAllText(Path.Combine(output,"performance.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{uncapturedSeconds=30,width,height,virtualDisplayForLockedCapture=true,explicitOffscreenRendering=true,phases=phaseSummary,frames=timing.Count,p95Milliseconds=p95,p99Milliseconds=p99,maxMilliseconds=timing[timing.Count-1],averageFps=1000/timing.Average(),managedBytes=GC.GetTotalMemory(false),residentBytes=System.Diagnostics.Process.GetCurrentProcess().WorkingSet64,medianMilliseconds=timing[timing.Count/2],sourceDisplaySpeed=session.DisplaySpeed,smallSpan=small,largeSpan=large,platform=Application.platform.ToString(),device=SystemInfo.graphicsDeviceName},Newtonsoft.Json.Formatting.Indented));
+            File.WriteAllText(Path.Combine(output,"performance.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{uncapturedSeconds=30,width,height,virtualDisplayForLockedCapture=true,explicitOffscreenRendering=true,phases=phaseSummary,frames=timing.Count,p95Milliseconds=p95,p99Milliseconds=p99,maxMilliseconds=timing[timing.Count-1],averageFps=1000/timing.Average(),managedBytes=GC.GetTotalMemory(false),residentBytes=ResidentBytes(),residentBytesFallback="external OS process sampling when unsupported",medianMilliseconds=timing[timing.Count/2],sourceDisplaySpeed=session.DisplaySpeed,smallSpan=small,largeSpan=large,platform=Application.platform.ToString(),device=SystemInfo.graphicsDeviceName},Newtonsoft.Json.Formatting.Indented));
             long captureStartTick=session.Tick;double videoStart=Time.realtimeSinceStartupAsDouble,next=videoStart;int count=0;bool wide=false;
             try
             {
