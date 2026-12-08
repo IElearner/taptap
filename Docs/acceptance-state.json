@@ -3,7 +3,7 @@
   "status": "in-progress",
   "baseline": "v1.2.29 · 20261206.02",
   "baselineBuildPublished": false,
-  "localUnityCommit": "1c2be30 (local checkpoint; independent clone 92 tests passed across full+targeted runs, IL2CPP MacRelease building)",
+  "localUnityCommit": "faa3dd2 (local checkpoint; ARM64 IL2CPP build and actual Player measured)",
   "remoteUnityCommit": null,
   "machineReport": "../../Reports/environment.json",
   "editorVersion": "2022.3.62f1c1",
@@ -59,14 +59,17 @@
       ]
     },
     "M5-formal-gameplay": {
-      "status": "in-progress",
+      "status": "passed-for-revised-peace-300-scope",
       "evidence": [
         "validation/gameplay-formal-tutorial-novice-current-plan.json",
-        "validation/gameplay-formal-playthrough-audit.json"
-      ]
+        "validation/gameplay-formal-playthrough-audit.json",
+        "validation/gameplay-current-acceptance-scope.json"
+      ],
+      "conquestVictories": "not-required-by-latest-user-instruction; uncompleted states retained honestly",
+      "scopeNote": "2026-12-08 Asia/Shanghai 用户明确征服不用打通；保留玩法及所有未完成/失败证据，新手已真实胜利，普通2/5、大师未通关不作本轮blocker。"
     },
     "M6-population-300": {
-      "status": "in-progress",
+      "status": "passed-for-revised-population-threshold",
       "evidence": [
         "validation/town-integration.json",
         "validation/gameplay-formal300-v6-first300.json",
@@ -76,7 +79,9 @@
         "validation/gameplay-formal300-native-save-capacity-fix.json",
         "validation/gameplay-formal300-final-audit.json"
       ],
-      "formalChallengeStatus": "passed-with-documented-original-record-order-nondeterminism"
+      "formalChallengeStatus": "passed-with-documented-original-record-order-nondeterminism",
+      "currentAcceptanceStatus": "passed",
+      "currentAcceptanceRequirement": "2026-12-08 用户缩验收：和平只要达到300人；现有更强M6正式双链证据保留。"
     },
     "M7-builds-devices": {
       "status": "in-progress",
@@ -92,11 +97,8 @@
     }
   },
   "blockers": [
-    "Normal and master conquest actual current-profile victories incomplete",
     "Complete work/groom/contact cycles and live post-bone finalizer visual acceptance incomplete",
-    "Actual Player performance acceptance failed: latest measured Mono Development 12.30fps, p95 109.72ms; latest optimized Release not measured",
-    "Formal MacRelease IL2CPP build and runtime result pending; latest cold full92 was91/92, missing tracked fixture repaired and targeted1/1 passed",
-    "Required non-Mac target/device delivery and final publication review incomplete"
+    "Actual ARM64 IL2CPP Release performance p95 54.34ms remains above initial33.3ms budget"
   ],
   "differences": [
     {
@@ -124,7 +126,7 @@
   ],
   "zeroDeathHonorGrantedByFixture": false,
   "platforms": {
-    "mac-native": "Actual 300-person migrated Mono Development Player captured at1280x720 with ordinary HUD/source-state comparisons; latest measured12.30fps fails performance budget. Independent clone92 cases pass across two runs. First MacRelease IL2CPP build/runtime pending.",
+    "mac-native": "Actual AppleM6 ARM64 IL2CPP Release runs118buildings/300actors;120sHUD capture and1600ticks independent-source exact. Performance p95target remains unmet; IntelMac not supported.",
     "taptap-mobile": "not-tested",
     "taptap-pc-click-to-play": "not-tested",
     "wechat-minigame": "not-tested",
@@ -154,14 +156,23 @@
     "remotePushAuthorizedAfterWholeAcceptance": true,
     "colorPipeline": "Actual source-direct-BRDF repair compiled Metal and controlled body re-rendered. Mean linearRGB ratio source/Unity now [.9990,.9958,.9969] vs prior~1.67. Remaining raster/quantization pixels under diagnosis; whole-player lighting not yet accepted.",
     "nextIntegration": "388 presentation-QA cases/3880PNG rendered; corrected source-queue transfer78/780PNG, all78midpoints plus selected extras visually reviewed(85images). Field actor-only5/50PNG rendered. Work/groom/contact full cycles, actual live finalizers and complete Player/platform acceptance remain.",
-    "playerCapture": "Actual offscreen ordinary HUD/source-state and profession recordings exist. Real profession snapshot62cases5580frames exercises16roles/43clips. Presentation matrix broadens source fixtures to33roles/35building kinds/24production banks, but does not establish all legal gameplay or complete animation acceptance.",
+    "playerCapture": "Actual ARM64 IL2CPP ordinaryHUD120s,1208JPG,7-to12 visiblebuilding centers;1600originalticks independent wholeworld/actors/cargoexact. MPEG4video at actualtimestamps written.",
     "latestEnvironmentSuite": "Superseded main-worktree full80/80 plus targeted shader/projection6/6; latest independent-clone92 results and fixture-only targeted repair are recorded separately.",
     "latestEnvironmentSuiteFile": "validation/latest-cold-suite-resolved.json",
     "M6B": "Formal New0→300(240/60), zero deaths,203920 stable ticks and every person two meals passed; actual119MB Native two-generation save/fallback/+250tick source/product byte-exact. Strict raw events order exception retained with24 original VM natural proof.",
-    "sourceRebuild": "IndependentGit/LFS3616objects materialized SHA-verified; own frozen inputs restored without old generated Assets/Library, original-source read denied,44/44 CLI preparation. Initial cold import then updates by Git only through1c2be30, clone resources regenerated locally;92Editor cases passed across full91/92 and fixture-only1/1.",
+    "sourceRebuild": "Independent clone owns frozen inputs,92Editor cases passed across original91/92 and missing-fixture1/1 rerun; fullIL2CPPRelease build passed, then QA memory-query and officialARM64 script update passed.",
     "M5Novice": "Formal New0 parent→391900 actual NativeSave/Read→victory586070→postwar596070. Source/default-bundle5complete artifacts byte-exact; two-generation/fallback/restore-reference/+250to5963216artifacts byte-exact. Unrestored read has2original derived-field changes retained as rawfalse.",
-    "performance": "Three actual Player diagnoses:4.085fps/p95322.07ms,10.295fps/p95169.14ms,latest properly packaged MonoDevelopment1280x72012.299fps/p95109.72ms. Performance remains failed. Later direct-thoughts/native-f32 optimizations passed Editor regressions but optimized Release Player performance is not measured.",
+    "performance": "Actual ARM64 IL2CPP Release25.7676fps, median32.55ms,p9554.34ms,p99115.41ms at1280x720. Improved2.095x from properMono12.30fps;33.3ms p95budget remains unmet.",
     "animationCoverage": "388case/3880PNG actual Editor Camera.Render with explicit original UANI load; original first178 attempt retained as invalid(147cases phase-invariant due missing fixture loads). Old35collectOutput captures invalid Scene-mode context. Corrected source-queue78transfer renders and85full-resolution reviewed images do not cover all780frames, all endpoint handoffs, grooming or live post-bone effects/lines.",
-    "coldClone": "Cold session28771 produced91/92; session67918 targeted fixture rerun1/1. latest-cold-suite-resolved.json retains both. MacRelease IL2CPP now running in same serialized Root window; result pending."
+    "coldClone": "Cold session28771 produced91/92; session67918 targeted fixture rerun1/1. latest-cold-suite-resolved.json retains both. MacRelease IL2CPP now running in same serialized Root window; result pending.",
+    "conquestScope": "Normal/master completion removed from acceptance by explicit user instruction2026-12-08; features retained and no false victory claim."
+  },
+  "acceptanceScopeUpdate": {
+    "date": "2026-12-08",
+    "userInstruction": "征服模式其实不用先打通，打通和平模式即可，和平模式也只要到300人大关即可",
+    "peacePopulationThreshold": 300,
+    "conquestVictoriesRequired": false,
+    "existingConquestFeaturesPreserved": true,
+    "strongerExistingPeaceEvidenceRetained": true
   }
 }

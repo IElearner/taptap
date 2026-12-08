@@ -1,0 +1,67 @@
+{
+  "schema": "gameplay-current-acceptance-scope-1",
+  "scopeDate": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "authorization": "用户最新明确：征服模式不用打通，和平只要300人大关；root转达后停止额外征服推进。",
+  "M5": {
+    "status": "not-required-for-current-acceptance",
+    "conquestFeatureRemoved": false,
+    "originalRulesChanged": false,
+    "noviceActualVictoryAndNativeStoragePassed": true,
+    "noviceEvidence": "gameplay-conquest-novice-final-audit.json",
+    "normalActualVictoryPassed": false,
+    "masterActualVictoryPassed": false,
+    "normal": {
+      "run": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-conquest-continue-mw2vdpck/source-run",
+      "tick": 329450,
+      "population": 159,
+      "army": 41,
+      "food": 114,
+      "capturedCamps": 2,
+      "totalCamps": 5,
+      "result": "unfinished",
+      "pid": 89695,
+      "processState": "SIGSTOP at persisted experiment checkpoint",
+      "snapshot": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-conquest-continue-mw2vdpck/source-run/inspect-checkpoint-329450.json",
+      "snapshotSha256": "738c05b005670eba68442d533549a309a684f884f6dbec70be2ac872bb0b4355",
+      "authorityEdited": false,
+      "currentSourceException": false
+    },
+    "master": {
+      "status": "unfinished; not an acceptance blocker",
+      "controlOwner": "interaction_integration",
+      "latestCheckpointToBeConfirmedByOwner": false,
+      "tick": 21601,
+      "pid": 89698,
+      "observedProcessState": "TN / SIGSTOP",
+      "snapshot": "/Users/juandanluo/Project/游戏开发/商人与骑士新生/Game/.local-fixtures/gameplay-conquest-formal-uko04tqf/source-run/inspect-checkpoint-21601.json",
+      "snapshotSha256": "b36fde4f73809f316745766b20387d271a10e0ef0789f0b1c549fb27185abdc0",
+      "observationIsReadOnly": true,
+      "authorityEdited": false,
+      "confirmedStoppedByControlOwner": true,
+      "population": 38,
+      "army": 19,
+      "civilians": 19,
+      "food": 3,
+      "copper": 15,
+      "capturedCamps": 0,
+      "allFourInitialArchersAlive": true,
+      "currentSourceException": false
+    },
+    "priorFailuresAndEvidenceRetained": true
+  },
+  "M6": {
+    "status": "passed",
+    "currentRequirement": "和平经营达到300人",
+    "evidence": "gameplay-formal300-final-audit.json",
+    "firstActual300Tick": 1264004,
+    "actualSourceAndMigratedBundleNew0ChainsComplete": true,
+    "strongerExistingZeroDeathStableNutritionAndNativeStorageEvidenceRetained": true,
+    "strictRawExceptionsRetained": [
+      "original pairs-selected display waitReason",
+      "original same-tick demolition refund event ordering"
+    ],
+    "oldV6UnflushedReferenceFailureRetained": true
+  },
+  "noUnpassedConquestClaimedAsPassed": true
+}

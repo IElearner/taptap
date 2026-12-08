@@ -9,8 +9,12 @@
   "p95Milliseconds": 54.34037499999533,
   "p95BudgetMilliseconds": 33.3,
   "performanceAccepted": false,
-  "videoRecordingPending": true,
-  "sourceComparisonPending": true,
+  "videoRecordingPending": false,
+  "sourceComparisonPending": false,
   "wholeMigrationAccepted": false,
-  "measurement": "Actual ARM64 IL2CPP release Player on Apple M6;1280x720 normal HUD, uncaptured30s; separate external macOS RSS sampler"
+  "measurement": "Actual ARM64 IL2CPP release Player on Apple M6;1280x720 normal HUD, uncaptured30s; separate external macOS RSS sampler",
+  "sourceStateExact": true,
+  "sourceTicks": 1600,
+  "video": "../../Captures/PlayerIl2CppReleaseAcceptanceRerun/ordinary-hud-120s.mp4",
+  "externalMemory": "../../Captures/PlayerIl2CppReleaseAcceptanceRerun/external-memory.json"
 }

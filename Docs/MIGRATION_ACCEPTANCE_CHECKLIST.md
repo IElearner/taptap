@@ -31,13 +31,17 @@
 
 仍待：groom/Swine实际目标与完整work循环、遮挡工位手/刀口/商品接触、所有blend/端点交接、实际骑乘战斗/死亡、post-bone弓弦/钓线/粒子及餐具唯一物权的连续Player画面；不能仅凭源函数执行或PNG总数判通过。
 
-## 尚未通过的发布门槛
+## 当前验收范围和剩余项
 
-- 普通和大师当前正式任务的实际胜利未通过；历史异任务胜利、受控拆营/停用攻击的诊断不能替代。
-- 性能未通过。三组实际采样分别4.085FPS/p95322.07ms、10.295FPS/p95169.14ms、最新正确打包Mono Development为12.299FPS/p95109.72ms。黑屏batch失败批次单独保留。后续direct-thoughts/native-f32虽通过回归，尚无新Release实测性能。
-- Root正在独立clone运行正式 `BuildTownPlayer.MacRelease`，日志 `06-mac-release-il2cpp.log`，构建/打包原生插件/启动/真实HUD/source-state/性能结果均待报告。构建失败时按实际错误定界，不伪造Xcode版本/路径；Mono非Development对照也必须真实构建运行后才能记通过。
-- TapTap mobile/PC click-to-play、微信小游戏、Steam目标设备与响应式边界未测；早期WebGL/IL2CPP规则桥通过不等于最新完整游戏这些平台通过。
-- 完整源文件维护覆盖、许可证/外部SDK分发边界、最终公开仓库审查、一次性GitHub推送与初代发布未完成。
+用户于2026-12-08明确调整：征服模式不必先打通，和平模式达到300人即可。和平300门槛已通过，既有更强M6证据保留；普通/大师未完成状态保留，不再作为本轮验收阻塞，也不宣称已经通关。原有征服功能不删除。
+
+- 独立克隆正式IL2CPP构建成功；随后修正QA不兼容内存查询及官方Mac平台Architecture设置，实际4个主/插件MachO均ARM64。见 [构建证据](validation/cold-clone-il2cpp-build.json)。
+- 最新实际Release为25.768FPS、median32.55ms、p9554.34ms，较上一正确Mono构建提升2.095倍，仍高于初始33.3ms预算。见 [实测记录](validation/mac-il2cpp-performance-checkpoint.json)。
+- 最新1280×720普通HUD两分钟录像1208帧，7房屋/12房屋切换；1600原版tick后完整world/actors/cargo独立对照一致。视频和原始数据在`Captures/PlayerIl2CppReleaseAcceptanceRerun`。
+- 用户指出真实Swine画面中猪与栏杆穿模。原版Pens硬编码移动轨迹不考虑增长后的身体包围范围；正在按实际采用几何确认碰撞并修正展示避让，不改饲料/成长/领走机制。此项尚未修复验证。
+- 真实工作完整循环、groom接触、骨骼后处理弓弦/钓线等仍在实录核验。图片总数或源函数已执行不能替代视觉验收。
+- TapTap/微信/Steam及非Mac真机尚未实测，作为后续平台工作明确列出；本轮基础交付要求为Unity和本地Mac可玩。
+- 最终仓库内容、许可证/外部SDK边界、一次性GitHub推送和初代发布仍待本地必需项收尾。
 
 ## 建议暂存与排除
 

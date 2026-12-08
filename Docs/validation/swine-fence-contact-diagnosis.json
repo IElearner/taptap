@@ -1,0 +1,15 @@
+{
+  "schema": "swine-fence-contact-diagnosis-checkpoint-1",
+  "userAuthorization": "If the original does not avoid pigs clipping through fences, improve it",
+  "capture": "Captures/PlayerIl2CppLiveSwine",
+  "actualSourceStateExact": true,
+  "sourceTicks": 440,
+  "confirmedSourceBehavior": {
+    "simulation": "sim/economy/Pens.lua fixed startX/startZ/strips and target coordinates, with no body-radius/fence check",
+    "presentation": "scheme1/PenAnimals.lua scales each pig .93+min(age,3)*.085 and applies raw pen X/Z/yaw",
+    "migration": "room_recording.lua invokes unchanged original PenAnimals.Update; frozen B.Update animals fragment retained"
+  },
+  "visualProblem": "Observed pig body/fence overlap in actual Player frames; geometry measurement pending",
+  "repairStatus": "not-yet-implemented",
+  "scope": "User-authorized presentation contact improvement; preserve economy/growth/feed/lead-away simulation"
+}

@@ -73,7 +73,12 @@ namespace MerchantKnights.Runtime
                     if(building>0)session.InspectBuilding(building);
                     string framesOption=Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith("--town-visual-frames=",StringComparison.Ordinal));
                     int frames=framesOption==null?90:int.Parse(framesOption.Substring("--town-visual-frames=".Length));if(frames<2||frames>3600)throw new ArgumentOutOfRangeException("--town-visual-frames");
-                    yield return Record(item.Id,"profession-"+records.Count.ToString("D3"),30,55,frames);
+                    string yawOption=Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith("--town-visual-yaw=",StringComparison.Ordinal));
+                    string pitchOption=Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith("--town-visual-pitch=",StringComparison.Ordinal));
+                    float yaw=yawOption==null?30:float.Parse(yawOption.Substring("--town-visual-yaw=".Length),System.Globalization.CultureInfo.InvariantCulture);
+                    float pitch=pitchOption==null?55:float.Parse(pitchOption.Substring("--town-visual-pitch=".Length),System.Globalization.CultureInfo.InvariantCulture);
+                    if(float.IsNaN(yaw)||float.IsInfinity(yaw)||float.IsNaN(pitch)||pitch<0||pitch>89)throw new ArgumentOutOfRangeException("Visual capture camera angles");
+                    yield return Record(item.Id,"profession-"+records.Count.ToString("D3"),yaw,pitch,frames);
                 }
             }
             else
@@ -105,7 +110,13 @@ namespace MerchantKnights.Runtime
                     session.Advance(1d/30);var row=(LuaTable)session.PoseFrame.Table("units")[unit];rig.Focus=TownValues.Vector(row.Table("position"))+Vector3.up*.85f;rig.Apply();
                     yield return null;renderedFrames++;
                     camera.Render();RenderTexture.active=target;image.ReadPixels(new Rect(0,0,1280,720),0,0);image.Apply();File.WriteAllBytes(Path.Combine(directory,i.ToString("D4")+".png"),image.EncodeToPNG());
-                    if(i%15==0)samples.Add(new{i,tick=session.Tick,role=row.Get("role"),building=row.Get("buildingKind"),mode=row.Get("mode"),clip=row.Table("animation").Get("clip")});
+                    if(i%15==0)
+                    {
+                        var actorRigRoot=session.transform.Find("Unit-"+unit+"/OriginalRig");var model=actorRigRoot?actorRigRoot.GetComponent<UrhoImportedModel>():null;
+                        var bones=model?model.Bones.Where(b=>b.name=="ToolSocketR"||b.name=="ToolSocketL"||b.name=="mixamorig:RightHand"||b.name=="mixamorig:LeftHand").Select(b=>new{name=b.name,position=new[]{b.position.x,b.position.y,b.position.z},localRotation=new[]{b.localRotation.x,b.localRotation.y,b.localRotation.z,b.localRotation.w}}).ToArray():null;
+                        var layers=row.Table("animation").Table("layers").Values.Cast<LuaTable>().Select(l=>new{file=l.Get("file"),time=l.Get("time"),weight=l.Get("weight"),layer=l.Get("layer")}).ToArray();
+                        samples.Add(new{i,tick=session.Tick,role=row.Get("role"),building=row.Get("buildingKind"),mode=row.Get("mode"),clip=row.Table("animation").Get("clip"),nearVisible=row.Get("nearVisible"),wantsNear=row.Get("wantsNear"),layers,bones});
+                    }
                 }
                 records.Add(new{unit,label,frames=count,samples});File.WriteAllText(Path.Combine(output,"index.json"),Newtonsoft.Json.JsonConvert.SerializeObject(records,Newtonsoft.Json.Formatting.Indented));
             }
