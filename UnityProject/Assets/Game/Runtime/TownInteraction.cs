@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-only
 using System;
+using System.Collections.Generic;
 using MerchantKnights.Core;
 using UnityEngine;
 
@@ -13,6 +14,9 @@ namespace MerchantKnights.Runtime
         public bool StrokeMode=>Interface.Extra.Get("strokeMode")is bool value&&value;
         public bool Placement=>Interface.Extra.Get("placement")is LuaTable;
         private TownTerrainView guides;
+        private readonly List<MeshFilter> hitFilters=new List<MeshFilter>();
+        private readonly List<Vector3> hitVertices=new List<Vector3>();
+        private readonly List<int> hitTriangles=new List<int>();
         public void Initialize()
         {
             if(guides)Destroy(guides.gameObject);
@@ -40,25 +44,38 @@ namespace MerchantKnights.Runtime
         {
             kind=null;id=0;var ray=Session.CameraRig.PointerRay(point);float nearest=float.PositiveInfinity;
             // Original Scene uses triangle raycasts, including occlusion by other geometry.
-            foreach(var filter in Session.GetComponentsInChildren<MeshFilter>())
+            Session.GetComponentsInChildren(false,hitFilters);
+            foreach(var filter in hitFilters)
             {
-                if(!filter.gameObject.activeInHierarchy||!filter.sharedMesh||!filter.sharedMesh.isReadable)continue;
+                var mesh=filter.sharedMesh;
+                if(!filter.gameObject.activeInHierarchy||!mesh||!mesh.isReadable)continue;
                 var renderer=filter.GetComponent<Renderer>();if(renderer&&!renderer.enabled)continue;
-                if(!filter.sharedMesh.bounds.IntersectRay(new Ray(filter.transform.InverseTransformPoint(ray.origin),filter.transform.InverseTransformVector(ray.direction))))continue;
-                var mesh=filter.sharedMesh;var vertices=mesh.vertices;var triangles=mesh.triangles;
-                for(int t=0;t<triangles.Length;t+=3)
+                var transform=filter.transform;
+                var inverse=transform.worldToLocalMatrix;
+                var localDirection=inverse.MultiplyVector(ray.direction);
+                if(!mesh.bounds.IntersectRay(new Ray(inverse.MultiplyPoint3x4(ray.origin),localDirection)))continue;
+                var matrix=transform.localToWorldMatrix;
+                mesh.GetVertices(hitVertices);
+                for(int submesh=0;submesh<mesh.subMeshCount;submesh++)
                 {
-                    var a=filter.transform.TransformPoint(vertices[triangles[t]]);var b=filter.transform.TransformPoint(vertices[triangles[t+1]]);var c=filter.transform.TransformPoint(vertices[triangles[t+2]]);
-                    if(!Intersect(ray,a,b,c,out float depth)||depth>=nearest)continue;
-                    nearest=depth;kind=null;id=0;
-                    for(var node=filter.transform;node&&node!=Session.transform;node=node.parent)
+                    mesh.GetTriangles(hitTriangles,submesh);
+                    for(int t=0;t<hitTriangles.Count;t+=3)
                     {
-                        if(BuildingId(node.name,out id)){kind="building";break;}
-                        if(node.name.StartsWith("Unit-",StringComparison.Ordinal)&&long.TryParse(node.name.Substring(5),out id)){kind="unit";break;}
-                        if(node.name.StartsWith("Deposit_",StringComparison.Ordinal)&&long.TryParse(node.name.Substring(8),out id)){kind="resource";break;}
+                        var a=matrix.MultiplyPoint3x4(hitVertices[hitTriangles[t]]);
+                        var b=matrix.MultiplyPoint3x4(hitVertices[hitTriangles[t+1]]);
+                        var c=matrix.MultiplyPoint3x4(hitVertices[hitTriangles[t+2]]);
+                        if(!Intersect(ray,a,b,c,out float depth)||depth>=nearest)continue;
+                        nearest=depth;kind=null;id=0;
+                        for(var node=transform;node&&node!=Session.transform;node=node.parent)
+                        {
+                            if(BuildingId(node.name,out id)){kind="building";break;}
+                            if(node.name.StartsWith("Unit-",StringComparison.Ordinal)&&long.TryParse(node.name.Substring(5),out id)){kind="unit";break;}
+                            if(node.name.StartsWith("Deposit_",StringComparison.Ordinal)&&long.TryParse(node.name.Substring(8),out id)){kind="resource";break;}
+                        }
                     }
                 }
             }
+            hitFilters.Clear();
             float score=float.PositiveInfinity;
             foreach(var pair in Session.PoseFrame.Table("units"))
             {
