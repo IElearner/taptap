@@ -15,6 +15,12 @@ namespace MerchantKnights.Runtime
         private TownSession session;private string output;
         private bool allowAutomaticCameras,renderingExplicitly;
         private int automaticSceneRenders,automaticOtherRenders,explicitSceneRenders,startingVSyncCount;
+        private sealed class FrameTiming
+        {
+            public double IntervalMs;
+            public long StartTick,Steps;
+            public readonly Dictionary<string,double> Phases=new Dictionary<string,double>();
+        }
         private void CountCameraRender(Camera camera)
         {
             if(camera==session.CameraRig.Camera)
@@ -100,7 +106,22 @@ namespace MerchantKnights.Runtime
             float small=SpanFor(7),large=SpanFor(12);session.CameraRig.Span=small;session.CameraRig.Apply();
             double warm=Time.realtimeSinceStartupAsDouble;
             while(Time.realtimeSinceStartupAsDouble-warm<10){session.Advance(Time.unscaledDeltaTime);TownOffscreenCapture.Render(session,target);yield return null;}
-            var phases=new Dictionary<string,List<double>>();session.PerformanceSample=(name,ms)=>{if(!phases.TryGetValue(name,out var list))phases[name]=list=new List<double>();list.Add(ms);};
+            bool trace=Environment.GetCommandLineArgs().Contains("--town-acceptance-trace-frames");
+            bool pauseDiagnostic=Environment.GetCommandLineArgs().Contains("--town-acceptance-profile-paused");
+            if(pauseDiagnostic)session.SetPaused(true);
+            FrameTiming active=null;
+            var traceRows=trace?new List<FrameTiming>():null;
+            var phases=new Dictionary<string,List<double>>();
+            session.PerformanceSample=(name,ms)=>
+            {
+                if(!phases.TryGetValue(name,out var list))phases[name]=list=new List<double>();
+                list.Add(ms);
+                if(active!=null)
+                {
+                    active.Phases.TryGetValue(name,out double previousPhase);
+                    active.Phases[name]=previousPhase+ms;
+                }
+            };
             var timing=new List<double>();double start=Time.realtimeSinceStartupAsDouble,previous=start;
             Camera.onPreRender+=CountCameraRender;
             try
@@ -108,9 +129,13 @@ namespace MerchantKnights.Runtime
                 while(Time.realtimeSinceStartupAsDouble-start<performanceSeconds)
                 {
                     double now=Time.realtimeSinceStartupAsDouble;
-                    timing.Add((now-previous)*1000);previous=now;
+                    double interval=(now-previous)*1000;
+                    timing.Add(interval);previous=now;
+                    if(active!=null){active.IntervalMs=interval;traceRows.Add(active);}
+                    if(trace)active=new FrameTiming{StartTick=session.Tick};
                     var cpu=System.Diagnostics.Stopwatch.StartNew();
                     session.Advance(Time.unscaledDeltaTime);
+                    if(active!=null)active.Steps=session.Tick-active.StartTick;
                     session.PerformanceSample("advance-total",cpu.Elapsed.TotalMilliseconds);
                     cpu.Restart();
                     renderingExplicitly=true;
@@ -121,11 +146,18 @@ namespace MerchantKnights.Runtime
                 }
             }
             finally{Camera.onPreRender-=CountCameraRender;}
+            if(active!=null)
+            {
+                active.IntervalMs=(Time.realtimeSinceStartupAsDouble-previous)*1000;
+                traceRows.Add(active);
+                File.WriteAllText(Path.Combine(output,"frame-timing.json"),Newtonsoft.Json.JsonConvert.SerializeObject(traceRows));
+            }
+            if(pauseDiagnostic)session.SetPaused(false);
             if(explicitSceneRenders!=timing.Count||(!allowAutomaticCameras&&(automaticSceneRenders!=0||automaticOtherRenders!=0)))
                 throw new InvalidOperationException("Unexpected camera render count in the offscreen benchmark.");
             session.PerformanceSample=null;var phaseSummary=phases.ToDictionary(x=>x.Key,x=>new{samples=x.Value.Count,averageMs=x.Value.Average(),p95Ms=x.Value.OrderBy(v=>v).ElementAt(Math.Min(x.Value.Count-1,(int)(x.Value.Count*.95))),maxMs=x.Value.Max()});
             timing.Sort();double p95=timing[Math.Min(timing.Count-1,(int)(timing.Count*.95))],p99=timing[Math.Min(timing.Count-1,(int)(timing.Count*.99))];
-            File.WriteAllText(Path.Combine(output,"performance.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{uncapturedSeconds=performanceSeconds,width,height,virtualDisplayForLockedCapture=true,explicitOffscreenRendering=true,allowAutomaticCameras,automaticSceneRenders,automaticOtherRenders,explicitSceneRenders,phases=phaseSummary,frames=timing.Count,p95Milliseconds=p95,p99Milliseconds=p99,maxMilliseconds=timing[timing.Count-1],averageFps=1000/timing.Average(),managedBytes=GC.GetTotalMemory(false),residentBytes=ResidentBytes(),residentBytesFallback="external OS process sampling when unsupported",medianMilliseconds=timing[timing.Count/2],sourceDisplaySpeed=session.DisplaySpeed,smallSpan=small,largeSpan=large,platform=Application.platform.ToString(),device=SystemInfo.graphicsDeviceName},Newtonsoft.Json.Formatting.Indented));
+            File.WriteAllText(Path.Combine(output,"performance.json"),Newtonsoft.Json.JsonConvert.SerializeObject(new{uncapturedSeconds=performanceSeconds,width,height,virtualDisplayForLockedCapture=true,explicitOffscreenRendering=true,allowAutomaticCameras,automaticSceneRenders,automaticOtherRenders,explicitSceneRenders,phases=phaseSummary,frames=timing.Count,p95Milliseconds=p95,p99Milliseconds=p99,maxMilliseconds=timing[timing.Count-1],averageFps=1000/timing.Average(),managedBytes=GC.GetTotalMemory(false),residentBytes=ResidentBytes(),residentBytesFallback="external OS process sampling when unsupported",medianMilliseconds=timing[timing.Count/2],sourceDisplaySpeed=session.DisplaySpeed,smallSpan=small,largeSpan=large,startingVSyncCount,vSyncCount=QualitySettings.vSyncCount,targetFrameRate=Application.targetFrameRate,pauseDiagnostic,platform=Application.platform.ToString(),device=SystemInfo.graphicsDeviceName},Newtonsoft.Json.Formatting.Indented));
             long captureStartTick=session.Tick;double videoStart=Time.realtimeSinceStartupAsDouble,next=videoStart;int count=0;bool wide=false;
             try
             {
