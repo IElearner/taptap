@@ -3,7 +3,7 @@
   "status": "in-progress",
   "baseline": "v1.2.29 · 20261206.02",
   "baselineBuildPublished": false,
-  "localUnityCommit": "faa3dd2 (local checkpoint; ARM64 IL2CPP build and actual Player measured)",
+  "localUnityCommit": "886d32c (actual locally built and verified ARM64 IL2CPP candidate)",
   "remoteUnityCommit": null,
   "machineReport": "../../Reports/environment.json",
   "editorVersion": "2022.3.62f1c1",
@@ -46,7 +46,10 @@
         "validation/pose-transitions.json",
         "validation/player-visual-first-attempt.json",
         "validation/complete-animation-editor.json",
-        "validation/player-profession-capture.json"
+        "validation/player-profession-capture.json",
+        "validation/swine-worker-fixed-actual-player.json",
+        "validation/stables-actual-source-visual-review.json",
+        "validation/mining-live-contact-audit.json"
       ]
     },
     "M4-ui-environment": {
@@ -55,7 +58,8 @@
         "validation/town-integration.json",
         "validation/road-shader-conversion.json",
         "validation/town-interaction-coverage.json",
-        "validation/deposit-recording.json"
+        "validation/deposit-recording.json",
+        "validation/source-render-order-regression.json"
       ]
     },
     "M5-formal-gameplay": {
@@ -88,7 +92,8 @@
       "evidence": [
         "validation/town-integration.json",
         "validation/delivery-preparation.json",
-        "validation/delivery-failure-smoke.json"
+        "validation/delivery-failure-smoke.json",
+        "validation/mac-il2cpp-performance-checkpoint.json"
       ]
     },
     "M8-delivery": {
@@ -97,11 +102,8 @@
     }
   },
   "blockers": [
-    "User-reported pig/fence overlap confirmed original defect; authorized navigation/feed clearance improvement under implementation",
-    "User-reported invisible stone road: confirmed source material default priority128 was mapped to0; repair under actual render validation",
-    "Weather/day-night original chain exists; real mist/night-rain Player validation pending same priority repair",
-    "Horse-stable comparison and remaining live work/finalizer contacts under review",
-    "Actual ARM64 IL2CPP Release p9554.34ms remains above initial33.3ms budget"
+    "Actual ARM64 IL2CPP Release p95 frame interval is 50.50 ms against the 33.3 ms initial local engineering target.",
+    "Remaining source-quality coverage includes near-range mist, complete profession interaction coverage, and platform-specific device checks."
   ],
   "differences": [
     {
@@ -125,11 +127,17 @@
       "subject": "annexed recruit combat guard",
       "detail": "After conquest, lawful recruitment/training can preserve campId while omitting enemy guard coordinates. The frozen original independently crashed. A separately audited five-predicate loader repair sends player units through ordinary friendly combat; stats, costs, resource ownership and victory rules stay unchanged. Full real diagnostic1000ticks source/product exact.",
       "evidence": "validation/gameplay-conquest-combined-repairs-product.json"
+    },
+    {
+      "kind": "confirmed-migration-and-original-contact-bugs",
+      "subject": "bound mines",
+      "evidence": "validation/mining-live-contact-audit.json",
+      "detail": "Original bound shells and near pose retention restored. Local stock clearance preserves native timing. The gold terrace uses a display-only bank cut, original same-rig floor pickup, and preserved pick impacts."
     }
   ],
   "zeroDeathHonorGrantedByFixture": false,
   "platforms": {
-    "mac-native": "Actual AppleM6 ARM64 IL2CPP Release runs118buildings/300actors;120sHUD capture and1600ticks independent-source exact. Performance p95target remains unmet; IntelMac not supported.",
+    "mac-native": "Actual Apple M6 ARM64 IL2CPP release runs 118 buildings and 300 actors. A two-minute normal HUD video and 1,601 original ticks checked. Performance acceptance remains open.",
     "taptap-mobile": "not-tested",
     "taptap-pc-click-to-play": "not-tested",
     "wechat-minigame": "not-tested",
@@ -152,23 +160,25 @@
   ],
   "currentValidation": {
     "date": "2026-12-08",
-    "latestEditorSuite": "../../CleanRebuild-latest-422tfe91/04-all-editmode.xml",
-    "latestEditorSuiteStatus": "Latest independent-clone full92:91passed/1failed/0skipped in1095.65s. Sole failure was missing tracked held-tool fixture, repaired by Git checkpoint1c2be30; targeted rerun1/1passed in39.69s. All92passed across two runs; no single full92pass claim.",
+    "latestEditorSuite": "../../Reports/24-full-current-metal.xml",
+    "latestEditorSuiteStatus": "Full Metal EditMode 99/99 passed in 997.09 seconds on 016eb81. Focused regression on current mine and frame-reuse code passed 15/15.",
     "sourceAnimationIntegration": "passed read-only Lua near/far queue handoff; completion mocked in CLI, actual Unity completion is separately tested",
     "wholeMigrationAccepted": false,
     "remotePushAuthorizedAfterWholeAcceptance": true,
     "colorPipeline": "Actual source-direct-BRDF repair compiled Metal and controlled body re-rendered. Mean linearRGB ratio source/Unity now [.9990,.9958,.9969] vs prior~1.67. Remaining raster/quantization pixels under diagnosis; whole-player lighting not yet accepted.",
     "nextIntegration": "388 presentation-QA cases/3880PNG rendered; corrected source-queue transfer78/780PNG, all78midpoints plus selected extras visually reviewed(85images). Field actor-only5/50PNG rendered. Work/groom/contact full cycles, actual live finalizers and complete Player/platform acceptance remain.",
-    "playerCapture": "Actual ARM64 IL2CPP ordinaryHUD120s,1208JPG,7-to12 visiblebuilding centers;1600originalticks independent wholeworld/actors/cargoexact. MPEG4video at actualtimestamps written.",
-    "latestEnvironmentSuite": "Superseded main-worktree full80/80 plus targeted shader/projection6/6; latest independent-clone92 results and fixture-only targeted repair are recorded separately.",
-    "latestEnvironmentSuiteFile": "validation/latest-cold-suite-resolved.json",
+    "playerCapture": "Actual ARM64 IL2CPP ordinary HUD 120 seconds, 1,249 frames and views of 7 and 12 building centers. External original replay matched all 1,601 ticks. The MPEG4 recording uses capture timestamps.",
+    "latestEnvironmentSuite": "Source road ordering, lights, rain and native fog state have local Player evidence. Near-range mist appearance still has limited visual evidence.",
+    "latestEnvironmentSuiteFile": "validation/source-render-order-regression.json",
     "M6B": "Formal New0→300(240/60), zero deaths,203920 stable ticks and every person two meals passed; actual119MB Native two-generation save/fallback/+250tick source/product byte-exact. Strict raw events order exception retained with24 original VM natural proof.",
-    "sourceRebuild": "Independent clone owns frozen inputs,92Editor cases passed across original91/92 and missing-fixture1/1 rerun; fullIL2CPPRelease build passed, then QA memory-query and officialARM64 script update passed.",
+    "sourceRebuild": "Independent clone regenerated the authority and deposit resources, verified 27 Lua bundles and four original bound shells, then built the current ARM64 IL2CPP release.",
     "M5Novice": "Formal New0 parent→391900 actual NativeSave/Read→victory586070→postwar596070. Source/default-bundle5complete artifacts byte-exact; two-generation/fallback/restore-reference/+250to5963216artifacts byte-exact. Unrestored read has2original derived-field changes retained as rawfalse.",
-    "performance": "Actual ARM64 IL2CPP Release25.7676fps, median32.55ms,p9554.34ms,p99115.41ms at1280x720. Improved2.095x from properMono12.30fps;33.3ms p95budget remains unmet.",
+    "performance": "Actual Apple M6 release, 28.035 FPS average, 32.27 ms median, 50.50 ms p95, 102.55 ms p99 at 1280×720. Initial p95 target is 33.3 ms.",
     "animationCoverage": "388case/3880PNG actual Editor Camera.Render with explicit original UANI load; original first178 attempt retained as invalid(147cases phase-invariant due missing fixture loads). Old35collectOutput captures invalid Scene-mode context. Corrected source-queue78transfer renders and85full-resolution reviewed images do not cover all780frames, all endpoint handoffs, grooming or live post-bone effects/lines.",
-    "coldClone": "Cold session28771 produced91/92; session67918 targeted fixture rerun1/1. latest-cold-suite-resolved.json retains both. MacRelease IL2CPP now running in same serialized Root window; result pending.",
-    "conquestScope": "Normal/master completion removed from acceptance by explicit user instruction2026-12-08; features retained and no false victory claim."
+    "coldClone": "Independent clone 45-step prepare completed on 39dc950. The candidate at 886d32c rebuilt from its own prepared inputs and passed verification of generated inputs.",
+    "conquestScope": "Normal/master completion removed from acceptance by explicit user instruction2026-12-08; features retained and no false victory claim.",
+    "latestMineReview": "Local Mac frames for quarry 330, coal 120, iron 120, and two gold shots of 180 and 240. All 330 original ticks exact. See mining-live-contact-audit.json.",
+    "latestFocusedEditorSuite": "../../Reports/39-current-focused-metal.xml"
   },
   "acceptanceScopeUpdate": {
     "date": "2026-12-08",

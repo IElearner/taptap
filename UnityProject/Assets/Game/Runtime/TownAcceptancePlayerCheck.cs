@@ -14,7 +14,7 @@ namespace MerchantKnights.Runtime
     {
         private TownSession session;private string output;
         private bool allowAutomaticCameras,renderingExplicitly;
-        private int automaticSceneRenders,automaticOtherRenders,explicitSceneRenders;
+        private int automaticSceneRenders,automaticOtherRenders,explicitSceneRenders,startingVSyncCount;
         private void CountCameraRender(Camera camera)
         {
             if(camera==session.CameraRig.Camera)
@@ -37,6 +37,9 @@ namespace MerchantKnights.Runtime
             output=Path.GetFullPath(option.Substring("--town-acceptance-check=".Length));Directory.CreateDirectory(output);
             session=GetComponent<TownSession>();session.CameraRig.DisplaySizeOverride=new Vector2Int(1280,720);session.CameraRig.Camera.aspect=1280f/720;session.AutoStart=false;session.BundledReview=true;session.EnableOriginalInterface=true;session.enabled=false;
             allowAutomaticCameras=Environment.GetCommandLineArgs().Contains("--town-acceptance-allow-auto-camera");
+            startingVSyncCount=QualitySettings.vSyncCount;
+            // Only the opt-in offscreen measurement can change presentation pacing.
+            if(Environment.GetCommandLineArgs().Contains("--town-acceptance-no-vsync"))QualitySettings.vSyncCount=0;
             if(!allowAutomaticCameras)
             {
                 // The offscreen harness explicitly renders to its own target.
