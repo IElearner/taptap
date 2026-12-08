@@ -1,0 +1,137 @@
+{
+  "singleObservedIdentityRename": {
+    "sdk:3604": "sdk:3622"
+  },
+  "fullFrameExactAfterOnlyThisRename": true,
+  "schema": "gc-ready-graph-identity-bijection-1",
+  "rawFrameExact": false,
+  "rawDifferences": [
+    {
+      "path": "frame.distantActors.groups.prop:production-motion-v3/candidates/mining-natural-v2/htSaltWell/crank.mdl.instances.sdk:3604",
+      "kind": "missing",
+      "incremental": {
+        "enabled": true,
+        "position": {
+          "1": [
+            "double",
+            "00000080f23f6540"
+          ],
+          "2": [
+            "double",
+            "000000c0466b0040"
+          ],
+          "3": [
+            "double",
+            "000000400e005640"
+          ]
+        },
+        "rotationXYZW": {
+          "1": [
+            "double",
+            "00000060b33ebf3f"
+          ],
+          "2": [
+            "double",
+            "000000209995e63f"
+          ],
+          "3": [
+            "double",
+            "00000060b33ebf3f"
+          ],
+          "4": [
+            "double",
+            "00000040bcfce5bf"
+          ]
+        },
+        "scale": {
+          "1": [
+            "double",
+            "000000000000f03f"
+          ],
+          "2": [
+            "double",
+            "000000000000f03f"
+          ],
+          "3": [
+            "double",
+            "000000000000f03f"
+          ]
+        }
+      },
+      "generational": null
+    },
+    {
+      "path": "frame.distantActors.groups.prop:production-motion-v3/candidates/mining-natural-v2/htSaltWell/crank.mdl.instances.sdk:3622",
+      "kind": "missing",
+      "incremental": null,
+      "generational": {
+        "enabled": true,
+        "position": {
+          "1": [
+            "double",
+            "00000080f23f6540"
+          ],
+          "2": [
+            "double",
+            "000000c0466b0040"
+          ],
+          "3": [
+            "double",
+            "000000400e005640"
+          ]
+        },
+        "rotationXYZW": {
+          "1": [
+            "double",
+            "00000060b33ebf3f"
+          ],
+          "2": [
+            "double",
+            "000000209995e63f"
+          ],
+          "3": [
+            "double",
+            "00000060b33ebf3f"
+          ],
+          "4": [
+            "double",
+            "00000040bcfce5bf"
+          ]
+        },
+        "scale": {
+          "1": [
+            "double",
+            "000000000000f03f"
+          ],
+          "2": [
+            "double",
+            "000000000000f03f"
+          ],
+          "3": [
+            "double",
+            "000000000000f03f"
+          ]
+        }
+      }
+    }
+  ],
+  "renamingMetadata": [
+    {
+      "mappedNodes": 899,
+      "ambiguousIdenticalGroups": 2,
+      "unresolvedParents": []
+    },
+    {
+      "mappedNodes": 899,
+      "ambiguousIdenticalGroups": 2,
+      "unresolvedParents": []
+    }
+  ],
+  "allNonidentityFieldsExactAfterBijectiveRename": true,
+  "remainingDifferences": [],
+  "auxAndMKG2ByteExact": true,
+  "method": "Full graphs plus original distant-group instance rows. Global bijective rename of SDK serial IDs derived from every exported row occurrence, exact nonidentity payload and recursively exact parent identity. All references and dictionary keys renamed consistently; no pose/model/material/animation/transform/visibility/ownership fields removed. Ambiguous identical node groups are explicitly counted; this is a single-frame structure comparison, not temporal identity equivalence.",
+  "originalCounterexampleStillFailed": true,
+  "productionModeChanged": false,
+  "GPUUsed": false
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "gc-mode-staging-microcheck-1",
+  "passed": true,
+  "policyTests": 6,
+  "nativeModeTests": [
+    "incremental200_100_13",
+    "generational20_100"
+  ],
+  "vendorVersion": "Lua5.4.8",
+  "vendorSHA256": {
+    "lua.h": "3b77329f9deed929a5cbe7a7d5fc81ebbb63fd869a49e0a9302fe9240caf1930",
+    "lbaselib.c": "5dc9a64468c1ac31e59066c7d3597eeb8ea4ac8fc19a257a74c431624300b487",
+    "lapi.c": "6afef609bc1d93280a1da898c82734b14ca94d98f72d786c397c5988e6cc6e98",
+    "lgc.h": "c83d3b8e31345c0aacd37442954a7f2434312ee48f98a8b9ae4fc8aad26d0c99",
+    "lgc.c": "bf28b521954d66ba02a49569c0f7bf37ebdd4f0a62fde4312284e817fb1e42fe",
+    "ltablib.c": "3d430a6f9cde66d0b791444c6164e7559ccf62b7cdc3a6325882408c6806e26c"
+  },
+  "stagedPolicySHA256": "b7e635b7fdbf5af16211f7f86b284bc18b9270ec6d8f8ab0d150fdfff937129d",
+  "stagedPatchSHA256": "4f275434ce0bda0f8ceac858bd7cc8a023c38119384ae618b4d6c62bb904c80f",
+  "productionModeChanged": false,
+  "AssetsModified": false,
+  "GPUUsed": false,
+  "sourceRulesModified": false,
+  "PlayerPerformanceValidated": false
+}

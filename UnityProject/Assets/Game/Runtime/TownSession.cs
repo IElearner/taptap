@@ -78,7 +78,9 @@ namespace MerchantKnights.Runtime
             if(CameraRig)CameraRig.Camera.allowHDR=true;
             originalEnvironmentCube=Resources.Load<Cubemap>("VisualEnvironment/DaySpecularHDR");if(!originalEnvironmentCube)throw new InvalidOperationException("Prepare the original environment cubemap.");
             catalog=Resources.Load<TownAssetCatalog>("Town/catalog");if(!catalog)throw new InvalidOperationException("Build the adopted town catalog first.");
-            Authority=new LuaAuthority(Resources.Load<TextAsset>("LegacyAuthority.lua").text,true);
+            var gcMode=LuaGcPolicy.FromCommandLine(Environment.GetCommandLineArgs(),LuaGcMode.Incremental);
+            Authority=new LuaAuthority(Resources.Load<TextAsset>("LegacyAuthority.lua").text,true,gcMode);
+            Debug.Log("TOWN_LUA_GC_MODE "+gcMode);
             if(EnableOriginalInterface)Widgets=Authority.CreateInterface(Resources.Load<TextAsset>("LegacyFrontend.lua").text,Resources.Load<TextAsset>("LegacyInterface.lua").text,Saves);
             Authority.EnablePresentation(Resources.Load<TextAsset>("LegacyPresentation.lua").text);Authority.EnablePresentationBinary(Resources.Load<TextAsset>("LegacyPresentationBinary.lua").text);Widgets?.EnablePresentationBinary();Authority.ConfigurePresentation(catalog.SkeletonMetadata);
             Authority.NewGame(Mode,Difficulty,Seed);

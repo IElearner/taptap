@@ -1,0 +1,124 @@
+{
+  "schema": "moving-gc-counterexample-detail-1",
+  "archivedCounterexampleStillFailed": true,
+  "allDifferences": [
+    {
+      "path": "frame.actorReadiness.requests.2.key",
+      "kind": "value",
+      "incremental": "Model:tripo-cast-v1/body-motion/overview/utAnimalBreeder/carry_generic-2.mdl",
+      "generational": "Model:production-motion-v3/candidates/husbandry-meat/htSwine/pour_grain_into_pig_trough-008.mdl"
+    },
+    {
+      "path": "frame.actorReadiness.requests.2.path",
+      "kind": "value",
+      "incremental": "tripo-cast-v1/body-motion/overview/utAnimalBreeder/carry_generic-2.mdl",
+      "generational": "production-motion-v3/candidates/husbandry-meat/htSwine/pour_grain_into_pig_trough-008.mdl"
+    },
+    {
+      "path": "frame.actorReadiness.requests.3.key",
+      "kind": "value",
+      "incremental": "Model:tripo-cast-v1/body-motion/overview/utButcher/carry_generic-0.mdl",
+      "generational": "Model:tripo-cast-v1/body-motion/overview/utAnimalBreeder/carry_generic-2.mdl"
+    },
+    {
+      "path": "frame.actorReadiness.requests.3.path",
+      "kind": "value",
+      "incremental": "tripo-cast-v1/body-motion/overview/utButcher/carry_generic-0.mdl",
+      "generational": "tripo-cast-v1/body-motion/overview/utAnimalBreeder/carry_generic-2.mdl"
+    },
+    {
+      "path": "frame.actorReadiness.requests.4.key",
+      "kind": "value",
+      "incremental": "Model:tripo-cast-v1/dining-repair-v1/spoon/utSerf/dine_left-082.mdl",
+      "generational": "Model:tripo-cast-v1/body-motion/overview/utButcher/carry_generic-0.mdl"
+    },
+    {
+      "path": "frame.actorReadiness.requests.4.path",
+      "kind": "value",
+      "incremental": "tripo-cast-v1/dining-repair-v1/spoon/utSerf/dine_left-082.mdl",
+      "generational": "tripo-cast-v1/body-motion/overview/utButcher/carry_generic-0.mdl"
+    },
+    {
+      "path": "frame.distantActors.requests.2.key",
+      "kind": "value",
+      "incremental": "Model:tripo-cast-v1/body-motion/overview/utAnimalBreeder/carry_generic-2.mdl",
+      "generational": "Model:production-motion-v3/candidates/husbandry-meat/htSwine/pour_grain_into_pig_trough-008.mdl"
+    },
+    {
+      "path": "frame.distantActors.requests.2.path",
+      "kind": "value",
+      "incremental": "tripo-cast-v1/body-motion/overview/utAnimalBreeder/carry_generic-2.mdl",
+      "generational": "production-motion-v3/candidates/husbandry-meat/htSwine/pour_grain_into_pig_trough-008.mdl"
+    },
+    {
+      "path": "frame.distantActors.requests.3.key",
+      "kind": "value",
+      "incremental": "Model:tripo-cast-v1/body-motion/overview/utButcher/carry_generic-0.mdl",
+      "generational": "Model:tripo-cast-v1/body-motion/overview/utAnimalBreeder/carry_generic-2.mdl"
+    },
+    {
+      "path": "frame.distantActors.requests.3.path",
+      "kind": "value",
+      "incremental": "tripo-cast-v1/body-motion/overview/utButcher/carry_generic-0.mdl",
+      "generational": "tripo-cast-v1/body-motion/overview/utAnimalBreeder/carry_generic-2.mdl"
+    },
+    {
+      "path": "frame.distantActors.requests.4.key",
+      "kind": "value",
+      "incremental": "Model:tripo-cast-v1/dining-repair-v1/spoon/utSerf/dine_left-082.mdl",
+      "generational": "Model:tripo-cast-v1/body-motion/overview/utButcher/carry_generic-0.mdl"
+    },
+    {
+      "path": "frame.distantActors.requests.4.path",
+      "kind": "value",
+      "incremental": "tripo-cast-v1/dining-repair-v1/spoon/utSerf/dine_left-082.mdl",
+      "generational": "tripo-cast-v1/body-motion/overview/utButcher/carry_generic-0.mdl"
+    }
+  ],
+  "differenceCount": 12,
+  "changedTopLevelFields": [
+    "actorReadiness",
+    "distantActors"
+  ],
+  "onlyResourceRequestFieldsDiffer": true,
+  "requestSets": {
+    "actorReadiness": {
+      "incrementalCount": 4,
+      "generationalCount": 4,
+      "onlyIncremental": [
+        "Model:tripo-cast-v1/dining-repair-v1/spoon/utSerf/dine_left-082.mdl"
+      ],
+      "onlyGenerational": [
+        "Model:production-motion-v3/candidates/husbandry-meat/htSwine/pour_grain_into_pig_trough-008.mdl"
+      ],
+      "sharedRowsExact": true
+    },
+    "distantActors": {
+      "incrementalCount": 4,
+      "generationalCount": 4,
+      "onlyIncremental": [
+        "Model:tripo-cast-v1/dining-repair-v1/spoon/utSerf/dine_left-082.mdl"
+      ],
+      "onlyGenerational": [
+        "Model:production-motion-v3/candidates/husbandry-meat/htSwine/pour_grain_into_pig_trough-008.mdl"
+      ],
+      "sharedRowsExact": true
+    }
+  },
+  "allOtherFrameFieldsExactIncludingPoseMeshesLayersAndTransforms": true,
+  "auxByteExact": {
+    "environment": true,
+    "construction": true,
+    "constructionMKG2": true,
+    "deposits": true,
+    "depositMKG2": true,
+    "meadowMKG2": true,
+    "SDKMKG2": true
+  },
+  "packetsSHA256": [
+    "b4c446767c7154fbb3c5a3d8e9b6c589f2c43599ba8cea0b14a1bd6142c605c7",
+    "343e0f42426599c3bbb85e436e45dcf672b7b6c7b7cc48fc7c814903ca4a2890"
+  ],
+  "productionModeChanged": false,
+  "GPUUsed": false
+}

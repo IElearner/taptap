@@ -12,11 +12,12 @@ namespace MerchantKnights.Core
         private bool presentationEnabled;
         private bool presentationBinaryEnabled;
         private bool geometryEnabled;
-        public LuaAuthority(string verifiedSourceBundle, bool nativeSession = false)
+        public LuaGcMode GarbageCollectorMode { get; }
+        public LuaAuthority(string verifiedSourceBundle, bool nativeSession = false, LuaGcMode gcMode = LuaGcMode.Incremental)
         {
             this.nativeSession = nativeSession;
             vm = new NativeLuaState();
-            try { vm.Execute(verifiedSourceBundle); }
+            try { vm.Execute(LuaGcPolicy.Command(gcMode)); GarbageCollectorMode=gcMode; vm.Execute(verifiedSourceBundle); }
             catch { vm.Dispose(); throw; }
         }
 

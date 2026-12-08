@@ -1,0 +1,1216 @@
+{
+  "requestedAllReadySource": "merged actual SDK metadata",
+  "pairModes": [
+    "incremental",
+    "generational20_100"
+  ],
+  "schema": "incremental-allocation-resource-diagnostic-1",
+  "diagnosticOnly": true,
+  "archivedOriginalCounterexampleStillFailed": true,
+  "modeBoth": "incremental versus generational20_100",
+  "temporaryAllocation": "none in this collector-mode comparison; allocation perturbation belongs to separate default-inc diagnostic",
+  "nativeTicks": 245,
+  "warmFrames": 64,
+  "firstDifference": {
+    "phase": "moving",
+    "tick": 239,
+    "paths": [
+      "frame.actorReadiness.requests.2.key",
+      "frame.actorReadiness.requests.2.path",
+      "frame.distantActors.requests.2.key",
+      "frame.distantActors.requests.2.path"
+    ],
+    "allAuxMKG2Exact": true,
+    "differences": [
+      {
+        "path": "frame.actorReadiness.requests.2.key",
+        "kind": "value",
+        "incremental": "Model:production-motion-v3/candidates/husbandry-meat/htButchers/return_tool_htButchers_wtRawMeat_1-010.mdl",
+        "generational": "Model:tripo-cast-v1/body-motion/overview/utAnimalBreeder/carry_generic-1.mdl"
+      },
+      {
+        "path": "frame.actorReadiness.requests.2.path",
+        "kind": "value",
+        "incremental": "production-motion-v3/candidates/husbandry-meat/htButchers/return_tool_htButchers_wtRawMeat_1-010.mdl",
+        "generational": "tripo-cast-v1/body-motion/overview/utAnimalBreeder/carry_generic-1.mdl"
+      },
+      {
+        "path": "frame.distantActors.requests.2.key",
+        "kind": "value",
+        "incremental": "Model:production-motion-v3/candidates/husbandry-meat/htButchers/return_tool_htButchers_wtRawMeat_1-010.mdl",
+        "generational": "Model:tripo-cast-v1/body-motion/overview/utAnimalBreeder/carry_generic-1.mdl"
+      },
+      {
+        "path": "frame.distantActors.requests.2.path",
+        "kind": "value",
+        "incremental": "production-motion-v3/candidates/husbandry-meat/htButchers/return_tool_htButchers_wtRawMeat_1-010.mdl",
+        "generational": "tripo-cast-v1/body-motion/overview/utAnimalBreeder/carry_generic-1.mdl"
+      }
+    ]
+  },
+  "differingSteps": [
+    {
+      "phase": "moving",
+      "tick": 239,
+      "paths": [
+        "frame.actorReadiness.requests.2.key",
+        "frame.actorReadiness.requests.2.path",
+        "frame.distantActors.requests.2.key",
+        "frame.distantActors.requests.2.path"
+      ],
+      "allAuxMKG2Exact": true
+    },
+    {
+      "phase": "moving",
+      "tick": 240,
+      "paths": [
+        "frame.actorReadiness.requests.1.key",
+        "frame.actorReadiness.requests.1.path",
+        "frame.distantActors.requests.1.key",
+        "frame.distantActors.requests.1.path"
+      ],
+      "allAuxMKG2Exact": true
+    },
+    {
+      "phase": "moving",
+      "tick": 241,
+      "paths": [
+        "frame.actorReadiness.requests.1.key",
+        "frame.actorReadiness.requests.1.path",
+        "frame.distantActors.requests.1.key",
+        "frame.distantActors.requests.1.path"
+      ],
+      "allAuxMKG2Exact": true
+    },
+    {
+      "phase": "moving",
+      "tick": 242,
+      "paths": [
+        "frame.actorReadiness.requests.4.key",
+        "frame.actorReadiness.requests.4.path",
+        "frame.distantActors.requests.4.key",
+        "frame.distantActors.requests.4.path"
+      ],
+      "allAuxMKG2Exact": true
+    },
+    {
+      "phase": "moving",
+      "tick": 245,
+      "paths": [
+        "frame.actorReadiness.requests.4.key",
+        "frame.actorReadiness.requests.4.path",
+        "frame.distantActors.requests.4.key",
+        "frame.distantActors.requests.4.path"
+      ],
+      "allAuxMKG2Exact": true
+    }
+  ],
+  "otherFrameFieldDifferences": [],
+  "authorityActorsCargoExactAllSteps": true,
+  "readyMetadataKeysPerVM": [
+    "18233",
+    "18233"
+  ],
+  "afterAllReady": [
+    {
+      "frame": 1,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 2,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 3,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 4,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 5,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 6,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 7,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 8,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 9,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 10,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 11,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 12,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 13,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 14,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 15,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 16,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 17,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 18,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 19,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 20,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 21,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 22,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 23,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 24,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 25,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 26,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 27,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 28,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 29,
+      "rawExact": true,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 30,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 31,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 32,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 33,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 34,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 35,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 36,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 37,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 38,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 39,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 40,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 41,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 42,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 43,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 44,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 45,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 46,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 47,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 48,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 49,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 50,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 51,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 52,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 53,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 54,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 55,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 56,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 57,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 58,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 59,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 60,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 61,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 62,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 63,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 64,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 65,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 66,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 67,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 68,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 69,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 70,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 71,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 72,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 73,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 74,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 75,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 76,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 77,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 78,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 79,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 80,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 81,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 82,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 83,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 84,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 85,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 86,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 87,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 88,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 89,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 90,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 91,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 92,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 93,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 94,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 95,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 96,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 97,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 98,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 99,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 100,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 101,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 102,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 103,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 104,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 105,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 106,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 107,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 108,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 109,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 110,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 111,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 112,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 113,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 114,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 115,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 116,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 117,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 118,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 119,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 120,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 121,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 122,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 123,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 124,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 125,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 126,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 127,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 128,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 129,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 130,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 131,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 132,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 133,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 134,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 135,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 136,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 137,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 138,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 139,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 140,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 141,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 142,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 143,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 144,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 145,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 146,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 147,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 148,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 149,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 150,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 151,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 152,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 153,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 154,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 155,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 156,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 157,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 158,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 159,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 160,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 161,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 162,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 163,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 164,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 165,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 166,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 167,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 168,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 169,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 170,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 171,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 172,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 173,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 174,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 175,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 176,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 177,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 178,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 179,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": []
+    },
+    {
+      "frame": 180,
+      "rawExact": false,
+      "allAuxMKG2Exact": true,
+      "differencePaths": [
+        "frame.distantActors.groups.prop:production-motion-v3/candidates/mining-natural-v2/htSaltWell/crank.mdl.instances.sdk:3604",
+        "frame.distantActors.groups.prop:production-motion-v3/candidates/mining-natural-v2/htSaltWell/crank.mdl.instances.sdk:3622"
+      ]
+    }
+  ],
+  "wallSeconds": 133.858,
+  "privateFixedHashSeed": true,
+  "sameArchivedSourceSnapshot": true,
+  "GPUUsed": false,
+  "productionModeChanged": false,
+  "scope": "Archived source/SDK snapshot and deterministic external3frame completion. Does not test actual native engine resource userdata ownership or actual Unity async order.",
+  "allMergedMetadataReady": true,
+  "allReadyEndState": {
+    "incremental": {
+      "queue": 0,
+      "requests": 0
+    },
+    "generational": {
+      "queue": 0,
+      "requests": 0
+    }
+  }
+}
