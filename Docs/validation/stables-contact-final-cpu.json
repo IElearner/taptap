@@ -1,0 +1,163 @@
+{
+  "filesSHA256": {
+    "stables_lead_contact.lua": "508a20984fb6811ee58858ff44d2eae98c61a38455db4fa0d5e4bba4dc99fae2",
+    "stables_contact_context.lua": "a685e52fa375477db6efe1ee800899b06e7382c6fa1bd415a8c011a334fec6f5",
+    "navigation.lua": "8c44f3527d893fb10405a7af4f817be6646e74ab3e35965695ebf44e7102a93a",
+    "mounted_recording.lua": "0809f05b5da0a26452afe70defed1fd36c7d4fc012fe63d50be84a10892f314c"
+  },
+  "boundedResults": {
+    "normal": {
+      "frames": 783,
+      "fullWorldActorsCargoExact": true,
+      "perFrameActorsCargoHandlerExact": true,
+      "lastSafeHandoffTick": 609084,
+      "nativeCheck": true,
+      "auditCount": 3
+    },
+    "low": {
+      "frames": 88,
+      "fullWorldActorsCargoExact": true,
+      "perFrameActorsCargoHandlerExact": true,
+      "lastSafeHandoffTick": 609086,
+      "nativeCheck": true,
+      "auditCount": 3
+    },
+    "visibility": {
+      "frames": 783,
+      "fullWorldActorsCargoExact": true,
+      "perFrameActorsCargoHandlerExact": true,
+      "lastSafeHandoffTick": 609084,
+      "nativeCheck": true,
+      "auditCount": 64
+    },
+    "far": {
+      "frames": 783,
+      "fullWorldActorsCargoExact": true,
+      "perFrameActorsCargoHandlerExact": true,
+      "lastSafeHandoffTick": 609084,
+      "nativeCheck": true,
+      "auditCount": 3
+    }
+  },
+  "audit64Retained": true,
+  "GPU": false,
+  "sourceRulesOrFormalFilesModifiedByThisAgent": false,
+  "schema": "stables-adopted-contact-final-cpu-1",
+  "geometryReports": [
+    {
+      "file": "fixed-collision-report.json",
+      "sha256": "73c4a5ddafbfbac17408291e7ea648a1705d23ac0bd49622abce5e1f95ac6b9b",
+      "keys": [
+        "schema",
+        "snapshot",
+        "traceRows",
+        "mode",
+        "sourceViewOrigin",
+        "triangleTests",
+        "hitFrames",
+        "visibleCutawayHitFrames",
+        "roofNodes",
+        "scope",
+        "limits"
+      ],
+      "result": {
+        "schema": "actual-native-source-stable-leading-collisions-1",
+        "snapshot": ".local-fixtures/gameplay-stables-qa-780l9_7j/lead-at-stables-native-state.json",
+        "traceRows": 783,
+        "mode": "fixed",
+        "triangleTests": 0,
+        "visibleCutawayHitFrames": 0,
+        "scope": "Actual original NativeSession replay and original Scene.pose/LeadingMotion/controller distance phase; original source door target/progress/angle each frame, source stable meshes; no GPU run by this agent. Below.2m floor/bedding excluded."
+      },
+      "hitFrameCount": 0,
+      "interpretation": "No candidate triangles overlap after broad-phase bounding-box separation; zero narrow-phase tests is not an all-pairs triangle-count claim."
+    },
+    {
+      "file": "fixed-far-collision-report.json",
+      "sha256": "9e6394668f3f2e7782f0aaa1590074e43e7049043d42aa2f02e3497c6f2f42ad",
+      "keys": [
+        "schema",
+        "snapshot",
+        "traceRows",
+        "mode",
+        "sourceViewOrigin",
+        "triangleTests",
+        "hitFrames",
+        "visibleCutawayHitFrames",
+        "roofNodes",
+        "scope",
+        "limits"
+      ],
+      "result": {
+        "schema": "actual-native-source-stable-leading-collisions-1",
+        "snapshot": ".local-fixtures/gameplay-stables-qa-780l9_7j/lead-at-stables-native-state.json",
+        "traceRows": 783,
+        "mode": "fixedfar",
+        "triangleTests": 0,
+        "visibleCutawayHitFrames": 0,
+        "scope": "Actual original NativeSession replay and original Scene.pose/LeadingMotion/controller distance phase; original source door target/progress/angle each frame, source stable meshes; no GPU run by this agent. Below.2m floor/bedding excluded."
+      },
+      "hitFrameCount": 0,
+      "interpretation": "No candidate triangles overlap after broad-phase bounding-box separation; zero narrow-phase tests is not an all-pairs triangle-count claim."
+    },
+    {
+      "file": "fixed-low-collision-report.json",
+      "sha256": "20b3f4d3ed6a03b6b9ef1035d96200225f703c1672afac4cbc0f1724ab6cdb70",
+      "keys": [
+        "schema",
+        "snapshot",
+        "traceRows",
+        "mode",
+        "sourceViewOrigin",
+        "triangleTests",
+        "hitFrames",
+        "visibleCutawayHitFrames",
+        "roofNodes",
+        "scope",
+        "limits"
+      ],
+      "result": {
+        "schema": "actual-native-source-stable-leading-collisions-1",
+        "snapshot": ".local-fixtures/gameplay-stables-qa-780l9_7j/lead-at-stables-native-state.json",
+        "traceRows": 88,
+        "mode": "fixedlow",
+        "triangleTests": 0,
+        "visibleCutawayHitFrames": 0,
+        "scope": "Actual original NativeSession replay and original Scene.pose/LeadingMotion/controller distance phase; original source door target/progress/angle each frame, source stable meshes; no GPU run by this agent. Below.2m floor/bedding excluded."
+      },
+      "hitFrameCount": 0,
+      "interpretation": "No candidate triangles overlap after broad-phase bounding-box separation; zero narrow-phase tests is not an all-pairs triangle-count claim."
+    },
+    {
+      "file": "fixed-visibility-collision-report.json",
+      "sha256": "8f646b854a6e15e493cc09f0f1a1114c433965ff6bc092e0c1c797850b686f6e",
+      "keys": [
+        "schema",
+        "snapshot",
+        "traceRows",
+        "mode",
+        "sourceViewOrigin",
+        "triangleTests",
+        "hitFrames",
+        "visibleCutawayHitFrames",
+        "roofNodes",
+        "scope",
+        "limits"
+      ],
+      "result": {
+        "schema": "actual-native-source-stable-leading-collisions-1",
+        "snapshot": ".local-fixtures/gameplay-stables-qa-780l9_7j/lead-at-stables-native-state.json",
+        "traceRows": 783,
+        "mode": "fixedvisibility",
+        "triangleTests": 0,
+        "visibleCutawayHitFrames": 0,
+        "scope": "Actual original NativeSession replay and original Scene.pose/LeadingMotion/controller distance phase; original source door target/progress/angle each frame, source stable meshes; no GPU run by this agent. Below.2m floor/bedding excluded."
+      },
+      "hitFrameCount": 0,
+      "interpretation": "No candidate triangles overlap after broad-phase bounding-box separation; zero narrow-phase tests is not an all-pairs triangle-count claim."
+    }
+  ],
+  "formalAdopted": true,
+  "sourceFrozenModulesChanged": false,
+  "actualPlayerVisualAccepted": false
+}
