@@ -1,0 +1,41 @@
+{
+  "schema": "source-order-live-player-review-1",
+  "commit": "4ee0356",
+  "captures": [
+    {
+      "capture": "PlayerStoneRoadOrderFixed",
+      "meaning": "Stone paving visible after source-default transparent ordering correction",
+      "resultSHA256": "454b2ab7e697c3c2e77848e1fd3109bebba5dd71920516cae6683bd24d9fee4b",
+      "renderCapturePassed": true,
+      "sourceStateExact": true,
+      "initialTick": 577000,
+      "finalTick": 577202,
+      "frames": 81,
+      "fullMigrationAccepted": false
+    },
+    {
+      "capture": "PlayerNightRainOrderFixed",
+      "meaning": "Rain lines, night windows and lamps visually observed",
+      "resultSHA256": "5d8c147d779a757f051d1e834dd80dccdf2d92887f172d884db214375a7e314d",
+      "renderCapturePassed": true,
+      "sourceStateExact": true,
+      "initialTick": 583000,
+      "finalTick": 583199,
+      "frames": 82,
+      "fullMigrationAccepted": false
+    },
+    {
+      "capture": "PlayerMistOrderFixed",
+      "meaning": "Actual mist-state replay; near-view visual strength remains inconclusive",
+      "resultSHA256": "75b2544b1b3b68d35703671c15189b9c71de790aef050d3ad43ab51744f13ec7",
+      "renderCapturePassed": true,
+      "sourceStateExact": true,
+      "initialTick": 580400,
+      "finalTick": 580600,
+      "frames": 83,
+      "fullMigrationAccepted": false
+    }
+  ],
+  "cause": "Frozen SDK default renderOrder is unsigned128; migrated transparent default0 placed turf1 over road128 and rain128. Correct source ordering is preserved in queues3000..3255.",
+  "scope": "Short functional render captures only. Does not replace final120-second performance acceptance. Mist visual equivalence not yet accepted."
+}

@@ -18,6 +18,7 @@ namespace MerchantKnights.Runtime
         {
             string option=System.Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith("--town-visual-check=",StringComparison.Ordinal));
             if(option==null){enabled=false;return;}
+            TownActorLines.CaptureDiagnostics=true;
             output=Path.GetFullPath(option.Substring("--town-visual-check=".Length));Directory.CreateDirectory(output);
             professions=System.Environment.GetCommandLineArgs().Contains("--town-visual-professions");
             snapshotPath=Environment.GetCommandLineArgs().FirstOrDefault(x=>x.StartsWith("--town-visual-snapshot=",StringComparison.Ordinal))?.Substring("--town-visual-snapshot=".Length);
@@ -115,7 +116,7 @@ namespace MerchantKnights.Runtime
                         var actorRigRoot=session.transform.Find("Unit-"+unit+"/OriginalRig");var model=actorRigRoot?actorRigRoot.GetComponent<UrhoImportedModel>():null;
                         var bones=model?model.Bones.Where(b=>b.name=="ToolSocketR"||b.name=="ToolSocketL"||b.name=="mixamorig:RightHand"||b.name=="mixamorig:LeftHand").Select(b=>new{name=b.name,position=new[]{b.position.x,b.position.y,b.position.z},localRotation=new[]{b.localRotation.x,b.localRotation.y,b.localRotation.z,b.localRotation.w}}).ToArray():null;
                         var layers=row.Table("animation").Table("layers").Values.Cast<LuaTable>().Select(l=>new{file=l.Get("file"),time=l.Get("time"),weight=l.Get("weight"),layer=l.Get("layer")}).ToArray();
-                        samples.Add(new{i,tick=session.Tick,role=row.Get("role"),building=row.Get("buildingKind"),mode=row.Get("mode"),clip=row.Table("animation").Get("clip"),nearVisible=row.Get("nearVisible"),wantsNear=row.Get("wantsNear"),layers,bones});
+                        samples.Add(new{i,tick=session.Tick,role=row.Get("role"),building=row.Get("buildingKind"),mode=row.Get("mode"),clip=row.Table("animation").Get("clip"),nearVisible=row.Get("nearVisible"),wantsNear=row.Get("wantsNear"),layers,bones,sourceLines=TownActorLines.Diagnostic(unit)});
                     }
                 }
                 records.Add(new{unit,label,frames=count,samples});File.WriteAllText(Path.Combine(output,"index.json"),Newtonsoft.Json.JsonConvert.SerializeObject(records,Newtonsoft.Json.Formatting.Indented));

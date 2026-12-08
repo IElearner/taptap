@@ -9,6 +9,14 @@ namespace MerchantKnights.Runtime
  // original Skinned.Attach/FishingLine.Update with these actual final frames.
  public static class TownActorLines
  {
+  public static bool CaptureDiagnostics;
+  private static LuaTable diagnosticFrame;
+  public static string Diagnostic(long id)
+  {
+   if(!CaptureDiagnostics||diagnosticFrame==null)return null;
+   string key=id.ToString(System.Globalization.CultureInfo.InvariantCulture);
+   return ExactSaveCodec.Encode(new LuaTable{["extras"]=diagnosticFrame.Table("extras").Get(key),["attachments"]=diagnosticFrame.Table("attachments").Get(key)});
+  }
   private static LuaTable V(Vector3 v)=>new LuaTable{[1L]=(double)v.x,[2L]=(double)v.y,[3L]=(double)v.z};
   private static LuaTable Q(Quaternion q)=>new LuaTable{[1L]=(double)q.x,[2L]=(double)q.y,[3L]=(double)q.z,[4L]=(double)q.w};
   private static LuaTable World(Transform t)=>new LuaTable{["position"]=V(t.position),["rotationXYZW"]=Q(t.rotation),["scale"]=V(t.lossyScale)};
@@ -31,6 +39,7 @@ namespace MerchantKnights.Runtime
   // actor pass, so a source body replacement has exactly one visible owner.
   public static void Apply(LuaTable frame,TownProductionObjectView objects,Func<long,TownRigView> actor,Transform world)
   {
+   if(CaptureDiagnostics)diagnosticFrame=frame;
    foreach(var entry in frame.Table("extras"))
    {
     var row=(LuaTable)entry.Value;objects.ApplyGraph("actorlines:"+entry.Key,row.Table("graph"),(string)row.Get("nodeKey"),world,false,false);
