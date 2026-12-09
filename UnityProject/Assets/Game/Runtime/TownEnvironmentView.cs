@@ -11,7 +11,9 @@ namespace MerchantKnights.Runtime
     {
         private readonly Dictionary<long,GameObject> instances=new Dictionary<long,GameObject>();
         private readonly Dictionary<long,string> kinds=new Dictionary<long,string>();
+        private readonly TownPickIndex pickIndex=new TownPickIndex();
         public int InstanceCount=>instances.Count;
+        internal void CollectPickMeshes(Ray ray,List<MeshFilter> result)=>pickIndex.Collect(transform,ray,result);
         public IEnumerable<string> RequiredModels(LuaTable frame,TownAssetCatalog catalog)
         {
             foreach(LuaTable row in frame.Table("instances").Values)yield return catalog.EnvironmentProp((string)row.Get("kind"));
@@ -25,7 +27,7 @@ namespace MerchantKnights.Runtime
                 string kind=(string)row.Get("kind");
                 if(instances.TryGetValue(id,out var previous)&&kinds[id]!=kind)
                 {
-                    previous.SetActive(false);if(Application.isPlaying)Destroy(previous);else DestroyImmediate(previous);instances.Remove(id);kinds.Remove(id);
+                    Remove(id,previous);
                 }
                 if(!instances.TryGetValue(id,out var instance))
                 {
@@ -35,13 +37,16 @@ namespace MerchantKnights.Runtime
                     bool shadow=row.Get("castShadows")is bool cast&&cast;
                     foreach(var renderer in instance.GetComponentsInChildren<Renderer>())renderer.shadowCastingMode=shadow?ShadowCastingMode.On:ShadowCastingMode.Off;
                 }
-                instance.transform.localPosition=TownValues.Vector(row.Table("position"));instance.transform.localScale=TownValues.Vector(row.Table("scale"));
-                var rotation=row.Table("rotation");instance.transform.localRotation=new Quaternion(TownValues.Number(rotation[1L]),TownValues.Number(rotation[2L]),TownValues.Number(rotation[3L]),TownValues.Number(rotation[4L]));
+                var rotation=row.Table("rotation");var orientation=new Quaternion(TownValues.Number(rotation[1L]),TownValues.Number(rotation[2L]),TownValues.Number(rotation[3L]),TownValues.Number(rotation[4L]));
+                pickIndex.SetPose(instance.transform,TownValues.Vector(row.Table("position")),orientation,TownValues.Vector(row.Table("scale")));
             }
-            foreach(long id in instances.Keys.Where(x=>!live.Contains(x)).ToArray())
-            {
-                var old=instances[id];old.SetActive(false);if(Application.isPlaying)Destroy(old);else DestroyImmediate(old);instances.Remove(id);kinds.Remove(id);
-            }
+            foreach(long id in instances.Keys.Where(x=>!live.Contains(x)).ToArray())Remove(id,instances[id]);
+        }
+        private void Remove(long id,GameObject instance)
+        {
+            pickIndex.RemovePose(instance.transform);
+            instance.SetActive(false);if(Application.isPlaying)Destroy(instance);else DestroyImmediate(instance);
+            instances.Remove(id);kinds.Remove(id);
         }
     }
 }

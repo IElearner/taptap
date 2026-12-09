@@ -109,7 +109,7 @@ namespace MerchantKnights.Runtime
             Authority.EnableMeadow(Resources.Load<TextAsset>("LegacyMeadow.lua").text,Resources.Load<TextAsset>("LegacyMeadowData").text);
             if(CameraRig){postProcess=CameraRig.Camera.gameObject.AddComponent<LegacyVisualPostProcess>();postProcess.Material=new Material(Resources.Load<Material>("LegacyVisualPostProcess"));}
             actorResources=new TownActorResources(catalog,Resources.Load<TownProductionObjectCatalog>("ProductionObjects/catalog"),Resources.Load<TownDistantActorCatalog>("DistantActors/catalog"),Resources.Load<TownMountedCatalog>("Mounted/catalog"),store,Authority);
-            Terrain=new GameObject("OriginalTerrain").AddComponent<TownTerrainView>();Terrain.transform.SetParent(transform,false);Terrain.Bind(catalog,store);
+            Terrain=new GameObject("OriginalTerrain").AddComponent<TownTerrainView>();Terrain.transform.SetParent(transform,false);Terrain.Bind(catalog,store,indexPicking:true);
             initialTerrainGeometry=Authority.TerrainGeometry();
             sun=new GameObject("Sun").AddComponent<Light>();sun.transform.SetParent(transform,false);sun.type=LightType.Directional;
             sun.transform.rotation=Quaternion.LookRotation(new Vector3(.35f,-1,-.45f));sun.shadows=LightShadows.Soft;
@@ -449,7 +449,7 @@ namespace MerchantKnights.Runtime
                 foreach(var instance in buildings.Values)Remove(instance);buildings.Clear();foreach(var actor in actors.Values)Remove((actor.UnitRoot?actor.UnitRoot:actor.transform).gameObject);actors.Clear();
                 Remove(Workpieces.gameObject);Workpieces=new GameObject("OriginalWorkpieces").AddComponent<TownWorkpieces>();Workpieces.transform.SetParent(transform,false);
                 CreateAuxiliaryViews();ReadAuxiliaryFrames();
-                Remove(Terrain.gameObject);Terrain=new GameObject("OriginalTerrain").AddComponent<TownTerrainView>();Terrain.transform.SetParent(transform,false);Terrain.Bind(catalog,store);
+                Remove(Terrain.gameObject);Terrain=new GameObject("OriginalTerrain").AddComponent<TownTerrainView>();Terrain.transform.SetParent(transform,false);Terrain.Bind(catalog,store,indexPicking:true);
                 foreach(string path in RequiredModels(frame).Concat(EnvironmentView.RequiredModels(environmentFrame,catalog)).Concat(AuxiliaryModels()).Distinct())yield return store.LoadAsync<GameObject>(path);
                 foreach(string path in RequiredAnimations(frame).Distinct())yield return store.LoadAsync<UrhoAnimationAsset>(path);
                 if(failureRevision!=priorFailure)throw new InvalidOperationException(Failure);

@@ -11,6 +11,8 @@ namespace MerchantKnights.Runtime
     {
         private TownBuildingAsset definition;private GameObject exterior,interior;private string exteriorPath,interiorPath;
         private readonly Dictionary<string,Transform[]> names=new Dictionary<string,Transform[]>();
+        private Bounds exteriorBounds;
+        private bool hasExteriorBounds;
         public bool Detailed=>interior&&interior.activeSelf;
         public Transform DetailRoot=>interior?interior.transform:null;
         public void Bind(TownBuildingAsset asset){definition=asset;}
@@ -26,6 +28,15 @@ namespace MerchantKnights.Runtime
                 {
                     if(exterior)Remove(exterior);
                     exterior=Instantiate(prefab,transform);exteriorPath=shellPath;
+                    hasExteriorBounds=false;
+                    var inverse=exterior.transform.worldToLocalMatrix;
+                    foreach(var filter in exterior.GetComponentsInChildren<MeshFilter>(true))
+                    {
+                        if(!filter.sharedMesh)continue;
+                        var meshBounds=TownPickIndex.TransformBounds(filter.sharedMesh.bounds,inverse*filter.transform.localToWorldMatrix);
+                        if(hasExteriorBounds)exteriorBounds.Encapsulate(meshBounds);
+                        else{exteriorBounds=meshBounds;hasExteriorBounds=true;}
+                    }
                 }
             }
             var variant=definition.InteriorFor(row.Integer("recipeIndex"),bound);
@@ -54,6 +65,11 @@ namespace MerchantKnights.Runtime
         {
             if(string.IsNullOrEmpty(name))return DetailRoot;
             return names.TryGetValue(name,out var nodes)?nodes.FirstOrDefault():null;
+        }
+        internal bool MayHitExterior(Transform child,Ray ray)
+        {
+            // Recorded doors, rooms and workpieces use the live interior.
+            return !exterior||child!=exterior.transform||!hasExteriorBounds||exteriorBounds.IntersectRay(TownPickIndex.LocalRay(child,ray));
         }
         private static void Remove(GameObject value){if(Application.isPlaying)Destroy(value);else DestroyImmediate(value);}
     }

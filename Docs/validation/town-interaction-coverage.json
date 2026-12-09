@@ -3,7 +3,8 @@
   "status": "in_progress",
   "implementation": {
     "rules": "Original scheme1.NormalPlay.Action/Preview/Place/RoadStroke and ArmyOrders run in the shared authority VM without changing original modules",
-    "pointer": "Unity ground projection and triangle/proximity selection forwards map coordinates and actual IDs",
+    "pointer": "Unity ground projection and triangle/proximity selection forwards map coordinates and actual IDs. The frozen Scene uses an Octree before triangle intersection. Unity indexes terrain, deposits, bridges, and environment models in their view space, rejects off-ray terrain triangle blocks and building exteriors, and tests dynamic meshes at their current transforms. Exact triangle hits retain hierarchy-order ties and unlabeled geometry still occludes targets.",
+    "mineralInspection": "The deposit recorder flattens the original Deposit_ID ancestor into slash-delimited geometry and model names. Unity resolves that exact segment and forwards the ID to original game.ResourceInfo and Interface.SelectResource. The importer stages the four frozen mineral icons referenced by ResourceInfo.",
     "guides": "Original NormalPlay guide CustomGeometry and EntranceFlag recorded to MKG2, rendered through existing TownTerrainView",
     "keyboard": "Escape via Interface.Back; B U M O I Q E F5 Space via original interface; shortcuts do not depend on pointer hover",
     "touch": "Original release semantics: single-finger pan/select/road strokes, two-finger zoom; road/field mode two-finger pan plus zoom; no rotation in release mode.",
@@ -40,6 +41,33 @@
     "Adopted 300-person save has actual bread needs: original thought Kind/priority/overlap/cap/bubble tree and modal suppression match direct source Update; authority unchanged",
     "120 quality/viewport/hysteresis/moving/inspection/section cases over formal and adopted 300-person worlds: original Scene ranking fragment/building expressions, original API selection maps and full authority equality; pre-HUD binding also verified"
   ],
+  "desktopPickingValidation": {
+    "date": "2026-12-09",
+    "platform": "Mac ARM64 IL2CPP Player",
+    "scenario": "118 buildings and 300 residents in the original Peace checkpoint. Paired pointer samples in five town views and around eight distinct natural deposits.",
+    "reference": "5814101 linear picker with the original deposit ID decoded from the recorded geometry path in both variants.",
+    "samples": 1181,
+    "matches": 1181,
+    "hits": { "building": 242, "unit": 132, "resource": 366, "none": 441 },
+    "distinctDeposits": 8,
+    "originalResourcePanelOpened": true,
+    "referenceMedianCandidates": 1051,
+    "indexedMedianCandidates": 255,
+    "referenceP95Milliseconds": 1.5843,
+    "indexedP95Milliseconds": 1.4511,
+    "referenceMaxMilliseconds": 5.8711,
+    "indexedMaxMilliseconds": 2.2339,
+    "editorPassed": 6,
+    "editorCoverage": "Terrain replacement and disable, changed and removed environment props, equal-depth occlusion, exact mineral path IDs, all four original inspection icons, construction and guide geometry, canceled touches and save recovery.",
+    "releaseSmoke": {
+      "resolution": "1280x720",
+      "measurementSeconds": 30,
+      "averageFPS": 32.49,
+      "p95FrameMilliseconds": 45.31,
+      "frameBudgetMilliseconds": 33.3,
+      "matchingSourceTicks": 421
+    }
+  },
   "commands": [
     "../Toolchain/bin/lua Tools/check_interface_adapter.lua",
     "../Toolchain/bin/lua Tools/check_town_interaction.lua",
@@ -53,11 +81,10 @@
     "../Toolchain/bin/lua Tools/check_visual_selection.lua"
   ],
   "not_verified": [
-    "Unity compilation and actual pointer/guide rendering (root manages serial Editor)",
+    "Actual pointer and guide operation across the remaining device layouts",
     "Touch gesture operation on device",
     "Enemy unit/building attack ray target in actual Unity scene",
     "Building interior/cutaway/section rendering consumes extra.selectedId/cutaway/sectionFloor in TownSession",
-    "Mineral selection requires original Deposit_ resource drawables in Unity scene; currently absent",
     "Full menu callback and error-message visual acceptance",
     "Editor fault-injected disk save tests and safe-area/DPR tests added but not run by subagent",
     "iOS UIKit SDK is not installed locally; native DPR bridge compilation, iOS build and device measurements remain unverified",

@@ -15,9 +15,11 @@ namespace MerchantKnights.Runtime
         [Serializable]private sealed class Descriptor{public string path,technique;public bool vertexColor;public Parameters parameters;}
         private sealed class Entry{public string Model;public GameObject Root;public Renderer[] Renderers;public Material[] Materials;public string[] Paths;}
         private readonly Dictionary<string,Entry> instances=new Dictionary<string,Entry>();
+        private readonly TownPickIndex pickIndex=new TownPickIndex();
         private TownDepositCatalog catalog;private TownAssetStore store;private TownTerrainView geometry;private TownAssetCatalog geometryCatalog;
         public int ModelCount=>instances.Count;
         public int GeometryVertexCount=>geometry?geometry.VertexCount:0;
+        internal void CollectPickMeshes(Ray ray,List<MeshFilter> result)=>pickIndex.Collect(transform,ray,result);
         public void Bind(TownDepositCatalog source,TownAssetStore assets)
         {
             if(geometry)throw new InvalidOperationException("Deposit view already bound.");catalog=source;store=assets;
@@ -42,18 +44,19 @@ namespace MerchantKnights.Runtime
         public void Apply(LuaTable frame,byte[] recordedGeometry)
         {
             if(!geometry)throw new InvalidOperationException("Bind original deposit catalog before applying a frame.");
-            geometry.Apply(recordedGeometry);var live=new HashSet<string>();
+            if(geometry.Apply(recordedGeometry))pickIndex.Invalidate();
+            var live=new HashSet<string>();
             foreach(var pair in frame.Table("models"))
             {
                 string key=(string)pair.Key;var row=(LuaTable)pair.Value;string model=(string)row.Get("model");live.Add(key);
-                if(instances.TryGetValue(key,out var entry)&&entry.Model!=model){Delete(entry);instances.Remove(key);entry=null;}
+                if(instances.TryGetValue(key,out var entry)&&entry.Model!=model){Remove(entry);instances.Remove(key);entry=null;}
                 if(entry==null)
                 {
                     var source=store.Load<GameObject>(catalog.Model(model));var root=Instantiate(source,transform);root.name=key;
                     entry=new Entry{Model=model,Root=root,Renderers=root.GetComponentsInChildren<Renderer>(true)};instances.Add(key,entry);
                 }
-                entry.Root.transform.localPosition=TownValues.Vector(row.Table("position"));entry.Root.transform.localScale=TownValues.Vector(row.Table("scale"));
-                var q=row.Table("rotation");entry.Root.transform.localRotation=new Quaternion(TownValues.Number(q[1L]),TownValues.Number(q[2L]),TownValues.Number(q[3L]),TownValues.Number(q[4L]));
+                var q=row.Table("rotation");var rotation=new Quaternion(TownValues.Number(q[1L]),TownValues.Number(q[2L]),TownValues.Number(q[3L]),TownValues.Number(q[4L]));
+                pickIndex.SetPose(entry.Root.transform,TownValues.Vector(row.Table("position")),rotation,TownValues.Vector(row.Table("scale")));
                 var materialRows=row.Table("materials");var descriptors=Enumerable.Range(1,materialRows.Count).Select(i=>JsonUtility.FromJson<Descriptor>((string)materialRows[(long)i])).ToArray();
                 if(descriptors.Length==0)throw new InvalidOperationException("Original geological model has no material: "+model);
                 var paths=descriptors.Select(x=>x.path).ToArray();
@@ -75,8 +78,9 @@ namespace MerchantKnights.Runtime
                 bool shadow=row.Get("castShadows")is bool cast&&cast;
                 foreach(var renderer in entry.Renderers)renderer.shadowCastingMode=shadow?ShadowCastingMode.On:ShadowCastingMode.Off;
             }
-            foreach(string key in instances.Keys.Where(x=>!live.Contains(x)).ToArray()){Delete(instances[key]);instances.Remove(key);}
+            foreach(string key in instances.Keys.Where(x=>!live.Contains(x)).ToArray()){Remove(instances[key]);instances.Remove(key);}
         }
+        private void Remove(Entry entry){pickIndex.RemovePose(entry.Root.transform);Delete(entry);}
         private void OnDestroy(){foreach(var entry in instances.Values)foreach(var material in entry.Materials??Array.Empty<Material>())if(material)Delete(material);if(geometryCatalog)Delete(geometryCatalog);}
     }
 }

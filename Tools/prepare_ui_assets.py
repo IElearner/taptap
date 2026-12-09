@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stage only assets referenced by the frozen game.Art and its licensed font."""
+"""Stage the frozen interface artwork, mineral icons and licensed font."""
 import hashlib
 import json
 import shutil
@@ -20,6 +20,8 @@ def visit(value):
     elif isinstance(value, str) and value.endswith('.png'):
         paths.add(value)
 visit(art)
+# game.ResourceInfo.Resolve selects these from its mineral table, outside game.Art.
+paths.update(f'deposit-outcrops-v1/icons/{mineral}.png' for mineral in ('stone', 'coal', 'iron', 'gold'))
 paths.add('Fonts/Reborn/FusionPixel-12px-Prop-zh_hans.ttf')
 output = game / 'UnityProject/Assets/Game/Imported/Resources/OriginalUI'
 output.mkdir(parents=True, exist_ok=True)

@@ -15,10 +15,38 @@ namespace MerchantKnights.Runtime
         private readonly Dictionary<string,Material> materials=new Dictionary<string,Material>();
         private readonly Dictionary<Material,string> materialPaths=new Dictionary<Material,string>();
         private TownAssetCatalog catalog;private TownAssetStore store;
+        private TownPickIndex pickIndex;
+        // Each recorded surface is a single immutable submesh. Only surfaces
+        // reached by a pointer ray need triangle block bounds.
+        internal const int PickBlockSize=32*3;
+        private Dictionary<Mesh,Bounds[]> pickBlocks;
         public bool RemoveDisabledChunks;
         public int ChunkCount=>chunks.Count;
         public int VertexCount{get;private set;}
-        public void Bind(TownAssetCatalog source,TownAssetStore assets){catalog=source;store=assets;}
+        public void Bind(TownAssetCatalog source,TownAssetStore assets,bool indexPicking=false)
+        {
+            catalog=source;store=assets;
+            if(indexPicking){pickIndex=new TownPickIndex();pickBlocks=new Dictionary<Mesh,Bounds[]>();}
+        }
+        internal void CollectPickMeshes(Ray ray,List<MeshFilter> result)=>pickIndex.Collect(transform,ray,result);
+        internal Bounds[] PickBlocks(Mesh mesh,List<Vector3> points,List<int> triangles)
+        {
+            if(pickBlocks==null||!pickBlocks.TryGetValue(mesh,out var bounds))return null;
+            if(bounds!=null)return bounds;
+            bounds=new Bounds[(triangles.Count+PickBlockSize-1)/PickBlockSize];
+            for(int i=0;i<bounds.Length;i++)
+            {
+                int start=i*PickBlockSize,end=Math.Min(start+PickBlockSize,triangles.Count);
+                var min=points[triangles[start]];var max=min;
+                for(int j=start+1;j<end;j++)
+                {
+                    var point=points[triangles[j]];min=Vector3.Min(min,point);max=Vector3.Max(max,point);
+                }
+                var block=new Bounds();block.SetMinMax(min,max);block.Expand(.002f);bounds[i]=block;
+            }
+            pickBlocks[mesh]=bounds;
+            return bounds;
+        }
         private static Vector4 V(float[] a)=>new Vector4(a[0],a[1],a[2],a.Length>3?a[3]:0);
         private Material Material(string json)
         {
@@ -31,9 +59,11 @@ namespace MerchantKnights.Runtime
             if(d.parameters?.MatEmissiveColor!=null)result.SetVector("_MatEmissiveColor",V(d.parameters.MatEmissiveColor));
             materials.Add(json,result);materialPaths[result]=d.path;return result;
         }
-        public void Apply(byte[] stream)
+        public bool Apply(byte[] stream)
         {
-            foreach(var chunk in RecordedGeometry.Decode(stream))
+            var changes=RecordedGeometry.Decode(stream);
+            if(changes.Length>0)pickIndex?.Invalidate();
+            foreach(var chunk in changes)
             {
                 if(!chunk.Enabled&&RemoveDisabledChunks)
                 {
@@ -43,6 +73,7 @@ namespace MerchantKnights.Runtime
                         foreach(var filter in removed.GetComponentsInChildren<MeshFilter>(true))if(filter.sharedMesh)
                         {
                             VertexCount-=filter.sharedMesh.vertexCount;
+                            pickBlocks?.Remove(filter.sharedMesh);
                             if(Application.isPlaying)Destroy(filter.sharedMesh);else DestroyImmediate(filter.sharedMesh);
                         }
                         if(Application.isPlaying)Destroy(removed);else DestroyImmediate(removed);chunks.Remove(chunk.Name);
@@ -54,6 +85,7 @@ namespace MerchantKnights.Runtime
                 foreach(var old in root.GetComponentsInChildren<MeshFilter>(true))
                 {
                     VertexCount-=old.sharedMesh.vertexCount;
+                    pickBlocks?.Remove(old.sharedMesh);
                     if(Application.isPlaying){old.gameObject.SetActive(false);old.transform.SetParent(null,false);Destroy(old.sharedMesh);Destroy(old.gameObject);}else{DestroyImmediate(old.sharedMesh);DestroyImmediate(old.gameObject);}
                 }
                 foreach(var group in chunk.Groups)
@@ -69,12 +101,14 @@ namespace MerchantKnights.Runtime
                     }
                     var mesh=new Mesh{name=chunk.Name,indexFormat=group.Count>65535?IndexFormat.UInt32:IndexFormat.UInt16};
                     mesh.vertices=points;mesh.normals=normals;mesh.colors=colors;mesh.uv=uv;mesh.tangents=tangents;mesh.triangles=triangles;mesh.RecalculateBounds();
+                    pickBlocks?.Add(mesh,null);
                     var node=new GameObject("Surface");node.transform.SetParent(root.transform,false);node.AddComponent<MeshFilter>().sharedMesh=mesh;
                     var renderer=node.AddComponent<MeshRenderer>();renderer.sharedMaterial=material;
                     renderer.shadowCastingMode=chunk.CastShadows&&!procedural?ShadowCastingMode.On:ShadowCastingMode.Off;
                     VertexCount+=group.Count;
                 }
             }
+            return changes.Length>0;
         }
         public void SetAtmosphere(float time,Vector3 light,float cloud)
         {
